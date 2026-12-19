@@ -1,0 +1,28 @@
+{
+  "original": "c77bd640c2ea",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Hardware shop case, part 1. The agent gave you back the 150 prices in the order of the PDF, with code and page. Is checking 15 rows at random enough?",
+      "opciones": [
+        "Yes: the agent reads all the rows in the same way, so if those 15 are right, the other 135 are too",
+        "Yes, if the 15 are the ones the agent flagged as doubtful, because that is where it is most likely to be wrong",
+        "No: each row is read separately, and a misread price gets charged at the counter before you see it"
+      ],
+      "explicacion": "It is not enough. Each row is a separate reading: the agent having read 15 correctly says nothing about which of the others it misread. The 15 tell you roughly how many fail, not which ones. And a wrongly entered price does not wait for you to see it: it gets charged at the counter, too low or too high, until someone notices. That is why everything is reviewed here, and what gets cheaper is the form: side by side and in order, at about 20 seconds per row. Looking only at the ones the agent flagged as doubtful leaves out exactly the mistakes it did not notice, which are the ones that matter. The question that decides it is whether a mistake can be undone and is seen before it does harm."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. You are going to ask an agent to summarise for your team the rules of a 20-page public call for applications: requirements, dates and amounts. How do you ask for it so you can review it quickly?",
+      "opciones": [
+        "A single-page summary in continuous prose, well written, so the team can read it in one go without jumping around",
+        "Each requirement, date and amount on its own line, with the page and article of the rules it comes from",
+        "The summary and, at the end, a sentence from the agent saying it checked that everything matches the published rules"
+      ],
+      "explicacion": "Each piece of data with the page and article it comes from. That way, reviewing means going to that page and checking with yes or no that it says the same, without searching through 20 pages. A summary in continuous prose can be very well written, but to check it you have to read the whole rules: the review costs the same as doing it. The agent’s sentence saying it checked everything is asking the same source twice. And whatever is not on the list, you did not review: if the rules have another requirement, this request does not bring it."
+    },
+    "c2-3": {
+      "enunciado": "Hardware shop case, part 2. Do you review all 40 descriptions or a sample? Explain why and what you check in each one.",
+      "respuesta_modelo": "All 40. Each description is a different text, comes from a different data sheet and can fail in a different way: 8 being right says nothing about the other 32. Besides, they get published: a wrong dimension reaches a customer, who buys something that is no use to them, before I see it. And reviewing them is cheap: in each one I compare the dimensions and the material with the data sheet, with yes or no, about 2 minutes. With all 40, the sum still comes to about 120 minutes against 400.",
+      "explicacion": "Reviewing everything does not mean delegating is not worth it: here each review is short and the saving is still large. A sample works when a mistake can be undone before it does harm or when you are only going to use a count; a published description meets neither condition. If you answered “a sample because there are a lot of them”, look at what happens with the wrong description the sample did not touch."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "6f5bb5c41663",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Hardware shop case, part 4: the drafts for the enquiries. What did you write that you time on the agent’s side?",
+      "opciones": [
+        "From when I open the enquiry until I send the reply: reading the draft, checking it in the spreadsheet and correcting it",
+        "Only what I take to correct each draft before sending it, because writing the reply was already done by the agent",
+        "What the agent takes to prepare each draft, which is the part of the work I delegated and the one I want to measure properly"
+      ],
+      "explicacion": "From start to finish: from when you open the enquiry until you send the reply. On the agent’s side that includes reading the draft, checking in the spreadsheet that the item and the price are the ones it says, and correcting it if needed. Measuring only the correction leaves out the reading and the checking, which you do for every draft anyway: the agent would look cheaper than it is. Measuring what the agent takes is the mistake in your colleague’s sum in the first block: it is the smallest part. The by-hand side is measured the same way, from start to finish, so that both figures mean the same thing."
+    },
+    "c3-2": {
+      "enunciado": "Hardware shop case, part 4. What do you compare the time you measured with the agent’s drafts against?",
+      "opciones": [
+        "Against the 5 minutes per enquiry you reckon it takes you to answer by hand, which is the figure you already have written down",
+        "Against what your colleague says, since they used the agent for a whole week and know well how it went with the enquiries",
+        "Against similar enquiries answered by hand on the same days, timed the same way, with the criterion noted beforehand"
+      ],
+      "explicacion": "Against enquiries answered by hand on the same days, timed the same way, and with the criterion noted before looking at the numbers. For example: on one day you alternate, one enquiry by hand and the next with a draft, or mornings by hand and afternoons with drafts for two or three days. The 5 minutes are an estimate you never measured: comparing a measured time with a remembered one is comparing with a feeling. What your colleague says is exactly what the METR trial shows can go wrong: using a tool for a week does not correct the feeling of saving time. The criterion goes first, for example “I keep it if it saves at least a minute per enquiry without more mistakes”, because if you decide it afterwards the numbers prove you right."
+    },
+    "c3-3": {
+      "enunciado": "Hardware shop case, part 4. Besides the time, what do you note in the test, and what will it not show you even if it goes well?",
+      "respuesta_modelo": "Besides the time, I note the mistakes I found in each draft before sending it, what kind they were (an old price, an item under another name, saying it is in stock when it is not) and whether any slipped past me and I sent it. It will not show me the unusual enquiries that did not come in those days, such as a complaint or a request for an item that is not in the spreadsheet; nor the mistakes my review did not see; nor what happens if the spreadsheet is out of date or the tool changes. If it goes well, I decide for now and measure it again later.",
+      "explicacion": "A time saving with more mistakes may not be a saving: a wrong price in a draft you sent reaches a customer. That is why the mistakes are noted alongside the minutes. What the test does not show is written down so you do not believe it decided for ever: with few days and ordinary enquiries, the unusual cases are left out, and they are the hardest to answer well. The most common mistake is noting only the time."
+    }
+  }
+}

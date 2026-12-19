@@ -1,0 +1,32 @@
+{
+  "original": "84f7c3789dda",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Every Monday a health food shop receives the orders of 25 customers by message, written however each one likes (“two of the wholemeal ones and a kilo of almonds”), and copies them into a picking spreadsheet. Which form is the right one?",
+      "opciones": [
+        "An agent that reads Monday’s messages and decides how to build the spreadsheet, because every order arrives differently",
+        "Fixed steps with an AI step that turns each order into a row, compared with its message before picking",
+        "A rule that looks in each message for the names of the products on the list and copies the quantity next to them"
+      ],
+      "explicacion": "Fixed steps with an AI step. All the steps can be written down: read each order and put products and quantities into a row. What does not fit into a rule is understanding an order written in free text, and that is where the AI goes. No agent is needed: the data of each order changes, not the steps. The word rule fails with “the wholemeal ones”, which does not name the product the way it appears on the list. The review goes where the mistake can be, in that step: each row against its message, before picking. It is the criterion from class 2: if a single step does not fit into a rule, the AI goes in that step and so does the review."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. An agent translated a club’s four-page rules into English for a new member. The person who has to decide whether to use it does not read English fluently. What do they do?",
+      "opciones": [
+        "They ask the same agent to reread the translation and confirm that it is faithful to the original rules",
+        "They use it if it reads tidily and naturally, because a well-written text is usually a correct translation",
+        "Someone who reads both languages compares it with the original; if there is no one, they do not delegate it yet"
+      ],
+      "explicacion": "They find someone who can compare it with the original. If there is no way to review a part, you do not yet know how to delegate it. Someone who reads both languages compares paragraph by paragraph and, at the very least, checks amounts, times and article numbers against the original. Asking the same agent to confirm is asking the same source twice. Reading tidily is not a yes-or-no review: a tidy text can say something different from the original. It is the criterion from class 1: a review is answered with yes or no, against something the agent did not make."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. You coordinate the afternoon snack at a community kitchen and want an agent to put together the week’s shopping list. You have a spreadsheet with the name, age, address and allergies of each child who comes. What do you give the agent?",
+      "opciones": [
+        "How many children come each day and how many have each allergy, without names or addresses",
+        "The whole spreadsheet, so it takes each child into account, and you review the list before buying",
+        "Nothing: with children’s data involved, the list always has to be put together by a person"
+      ],
+      "explicacion": "Only the numbers. It is the first of the four questions from class 1: what would you have to give it? To put together a shopping list, how many children come and how many have each allergy is enough; the names, addresses and allergies of each one are other people’s data, and children’s, which are not needed. Reviewing the list before buying fixes nothing: the data has already gone out. And banning everything is not necessary either: with no data that identifies anyone, the agent can put the list together and you review it."
+    }
+  }
+}
