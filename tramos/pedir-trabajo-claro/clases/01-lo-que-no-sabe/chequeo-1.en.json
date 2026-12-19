@@ -1,0 +1,28 @@
+{
+  "original": "f19e574afead",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A neighbourhood vet asks an AI agent for “a text for the poster for the free rabies vaccination day”. The day, the time and who it is for have already been decided. What else does the request need to include?",
+      "opciones": [
+        "Nothing else: an agent knows what these days are like and will put the day and time they usually have",
+        "What the poster is for, who it is for and the data already decided, written exactly as it is",
+        "Detailed instructions on tone and style, because a long and careful request produces better posters"
+      ],
+      "explicacion": "What the agent does not know: what it is for, who it is for and what has already been decided, written exactly as it is. The day, the time and who it is for cannot be worked out: if they are not there, the agent leaves them blank or puts the most usual thing, and a poster with a made-up date is worse than none. The most likely mistake is the first: confusing knowing what a poster usually looks like with knowing what this one is. A long request about tone does not fix it either: it can be very careful and not carry a single piece of data. What you have to look at is what the receiver knows, not how much you wrote."
+    },
+    "c1-2": {
+      "enunciado": "The square market case. For the call for food stallholders, how is it best to give the agent the 8-page rules?",
+      "opciones": [
+        "Attach them and nothing more: the agent reads all 8 pages and takes out only what matters for the call",
+        "Do not give them: the call does not have to talk about the rules, which new stallholders read after signing up",
+        "Attach them and write which two rules matter for this text and why: selling what you make and the card"
+      ],
+      "explicacion": "Attach them and say what to look at. The rules cover the assembly, the committee, penalties and setting up: without saying what matters for a call, the receiver chooses on their own, and may put in the penalties and forget the card. The two rules that matter come from what you know: the card is a requirement for selling food, and no reselling is what went wrong last year. Not giving them is the opposite mistake: without the rules, the receiver does not know the card is needed, and people who will not be able to sign up may write to you."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. In a building with 12 flats, you ask an agent: “Draw up the cleaning rota for the common areas”. Write what the request is missing in each of the four things the receiver does not know, with a made-up piece of data for each.",
+      "respuesta_modelo": "What it is for: sharing the cleaning of the entrance, the stairs and the roof terrace among the neighbours, because the building stopped paying the cleaning company. Who it is for: the 12 flats; they read it on the noticeboard in the hall, and some older neighbours cannot go up to clean the terrace. What has already been decided: the residents’ meeting approved it; one week per flat, Monday to Monday, starting with 1A, and the terrace only on the first Saturday of the month. What “everyone knows”: “the little room” is where the buckets and the broom are, and last time the rota did not say what happened on public holidays and nobody cleaned. What you do not give it: the neighbours’ phone numbers and names; the number of each flat is enough.",
+      "explicacion": "Each of the four things changes the result. Without what it is for, the agent may draw up a rota for a cleaning company. Without who it is for, it does not know that some neighbours cannot do certain tasks. Without what was decided, it makes up the length of each turn and the order. Without what “everyone knows”, it uses words that are not the building’s and repeats what went wrong. The most common mistake is answering with formatting instructions (“make it a clear table”): format matters, but it tells the agent nothing about your building. If you wrote the neighbours’ names, notice that the rota works just as well with the number of each flat."
+    }
+  }
+}
