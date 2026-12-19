@@ -1,9 +1,13 @@
 {
-  "original": "a57bd1019495",
+  "original": "db2f5a4cafe3",
   "recursos": {
     "o1-guia": {
       "titulo": "A Practical Guide to Building AI Agents (2026)",
       "por_que": "A vendor guide on what an agent is, which tasks are worth giving it and when it has to hand control back to a person. It is written for product teams: take the criteria, not the technical part."
+    },
+    "a1-agentes": {
+      "titulo": "Building effective agents (2024)",
+      "por_que": "It distinguishes workflows with fixed steps from agents that decide their own steps, and recommends starting with the simplest solution. Written for people who build systems: take the distinction and its costs."
     },
     "metr-2025": {
       "titulo": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (2025)",

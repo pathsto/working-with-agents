@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "¿Cuál de estos tres es un agente, en el sentido de la lectura?",
+      "opciones": [
+        "Un sistema al que le pedís tres presupuestos para pintar el salón y decide a quién escribir y cuándo insistir",
+        "Una planilla que suma sola las cuotas cobradas cada vez que cargás un pago nuevo en la columna de ingresos",
+        "Un formulario web que manda una copia automática de cada inscripción nueva al correo de la secretaría del club"
+      ],
+      "correcta": 0,
+      "explicacion": "El primero. Un agente decide por su cuenta qué pasos dar y qué herramientas usar para llegar a un objetivo: a quién escribir, qué preguntar, cuándo volver a intentar. La planilla y el formulario hacen siempre lo mismo ante lo mismo: siguen pasos fijos, aunque sean automáticos. El error más común es llamar agente a cualquier cosa que funcione sola; lo que hay que mirar es si el sistema elige sus pasos o si alguien se los fijó de antemano."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Le pedís a un agente de IA que mande un aviso por correo a 180 personas. ¿Cómo conviene organizarlo?",
+      "opciones": [
+        "Que lo mande solo; si algo sale mal, se corrige con un segundo correo",
+        "Que no participe: un correo a mucha gente nunca se delega",
+        "Que lo prepare todo y que el envío espere a que lo apruebes"
+      ],
+      "correcta": 2,
+      "explicacion": "Que lo prepare y que el envío espere tu aprobación. Un correo enviado no se puede retirar: un segundo correo agrega una corrección, pero no borra el primero, que ya leyeron 180 personas. Por eso, como en el envío del club, la acción que no se deshace espera a que una persona la apruebe. Prohibir toda participación del agente tampoco hace falta: escribir el texto y armar los envíos se puede revisar antes, sin riesgo. Lo que había que mirar es qué parte se puede deshacer y cuál no."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso del club. El agente entregó el borrador de la invitación con el día, la hora y el lugar correctos, y con un punto «Aumento de la cuota social» que la comisión no aprobó el martes. ¿Qué hacés?",
+      "opciones": [
+        "La mandás igual: en la asamblea se puede aclarar que ese punto no va",
+        "Corregís el orden del día con lo aprobado y recién después la mandás",
+        "Le pedís al agente que decida si el punto queda, porque él lo propuso"
+      ],
+      "correcta": 1,
+      "explicacion": "Corregís antes de mandar. Qué se vota es una decisión de la comisión, no del agente ni de quien redacta: el borrador tiene que repetir lo aprobado, y comprobarlo es justamente la revisión de la parte 2. Mandarla igual convierte un error del borrador en un anuncio a 157 socios, que no se retira. Dejar que el agente decida le pasa una decisión que no es suya: que lo haya propuesto no lo vuelve aprobado."
+    }
+  ]
+}

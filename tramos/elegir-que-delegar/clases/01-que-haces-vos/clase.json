@@ -1,0 +1,121 @@
+{
+  "id": "elegir-que-delegar/01",
+  "titulo": "Qué hacés vos y qué hace el agente",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Es la primera clase del camino. Alcanza con leer una tarea cotidiana y escribir en pocas líneas qué hay que hacer, para quién y para cuándo."
+  ],
+  "entender": [
+    "Qué es un agente de IA y qué decisiones de un trabajo quedan de tu lado aunque delegues el resto, entre ellas las acciones que no se pueden deshacer.",
+    "Cómo decidir dónde va cada parte de una tarea con cuatro preguntas: de quién es la decisión, qué datos necesita, cómo se revisa y si se puede deshacer."
+  ],
+  "construir": {
+    "que": "Una ficha de decisión para una tarea propia, con cada parte en una de tres columnas (decidís vos, delegás y revisás, no se delega), su razón y cómo se revisa.",
+    "comprobar": "Contrastá tu ficha con la propuesta de reparto de la práctica (la de tu agente o la guardada) y con la solución del caso de la escuela de música. Si una parte delegada no tiene una revisión que se conteste con sí o no, o si un envío o un pago quedó delegado sin tu aprobación previa, la ficha falla aunque la propuesta coincida con la tuya."
+  },
+  "objetivos": [
+    "Distinguir un agente de IA de un programa que sigue pasos fijos",
+    "Clasificar las partes de una tarea en decidís vos, delegás y revisás, y no se delega",
+    "Justificar cada clasificación con la pregunta que la decide",
+    "Escribir, para cada parte delegada, una revisión que se conteste con sí o no"
+  ],
+  "requiere": [],
+  "minutos": 195,
+  "bibliografia": [
+    {
+      "ref": "o1-guia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen la definición de agente de la primera lectura y los dos momentos en que un agente tiene que devolverle el control a una persona: cuando falla varias veces y antes de una acción delicada, que no se puede deshacer o con mucho en juego."
+    },
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la diferencia entre un flujo de pasos fijos y un agente que decide sus pasos, y la recomendación de empezar por lo más simple."
+    },
+    {
+      "ref": "metr-2025",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Un ensayo de 2025 donde programadores con experiencia creían que la IA los hacía más rápidos y la medición dio lo contrario. Sirve para desconfiar de la sensación de ahorro; sus autores aclaran que no vale para otros oficios y que el resultado ya quedó viejo."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-2" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La invitación del club (10 min)",
+      "texto": "Caso propio y ficticio. Sos parte de la comisión de un club de barrio y te toca organizar la invitación a la asamblea anual para los 180 socios. Tenés a mano un agente de IA que puede leer y escribir documentos y mandar correos. ¿Qué partes de este trabajo le darías y cuáles no? Para cada parte, escribí por qué. Anotá también qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Lo que queda de tu lado (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El envío y el orden del día (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Cómo vas a revisar (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El resumen del balance (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Lo que no se le da al agente (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "La lista y las consultas (6 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Tu ficha de decisión (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada parte, hacé las cuatro preguntas en orden y fijate qué revisión propone la ficha: ¿se contesta con sí o no, y llega antes de que el daño esté hecho?",
+      "titulo": "La ficha que armó otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}
