@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una maestra le pide a un agente que pase a una planilla los 40 libros de la biblioteca del aula, a partir de fotos de los lomos, con título y autor. Su condición es «que la planilla quede completa». Vuelve una planilla con 40 filas. ¿Está terminada?",
+      "opciones": [
+        "Sí: había 40 libros en el estante, volvieron 40 filas, y eso es justamente lo que quiere decir que la planilla está completa",
+        "No se puede saber: «completa» no dice qué comparar; por ejemplo, «una fila por libro, con el título y el autor del lomo»",
+        "Sí, si el agente confirma en su respuesta que copió los 40 lomos de las fotos, uno por uno, y que no le faltó ninguno"
+      ],
+      "correcta": 1,
+      "explicacion": "Con «completa» no hay cómo contestar: 40 filas pueden tener un libro repetido y otro que falta, o los títulos bien y los autores cambiados. La condición tiene que decir qué se compara con qué: una fila por libro, con el título y el autor que dice el lomo, y ninguna fila de un libro que no está; se comprueba con las fotos al lado. Contar las filas es comprobar algo, pero solo el número, no lo que importa. Y que el agente confirme que copió todo es la misma fuente revisándose: sirve como pista, no como un sí."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una comisión vecinal pide a un agente el folleto de la feria con los precios de cada puesto, con la condición «cada precio coincide con la planilla de precios que adjunto». La condición da sí en los 30 puestos. Después se enteran de que la planilla que adjuntaron era la del año pasado. ¿Qué fue?",
+      "opciones": [
+        "Falta una condición: se agrega «los precios son los de este año», y se le pide al agente el folleto otra vez",
+        "Falló el trabajo: el agente tendría que haberse dado cuenta de que la planilla era vieja, y se le pide de nuevo",
+        "El contexto estaba mal: se corrige la planilla, se pide o se corrige el folleto y se vuelve a contrastar todo"
+      ],
+      "correcta": 2,
+      "explicacion": "La condición estaba bien y se cumplió: cada precio coincide con la planilla. Lo que estaba mal era la planilla: es el caso de la clase 1 en que el contexto estaba mal. Se arregla en la fuente: se adjunta la planilla de este año, se corrige o se pide de nuevo el folleto y se contrasta otra vez. Agregar «los precios son los de este año» parece una condición, pero no se puede comprobar mirando el folleto: hace falta la planilla correcta, que es justo lo que faltaba. Y esperar que el agente note que la planilla es vieja es contar con algo que no tiene: no sabe qué planilla es la de este año."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una asociación de inquilinos pide a un agente las respuestas a sus preguntas frecuentes, con la condición «cada respuesta tiene hasta 60 palabras, porque se leen en el celular», y una respuesta de ejemplo que tiene 110 palabras. Dos veces seguidas vuelven respuestas de entre 90 y 120 palabras. ¿Qué cambiás?",
+      "opciones": [
+        "El ejemplo: se recorta a menos de 60 palabras, porque contradice la condición, y se vuelve a pedir",
+        "La condición: si vuelven dos veces de unas 100 palabras, el límite de 60 no era realista para estas respuestas",
+        "Nada del pedido: se le pide de nuevo, esta vez con «respetá el límite de 60 palabras» al final y en mayúsculas"
+      ],
+      "correcta": 0,
+      "explicacion": "La condición da no, y el pedido tiene dos señales que dicen cosas distintas: el límite de 60 palabras y un ejemplo de 110. Es el control de la clase anterior: el ejemplo tiene que cumplir lo que el pedido pide, y si no, se arregla el ejemplo. Cambiar la condición porque el resultado no la cumple es la trampa: el límite sale del celular, y el celular no cambió. Insistir en mayúsculas no saca la contradicción: el ejemplo sigue mostrando 110 palabras."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé a la escuela. Esta vez no contrastás vos las listas: la cooperadora le manda a cada una de las 7 maestras la lista de su grado tal como volvió, junto con las condiciones del pedido, y le pide que conteste sí o no a cada una. Cada maestra conoce bien su lista, pero no ve las de los otros grados ni la lista de materiales de uso común de la cooperadora. ¿Qué condiciones puede contestar bien cada maestra y cuáles no, y por qué? ¿Qué cambiarías? ¿Qué predecís que va a pasar y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Cada maestra puede contestar bien las que se comprueban con su propia lista: que estén todos sus útiles con su cantidad y ninguno más, que lo que ella no especificó esté marcado y que sus notas estén al pie. Es más, las contesta mejor que yo: sabe qué quiso decir con «cartuchera completa». Las marcas, en general, también. Pero no puede contestar la de los materiales de uso común sin la lista de la cooperadora: si pidió plasticola grande por error, como pasó en 1.º, va a contestar que sí. Tampoco puede contestar que estén los 7 grados, porque ve uno solo. Cambiaría dos cosas: le mando también la lista de la cooperadora, y la de los 7 grados la contrasto yo. Lo de la hoja lo puede mirar cada una si le mando el archivo para imprimir, no un mensaje. Predigo que los útiles y las cantidades van a quedar mejor revisados que si lo hago yo, y que la de materiales comunes va a fallar en algún grado. Me haría cambiar de idea que alguna maestra conteste «no» en materiales comunes y tenga razón, o que una conteste «sí» a todo sin haber mirado: entonces tengo que volver a contrastar esa lista yo.",
+      "explicacion": "Lo que cambió es quién contrasta, y cada una ve solo una parte. Una condición bien escrita se contesta igual por cualquiera, pero solo si esa persona tiene con qué comprobarla: la fuente tiene que estar a mano. Por eso cada condición dice con qué se comprueba. El error más común es pensar que las condiciones ya no importan porque las maestras saben: saben su lista, no lo que decidió la dirección ni lo que compra la cooperadora. Otro error es suponer que siete personas revisan mejor que una en todo: revisan mejor lo suyo, y nadie revisa lo que está entre las listas, como que estén las 7."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club le pide a un agente las respuestas a las consultas sobre el reglamento de la pileta, y entre las condiciones de terminado pone «que el agente use la versión más nueva del reglamento». ¿Qué hacés con esa condición?",
+      "opciones": [
+        "La dejás así: es la más importante de todas, porque el reglamento cambió el año pasado y la versión vieja tiene otros horarios",
+        "La cambiás por una que se vea en el resultado: cada respuesta dice el artículo del reglamento de donde sale, para compararlo",
+        "La sacás: lo que pasa adentro del agente no se puede comprobar, así que no tiene sentido escribir nada sobre el reglamento"
+      ],
+      "correcta": 1,
+      "explicacion": "La condición habla de algo que importa, pero no se contesta mirando el resultado: no ves qué versión usó. Se cambia por algo que sí se ve: cada respuesta con el artículo de donde sale, para compararlo con el reglamento vigente que tenés a mano; y se adjunta solo esa versión. Es lo del tramo anterior: pedir el resultado con su fuente al lado para que comprobarlo sea rápido. Dejarla así la deja sin comprobar. Sacarla tira lo que importaba: el problema no era el tema de la condición, sino que no se podía contestar con sí o no."
+    }
+  ]
+}

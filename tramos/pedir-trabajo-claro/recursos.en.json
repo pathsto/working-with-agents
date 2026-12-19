@@ -1,5 +1,5 @@
 {
-  "original": "e2ee23012af0",
+  "original": "14d919adad5e",
   "recursos": {
     "a2-prompts": {
       "titulo": "Prompt engineering overview",
@@ -12,6 +12,10 @@
     "a2-buenas-practicas": {
       "titulo": "Prompting best practices",
       "por_que": "With an edition in Spanish in the same documentation. The general principles section suggests picturing the model as someone who knows a lot but is new to your place, proposes testing the request with a colleague who does not know the task, and advises explaining why you ask for each thing. The rest of the page is technical and changes with each model: take those principles."
+    },
+    "a2-criterios": {
+      "titulo": "Define success criteria and build evaluations",
+      "por_que": "With an edition in Spanish in the same documentation. The first section asks for success criteria that are specific and measurable, and shows how a vague criterion turns into one that says what will be measured. The rest of the page builds tests with code: you do not need it."
     }
   }
 }

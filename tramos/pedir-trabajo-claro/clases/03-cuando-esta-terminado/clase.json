@@ -1,0 +1,141 @@
+{
+  "id": "pedir-trabajo-claro/03",
+  "titulo": "Cuándo está terminado",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: escribir un pedido con lo que quien recibe no sabe (para qué es, para quién es, qué ya está decidido y lo que en tu lugar «todos saben»), y distinguir si un resultado malo vino del trabajo, de un contexto que faltó o de un contexto equivocado.",
+    "De la clase 2 de este tramo: escribir restricciones con su medida y de dónde salen, separar una restricción de un gusto y decir qué tomar de un ejemplo.",
+    "Del tramo Elegir qué delegar: pedir un resultado en una forma que se compruebe rápido, con su fuente al lado, y saber que preguntarle dos veces a la misma fuente no es comprobar."
+  ],
+  "entender": [
+    "Qué es una condición de terminado (algo que se contesta con sí o no mirando el resultado y, si hace falta, su fuente) y por qué «claro», «completo» o «prolijo» no lo son hasta que dicen qué se mira y con qué.",
+    "Por qué las condiciones y el resultado esperado se escriben antes de ver el resultado, por qué van en el pedido y por qué que quien recibe diga que las cumple no reemplaza tu comprobación.",
+    "Qué hacer cuando, al contrastar condición por condición, una da no, una no se puede decidir o todas dan sí y algo igual está mal."
+  ],
+  "construir": {
+    "que": "Tu pedido de la clase 2, con sus condiciones de terminado (cada una con con qué se comprueba y de dónde sale) y el resultado que esperás, probado para ver si otra persona contesta las condiciones igual que vos.",
+    "comprobar": "Antes de usar el pedido, escribí qué resultado esperás. Después pasalo por la vía que elijas: con tu agente, contrastando lo que vuelve condición por condición; o dándole el resultado y las condiciones a otra persona para que conteste sí o no a cada una sin preguntarte, y comparando con lo que contestaste vos. Contrastá además tus condiciones del resumen del salón con la solución. Si una condición no se puede decidir con sí o no mirando el resultado, por ejemplo «claro y completo», o si dos personas la contestan distinto, está mal escrita aunque el resultado parezca bueno."
+  },
+  "objetivos": [
+    "Convertir criterios vagos como «claro», «completo» o «prolijo» en condiciones de terminado que se contestan con sí o no, cada una con con qué se comprueba y de dónde sale",
+    "Comprobar si una condición está bien escrita con la prueba de las dos personas, y separar las condiciones de los gustos",
+    "Escribir las condiciones y el resultado esperado antes de ver el resultado, y ponerlas en el pedido",
+    "Contrastar un resultado condición por condición y decidir si no está terminado, si una condición está mal escrita o si falta una"
+  ],
+  "requiere": [
+    "pedir-trabajo-claro/02"
+  ],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "a2-criterios",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. De la primera sección sale lo que la clase usa de los criterios de éxito: que sean específicos y medibles, y el contraste entre un criterio vago y uno que dice qué se va a medir. El resto de la página arma pruebas con código: no hace falta."
+    },
+    {
+      "ref": "a2-prompts",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. Una página corta de la que sale el orden de la clase: antes de escribir el pedido, una definición de qué cuenta como éxito y una manera de probarla."
+    },
+    {
+      "ref": "a2-buenas-practicas",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. De acá sale la sugerencia de pedirle al modelo que, antes de terminar, compare su respuesta con los criterios, con la aclaración de que con algunos modelos ya no hace falta. La clase agrega por qué eso no reemplaza tu comprobación."
+    },
+    {
+      "ref": "o2-prompts",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Propone armar pruebas que midan cómo se comporta un pedido, para volver a correrlas cuando cambia el pedido o el modelo. Es lo que viene en el tramo Medir y mejorar. La parte de código no hace falta."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La lista de útiles (10 min)",
+      "texto": "Caso propio y ficticio. Estás en la comisión de la cooperadora de una escuela primaria de barrio, de 1.º a 7.º grado, con unos 210 chicos. Hay que pasar en limpio la lista de útiles del año que viene, una por grado, a partir de las 7 listas que entregaron las maestras: cada una escribió la suya a su manera, unas a mano y otras en la computadora, y lo que pide cada una ya está decidido. La dirección decidió que no van marcas, y que los materiales de uso común (papel afiche, plasticola grande, cinta de embalar y resmas) no van en ninguna lista, porque los compra la cooperadora. Cada lista se imprime en una hoja A4, con letra de 12 puntos como mínimo, para entregar en la reunión de familias del 20 de febrero, y va al grupo de mensajería de cada grado. La vez anterior, en el archivo que se mandó faltaba la lista de 6.º, la de 4.º nombraba marcas, a la de 2.º le faltaban las tijeras que la maestra había pedido, y muchas familias compraron plasticola grande porque figuraba por error en la lista de 1.º. Le vas a pedir las 7 listas a un agente de IA, con las listas de las maestras adjuntas. Escribí en un papel cómo vas a saber, cuando vuelvan, si las listas están terminadas y se pueden imprimir: qué vas a mirar en cada una y qué le decís de eso al agente en el pedido. Después anotá qué creés que va a salir mal y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de las clases 1 y 2 (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "De «que quede bien» a sí o no (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El acta, los útiles y el fixture (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Antes de ver el resultado, y en el pedido (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La cartuchera, el aviso y el folleto (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Condición por condición (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "La hoja, la condición y la nota (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Cuándo está terminado tu pedido (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate si alguien puede contestar sí o no con lo que tiene a mano, y quién termina decidiendo. Cuando una afirmación propone escribir, cambiar o sacar una condición, fijate de qué sale esa decisión: de tu situación o de lo que volvió.",
+      "titulo": "Los consejos de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

@@ -30,7 +30,8 @@
     },
     {
       "numero": 3,
-      "titulo": "Cuándo está terminado"
+      "titulo": "Cuándo está terminado",
+      "carpeta": "03-cuando-esta-terminado"
     },
     {
       "numero": 4,

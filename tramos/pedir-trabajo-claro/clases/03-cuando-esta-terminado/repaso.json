@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una cooperativa le pide a un agente las etiquetas de los frascos de mermelada que vende en la feria, con una de ejemplo: «Mermelada de durazno. Elaborada el 3 de marzo. Sin conservantes. 450 g.» Vuelven etiquetas de frutilla, ciruela y naranja, todas «elaboradas el 3 de marzo» y de 450 g. ¿Qué pasó y cómo se arregla?",
+      "opciones": [
+        "Falló el trabajo: se corrigen a mano las fechas y los pesos de las etiquetas que volvieron, y se imprimen así",
+        "La fecha y el peso del ejemplo se tomaron como forma: el pedido dice qué tomar de él y de dónde sale cada dato",
+        "El ejemplo confunde: conviene sacarlo y describir con palabras cómo tiene que ser cada etiqueta de la cooperativa"
+      ],
+      "correcta": 1,
+      "explicacion": "La fecha y el peso eran datos del frasco de durazno, y quien recibe los tomó como parte de la forma: con un solo ejemplo, todo parece patrón. Se arregla en el pedido: del ejemplo se toma el orden y el largo, y la fecha, el peso y si lleva conservantes salen de la planilla de producción, que va adjunta. En el ejemplo, esos datos se marcan como lugares para completar, por ejemplo [fecha] y [peso]. Corregir a mano sirve para esta tanda, pero la próxima vuelve igual. Sacar el ejemplo pierde lo que sí funcionaba: la forma de la etiqueta."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club le pide a un agente el programa de la fiesta de fin de año «corto y fácil de leer», para imprimir en una tarjeta de 10 por 15 centímetros que se entrega en la puerta. ¿Cómo conviene escribir eso en el pedido?",
+      "opciones": [
+        "«Hasta 8 renglones, uno por actividad con su hora, porque va en una tarjeta de 10 por 15 que se lee de pie en la puerta»",
+        "«MUY CORTO Y MUY FÁCIL DE LEER», en mayúsculas y al principio del pedido, así quien recibe no lo pasa por alto",
+        "El programa de la fiesta del año pasado como ejemplo, sin más, así quien recibe ve el largo que tiene que tener"
+      ],
+      "correcta": 0,
+      "explicacion": "«Corto y fácil de leer» no se puede cumplir sin adivinar ni dice de dónde sale. Una medida con su razón sí: hasta 8 renglones, uno por actividad con su hora, por el tamaño de la tarjeta y porque se lee de pie. Además, así se comprueba con sí o no mirando la tarjeta: se cuentan los renglones. Las mayúsculas insisten, pero no miden: siguen sin decir dónde está el límite. El programa del año pasado muestra un largo, pero trae sus actividades y sus horas, y nadie dijo qué tomar de él."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Antes de mandar el pedido del boletín de la sociedad de fomento, se lo das a una vecina para que diga qué entiende. Contesta todo bien, y agrega: «Supuse que era para imprimir y repartir en mano». Es así. ¿Qué hacés con el pedido?",
+      "opciones": [
+        "Nada: supuso bien, así que el pedido ya dice lo necesario y quien lo reciba va a suponer lo mismo que ella",
+        "Le explicás de palabra cómo se reparte el boletín, y le pedís que lo tenga en cuenta si después lo escribe ella",
+        "Agregás que se imprime y se reparte en mano, con lo que eso cambia: la vecina tuvo que suponerlo"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada cosa que quien lee tuvo que suponer es algo que falta escribir, aunque haya supuesto bien. Otra persona, o un agente, puede suponer otra cosa: que va por mensaje, por ejemplo, y escribir algo largo para leer en el celular. Se agrega al pedido, con lo que cambia: el largo, el tamaño de la letra, que no lleva enlaces. Explicárselo de palabra arregla la prueba, no el pedido: quien lo reciba después solo tiene lo escrito. Que haya acertado no dice que el pedido esté completo."
+    }
+  ]
+}

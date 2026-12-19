@@ -32,6 +32,17 @@
       "por_que": "En inglés, con edición en castellano en la misma documentación. La sección de principios generales propone imaginar al modelo como una persona que sabe mucho pero es nueva en tu lugar, sugiere probar el pedido con un compañero que no conozca la tarea y aconseja explicar por qué pedís cada cosa. El resto de la página es técnico y cambia con cada modelo: tomá esos principios.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "a2-criterios",
+      "titulo": "Define success criteria and build evaluations",
+      "autor": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en castellano en la misma documentación. La primera sección pide criterios de éxito específicos y medibles, y muestra cómo un criterio vago se cambia por uno que dice qué se va a medir. El resto de la página arma pruebas con código: no hace falta.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }
