@@ -1,0 +1,46 @@
+{
+  "original": "488faa2cb9b7",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A small publisher receives about 300 manuscripts a year by email and wants to sort them into poetry, short stories and novels, so that each one reaches the person who reads that genre. Which form is right?",
+      "opciones": [
+        "Fixed steps with an AI step that reads the opening and chooses the genre; whoever receives it sees whether it was right",
+        "An agent that decides what to do with each manuscript, because each text is different and nobody knows what it will bring",
+        "Fixed steps without AI: a rule that sends to poetry everything with the word “poem” in the subject line of the email"
+      ],
+      "explicacion": "Fixed steps with an AI step. All the steps can be written down: a manuscript comes in, it is given a genre, it goes to whoever reads that genre. Only choosing the genre does not fit into a rule, because it requires reading. Each text being different changes the content, not the steps: there is no need for an agent. The word rule fails with anyone who does not put “poem” in the subject line, or who puts it on a novel. And the review happens by itself: each person opens what they received, and a mistake is undone by forwarding it."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A school asks an agent to organise the leavers’ trip for 40 students: searching for and comparing coaches and accommodation for three nights. The agent can pay with the school’s card. Which split is right?",
+      "opciones": [
+        "It searches, compares and books on its own, with a spending cap set in advance, and you review the bookings when it finishes",
+        "You give it the list with each family’s ID number and phone number so it can quote exactly, and you review everything before paying",
+        "It searches, compares and shows you the options; each deposit waits for your approval and it is not given the list of students"
+      ],
+      "explicacion": "The agent searches and compares; you approve each deposit, and the families’ data stays put. Finding accommodation for 40 people needs decided steps, so it is work for an agent with limits. A spending cap says how much, but it does not prevent a deposit on the wrong place, and reviewing at the end comes too late: the deposit has already gone. To get quotes, the number of people and the dates are enough; the families’ ID numbers and phone numbers are other people’s data, and reviewing before paying does not bring them back."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. An app offers you a “smart agent” that every Friday copies the hours worked from the attendance spreadsheet to the payroll spreadsheet, always the same columns. What does that tell you?",
+      "opciones": [
+        "That it is worth using: if it is an agent, it will adapt by itself every time something changes in either spreadsheet",
+        "That fixed steps are enough: copying the same columns every time has nothing to decide, and an agent adds cost",
+        "That it is worth using, but copying the hours by hand yourself every Friday to check that the agent did not get it wrong"
+      ],
+      "explicacion": "Fixed steps are enough. Copying the same columns every Friday is a rule that is written once and reviewed once. An agent would decide steps where there is nothing to decide, would cost more and could get it wrong in a different way each week. Adapting when something changes is not an advantage here: if a column changes, you would rather find out and correct the rule. Copying by hand to check it is doing the work twice: the review costs as much as doing it."
+    },
+    "final-4": {
+      "enunciado": "Unaided variant of the practice. Go back to the hall for the arts centre’s show. Now the committee has already chosen five possible halls, with their email addresses, and approved an enquiry form that is the same for everyone, asking about the date, capacity and price. Is it still work for an agent? Which form is right now, and what evidence would make you change your mind?",
+      "respuesta_modelo": "An agent is no longer needed. With a closed list of five halls and an approved form, all the steps can be written down: send the form to each hall, gather the replies and put them in a table. If the replies come back as free text, reading them and moving date, capacity and price into the table is a step that does not fit into a rule and can be done by AI, reviewed by comparing each row with its email. The deposit still waits for your approval. I would change my mind if none of the five works and new ones have to be found, or if the halls reply with conditions to negotiate: then the path depends again on what turns up, and it needs an agent with its four limits or me doing it.",
+      "explicacion": "What changed is who builds the path. In the practice, the agent decided where to search; now the committee has already decided the halls and the text, and what is left is fixed steps. The same task, with a different relationship between the parts, needs a different form. The question is always the same: can the steps be written down in advance? If the answer changes, the form changes."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. You asked an agent to compare insurance for your car and it came back with: “Seguro Norte is your best option: it is the cheapest with comprehensive cover”. What do you do before taking it out?",
+      "opciones": [
+        "You ask it what it looked at and where it got each price, and check the chosen one’s price and cover at the source",
+        "You take it out if the price seems reasonable for your car, because the agent already did the comparison you asked for",
+        "You ask it to repeat the search from scratch, and if it recommends the same insurance again, you treat it as checked"
+      ],
+      "explicacion": "You ask for what it did and check at the source what you are going to use. You did not see its steps: you do not know whether it compared three policies or thirty, or whether “comprehensive” means the same thing in all of them. A tidy result does not say where it came from. The price seeming reasonable is not a yes-or-no review. Repeating the search is asking the same source twice: it can get it wrong the same way both times. Taking out the policy also commits you, so the check comes first."
+    }
+  }
+}

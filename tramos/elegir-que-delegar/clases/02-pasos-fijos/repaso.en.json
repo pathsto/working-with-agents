@@ -1,0 +1,32 @@
+{
+  "original": "eaccd1a62fe1",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A community library wants an agent with access to its bank account to pay the electricity and gas bills that arrive by email. How is the work split?",
+      "opciones": [
+        "The agent pays each bill as soon as it arrives and you check the bank statement at the end of the month",
+        "Nothing is delegated: paying the library’s bills is the job of whoever holds the account",
+        "The agent gathers the bills and draws up the list of payments; each payment waits for your approval"
+      ],
+      "explicacion": "The agent prepares and you approve each payment. Gathering the bills and drawing up the list can be delegated and reviewed: amount, due date and company, compared with each bill. Paying cannot be undone: a transfer that has gone through cannot be recalled. Checking the statement at the end of the month is a review that comes too late, when the wrong payment has already gone out. Banning everything is also a mistake: preparing the list pays nothing and saves you work. The criterion is the one from class 1: what cannot be undone waits for your approval; preparing is delegated."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. You coordinate a running group of 30 people and want an agent to put together the season’s training schedule. You have a spreadsheet with the name, age and the injuries each person told you about. What do you give the agent?",
+      "opciones": [
+        "The available days, times and places; each person’s injuries do not leave your spreadsheet",
+        "The whole spreadsheet, so it adapts the plan to each person’s injury, and you review it before sending it",
+        "Nothing: a training plan always has to be put together by a person, from start to finish"
+      ],
+      "explicacion": "Only what does not identify anyone. It is the first of the four questions: what would you have to give it? The injuries are health data about other people, who told them to you, not to a service you do not control. Reviewing the schedule before sending it does not fix that: the data has already gone out. But there is no need to ban everything: with days, times and places the agent can put together the general schedule, and if someone needs a different plan you decide it with that person."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. In the housing cooperative you belong to, a member writes that they have lost their job and asks to pay this month’s fee in two instalments. You have an agent that can read the rules and reply from the cooperative’s email. Who replies?",
+      "opciones": [
+        "The agent: it reads what the rules say about paying in instalments and replies according to that",
+        "You or the committee: it is an exception for one person; the agent can find you the relevant article",
+        "The agent, with a text you approved beforehand, the same for everyone who asks to pay in instalments"
+      ],
+      "explicacion": "You or the committee. It is a decision about a specific person: looking at their situation, applying the rules to their case and taking responsibility for the answer. Having the rules written down is not enough: the general rule can be read, but applying it to someone is something else. An approved text that is the same for everyone works for things that have only one answer, such as the time of a meeting; a request for an exception does not. What can be delegated is the preparation: the agent can find you the article in the rules that deals with payments."
+    }
+  }
+}

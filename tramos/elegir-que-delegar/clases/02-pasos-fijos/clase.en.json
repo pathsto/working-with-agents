@@ -1,0 +1,72 @@
+{
+  "original": "69cb12f0b00c",
+  "titulo": "Fixed steps or decided steps",
+  "objetivos": [
+    "Tell a task with fixed steps apart from one that needs decided steps",
+    "Identify the step that cannot be written as a rule inside a fixed-step process",
+    "Choose for each delegated part the simplest form that does the job",
+    "Set an agent’s limits before giving it a task: what it does on its own, what waits for approval, when it stops and what it shows"
+  ],
+  "saber_antes": [
+    "From class 1: sorting the parts of a task into you decide, delegate and review, and not delegated, with the four questions (what you would have to give it, whose decision it is, how you will review and whether it can be undone)."
+  ],
+  "entender": [
+    "How a program that follows fixed steps, a fixed-step process with an AI step in the middle and an agent that decides its own steps differ from one another.",
+    "What has to be set before giving a task to an agent, precisely because you do not know which steps it will take: what it does on its own, what waits for your approval, when it stops and what it shows you at the end."
+  ],
+  "construir": {
+    "que": "The sheet from class 1, extended: for each part that is delegated, the right form (fixed steps, fixed steps with an AI step, or an agent), the question that decides it and, if it is an agent, its four limits.",
+    "comprobar": "Compare your sheet with the solution to the arts centre case and with what you found in an agent’s log (the saved one or your agent’s). If a part whose steps you can write down in advance ended up with an agent, or if an agent was left without a cap or with a purchase or a send without your approval, the sheet fails even if every part is in the right column."
+  },
+  "bibliografia": {
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. The difference between a fixed-step workflow and an agent comes from here, as do the example of sorting enquiries by type as a step in a workflow, when an agent is worth it, the advice to start with the simplest option and the idea of giving the agent a condition for stopping."
+    },
+    "o1-guia": {
+      "para_que": "In English, only available in that language. The comparison between a rules system and an agent comes from here, as do the three kinds of work where rules fall short, the point that using a model without letting it direct the process is not an agent, and the two moments when the agent hands control back to a person."
+    },
+    "hf-que-es-agente": {
+      "para_que": "In English, also available in Spanish. A table that ranks AI systems on a scale, from one where the model changes nothing in the process to one that decides when to carry on. It is useful for placing the three forms from this class on that scale."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The bike repair shop (10 min)",
+      "texto": "Fictional case. You run the admin side of a neighbourhood bike repair shop. Someone offers you an AI agent that, according to the seller, “takes care of everything”: reminding customers of appointments, putting together quotes, sorting the email, entering the suppliers’ invoices and finding hard-to-get parts. For which of those tasks would you use an agent, for which is a program or a spreadsheet that always does the same thing enough, and which would you do yourself? Write why for each one and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of class 1 (5 min)"
+    },
+    "lectura": {
+      "titulo": "Fixed steps or decided steps (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Reminders and quotes (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "An AI step inside fixed steps (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The email and the invoices (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "When the agent decides the steps (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The hard-to-find part (7 min)"
+    },
+    "practica": {
+      "titulo": "The form of each part (75 min)"
+    },
+    "error": {
+      "titulo": "The proposal someone else made (20 min)",
+      "pista": "For each statement, ask yourself first whether all the steps can be written down in advance, and then what is reviewed, when and against what. In the agent ones, look for what happens if it never finds what it is looking for."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}
