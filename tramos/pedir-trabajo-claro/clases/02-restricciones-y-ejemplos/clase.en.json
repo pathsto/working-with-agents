@@ -1,0 +1,75 @@
+{
+  "original": "68c5fc4c8e87",
+  "titulo": "Constraints and examples",
+  "objetivos": [
+    "Turn vague requests such as “short” or “clear” into constraints that can be met without guessing, each with its measure and where it comes from",
+    "Tell a constraint apart from a preference, by asking what breaks if it is not met",
+    "Choose an example for a request and write what to take from it and where each piece of data comes from",
+    "Check before sending a request that the example meets the constraints and does not bring data from another case",
+    "Decide whether a problem in the result is fixed with a constraint, with an example or with a piece of data that was missing"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: writing a request with the four things the receiver does not know (what it is for, who it is for, what has already been decided and what “everyone knows” where you are), each instruction with its why, and telling whether a bad result came from the work, from missing context or from wrong context.",
+    "From the Choosing what to delegate stage: deciding what data you give an agent and what you do not, and asking for the result in a form that can be checked."
+  ],
+  "entender": [
+    "What a constraint in a request is (a limit on the result that comes from your situation: where it goes, who reads it, what has already been decided, what must not be touched) and why “short” or “clear” are not constraints until they say a measure and where it comes from.",
+    "What an example in a request is for (showing the form, tone and order that are hard to describe) and what risk it brings: the receiver also copies what you did not want, so the request says what to take from the example and where each piece of data comes from.",
+    "When a problem in the result is fixed with a constraint, when with an example and when with a piece of data that was missing."
+  ],
+  "construir": {
+    "que": "Your request from class 1, with its constraints (each with its measure and where it comes from) and an example with what to take from it and what not, tested to see what gets copied from the example.",
+    "comprobar": "Before using the request, write what result you expect and what you think will be copied from the example. Then put it through the route you choose: with your agent, or by giving it to someone else to write just one part, or by marking each feature of the example yourself as “gets copied” or “does not get copied”. Also compare your request for the library reviews with the solution. If a constraint cannot be met without guessing, such as “keep it short”, or if the example does not meet your own constraints, the request fails on that point even if the result looks good."
+  },
+  "bibliografia": {
+    "a2-buenas-practicas": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. The advice to say what format and constraints you want, the advice to say what to do instead of what not to do, and what the class uses about examples come from here: that they show form, tone and structure, and that they should be close to your case and varied so that what you did not want is not copied."
+    },
+    "o2-prompts": {
+      "para_que": "In English, only available in that language. What asking with examples (*few-shot*) is comes from here: a few examples of input and result, from which the model takes the pattern, with the advice that they show varied cases. The code part is not needed."
+    },
+    "a2-prompts": {
+      "para_que": "In English. A short page that asks you to have, before writing the request, a definition of what counts as success and a way to test it. It is what comes in class 3: when it is done."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The workshops leaflet (10 min)",
+      "texto": "Fictional case. You are on the committee of the pensioners’ centre in your neighbourhood, which has 180 members, most of them between 65 and 90 years old. The leaflet for the 8 workshops of the second term has to be made: one description per workshop. The committee has already drawn up the timetable, which says for each workshop the day, the time, who runs it, what to bring and what is done in the first class. The leaflet is an A4 sheet printed on both sides, with a font size of at least 14 points, because many members have trouble reading: at that size, 8 descriptions of up to 40 words each fit. In the previous leaflet, each teacher wrote their own in their own way: some had 15 words and others 90, and they did not fit on the sheet; the one for the phones workshop used “app” and “download” without explaining them, and several members said they did not sign up because “that’s not for me”. Everyone liked the description of the knitting workshop, written by its teacher: “Knitting, with Marta. Tuesdays from 15 to 17. In the first class you learn to cast on and you start your scarf. Bring two size 5 needles and a ball of chunky wool. No knitting experience is needed.” You are going to ask an AI agent for the 8 descriptions, with the timetable attached. On paper, write what you ask for about how the descriptions should be, whether you give it the knitting one and what you tell it about it. Then note what you think will go wrong and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of class 1 and of the previous stage (6 min)"
+    },
+    "lectura": {
+      "titulo": "What limits the result (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The plaque, the sheet and the menu (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "What an example shows and what gets copied (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The first class, the appointment and the formula (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Constraint, example or a missing piece of data? (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The length, the tone and the fee (7 min)"
+    },
+    "practica": {
+      "titulo": "What gets copied from your example (75 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s advice (20 min)",
+      "pista": "For each statement, ask yourself two things: whether the receiver can meet the constraint without guessing, and what they would copy from the example if nobody tells them what to take. When a statement says something is not needed, check what would happen to the leaflet if you took it out."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}

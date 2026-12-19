@@ -1,0 +1,28 @@
+{
+  "original": "903da8d5d891",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The pensioners’ centre case, the leaflet. What did you write as the line for what is done in the first class?",
+      "opciones": [
+        "“Do not copy the example word for word: each workshop is different, so adapt each description properly to what its workshop is”",
+        "“The first class follows each teacher’s line, without adding what you start: members sign up for that, and if it doesn’t happen, they don’t come back”",
+        "“Remove the first-class sentence from all of them: it is the one most open to invention, and without it the leaflet promises nothing that is missing”"
+      ],
+      "explicacion": "The line that works says where the data comes from (each teacher’s line in the timetable), what is not added (what you “start”) and why: members sign up for what the leaflet promises, and if there is no contact list on Thursday, they feel cheated. With that reason, the receiver does not make up a song for the choir either. “Adapt each description to its workshop” sounds good, but it does not say what to do: the receiver already thought it was adapting. Removing the first-class sentence fixes the invention at the cost of what people liked most about the knitting description: knowing what you are going to do. The most likely mistake is treating a copied piece of data as a problem of tone."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A dental practice asks an agent for the week’s appointment reminder messages, with this example: “Hi Carla: we’ll see you on Tuesday at 17 with Dr Paz. If you can’t come, let us know.” What risk does the example carry as it stands, and how is it fixed?",
+      "opciones": [
+        "None: a concrete example, with a name, a day and a dentist, is exactly what best shows the receiver the tone that is wanted",
+        "That it is short: a longer, more complete example with more appointment data is better, so the receiver has more to take the pattern from",
+        "That the name, the day and the dentist can slip into other messages: they are marked as blanks to fill in, with where they come from"
+      ],
+      "explicacion": "The example has form (the greeting, the order, the “let us know”) and it has data from one appointment (Carla, Tuesday, Dr Paz). The receiver does not know which is which: it may send everyone to Dr Paz, even though half the appointments are with another dentist. It is fixed by marking the data as blanks to fill in, for example [name], [day and time], [dentist], and saying that they come from the appointment book. It is true that a concrete example shows the tone well: the problem is not that it is concrete, but that nobody said which part is tone. And a longer one brings more data to copy, not less."
+    },
+    "c2-3": {
+      "enunciado": "The pensioners’ centre case. The choir teacher also wrote a description that people liked: “Choir, with Hugo. Fridays from 16 to 18. For those who have sung in a choir before. In the first class we do a short voice test to find your part.” What do you gain if you add it as a second example, next to the knitting one? Are the two examples enough, or are the lines about what to take and where each piece of data comes from still needed?",
+      "respuesta_modelo": "I gain that the receiver sees what changes from one workshop to another. With the two examples, what repeats is the order, the length and the direct, friendly way of addressing the reader: that is the form. What changes is what to bring (in knitting, needles and wool; in choir, nothing, and the sentence does not appear), whether experience is needed and what is done in the first class: that comes from each workshop. With a single example, everything looked like a formula. I still keep the two lines, because two examples do not cover every case: the phones workshop asks you to bring something that is not work material, your own phone charged, and neither example shows that. And before adding it I check that the choir one meets the constraints: it has 31 words and no difficult words.",
+      "explicacion": "Varied examples show what is pattern and what is data for each case: it is what both guides advise. The second example works because it is different in what matters: it asks you to bring nothing and it asks for experience. If you added another one like the knitting one, with materials and for beginners, the formula would get stronger, not clearer. The most common mistake is to believe that with more examples nothing needs saying any more: examples show, but they do not say where each piece of data comes from. And each new example is checked against the constraints, like any other part of the request."
+    }
+  }
+}

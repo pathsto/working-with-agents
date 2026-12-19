@@ -1,0 +1,32 @@
+{
+  "original": "c778cced0031",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. In the request for the list of materials to paint a classroom, a school’s head teacher wrote “no oil paint”. What changes if she adds “because the children are back in the classroom the next day”?",
+      "opciones": [
+        "Nothing that matters: the rule was already written in the request, and the receiver would follow it with or without the reason",
+        "The receiver can apply the reason to what was not written: they also leave out varnishes and strong-smelling solvents",
+        "It is better to write the rule in capital letters at the start of the request, so it looks clearer and the receiver does not miss it"
+      ],
+      "explicacion": "With the reason, the receiver knows what is wanted: that the classroom can be used the next day. So they also leave out varnish and strong-smelling solvents, and choose products that dry quickly, even though nobody named them. Without the reason, they follow the rule and nothing more: no oil paint, and perhaps a varnish that takes two days to lose its smell. Capital letters raise the tone, but they do not say why: insisting is not explaining. What you had to look at is whether the instruction says what changes for the receiver, not whether it looks strong."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A father asks an agent for “the text for the parents’ association raffle”. Back comes a neat text with three prizes and a ticket price that nobody decided. What was it, and where is it fixed?",
+      "opciones": [
+        "The agent failed: it should have asked for the prizes and the price before writing; you ask it again to be more careful",
+        "The work failed, but it is quickly fixed: you correct the prizes and the price by hand in the text that came back, and publish it",
+        "Context was missing: the request gave no prizes, price or what the money is for; add them and ask again or correct it"
+      ],
+      "explicacion": "Context was missing. Reread the request as the receiver did: it does not say the prizes, the price or what the money is being raised for. With that, the reasonable thing was to put what is usual in a raffle, and someone else with the same request would have done the same. It is fixed in the request: the decided data exactly as it is, what it is for and who reads it; then you ask again or correct the text. Expecting the agent to ask is counting on something that does not happen: what is not in the request, it does not have. And correcting only the text by hand works for this raffle: the next one comes back the same."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A neighbour asks an agent to copy the 60 electricity bills of a building, which she has scanned, into a spreadsheet, with the flat number, the period and the amount. Checking each row by finding its bill among the scans takes her almost as long as typing it in herself. What changes in the request?",
+      "opciones": [
+        "Each row carries the page number of the scan, in the same order as the bills, so it can be checked side by side",
+        "The agent checks each row twice itself before handing it back, so she only needs to check a sample of the rows",
+        "Nothing: if checking costs the same as doing, it is not worth delegating, and she builds the spreadsheet alone"
+      ],
+      "explicacion": "You change the form of the request so that checking is cheaper: with the page number and the same order, each row is compared next to its bill without searching for it. It is a form constraint with its reason, and the reason is the review. The agent checking itself is not a check: it is asking the same source twice, and a sample tells you how many rows fail, not which ones. Giving up on delegating without looking at the form is giving up too early: when checking costs almost as much as doing, you first look for a way of asking that can be checked quickly."
+    }
+  }
+}

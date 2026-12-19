@@ -1,0 +1,28 @@
+{
+  "original": "2f926aa1b9ff",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A neighbourhood club asks an AI agent for the text of the plaque it is going to put up at the entrance for its 50th anniversary. What should the request say about the length of the text?",
+      "opciones": [
+        "“Brief, moving and careful, because it is a plaque that stays forever”, so it knows the tone as well as the length",
+        "Nothing: an agent knows how much text a plaque like this usually carries and will write what suits that kind of plaque",
+        "“Up to 30 words, because the plaque is 30 by 20 centimetres and the letters must be readable from the door”"
+      ],
+      "explicacion": "A measure and where it comes from: up to 30 words, because of the size of the plaque and the distance it is read from. With that, the receiver can meet the limit without guessing, and you can check it by counting. “Brief, moving and careful” looks like a complete request, but “brief” does not say how brief: a 60-word text that does not fit can come back. The most likely mistake is the second: assuming that what is usual will do. What a plaque usually carries knows nothing about this plaque, its size or where it goes. What you had to look at is whether the receiver can know where the limit is."
+    },
+    "c1-2": {
+      "enunciado": "The pensioners’ centre case. A fellow committee member wants to add the line “the descriptions should be cheerful” to the leaflet request. What do you do with that line?",
+      "opciones": [
+        "You ask what breaks if they are not cheerful. If there is nothing to point to, it is a preference: show it with an example or drop it",
+        "You leave it as it is: the more tone instructions the request has, the more the leaflet looks like what the committee wants",
+        "You turn it into a measure, such as “at least two exclamation marks per description”, so it can be met without guessing"
+      ],
+      "explicacion": "First you ask where it comes from. If they are not cheerful, nothing breaks that you can point to: the leaflet fits on the sheet, the members understand it and the data is right. So it is a preference. If the committee wants it anyway, it is better shown with a description that has that tone than with an adjective. Measuring it in exclamation marks is the most tempting mistake: it can be met without guessing, but it does not come from anything, and the leaflet can come back full of exclamation marks without being any more cheerful. A measure is useful when it says something that matters, such as what fits on the sheet."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A community kitchen asks an agent for the week’s menu for the board at the entrance: “Short, clear and nothing weird”. Rewrite each of the three vague requests as a constraint that can be met without guessing, with where it comes from. Make up whatever data you need.",
+      "respuesta_modelo": "“Short”: one line per day, with the main dish and the dessert, up to 8 words per line, because the board is one metre by sixty centimetres, it is written in chalk with large letters and it is read from the queue. “Clear”: the dishes with the name people in the neighbourhood use, for example “lentil stew” and not “legume casserole”, because it is read by families with children and the cook announces them that way. “Nothing weird”: only dishes that can be made with what is in the storeroom this week, according to the list I attach, because we cook with what is donated and nothing extra is bought.",
+      "explicacion": "Each constraint has to say a measure or a rule that can be met without guessing, and where it comes from: the board, who reads it, what is in the storeroom. Look at “nothing weird”: the problem was not anyone’s taste, but that the kitchen cooks with donations. Put that way, the receiver knows what to do, not only what to avoid. The most common mistake is to replace one adjective with another (“brief”, “simple”, “plain”): it still does not say where the limit is. Another mistake is to give a measure without its why: if the board changes, nobody knows whether the measure still holds."
+    }
+  }
+}
