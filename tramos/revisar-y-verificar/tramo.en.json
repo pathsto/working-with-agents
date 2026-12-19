@@ -1,0 +1,33 @@
+{
+  "original": "a6221bc24e38",
+  "titulo": "Reviewing and verifying",
+  "saber_antes": [
+    "Write a request with conditions for done that are checked with yes or no, as in the Asking for clear work stage."
+  ],
+  "entender": [
+    "How to tell what a source says, what is inferred from it and what has no support.",
+    "Why a tidy, confident text can contain quotes or figures with no support (what is called hallucination or confabulation).",
+    "How to build a checklist that can be repeated on another result."
+  ],
+  "construir": {
+    "que": "A checklist and the review, claim by claim, of a fictional summary with quotes.",
+    "comprobar": "Open each cited document and mark whether the sentence is there, is inferred or is not there. Compare your marks with those of someone else who reviewed the same summary on their own. If your list accepts a quote the document does not contain, or a figure that appears but with another meaning, the list is not enough."
+  },
+  "objetivo": "Review what an agent delivers before using it: tell what the source says from what is inferred, find errors that sound right and decide what to accept.",
+  "proyecto": "A checklist and the review, claim by claim, of a fictional summary with quotes. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "clases": {
+    "1": {
+      "titulo": "Source, inference and filler"
+    },
+    "2": {
+      "titulo": "Quotes and figures that are not there"
+    },
+    "3": {
+      "titulo": "A checklist"
+    },
+    "4": {
+      "titulo": "Reviewing a summary with quotes"
+    }
+  }
+}

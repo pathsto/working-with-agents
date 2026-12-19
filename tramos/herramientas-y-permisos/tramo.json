@@ -1,0 +1,38 @@
+{
+  "id": "herramientas-y-permisos",
+  "titulo": "Herramientas y permisos",
+  "version": "0.1.0",
+  "saber_antes": [
+    "Revisar un resultado afirmación por afirmación con una lista de chequeo, como en el tramo Revisar y verificar."
+  ],
+  "entender": [
+    "Qué diferencia hay entre que un agente pueda usar una herramienta y que tenga permiso para usarla en esta tarea.",
+    "Por qué importa si una acción se puede deshacer al decidir dónde pedir aprobación.",
+    "Cómo un documento que el agente lee puede traer instrucciones ajenas (inyección de instrucciones, en inglés prompt injection)."
+  ],
+  "construir": {
+    "que": "Un mapa de permisos para un agente que ordena y responde correos simulados, con el punto donde tiene que pedir aprobación.",
+    "comprobar": "Recorré el mapa con un correo simulado que trae una instrucción escondida para reenviar datos. Contrastá cada acción que el agente podría hacer con la lista de lo que la tarea necesita. Si el mapa deja enviar un correo sin aprobación, o deja leer carpetas que la tarea no usa, está mal hecho aunque el correo de prueba no lo haya aprovechado."
+  },
+  "objetivo": "Decidir qué puede leer, cambiar o enviar un agente en una tarea, dónde tiene que pedir aprobación y qué pasa si lee instrucciones que no son tuyas.",
+  "proyecto": "Un mapa de permisos para un agente que ordena y responde correos simulados, con el punto donde tiene que pedir aprobación. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "clases": [
+    {
+      "numero": 1,
+      "titulo": "Leer, cambiar, enviar"
+    },
+    {
+      "numero": 2,
+      "titulo": "Lo que no se deshace"
+    },
+    {
+      "numero": 3,
+      "titulo": "Instrucciones que no son tuyas"
+    },
+    {
+      "numero": 4,
+      "titulo": "El mapa de permisos"
+    }
+  ]
+}

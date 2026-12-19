@@ -1,0 +1,13 @@
+{
+  "original": "55380b5262bf",
+  "recursos": {
+    "o3-evals": {
+      "titulo": "Evaluate agent workflows",
+      "por_que": "How to build repeatable cases and review an agent’s steps, the tools it used and its result. Take the method; the code part is optional."
+    },
+    "dlai-evals": {
+      "titulo": "Evaluating AI Agents",
+      "por_que": "A short course on how to observe and evaluate agents, with technical examples. Optional: the page mentions paid parts, so no practice in this stage depends on it."
+    }
+  }
+}

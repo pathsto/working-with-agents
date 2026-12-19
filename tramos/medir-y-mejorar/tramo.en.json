@@ -1,0 +1,33 @@
+{
+  "original": "a7d07f81b00b",
+  "titulo": "Measuring and improving",
+  "saber_antes": [
+    "Plan and review a task with an agent and read its trace, as in the Solving with an agent stage."
+  ],
+  "entender": [
+    "What an evaluation (eval) is: a set of repeatable cases, each with its expected result.",
+    "Why it helps to test a normal case, one where information is missing and one where the sources contradict each other.",
+    "Why changing only one thing at a time lets you know what produced the improvement."
+  ],
+  "construir": {
+    "que": "A table of three tests with their expected and observed results, and a second attempt with a variant of the request.",
+    "comprobar": "Write the expected result of each test before running it or opening the saved output. If at the end you changed the expected result to match what you observed, or if the variant changed two things at once and you cannot tell which one made the difference, the test measures nothing."
+  },
+  "objetivo": "Test whether a request works with repeatable cases, compare what was expected with what was observed and improve one thing at a time.",
+  "proyecto": "A table of three tests with their expected and observed results, and a second attempt with a variant of the request. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "clases": {
+    "1": {
+      "titulo": "Cases that repeat"
+    },
+    "2": {
+      "titulo": "Normal, missing, contradictory"
+    },
+    "3": {
+      "titulo": "One thing at a time"
+    },
+    "4": {
+      "titulo": "The test table"
+    }
+  }
+}

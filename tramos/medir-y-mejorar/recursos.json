@@ -1,0 +1,26 @@
+{
+  "recursos": [
+    {
+      "id": "o3-evals",
+      "titulo": "Evaluate agent workflows",
+      "autor": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/agent-evals",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Cómo armar casos repetibles y revisar los pasos, las herramientas usadas y el resultado de un agente. Tomá el método; la parte de código es opcional.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "dlai-evals",
+      "titulo": "Evaluating AI Agents",
+      "autor": "DeepLearning.AI",
+      "url": "https://www.deeplearning.ai/courses/evaluating-ai-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Un curso corto sobre cómo observar y evaluar agentes, con ejemplos técnicos. Opcional: la página menciona partes pagas, así que ninguna práctica del tramo depende de él.",
+      "tipo": "curso",
+      "revisado": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "original": "81ea90157d1b",
+  "recursos": {
+    "a1-agentes": {
+      "titulo": "Building effective agents (2024)",
+      "por_que": "The orchestrator-workers and evaluator-optimizer patterns, and when they add value. Take the conditions under which each one fits."
+    },
+    "ms-autogen": {
+      "titulo": "AutoGen to Microsoft Agent Framework Migration Guide",
+      "por_que": "A guide for moving from one agent framework to another from the same vendor. It shows that tools change: what this stage teaches is the judgment, not a framework."
+    }
+  }
+}

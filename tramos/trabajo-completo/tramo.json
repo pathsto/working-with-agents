@@ -1,0 +1,38 @@
+{
+  "id": "trabajo-completo",
+  "titulo": "Trabajo completo y entrega",
+  "version": "0.1.0",
+  "saber_antes": [
+    "Decidir qué delegar, pedir, verificar, limitar permisos, ejecutar, medir y coordinar, como en los tramos 1 a 7."
+  ],
+  "entender": [
+    "Cómo se juntan en un solo trabajo las decisiones de los siete tramos anteriores.",
+    "Qué riesgos quedan después de verificar y cómo se dicen en la entrega.",
+    "Qué seguimiento necesita un trabajo hecho con agentes después de entregado."
+  ],
+  "construir": {
+    "que": "Un dossier de un trabajo real: encargo, fuentes, pruebas, límites, aprobación y lo que harías distinto.",
+    "comprobar": "Pedile a otra persona que, con el dossier y sin tu ayuda, repita una de las pruebas y llegue al mismo resultado. Si no puede, o si el dossier no dice qué parte del resultado no está comprobada, falta evidencia aunque el trabajo haya salido bien."
+  },
+  "objetivo": "Hacer de punta a punta un trabajo real elegido por vos, delegando partes en agentes y quedándote con la decisión, el control y la responsabilidad por el resultado.",
+  "proyecto": "Un dossier de un trabajo real: encargo, fuentes, pruebas, límites, aprobación y lo que harías distinto. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "clases": [
+    {
+      "numero": 1,
+      "titulo": "Elegir el trabajo"
+    },
+    {
+      "numero": 2,
+      "titulo": "El encargo y sus pruebas"
+    },
+    {
+      "numero": 3,
+      "titulo": "Riesgos que quedan"
+    },
+    {
+      "numero": 4,
+      "titulo": "El dossier y la entrega"
+    }
+  ]
+}

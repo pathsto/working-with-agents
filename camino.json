@@ -1,0 +1,84 @@
+{
+  "id": "trabajar-con-agentes",
+  "titulo": "Trabajar con agentes",
+  "version": "0.1.0",
+  "repo": "pathsto/working-with-agents",
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "objetivo": "Al terminar vas a poder hacer trabajo real delegando partes en agentes de IA y quedándote con lo que no se delega: decidir qué hacer, controlar lo que entregan y hacerte cargo del resultado.",
+  "descripcion": "Un método para trabajar con agentes de IA, no una herramienta. Es para cualquier persona, programe o no. Son ocho tramos en un solo camino, en orden. Cada tramo se puede hacer por dos vías equivalentes: sin agente, con casos preparados y simulaciones, o con un agente propio. Ninguna práctica exige pagar.",
+  "tramos": [
+    {
+      "id": "elegir-que-delegar",
+      "numero": 1,
+      "titulo": "Elegir qué delegar",
+      "paso": 1,
+      "requiere": []
+    },
+    {
+      "id": "pedir-trabajo-claro",
+      "numero": 2,
+      "titulo": "Pedir trabajo claro",
+      "paso": 2,
+      "requiere": [
+        "elegir-que-delegar"
+      ]
+    },
+    {
+      "id": "revisar-y-verificar",
+      "numero": 3,
+      "titulo": "Revisar y verificar",
+      "paso": 3,
+      "requiere": [
+        "pedir-trabajo-claro"
+      ]
+    },
+    {
+      "id": "herramientas-y-permisos",
+      "numero": 4,
+      "titulo": "Herramientas y permisos",
+      "paso": 4,
+      "requiere": [
+        "revisar-y-verificar"
+      ]
+    },
+    {
+      "id": "resolver-con-un-agente",
+      "numero": 5,
+      "titulo": "Resolver con un agente",
+      "paso": 5,
+      "requiere": [
+        "herramientas-y-permisos"
+      ]
+    },
+    {
+      "id": "medir-y-mejorar",
+      "numero": 6,
+      "titulo": "Medir y mejorar",
+      "paso": 6,
+      "requiere": [
+        "resolver-con-un-agente"
+      ]
+    },
+    {
+      "id": "coordinar-sin-perder-control",
+      "numero": 7,
+      "titulo": "Coordinar sin perder control",
+      "paso": 7,
+      "requiere": [
+        "medir-y-mejorar"
+      ]
+    },
+    {
+      "id": "trabajo-completo",
+      "numero": 8,
+      "titulo": "Trabajo completo y entrega",
+      "paso": 8,
+      "requiere": [
+        "coordinar-sin-perder-control"
+      ]
+    }
+  ]
+}

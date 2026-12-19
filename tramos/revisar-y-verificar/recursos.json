@@ -1,0 +1,26 @@
+{
+  "recursos": [
+    {
+      "id": "nist-genai",
+      "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
+      "autor": "Chloe Autio, Reva Schwartz, Jesse Dunietz y otros, NIST",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. El perfil del NIST describe los riesgos propios de la IA generativa, entre ellos la confabulación: respuestas falsas presentadas con seguridad. Sirve para nombrar riesgos, no es una receta que los evite.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "o3-evals",
+      "titulo": "Evaluate agent workflows",
+      "autor": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/agent-evals",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Cómo revisar no solo el resultado de un agente sino también los pasos que hizo. Tomá la idea de casos y criterios que se repiten; la parte de código es opcional.",
+      "tipo": "documento",
+      "revisado": null
+    }
+  ]
+}

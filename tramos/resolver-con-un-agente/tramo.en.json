@@ -1,0 +1,33 @@
+{
+  "original": "770c600c60f1",
+  "titulo": "Solving with an agent",
+  "saber_antes": [
+    "Decide what to delegate, write the request, review the result and set permissions, as in stages 1 to 4."
+  ],
+  "entender": [
+    "How a workflow with fixed steps differs from an agent that decides its steps, and when each one fits.",
+    "What a trace is and how to read it to know what the agent did and in what order.",
+    "Why work with an agent needs a time budget and a condition for stopping."
+  ],
+  "construir": {
+    "que": "The plan for a task of your own, with a time budget, a stopping condition and a review, and its execution with an agent of your own or with the stage’s simulation.",
+    "comprobar": "Before starting, write down which steps you expect and how long. When done, compare the trace, or the simulation sheet, with your plan, step by step. If the work went on after the stopping condition, or if there is a step in the trace you cannot explain, the plan did not control the execution."
+  },
+  "objetivo": "Plan and carry out a task with an agent, with a time limit, a condition for stopping and a review, and read what it did step by step.",
+  "proyecto": "The plan for a task of your own, with a time budget, a stopping condition and a review, and its execution with an agent of your own or with the stage’s simulation. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "clases": {
+    "1": {
+      "titulo": "Fixed steps or decided steps"
+    },
+    "2": {
+      "titulo": "Reading a trace"
+    },
+    "3": {
+      "titulo": "When to stop"
+    },
+    "4": {
+      "titulo": "A task from start to finish"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "original": "0ef80fc7c6a8",
+  "recursos": {
+    "nist-genai": {
+      "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
+      "por_que": "NIST’s profile describes the risks specific to generative AI, among them confabulation: false answers presented with confidence. It helps you name risks; it is not a recipe that prevents them."
+    },
+    "o3-evals": {
+      "titulo": "Evaluate agent workflows",
+      "por_que": "How to review not only an agent’s result but also the steps it took. Take the idea of cases and criteria that are repeated; the code part is optional."
+    }
+  }
+}

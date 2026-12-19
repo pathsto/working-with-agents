@@ -1,0 +1,28 @@
+# Trabajar con agentes
+
+<!--
+Esta es la página de inicio del camino en el sitio de Paths To: se muestra al entrar al camino, antes del plan,
+que el sitio arma solo desde camino.json.
+El título de arriba no se muestra (la página ya lo tiene). Cada "##" es una sección.
+-->
+
+## Presentación
+
+Este camino enseña a hacer trabajo real delegando partes en agentes de IA y a quedarse con lo que no se delega: decidir qué hacer, controlar lo que entregan y hacerse cargo del resultado.
+
+Es un método, no una herramienta. Es para cualquier persona, programe o no. Son ocho tramos en un solo camino, en orden. Es abierto y gratuito, y está en construcción: el plan ya está y las clases se suman de a poco.
+
+## Dos vías en cada tramo
+
+- **Sin agente:** con casos preparados y simulaciones, en papel o en archivos locales.
+- **Con un agente propio:** si tenés acceso a uno, hacés la misma práctica con él.
+
+Las dos vías piden las mismas decisiones y se evalúan igual. Ninguna práctica exige pagar ni crear cuentas.
+
+## Reglas del camino
+
+- Lo que se delega se revisa antes de usarlo. La decisión y la responsabilidad no se delegan.
+- Lo primero se hace a mano, sin ayuda. El agente entra cuando ya sabés hacerlo y podés ver sus errores.
+- Todo resultado lleva su evidencia.
+- El material se arma con fuentes que existen y se citan. Lo que no tiene fuente no va.
+- Nada se practica contra sistemas ni datos de otras personas.

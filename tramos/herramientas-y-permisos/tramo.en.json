@@ -1,0 +1,33 @@
+{
+  "original": "d716e7016155",
+  "titulo": "Tools and permissions",
+  "saber_antes": [
+    "Review a result claim by claim with a checklist, as in the Reviewing and verifying stage."
+  ],
+  "entender": [
+    "The difference between an agent being able to use a tool and having permission to use it in this task.",
+    "Why it matters whether an action can be undone when deciding where to ask for approval.",
+    "How a document the agent reads can bring someone else’s instructions (prompt injection)."
+  ],
+  "construir": {
+    "que": "A permission map for an agent that sorts and answers simulated emails, with the point where it has to ask for approval.",
+    "comprobar": "Walk through the map with a simulated email that carries a hidden instruction to forward data. Check each action the agent could take against the list of what the task needs. If the map lets it send an email without approval, or lets it read folders the task does not use, it is wrong even if the test email did not exploit it."
+  },
+  "objetivo": "Decide what an agent may read, change or send in a task, where it has to ask for approval and what happens if it reads instructions that are not yours.",
+  "proyecto": "A permission map for an agent that sorts and answers simulated emails, with the point where it has to ask for approval. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "clases": {
+    "1": {
+      "titulo": "Read, change, send"
+    },
+    "2": {
+      "titulo": "What cannot be undone"
+    },
+    "3": {
+      "titulo": "Instructions that are not yours"
+    },
+    "4": {
+      "titulo": "The permission map"
+    }
+  }
+}
