@@ -1,0 +1,28 @@
+{
+  "original": "eb3e2ab953ae",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Shop case, part 5: the 9-speed derailleur. What did you write as “what it does on its own” and “what waits for your approval”?",
+      "opciones": [
+        "It can do everything on its own: it is an agent, and if you put limits on its steps it stops being useful for exactly this task",
+        "It searches, compares and buys the cheapest one up to 60,000 pesos without asking you, because the customer already accepted that cap",
+        "It searches, compares and asks with the approved text; the purchase waits for your approval and it gets no customer details"
+      ],
+      "explicacion": "It searches, compares and asks on its own; the purchase waits for your approval. Searching and comparing commit nobody to anything. Asking sellers with the text you already approved is like the approved answers from class 1: what goes out has already been through you. Paying cannot be undone: a price cap says how much, but not whether the part is the right one, whether the seller is reliable or whether the parcel will arrive. The customer’s name and phone number are not needed to search: the make and model are enough. Leaving it everything is the mistake of trusting it to know when to ask; the limits do not take away what is useful, which is deciding where to look."
+    },
+    "c3-2": {
+      "enunciado": "Shop case, part 5. When does the agent stop?",
+      "opciones": [
+        "When it finds the part: if you give it a cap, it may give up just before it would have found it",
+        "When it reaches a cap, say two days or 30 searches: it stops and tells you what it tried and found",
+        "Before every single search: it asks you whether to carry on, and you tell it where it should look next"
+      ],
+      "explicacion": "With a cap, and when it gets there it tells you what it tried. The part is no longer made: it may never turn up, and “until you find it” never ends, while every attempt costs something. When it reaches the cap you decide: carry on, look for another compatible model or let the customer know. Asking you before each search is the opposite mistake: if you decide each step, you have delegated nothing and are doing the work twice. The exact number for the cap is up to you; what cannot be missing is that there is one and what the agent does when it reaches it."
+    },
+    "c3-3": {
+      "enunciado": "Shop case, part 5. What does the agent have to show you at the end, and how do you review it before approving a purchase?",
+      "respuesta_modelo": "At the end: the options it found, each with the seller, price, delivery time and link to the listing; the searches it did and the places it ruled out, with the reason; and the list of sellers it sent the enquiry to. Before approving, I open the link for the option I am going to choose and check on the listing that it is a 9-speed rear derailleur of the model I need, that the price plus delivery comes to 60,000 pesos at most, and who is selling it. With the list of enquiries I check that it did not write to anyone with a different text.",
+      "explicacion": "The key thing is that it shows what it did, not only what it found: you did not see its steps as they happened, so you review them afterwards. The result is checked against something the agent did not make, which here is the seller’s listing. A summary that says “I found the best option” cannot be reviewed with yes or no. The most common mistake is asking only for the final recommendation."
+    }
+  }
+}

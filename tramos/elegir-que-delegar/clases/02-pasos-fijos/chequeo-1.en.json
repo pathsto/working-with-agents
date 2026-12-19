@@ -1,0 +1,32 @@
+{
+  "original": "ad9f71463ded",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A medical practice wants everyone who books an appointment on its website to receive a confirmation message with the day, time and address. What is the right thing to use?",
+      "opciones": [
+        "An AI agent that reads each new appointment and writes a confirmation tailored to each patient",
+        "A message written once, which the booking system fills in with each person’s day and time",
+        "An AI agent with very detailed instructions for each step, so that it never makes a mistake"
+      ],
+      "explicacion": "A fixed message that fills itself in. All the steps can be written down in advance: an appointment comes in, its day and time are taken, the same text is sent with that data. What changes from one patient to the next is the data, not the steps. An agent would add cost and the chance of a different mistake each time, with nothing to decide. Giving it detailed instructions for each step is the most tempting mistake: if you can write down each step, you already have fixed steps and do not need anyone to decide them."
+    },
+    "c1-2": {
+      "enunciado": "Shop case, part 2: putting together the quote for each repair with the list of 60 prices. Which form is right?",
+      "opciones": [
+        "A spreadsheet: you tick the repairs the bike needs and it looks up the prices and adds them up",
+        "An agent, because every bike comes in with a different problem and so every quote is different",
+        "By hand with a calculator, because a quote is a commitment to the shop’s customer"
+      ],
+      "explicacion": "A spreadsheet. Looking up each price in the list and adding them up are fixed steps. Each bike being different changes which repairs it needs, and you decide that when you look at it: it is your diagnosis, not a step to automate. Once the repairs are chosen, the calculation is always the same. It is true that the quote commits the shop, but that is taken care of by approving it before sending it, not by doing the sum by hand: a formula reviewed once makes fewer mistakes than a calculator used every time."
+    },
+    "c1-3": {
+      "enunciado": "Shop case, part 1. This week one customer booked an appointment by phone, another moved theirs to Thursday and another cancelled. Does the day-before reminder now need an agent?",
+      "opciones": [
+        "Yes: since the appointment book keeps changing all the time, someone needs to decide whom to remind",
+        "Yes: an agent can check the appointment book every morning and decide whether a reminder is needed",
+        "No: if the book is up to date, the send reads it as always and reminds tomorrow’s customers"
+      ],
+      "explicacion": "It is not needed. The changes are to the data, not to the steps: the scheduled send reads tomorrow’s appointments, whatever they are, and sends the same text. What you have to look after is keeping the appointment book up to date, which is your job with or without an agent. The most common mistake is thinking that if something changes often it needs an agent; the question is whether the steps change, not whether the data changes."
+    }
+  }
+}

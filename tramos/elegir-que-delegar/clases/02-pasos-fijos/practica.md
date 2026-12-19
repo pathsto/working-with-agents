@@ -31,6 +31,8 @@ Para cada parte, escribí:
 
 Antes de abrir la solución, anotá cuál de las cinco partes te parece más fácil de ubicar mal y por qué.
 
+**Para retomar:** dejá guardada la tabla de las cinco partes con tu predicción. Si cortás acá, la próxima vez seguí por el tramo 2, con tu ficha de la clase 1 a mano.
+
 ## Tramo 2. Tu propia ficha (25 min)
 
 Volvé a la ficha que armaste en la clase 1 para tu tarea. Si no la tenés, elegí una tarea real de los próximos días, de tu trabajo, tu estudio o tu casa, con al menos cinco partes, y armá primero las tres columnas. No hace falta saber programar. Antes de escribir, reemplazá cualquier dato personal tuyo o de otras personas por uno inventado.
@@ -49,6 +51,8 @@ Después revisala con estas dos preguntas:
 - ¿Algún agente quedó sin tope, o con un pago o un envío de texto nuevo sin tu aprobación?
 
 Si alguna respuesta no te conforma, corregí la ficha y anotá qué cambiaste.
+
+**Para retomar:** dejá guardada tu ficha ampliada con la lista de lo que corregiste. Si cortás acá, la próxima vez seguí por el tramo 3, empezando por anotar tu predicción antes de mirar ningún registro.
 
 ## Tramo 3. Ver a un agente decidir sus pasos (25 min)
 

@@ -1,0 +1,28 @@
+{
+  "original": "98c1f3313598",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Shop case, part 3. The AI put a customer’s complaint in “price enquiries”. What makes it a risk that can be handled?",
+      "opciones": [
+        "Nothing: if the AI can get a complaint wrong, you have to sort the 40 messages yourself",
+        "The label only moves the message to a folder: it can be undone, and you see it when you answer that folder, before replying",
+        "That afterwards you ask the same AI to reread every one of the messages and confirm whether the label it gave is the right one"
+      ],
+      "explicacion": "That the mistake can be undone and you see it before it does any harm. The label sends nothing: it leaves the message in a folder. When you open the price enquiries folder to answer them, you read each message and the complaint shows up there; you move it and answer it yourself. What a mistake costs is time: the complaint waits a little longer, which is why it is worth opening all the folders on the same day. Sorting the 40 messages yourself is not necessary, because the review already happens when you answer. Asking the same AI to confirm is asking the same source twice."
+    },
+    "c2-2": {
+      "enunciado": "Shop case, part 4. You set up these steps: for each PDF invoice that comes in, the AI pulls out the supplier, date and amount, and the expenses spreadsheet adds a row. Is it an agent?",
+      "opciones": [
+        "No: you set the order of the steps; the AI only reads each invoice and returns three values",
+        "Yes: any process that uses AI in any of its steps, even if it is only one, works like an agent",
+        "Yes: each supplier lays out its invoice differently and the AI adapts to each one on its own"
+      ],
+      "explicacion": "It is not an agent. The path is written down: an invoice comes in, three pieces of data are read, a row is added. The AI does a single step, the one that does not fit into a rule, because each supplier puts the date and amount in a different place. Adapting to three formats is exactly that step: reading, not deciding what to do next. Knowing that tells you where to review: by comparing each row with its invoice, because the possible mistake is in the reading, not in the order."
+    },
+    "c2-3": {
+      "enunciado": "Shop case, part 3. Write a word rule to separate complaints from the other messages. Then write a message that makes it fail and explain what that failure shows.",
+      "respuesta_modelo": "Rule: if the message says “broken”, “wrong” or “complaint”, it goes to complaints. A message that makes it fail: “I picked up the bike on Tuesday and the gears are slipping again”, which is a complaint without any of those words. Another: “Not sure if it’s wrong to ask, but how much is a full service?”, which says “wrong” and is a price enquiry. It shows that choosing the label means understanding what the message means, not looking for words: that step does not fit into a rule, which is why the AI does it.",
+      "explicacion": "Any word rule will do: they all fail with some message, because the same idea can be said in many ways and the same word appears in different messages. If your test message did not make it fail, try one written the way a customer in a hurry would write it. It is the block’s second question: a step that does not fit into a rule is where AI goes inside fixed steps."
+    }
+  }
+}
