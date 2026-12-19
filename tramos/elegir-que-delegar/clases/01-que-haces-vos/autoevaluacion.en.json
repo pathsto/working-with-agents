@@ -1,0 +1,46 @@
+{
+  "original": "22acc22a5f1b",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. You rent a flat and the letting agency has written to you proposing to renew the contract with a rent increase. You have an agent with access to your email. How do you split up the reply?",
+      "opciones": [
+        "Delegate and review: the agent replies accepting and you read the reply in the sent folder",
+        "The agent prepares a draft; you decide on the increase and the send waits for your approval",
+        "You do not use the agent at all: contract matters are never touched with an AI agent"
+      ],
+      "explicacion": "Draft by the agent, decision and send by you. Accepting an increase is your decision and commits you; besides, an email that has been sent cannot be recalled. Reading the reply after sending it reviews nothing: you have already accepted. Banning the agent completely is not necessary: writing a draft that you will read and correct decides and commits nothing. What you had to separate was the part that decides and the part that cannot be undone from the part that only prepares."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A community kitchen wrote down by hand in a notebook 60 donations received: food, quantity and date, with no names. It asks an agent to transfer them to a spreadsheet. Which review is useful?",
+      "opciones": [
+        "Counting that the spreadsheet has 60 rows, one for each donation written in the notebook",
+        "Asking the agent to reread the whole notebook and confirm that it copied everything correctly",
+        "Comparing each row of the spreadsheet with its line in the notebook: food, quantity and date"
+      ],
+      "explicacion": "Row by row against the notebook. Each comparison is answered with yes or no and uses something the agent did not make. Counting 60 rows only proves that there are 60: a miscopied quantity or a changed date gets through all the same. Asking the agent to confirm is asking the same source twice. Note that here the task can be delegated: there is no personal data and copying is reviewed against the original, even if reviewing every row takes a while."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. You teach and have to write letters of recommendation for three former students. You are thinking of giving an agent their records, with marks, absences and remarks, so that it drafts the letters. What is best?",
+      "opciones": [
+        "Not like that: write yourself what to say about each one, with no data that identifies them, and delegate only the drafting",
+        "Delegate and review: you give it the complete records and read each letter carefully before signing it",
+        "You decide everything: a letter of recommendation is personal and is not written with anyone’s help"
+      ],
+      "explicacion": "Not like that, but it can be done with a different split. The first question, what you would have to give it, rules out handing over the records: they are your former students’ data and they have not given you permission to share them. Reading the letters before signing them does not fix that: the data has already gone out. But the letter is not forbidden: what to say about each person is your decision, and once that is written with no data that identifies anyone, the drafting can be delegated and reviewed. Splitting the task is what unlocks the case."
+    },
+    "final-4": {
+      "enunciado": "Unassisted variant of the practice. Go back to the music school. Now the agent cannot send anything: it only leaves the notice as a draft, and whoever is at the school office reads it and sends it to the group. Where does part d go now, who approves the send and what would you have to check? What evidence would make you change that decision?",
+      "respuesta_modelo": "The agent’s part becomes only preparing the draft: delegate and review. The send is approved by whoever is at the office, who becomes the one who decides before what cannot be undone. You have to check that this person knows they are approving, not just forwarding: that they have the approved times to compare against and that they read the text before sending it. I would change the decision if I saw that the draft is forwarded without being read, for example if the message goes out minutes after the agent leaves it, always exactly as it was left: then the approval does not exist and has to be placed again with another person or at another moment.",
+      "explicacion": "What changed is who has in hand the action that cannot be undone. The question is still the same, can it be undone?, but the approval moved to another person. An approval only counts if whoever approves compares against something and can say no; if the step became automatic, the send was left without review even though there is a person in the middle."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. On the first day of every month, a club sends the same dues reminder, with the same text, to the same list of members. What is best to use?",
+      "opciones": [
+        "An AI agent, because it can decide each month the best moment to send it",
+        "Nothing automatic: every send has to be done by a person, by hand, every month",
+        "A scheduled send: text, list and date are always the same; there is nothing to decide"
+      ],
+      "explicacion": "A scheduled send. An agent is useful when there are steps to decide; here there are none: same text, same list, same date. If fixed steps are enough, an agent adds cost and the chance of errors without adding anything. Doing it by hand every month is not necessary either: the text and the list were approved once, and what has to be reviewed is that the list stays up to date."
+    }
+  }
+}

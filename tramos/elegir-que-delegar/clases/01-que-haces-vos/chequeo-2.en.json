@@ -1,0 +1,28 @@
+{
+  "original": "6362a1e21260",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Club case. The agent delivered the one-page summary of the accounts. How do you review it?",
+      "opciones": [
+        "You read it carefully and check that the text is clear and the figures are properly rounded",
+        "You look up each figure in the summary in the treasurer’s accounts and check that it says the same",
+        "You ask the agent to read the accounts again and confirm that all the figures are correct"
+      ],
+      "explicacion": "Figure by figure against the accounts. Each lookup is answered with yes or no (do the accounts say this?) and compares with something the agent did not make. Reading carefully is not enough: a clear, tidy summary can carry a changed or made-up figure, and rounding a wrong figure nicely does not fix it. Asking the agent to confirm is asking the same source twice: if it misread, it can make the same mistake when confirming."
+    },
+    "c2-2": {
+      "enunciado": "You need to know how many members voted at last year’s meeting. The figure is on a single line of the minutes, which you have in a folder. Is it worth asking an agent?",
+      "opciones": [
+        "No: to check it you would have to open the minutes and find that line, just as if you did it yourself",
+        "Yes: finding data in documents is exactly the kind of task worth giving an agent",
+        "Yes, and to review it you ask twice: if it repeats the same number, the figure can be trusted"
+      ],
+      "explicacion": "It is not worth it. The review would be opening the minutes and finding the line, and that is doing the task. Delegating saves time only when reviewing takes less than doing. That finding data is a typical task for an agent does not change the sums in this case: it is one line, in a document you have to hand. And the agent repeating the number does not check it: two answers from the same source can both be wrong."
+    },
+    "c2-3": {
+      "enunciado": "Club case. Write three yes-or-no questions to review the draft invitation before approving it. For each one, say what you compare it with.",
+      "respuesta_modelo": "1. Are the day and time those of the meeting, Saturday at 10? I compare with what the committee resolved. 2. Is the place the club hall? I compare with the same resolution. 3. Does the agenda have exactly the items approved on Tuesday, not one more or one less? I compare with the minutes of that meeting. Other valid ones: does it say how to consult the accounts? Is it signed by the secretary?",
+      "explicacion": "Each question has to be answerable by looking at the draft and a reference the agent did not make, without giving an opinion. “Is it easy to follow?” or “is the tone friendly?” may matter, but they are not yes-or-no reviews: two people can answer them differently. The most common mistake is writing questions that only look at the draft, without naming what it is compared against."
+    }
+  }
+}

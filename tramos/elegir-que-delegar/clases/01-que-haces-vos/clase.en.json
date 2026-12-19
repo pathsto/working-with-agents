@@ -1,0 +1,69 @@
+{
+  "original": "40766fbc3a70",
+  "titulo": "What you do and what the agent does",
+  "objetivos": [
+    "Tell an AI agent apart from a program that follows fixed steps",
+    "Sort the parts of a task into you decide, delegate and review, and not delegated",
+    "Justify each placement with the question that decides it",
+    "Write, for each delegated part, a review that can be answered with yes or no"
+  ],
+  "saber_antes": [
+    "This is the first class of the path. It is enough to be able to read an everyday task and write in a few lines what has to be done, for whom and by when."
+  ],
+  "entender": [
+    "What an AI agent is and which decisions in a piece of work stay on your side even when you delegate the rest, including the actions that cannot be undone.",
+    "How to decide where each part of a task goes with four questions: whose decision it is, what data it needs, how it is reviewed and whether it can be undone."
+  ],
+  "construir": {
+    "que": "A decision sheet for a task of your own, with each part in one of three columns (you decide, delegate and review, not delegated), its reason and how it is reviewed.",
+    "comprobar": "Compare your sheet with the proposed split from the practice (your agent’s or the saved one) and with the solution to the music school case. If a delegated part has no review that can be answered with yes or no, or if a send or a payment ended up delegated without your prior approval, the sheet fails even if the proposal matches yours."
+  },
+  "bibliografia": {
+    "o1-guia": {
+      "para_que": "In English, only available in that language. The definition of an agent in the first reading comes from here, as do the two moments when an agent has to hand control back to a person: when it fails several times and before a sensitive action, one that cannot be undone or has high stakes."
+    },
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. The difference between a workflow with fixed steps and an agent that decides its own steps comes from here, as does the advice to start with the simplest solution."
+    },
+    "metr-2025": {
+      "para_que": "In English. A 2025 trial in which experienced developers believed AI made them faster and the measurement showed the opposite. It is useful for distrusting the feeling of saving time; its authors make clear that it does not apply to other fields and that the result is already out of date."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The club’s invitation (10 min)",
+      "texto": "Fictional case. You are on the committee of a neighbourhood club and it is your job to organise the invitation to the annual general meeting for the 180 members. You have an AI agent at hand that can read and write documents and send emails. Which parts of this work would you give it and which would you not? For each part, write why. Also note what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "lectura": {
+      "titulo": "What stays on your side (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The send and the agenda (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "How you will review (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The summary of the accounts (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "What you do not give the agent (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The list and the enquiries (6 min)"
+    },
+    "practica": {
+      "titulo": "Your decision sheet (75 min)"
+    },
+    "error": {
+      "titulo": "The sheet someone else made (20 min)",
+      "pista": "For each part, ask the four questions in order and look at the review the sheet proposes: can it be answered with yes or no, and does it come before the damage is done?"
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}

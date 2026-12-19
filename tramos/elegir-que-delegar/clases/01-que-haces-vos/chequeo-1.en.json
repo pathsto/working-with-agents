@@ -1,0 +1,32 @@
+{
+  "original": "602312347768",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Which of these three is an agent, in the sense of the reading?",
+      "opciones": [
+        "A system you ask for three quotes to paint the hall, which decides whom to write to and when to follow up",
+        "A spreadsheet that adds up the dues collected by itself every time you enter a new payment in the income column",
+        "A web form that sends an automatic copy of every new registration to the club secretary’s email"
+      ],
+      "explicacion": "The first one. An agent decides on its own which steps to take and which tools to use to reach a goal: whom to write to, what to ask, when to try again. The spreadsheet and the form always do the same thing given the same input: they follow fixed steps, even if they are automatic. The most common mistake is calling anything that works by itself an agent; what you have to look at is whether the system chooses its steps or someone set them in advance."
+    },
+    "c1-2": {
+      "enunciado": "You ask an AI agent to send a notice by email to 180 people. How is it best organised?",
+      "opciones": [
+        "Let it send it by itself; if something goes wrong, it is fixed with a second email",
+        "Keep it out of it: an email to many people is never delegated",
+        "Let it prepare everything and have the send wait until you approve it"
+      ],
+      "explicacion": "Let it prepare and have the send wait for your approval. An email that has been sent cannot be recalled: a second email adds a correction, but it does not erase the first, which 180 people have already read. That is why, as with the club’s send, the action that cannot be undone waits for a person to approve it. Banning the agent from taking part at all is not necessary either: writing the text and setting up the sends can be reviewed beforehand, with no risk. What you had to look at was which part can be undone and which cannot."
+    },
+    "c1-3": {
+      "enunciado": "Club case. The agent delivered the draft invitation with the right day, time and place, and with an item “Increase in membership dues” that the committee did not approve on Tuesday. What do you do?",
+      "opciones": [
+        "You send it anyway: at the meeting you can explain that that item is not on",
+        "You correct the agenda to match what was approved and only then send it",
+        "You ask the agent to decide whether the item stays, since it proposed it"
+      ],
+      "explicacion": "You correct it before sending. What is voted on is a decision for the committee, not for the agent or whoever writes the draft: the draft has to repeat what was approved, and checking that is exactly the review for part 2. Sending it anyway turns a mistake in the draft into an announcement to 157 members, which cannot be recalled. Letting the agent decide hands it a decision that is not its own: having proposed the item does not make it approved."
+    }
+  }
+}
