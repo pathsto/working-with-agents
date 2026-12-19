@@ -1,0 +1,28 @@
+{
+  "original": "da4ff4f06381",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The pensioners’ centre case, the sign-up notice. Back came a paragraph of about 120 words in small print, which nobody reads all of standing in front of the noticeboard. What did you write?",
+      "opciones": [
+        "A constraint: for example, “up to 50 words, in large print, because it is read standing in front of the noticeboard”",
+        "An example: I attach another organisation’s short notice, so the receiver sees how long it has to be and imitates it",
+        "A piece of data: I add that it is read by members between 65 and 90 years old, so the receiver knows it must be short"
+      ],
+      "explicacion": "The length can be measured: it is fixed with a constraint that says where the limit is and where it comes from, which is how a noticeboard is read. You decide the exact number; what matters is that it can be met and checked without guessing. An example also shows a length, but giving a measure is more direct, and another organisation’s notice brings its own data and tone, which can be copied. Saying who reads it is useful context, but it does not say how long: “short” for the receiver can still be 90 words. The most likely mistake is fixing with context something that can be measured."
+    },
+    "c3-2": {
+      "enunciado": "The pensioners’ centre case, the sign-up notice. It begins “Members are hereby informed that the enrolment period…”, and at the centre people talk simply and directly. What did you write?",
+      "opciones": [
+        "A constraint: “the notice should be warm, friendly and simple”, so the receiver knows what tone is wanted at the centre",
+        "An example: the knitting one, saying to take the direct way of addressing the reader and the words, not the order, the length or the “bring”",
+        "An example: the knitting one with “write it like this one”, which already worked in the leaflet and shows the centre’s tone"
+      ],
+      "explicacion": "Tone is hard to describe: it is fixed with an example, saying what to take from it. The knitting description shows how people talk at the centre, but it is a workshop description, not a notice: if nobody says what to take, the notice can come back with “In the first class…” or a “Bring…”, and with the length of the knitting one. “Warm, friendly and simple” are adjectives: a notice that begins “Members are hereby informed” may seem friendly to whoever wrote it. And “write it like this one” is the request you already saw fail in the leaflet, now with an example that is not even the same kind of text."
+    },
+    "c3-3": {
+      "enunciado": "The pensioners’ centre case, the sign-up notice. It does not say that the workshops are free for members whose fee is up to date, and at the office people ask you how much each workshop costs. What do you add to the request, why and with what line?",
+      "respuesta_modelo": "A piece of context. The request said nothing about the cost, and the receiver had no way of knowing it: with what I gave, it was reasonable not to mention it. It is what has already been decided, the third of the four things from the previous class. Neither a constraint such as “don’t forget the cost” nor an example gives it the data. I add, among the data that goes in exactly as it is: “The workshops are free for members whose fee is up to date; the fee is 2,500 pesos a month. The notice should say so, because at the office people ask how much each workshop costs.” Then I ask for the notice again or correct it, with the line already in the request.",
+      "explicacion": "The sign is that the receiver could not know it: it is not a problem of length or tone, but a piece of data that never arrived. That is why neither of this class’s two tools fixes it. The most common mistake is to write a constraint that names the topic without bringing the data (“mention the cost”): the receiver knows they have to talk about the cost, but not how much it is, and makes it up or writes “ask at the office”. The line carries its why, like every instruction: with “at the office people ask”, the receiver understands that the cost has to be visible, not hidden at the end."
+    }
+  }
+}

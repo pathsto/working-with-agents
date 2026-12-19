@@ -1,0 +1,46 @@
+{
+  "original": "8b28b857d107",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A water cooperative asks an agent for the notice of a planned supply cut, which is sent to members by text message. The system the cooperative uses splits messages of more than 160 characters in two, and the second part sometimes arrives hours later. What should the request say about the length?",
+      "opciones": [
+        "“It should be very brief and get right to the point, because nobody reads long messages”, so the receiver knows the notice must be short",
+        "The electricity company’s supply-cut notice as an example, with “write it like this one”, so the receiver sees how long it has to be",
+        "“Up to 160 characters, because the system splits longer ones and the second part arrives late”; and within those 160, the day and time"
+      ],
+      "explicacion": "A measure that can be met without guessing, with where it comes from: the system splits at 160 characters. With the reason, the receiver also understands that what matters has to fit in those 160, not be left for a second part that arrives late. “Very brief” does not say where the limit is: a 200-character notice can seem brief to whoever writes it. The electricity company’s notice shows a length, but not this system’s, and it brings its own data and form without anyone saying what to take. What can be measured is measured."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A teacher asks an agent for five tasks for a coursework assignment in year 4 of secondary school, and as an example she pastes a task that worked well for her in year 2, about the May Revolution. Back come five tasks with year-2 vocabulary, and four are about the May Revolution. What happened and how is it fixed?",
+      "opciones": [
+        "The example brought its topic and level as if they were form: the request says what to take from it and that topic and level come from the year-4 syllabus",
+        "A level constraint was missing: you add “the tasks should be harder than the one in the example”, and ask the agent again for the five tasks",
+        "The problem is the example itself: with an example, an agent always copies too much; it is better to remove it and describe the task in words"
+      ],
+      "explicacion": "With a single example, everything looks like pattern: the topic and level of the year-2 task were data from that case, and the receiver took them as form. It is fixed by saying what to take from the example (how the task is built: what is asked, in what order, what is handed in) and where the data comes from: the topics and the level, from the year-4 syllabus, which is attached. “Harder” does not say how much or in what way, and it does not bring the topics. Removing the example loses what did work: the form of the task. The problem is not using an example, but not saying which part is the form."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A mutual aid society asks an agent for 30 answers for the frequently asked questions on its website. The request says “each answer, up to three lines, because they have to be readable on a phone without opening anything”, and the example it attaches has two lines. Back come 29 answers that are fine and one of six lines. What was it and what do you do?",
+      "opciones": [
+        "Context was missing: the request did not explain well enough why three lines; you add more reason and ask again for all 30 answers",
+        "The work failed: the request and the example said the same thing; you correct that answer and measure all of them before publishing",
+        "The example was wrong: with two lines, the receiver did not know whether the limit was two or three; you change it for one of three lines"
+      ],
+      "explicacion": "The work failed. Reread the request as the receiver did: the constraint has a measure and a reason, and the example meets it. With that, it could be done right. You correct that answer and, since it happened once, you measure all 30 before publishing. Making the reason longer changes nothing: it was already there. And a two-line example does not contradict a three-line limit: meeting a constraint does not require reaching exactly the limit. The most likely mistake is reacting to any bad result by touching the request, when the request was fine."
+    },
+    "final-4": {
+      "enunciado": "Version without help. Go back to the pensioners’ centre leaflet. This time the descriptions are not written by an agent: the committee asks each of the 8 teachers to write the one for their own workshop, with the timetable and the knitting description as an example. Each teacher knows their own workshop well, but does not know what the sheet is like or what the others write. What in your request changes and what has to stay, and why? What do you predict will happen, and what evidence would make you change your mind?",
+      "respuesta_modelo": "Where the risk comes from changes. With an agent, the risk was that it would copy data from the example; each teacher knows their workshop, so it is unlikely that the choir teacher writes “bring two needles”. I still keep the line that the data comes from the timetable, because a teacher may write the time that suits them and not the one decided. The new risk is that each one writes in their own way, as in the previous leaflet: that is why the 40-word constraint with its why (the sheet and the font) and the everyday-words one weigh more than before, because none of them sees the other seven. The knitting example helps all 8 have the same order and the same way of addressing the reader, with the line about what to take. I predict more accurate data and more uneven lengths. What would make me change my mind is all 8 coming back within 40 words and with the same order: then the example was enough. Or one coming back with data different from the timetable: then the data has to be checked one by one against the timetable, as with an agent.",
+      "explicacion": "What changed is who receives it, and they are eight people who do not see each other. Constraints and examples do not depend only on the task: they depend on what the receiver knows and does not know. A teacher knows their workshop (data copied from the example is less likely) and does not know the sheet or the others (the length and the order are more likely to fail). The most common mistake is dropping the constraints because “they are people and they understand”: it was with people that the previous leaflet came out at 15 to 90 words. Another mistake is dropping the timetable line because each one knows their own time: what has been decided is written exactly as it is even if the receiver thinks they know it."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A tenants’ association wants an agent to prepare draft replies to the queries that come in, and plans to paste as examples three replies it has already sent, with each tenant’s name, address and rent. What should it do?",
+      "opciones": [
+        "Paste them as they are: they are real examples of the same work, which is the closest thing to the case it can get for an agent",
+        "Not use examples: since the real replies have people’s data, they are no use, and it is better to describe the tone in words",
+        "Use them with the name, address and rent changed for made-up data or for blanks to fill in, and say what to take from them"
+      ],
+      "explicacion": "The three replies work as examples: they show the tone and order of what the association sends, and they are varied. But they carry people’s data that the task does not need, and that is not given, as you saw in the previous stage. Besides, that data can slip into the new drafts. You change it for made-up data or for blanks to fill in, such as [name] or [rent], and say what to take from each reply. Pasting them as they are confuses a similar example with one that can be shared. And discarding them loses what best shows how the association replies: the problem is the data, not the examples."
+    }
+  }
+}
