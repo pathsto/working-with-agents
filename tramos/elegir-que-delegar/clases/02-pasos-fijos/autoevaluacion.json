@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una editorial pequeña recibe por correo unos 300 manuscritos por año y quiere separarlos en poesía, cuento y novela, para que cada uno le llegue a quien lee ese género. ¿Qué forma conviene?",
+      "opciones": [
+        "Pasos fijos con un paso de IA que lee el comienzo y elige el género; quien lo recibe ve si le tocó bien",
+        "Un agente que decida qué hacer con cada manuscrito, porque cada texto es distinto y nadie sabe qué va a traer",
+        "Pasos fijos sin IA: una regla que mande a poesía todo lo que tenga la palabra «poema» en el asunto del correo"
+      ],
+      "correcta": 0,
+      "explicacion": "Pasos fijos con un paso de IA. Los pasos se escriben todos: llega un manuscrito, se le pone un género, va a quien lee ese género. Solo elegir el género no entra en una regla, porque pide leer. Que cada texto sea distinto cambia el contenido, no los pasos: no hace falta un agente. La regla de palabras falla con cualquiera que no ponga «poema» en el asunto, o que lo ponga en una novela. Y la revisión ocurre sola: cada persona abre lo que le tocó, y un error se deshace reenviándolo."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una escuela le pide a un agente que organice el viaje de egresados de 40 estudiantes: buscar y comparar micros y alojamientos para tres noches. El agente puede pagar con la tarjeta de la escuela. ¿Qué reparto conviene?",
+      "opciones": [
+        "Busca, compara y reserva solo, con un tope de gasto fijado de antemano, y vos revisás las reservas cuando termina",
+        "Le das la lista con documento y teléfono de cada familia para que cotice exacto, y revisás todo antes de pagar",
+        "Busca, compara y te muestra las opciones; cada seña espera tu aprobación y la lista de estudiantes no se le da"
+      ],
+      "correcta": 2,
+      "explicacion": "El agente busca y compara; vos aprobás cada seña, y los datos de las familias no salen. Buscar alojamiento para 40 personas pide pasos decididos, así que es trabajo para un agente con límites. Un tope de gasto dice cuánto, pero no evita una seña en un lugar equivocado, y revisar al final llega tarde: la seña ya salió. Para cotizar alcanza con la cantidad de personas y las fechas; los documentos y teléfonos de las familias son datos de otras personas, y revisar antes de pagar no los devuelve."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una aplicación te ofrece un «agente inteligente» que cada viernes copia las horas trabajadas de la planilla de asistencia a la planilla de sueldos, siempre las mismas columnas. ¿Qué te dice eso?",
+      "opciones": [
+        "Que conviene usarlo: si es un agente, se va a adaptar solo cada vez que cambie algo en alguna de las dos planillas",
+        "Que alcanza con pasos fijos: copiar siempre las mismas columnas no tiene nada que decidir, y un agente suma costo",
+        "Que conviene usarlo, pero copiando vos las horas a mano cada viernes para comprobar que el agente no se equivocó"
+      ],
+      "correcta": 1,
+      "explicacion": "Alcanza con pasos fijos. Copiar las mismas columnas cada viernes es una regla que se escribe una vez y se revisa una vez. Un agente decidiría pasos donde no hay nada que decidir, costaría más y podría equivocarse distinto cada semana. Que se adapte cuando algo cambie no es una ventaja acá: si cambia una columna, preferís enterarte y corregir la regla. Copiar a mano para comprobarlo es hacer el trabajo dos veces: la revisión cuesta lo mismo que hacerlo."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda de la práctica. Volvé al salón para la muestra del centro cultural. Ahora la comisión ya eligió cinco salones posibles, con su correo, y aprobó un formulario de consulta igual para todos, que pregunta por la fecha, la capacidad y el precio. ¿Sigue siendo trabajo para un agente? ¿Qué forma conviene ahora y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Ya no hace falta un agente. Con una lista cerrada de cinco salones y un formulario aprobado, los pasos se escriben todos: mandar el formulario a cada salón, juntar las respuestas y ponerlas en una tabla. Si las respuestas llegan en texto libre, leerlas y pasar fecha, capacidad y precio a la tabla es un paso que no entra en una regla y puede hacerlo la IA, revisado comparando cada fila con su correo. La seña sigue esperando tu aprobación. Cambiaría de idea si ninguno de los cinco sirve y hay que salir a buscar otros, o si los salones contestan con condiciones para negociar: ahí el camino vuelve a depender de lo que aparece, y hace falta un agente con sus cuatro límites o hacerlo yo.",
+      "explicacion": "Lo que cambió es quién arma el camino. En la práctica, el agente decidía dónde buscar; ahora la comisión ya decidió los salones y el texto, y lo que queda son pasos fijos. La misma tarea, con otra relación entre las partes, pide otra forma. La pregunta es siempre la misma: ¿se pueden escribir los pasos de antemano? Si la respuesta cambia, cambia la forma."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le pediste a un agente que compare seguros para tu auto y te devolvió: «Te conviene el Seguro Norte: es el más barato con cobertura contra todo riesgo». ¿Qué hacés antes de contratarlo?",
+      "opciones": [
+        "Le pedís qué miró y de dónde sacó cada precio, y comprobás en la fuente precio y cobertura del elegido",
+        "Lo contratás si el precio te parece razonable para tu auto, porque el agente ya hizo la comparación que le pediste",
+        "Le pedís que repita la búsqueda desde cero, y si vuelve a recomendar el mismo seguro, lo das por comprobado"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedís lo que hizo y comprobás en la fuente lo que vas a usar. No viste sus pasos: no sabés si comparó tres seguros o treinta, ni si «todo riesgo» quiere decir lo mismo en todos. Un resultado prolijo no dice de dónde salió. Que el precio parezca razonable no es una revisión de sí o no. Repetir la búsqueda es preguntarle dos veces a la misma fuente: puede equivocarse igual las dos veces. Contratar además te compromete, así que la comprobación va antes."
+    }
+  ]
+}

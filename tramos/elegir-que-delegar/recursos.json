@@ -32,6 +32,17 @@
       "por_que": "En inglés. Un ensayo de 2025 con desarrolladores con experiencia en sus propios repositorios: compara lo que creían que la IA les ahorraba con lo que se midió. No representa a quien no programa ni prueba que la IA siempre demore.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "hf-que-es-agente",
+      "titulo": "What is an Agent? (Hugging Face Agents Course, Unit 1)",
+      "autor": "Hugging Face",
+      "url": "https://huggingface.co/learn/agents-course/en/unit1/what-are-agents",
+      "licencia": "Apache-2.0",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en castellano dentro del mismo curso. Explica qué es un agente con un ejemplo cotidiano y trae una tabla que ordena los sistemas con IA según cuánto deciden. Parte del curso supone programar; esta página se entiende sin código.",
+      "tipo": "curso",
+      "revisado": null
     }
   ]
 }

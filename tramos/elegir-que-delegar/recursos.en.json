@@ -1,5 +1,5 @@
 {
-  "original": "db2f5a4cafe3",
+  "original": "a7c5ecc438b9",
   "recursos": {
     "o1-guia": {
       "titulo": "A Practical Guide to Building AI Agents (2026)",
@@ -12,6 +12,10 @@
     "metr-2025": {
       "titulo": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (2025)",
       "por_que": "A 2025 trial with experienced developers working on their own repositories: it compares what they believed AI saved them with what was measured. It does not represent people who do not program, nor does it prove that AI always slows people down."
+    },
+    "hf-que-es-agente": {
+      "titulo": "What is an Agent? (Hugging Face Agents Course, Unit 1)",
+      "por_que": "Also available in Spanish within the same course. It explains what an agent is with an everyday example and includes a table that ranks AI systems by how much they decide. Part of the course assumes programming; this page can be followed without code."
     }
   }
 }

@@ -1,0 +1,128 @@
+{
+  "id": "elegir-que-delegar/02",
+  "titulo": "Pasos fijos o pasos decididos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1: repartir las partes de una tarea en decidís vos, delegás y revisás, y no se delega, con las cuatro preguntas (qué tendrías que darle, de quién es la decisión, cómo vas a revisar y si se puede deshacer)."
+  ],
+  "entender": [
+    "En qué se diferencia un programa que sigue pasos fijos, un proceso de pasos fijos con un paso de IA en el medio y un agente que decide sus propios pasos.",
+    "Qué hay que fijar antes de darle una tarea a un agente, justamente porque no sabés qué pasos va a dar: qué hace solo, qué espera tu aprobación, cuándo para y qué te muestra al final."
+  ],
+  "construir": {
+    "que": "La ficha de la clase 1, ampliada: para cada parte que se delega, la forma que conviene (pasos fijos, pasos fijos con un paso de IA o un agente), la pregunta que lo decide y, si es un agente, sus cuatro límites.",
+    "comprobar": "Contrastá tu ficha con la solución del caso del centro cultural y con lo que encontraste en el registro de un agente (el guardado o el de tu agente). Si una parte con pasos que podés escribir de antemano quedó para un agente, o si un agente quedó sin tope o con una compra o un envío sin tu aprobación, la ficha falla aunque cada parte esté en la columna correcta."
+  },
+  "objetivos": [
+    "Distinguir una tarea de pasos fijos de una que pide pasos decididos",
+    "Identificar el paso que no se puede escribir como regla dentro de un proceso de pasos fijos",
+    "Elegir para cada parte delegada la forma más simple que la resuelve",
+    "Fijar los límites de un agente antes de darle una tarea: qué hace solo, qué espera aprobación, cuándo para y qué muestra"
+  ],
+  "requiere": ["elegir-que-delegar/01"],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen la diferencia entre un flujo de pasos fijos y un agente, el ejemplo de separar consultas por tipo como paso de un flujo, cuándo conviene un agente, el consejo de empezar por lo más simple y la idea de ponerle al agente una condición para parar."
+    },
+    {
+      "ref": "o1-guia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen la comparación entre un sistema de reglas y un agente, los tres tipos de trabajo donde las reglas se quedan cortas, que usar un modelo sin dejarlo dirigir el proceso no es un agente y los dos momentos en que el agente devuelve el control a una persona."
+    },
+    {
+      "ref": "hf-que-es-agente",
+      "grupo": "profundizar",
+      "para_que": "En inglés, con edición en castellano. Una tabla que ordena los sistemas con IA en una escala, desde uno donde el modelo no cambia nada del proceso hasta uno que decide cuándo seguir. Sirve para ubicar en esa escala las tres formas de esta clase."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El taller de bicicletas (10 min)",
+      "texto": "Caso propio y ficticio. Llevás la administración de un taller de bicicletas de barrio. Te ofrecen un agente de IA que, según quien lo vende, «se encarga de todo»: recordar los turnos, armar los presupuestos, ordenar el correo, cargar las facturas de los proveedores y conseguir repuestos difíciles. ¿Para cuáles de esas tareas usarías un agente, para cuáles alcanza un programa o una planilla que haga siempre lo mismo y cuáles harías vos? Escribí por qué en cada una y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de la clase 1 (5 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Pasos fijos o pasos decididos (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Recordatorios y presupuestos (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Un paso de IA dentro de pasos fijos (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El correo y las facturas (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Cuando los pasos los decide el agente (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El repuesto difícil (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "La forma de cada parte (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate primero si se pueden escribir todos los pasos de antemano y después qué se revisa, cuándo y contra qué. En las del agente, buscá qué pasa si nunca encuentra lo que busca.",
+      "titulo": "La propuesta que armó otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

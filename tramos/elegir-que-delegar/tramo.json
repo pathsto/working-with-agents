@@ -25,7 +25,8 @@
     },
     {
       "numero": 2,
-      "titulo": "Pasos fijos o pasos decididos"
+      "titulo": "Pasos fijos o pasos decididos",
+      "carpeta": "02-pasos-fijos"
     },
     {
       "numero": 3,

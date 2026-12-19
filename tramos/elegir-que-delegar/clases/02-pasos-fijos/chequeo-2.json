@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, parte 3. La IA puso en «consultas de precio» un reclamo de un cliente. ¿Qué lo hace un riesgo que se puede manejar?",
+      "opciones": [
+        "Nada: si la IA puede equivocarse con un reclamo, la separación de los 40 mensajes la tenés que hacer vos",
+        "La etiqueta solo mueve el mensaje de carpeta: se deshace, y lo ves al contestar esa carpeta, antes de responder",
+        "Que después le pedís a la misma IA que relea cada uno de los mensajes y confirme si la etiqueta que puso es la correcta"
+      ],
+      "correcta": 1,
+      "explicacion": "Que el error se deshace y lo ves antes de que haga daño. La etiqueta no manda nada: deja el mensaje en una carpeta. Cuando abrís la carpeta de consultas de precio para contestarlas, lees cada mensaje y ahí aparece el reclamo; lo movés y lo contestás vos. Lo que cuesta un error es tiempo: el reclamo espera un poco más, y por eso conviene abrir todas las carpetas el mismo día. Separar vos los 40 mensajes no es necesario, porque la revisión ya ocurre cuando contestás. Pedirle a la misma IA que confirme es preguntarle dos veces a la misma fuente."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, parte 4. Armás estos pasos: para cada factura en PDF que llega, la IA saca el proveedor, la fecha y el importe, y la planilla de gastos agrega una fila. ¿Es un agente?",
+      "opciones": [
+        "No: el orden de los pasos lo fijaste vos, y la IA solo lee cada factura y devuelve tres datos",
+        "Sí: cualquier proceso que usa IA en alguno de sus pasos, aunque sea uno solo, funciona como un agente",
+        "Sí: cada proveedor arma la factura distinta y la IA se adapta a cada una por su cuenta"
+      ],
+      "correcta": 0,
+      "explicacion": "No es un agente. El camino está escrito: llega una factura, se leen tres datos, se agrega una fila. La IA hace un solo paso, el que no entra en una regla, porque cada proveedor pone la fecha y el importe en otro lugar. Que se adapte a tres formatos es justamente ese paso: leer, no decidir qué hacer después. Saber eso te dice dónde revisar: comparando cada fila con su factura, porque el error posible está en la lectura, no en el orden."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del taller, parte 3. Escribí una regla de palabras para separar los reclamos de los demás mensajes. Después escribí un mensaje que la haga fallar y explicá qué muestra ese fallo.",
+      "respuesta_modelo": "Regla: si el mensaje dice «roto», «mal» o «reclamo», va a reclamos. Mensaje que la hace fallar: «Retiré la bicicleta el martes y el cambio salta otra vez», que es un reclamo sin ninguna de esas palabras. Otro: «No sé si está mal preguntar, ¿cuánto sale un service completo?», que dice «mal» y es una consulta de precio. Muestra que elegir la etiqueta pide entender qué quiere decir el mensaje, no buscar palabras: ese paso no entra en una regla y por eso lo hace la IA.",
+      "explicacion": "Sirve cualquier regla de palabras: todas fallan con algún mensaje, porque la misma idea se dice de muchas maneras y la misma palabra aparece en mensajes distintos. Si tu mensaje de prueba no la hacía fallar, probá uno escrito como lo escribiría un cliente apurado. Es la segunda pregunta del bloque: un paso que no entra en una regla es el lugar de la IA dentro de pasos fijos."
+    }
+  ]
+}

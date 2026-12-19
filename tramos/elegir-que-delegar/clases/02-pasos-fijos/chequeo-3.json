@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, parte 5: el cambio de 9 velocidades. ¿Qué escribiste como «qué hace solo» y «qué espera tu aprobación»?",
+      "opciones": [
+        "Todo lo puede hacer solo: es un agente, y si le ponés límites a sus pasos deja de ser útil justo para esta tarea",
+        "Busca, compara y compra el más barato hasta 60.000 pesos sin preguntarte, porque ese tope ya lo aceptó el cliente",
+        "Busca, compara y consulta con el texto aprobado; la compra espera tu aprobación y no recibe los datos del cliente"
+      ],
+      "correcta": 2,
+      "explicacion": "Busca, compara y consulta solo; la compra espera tu aprobación. Buscar y comparar no comprometen nada. Consultar a vendedores con el texto que ya aprobaste es como las respuestas aprobadas de la clase 1: lo que sale ya pasó por vos. Pagar no se deshace: un tope de precio dice cuánto, pero no si el repuesto es el correcto, si el vendedor es confiable o si el envío llega. El nombre y el teléfono del cliente no le hacen falta para buscar: alcanza con la marca y el modelo. Dejarle todo es el error de confiar en que va a saber cuándo preguntar; los límites no le quitan lo útil, que es decidir dónde buscar."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, parte 5. ¿Cuándo para el agente?",
+      "opciones": [
+        "Cuando encuentra el repuesto: si le ponés un tope, puede abandonar justo antes de dar con él",
+        "Al llegar a un tope, por ejemplo dos días o 30 búsquedas: para y te cuenta qué probó y qué encontró",
+        "Antes de cada búsqueda: te pregunta si sigue, y vos le decís dónde conviene buscar la vez siguiente"
+      ],
+      "correcta": 1,
+      "explicacion": "Con un tope, y al llegar te cuenta qué probó. El repuesto ya no se fabrica: puede que no aparezca nunca, y «hasta que lo encuentres» no termina, mientras cada intento cuesta. Al llegar al tope decidís vos: seguir, buscar otro modelo compatible o avisarle al cliente. Preguntarte antes de cada búsqueda es el error contrario: si decidís vos cada paso, no delegaste nada y hacés el trabajo dos veces. El número exacto del tope es tuyo; lo que no puede faltar es que exista y qué hace el agente al llegar."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del taller, parte 5. ¿Qué te tiene que mostrar el agente al final, y cómo lo revisás antes de aprobar una compra?",
+      "respuesta_modelo": "Al final: las opciones que encontró, cada una con el vendedor, el precio, el plazo de envío y el enlace a la publicación; las búsquedas que hizo y los lugares que descartó, con el motivo; y la lista de vendedores a los que mandó la consulta. Antes de aprobar, abro el enlace de la opción que voy a elegir y compruebo en la publicación que sea un cambio trasero de 9 velocidades del modelo que necesito, que el precio y el envío sumen como mucho 60.000 pesos y quién lo vende. Con la lista de consultas compruebo que no haya escrito a nadie con otro texto.",
+      "explicacion": "Lo central es que muestre lo que hizo, no solo lo que encontró: no viste sus pasos mientras pasaban, así que los revisás después. El resultado se comprueba contra algo que no hizo el agente, que acá es la publicación del vendedor. Un resumen que dice «encontré la mejor opción» no se puede revisar con sí o no. El error más común es pedir solo la recomendación final."
+    }
+  ]
+}
