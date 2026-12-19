@@ -1,0 +1,28 @@
+{
+  "original": "6273ff34a154",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. At a plant nursery, entering the year’s 300 purchase delivery notes into a spreadsheet takes about three hours by hand. An agent does it in five minutes. Checking each row against its delivery note takes about 30 seconds. How much time does delegating it save?",
+      "opciones": [
+        "Almost three hours: what took three hours by hand comes out in five minutes with the agent",
+        "About twenty-five minutes, and less if checking turns up rows that need correcting",
+        "None: work that has to be reviewed afterwards is better done by hand from the start"
+      ],
+      "explicacion": "About twenty-five minutes, or less. The full sum is not three hours against five minutes: checking 300 rows at 30 seconds is 150 minutes, and with the agent’s five that is 155, against 180 by hand. If reviewing turns up mistakes, correcting them eats into those twenty-five minutes. The most common mistake is to look only at what the agent takes. The opposite mistake is to think that reviewing always cancels out the saving: with the hardware shop’s descriptions, reviewing is much faster than writing and the saving is large. What decides it is how much checking costs compared with doing."
+    },
+    "c1-2": {
+      "enunciado": "Hardware shop case, part 2. Your colleague says: “With the agent, the 40 descriptions come out in 3 minutes instead of 400”. What is missing from that sum?",
+      "opciones": [
+        "Asking for them with the data sheets, checking each one against its data sheet and correcting the ones that fail",
+        "Nothing: it compares how long each way takes, and the agent writes them in three minutes, as your colleague says",
+        "That an agent’s descriptions all have to be rewritten, so the saving ends up being zero"
+      ],
+      "explicacion": "Asking, reviewing and correcting are missing. With those parts, the sum comes to about 120 minutes against 400: it is still worth it, but it is not the same as 3 against 400. If tomorrow the review turned out to be more expensive, for example because the data sheets came in another language, that sum would not notice. Saying that they all have to be rewritten is the opposite mistake: checking a description against its data sheet takes 2 minutes and only the ones that fail are corrected."
+    },
+    "c1-3": {
+      "enunciado": "Hardware shop case, part 1: the 150 new prices from the PDF. If the agent gives you back the spreadsheet in its own order and, to check each row, you have to look for the item in the PDF, how much does delegating it save? Do the sum with the case data and say which part of the sum weighs most.",
+      "respuesta_modelo": "By hand: 150 rows at about 50 seconds, about 125 minutes. Delegated: asking for it, about 5 minutes; checking 150 rows by looking for each item in the PDF, at 40 seconds, about 100 minutes; and correcting the rows that are wrong, a few more minutes. In total, about 110 minutes or a bit more: it saves about 15 minutes, perhaps less. What weighs most is the review, because looking for each item in an unordered PDF costs almost the same as entering it by hand.",
+      "explicacion": "Asked like that, it is hardly worth it, and the reason is in the review, not in the agent. If you answered “about two hours”, you counted only what the agent takes. If you answered “nothing”, go back over the sum: it saves something, though not much. Since checking is the expensive part, the next question is whether the result can be asked for in a form that is quicker to check. That is what the next block is about."
+    }
+  }
+}

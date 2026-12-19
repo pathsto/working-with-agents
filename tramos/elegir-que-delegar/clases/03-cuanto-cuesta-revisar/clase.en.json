@@ -1,0 +1,76 @@
+{
+  "original": "8218ec7b9e6d",
+  "titulo": "How much reviewing costs",
+  "objetivos": [
+    "Work out the full cost of delegating a part (asking, waiting, reviewing and correcting) and compare it with doing it",
+    "Choose for each delegated part between reviewing everything, reviewing a sample or reviewing only what you are going to use",
+    "Ask for a result in a form that can be checked quickly, with its source next to each piece of data",
+    "Design a small test that measures the saving before deciding, instead of assuming it"
+  ],
+  "saber_antes": [
+    "From class 1: what a review that works looks like (it is answered with yes or no, it compares with something the agent did not make and it comes before the result is used).",
+    "From class 2: choosing the form of each delegated part (fixed steps, fixed steps with an AI step, or an agent) and knowing in which step the mistake can be."
+  ],
+  "entender": [
+    "How much delegating a part really costs: the time it takes to ask for it, wait, review it and correct it, compared with doing it.",
+    "Why feeling that a tool saves time does not prove that it does, and how to measure it with a small test before deciding."
+  ],
+  "construir": {
+    "que": "The sheet from classes 1 and 2, with the sum for each delegated part (asking, reviewing and correcting, against doing it yourself), the kind of review it needs and a measured test for the part where the sum leaves you most in doubt.",
+    "comprobar": "Compare your sums for the radio station case with the solution, and the result of your price test with the prediction you noted beforehand. If a delegated part does not include the time to review in its sum, or if the test compares a measured time with a remembered one, the sheet fails even if the final decision is the same."
+  },
+  "bibliografia": {
+    "metr-2025-articulo": {
+      "para_que": "In English, only available in that language. Adapted from here: the costs that showed up when the developers’ screens were recorded, namely more time spent asking, waiting and reviewing, fewer than half of the suggestions accepted and changes needed even to the accepted ones."
+    },
+    "metr-2025": {
+      "para_que": "In English. The blog post about the same trial: what they expected to save, what they believed they had saved and what was measured, what its authors say the trial does not show and the notice that the result is out of date."
+    },
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. The idea of adding complexity only when it is shown to improve the result, and of measuring before going further, comes from here."
+    },
+    "metr-2026": {
+      "para_que": "In English, only available in that language. The same authors explain why they had to change the test in 2026: many people no longer wanted to work without AI, and that skewed the measurement. It is useful for seeing what can spoil a test like the one in this class."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The hardware shop (10 min)",
+      "texto": "Fictional case. You run the admin side of a neighbourhood hardware shop. Someone offers you an AI agent that reads PDF files, writes texts, looks things up in the price spreadsheet and prepares draft replies. Your colleague at the counter says that with it these four tasks “get done in minutes”: entering into the spreadsheet the 150 new prices the wholesaler sends in a PDF (by hand, about 2 hours), writing the descriptions of 40 new products for the online shop (about 10 minutes each), summarising the 14-page lease for the shop premises so you can decide whether to renew it (reading it, about an hour) and answering the enquiries that come in by message, about 25 a day (about 5 minutes each). For each task, how much time do you reckon it would really save you, and what would you have to do yourself with what it gives back? What would make you change your mind? Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of classes 1 and 2 (5 min)"
+    },
+    "lectura": {
+      "titulo": "The full sum (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Delivery notes, descriptions and prices (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Reviewing less without reviewing worse (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Everything, a sample or what you will use (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Measuring instead of assuming (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The enquiries test (7 min)"
+    },
+    "practica": {
+      "titulo": "The sum and the test (75 min)"
+    },
+    "error": {
+      "titulo": "The sums someone else made (20 min)",
+      "pista": "For each statement, ask yourself what goes into the sum and what was left out, and whether the review compares with something the agent did not make. When a sample appears, look at what it is used for: to measure, or to treat everything else as reviewed."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}

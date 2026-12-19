@@ -1,0 +1,46 @@
+{
+  "original": "736e83dc858a",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Every month a vet’s practice sends a vaccination reminder to 200 clients: the same text, with the date of the next vaccine that appears in its spreadsheet. It is offered an agent that would write each message “personalised”, and the vet would review all 200 before sending them. What is the right choice?",
+      "opciones": [
+        "Fixed steps: a text reviewed once that is filled in with the date; reviewing 200 texts a month costs more than it saves",
+        "The agent, reviewing a random sample of 20 messages each month, because the texts will be almost the same and the mistakes repeat",
+        "The agent, reviewing all 200 messages each month, because when an agent writes, the only safe review is reading everything it wrote"
+      ],
+      "explicacion": "Fixed steps. It is the question from class 2: all the steps can be written down and the only thing that changes is the date, so a text reviewed once repeats what was reviewed. With the agent a cost appears that did not exist before: 200 different texts to review every month. Reviewing them all eats up any saving; reviewing a sample does not work, because each text can fail differently and is sent to a client. The full sum includes the review that a form forces you to do."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A reading club with 400 members ran a free-text survey to choose the genres of the year’s books. An agent grouped the answers by genre and counted how many asked for each one. How do you review it?",
+      "opciones": [
+        "By reading all 400 answers and checking the genre of each one, because the choice affects the whole club",
+        "By asking the agent to group all 400 again from scratch and comparing the two counts it gives back",
+        "With 40 random answers compared with their group: if few fail and the most requested are far apart, it works"
+      ],
+      "explicacion": "With a sample. What you are going to use is a count to decide which genres to choose, and a few mistakes do not change which ones are most requested, unless they are very close: that is why you also look at the distance between them. No wrongly grouped answer reaches anyone. Reading all 400 is reviewing as if every mistake did harm, and it costs almost the same as grouping them by hand. Asking the agent to repeat it is asking the same source twice: it can make the same mistake both times."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. An architecture practice uses an agent that prepares drafts for the 60 emails a week from its suppliers. The partner who reviews them says that reviewing each draft eats up all the saving, and proposes that the agent send them on its own, without review. What do you answer?",
+      "opciones": [
+        "That she is right: if reviewing eats up the saving, sending without review is the only way delegating pays off",
+        "That if reviewing costs the same as writing, that part is not worth delegating like that; removing the review does not fix it",
+        "That the agent sends them on its own and she reviews a sample of the sent emails once a week, just in case"
+      ],
+      "explicacion": "That it is not worth delegating like that, and that removing the review is not the way out. A sent email cannot be recalled: it is the fourth question from class 1, and what cannot be undone waits for approval. Reviewing a sample of what has already been sent comes too late: the wrong email has already gone out. If reviewing costs the same as writing, the ways out are different: writing them by hand, delegating only the ones that have a fixed answer with an approved text, or asking for the drafts in a form that is quicker to check."
+    },
+    "final-4": {
+      "enunciado": "No-help variant of the practice. Go back to the hardware shop’s price test. Now the wholesaler, besides the PDF, sends the list in a spreadsheet, with one column for the code and another for the price, and the codes are the same as the ones in your spreadsheet. How do the sum and the review change? What do you predict, and what evidence would make you change your mind?",
+      "respuesta_modelo": "Almost everything changes. There is no longer a PDF to read: with matching codes, updating the prices is fixed steps, a formula that looks up each code in the wholesaler’s spreadsheet and brings back its price. No agent or AI step is needed. The review changes too: a formula repeats what was reviewed, so I check it once, with a few rows against the list and counting that 150 get updated, and not row by row every month. I predict it takes a few minutes instead of an hour. I would change my mind if the wholesaler’s codes did not match mine, or if the spreadsheet had rows with two prices or with notes: then reading is needed again, and the review goes back to row by row wherever the formula does not find the code.",
+      "explicacion": "What changed is the relationship between the material and the work. With a PDF, each row is a reading that can fail differently, and that forces you to review everything. With a spreadsheet with the same codes, the reading disappears and the work becomes a rule: it is reviewed once and you trust it to repeat what was reviewed. The same task, with different material, has a different sum and a different review."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. For a month your business partner has been putting together the quotes for their sewing workshop with an agent, and says they work “much, much faster”. What does that tell you?",
+      "opciones": [
+        "That it is worth running a test with a clock, from start to finish, against quotes done by hand on the same days",
+        "That it is worth carrying on with the agent: a month of daily use is already enough time to know whether it saves time",
+        "That it should be dropped: the feeling of saving time with these tools almost always hides that it actually takes longer"
+      ],
+      "explicacion": "That it is a good reason to measure, not a measurement. In the METR trial, experienced developers believed they had been faster after using AI, and the measurement showed the opposite: using it did not correct the feeling. But that trial does not say the feeling is always wrong either, nor does it talk about other trades: dropping it without measuring is the same mistake the other way round. The test times asking, waiting, reviewing and correcting, compares with quotes done by hand on the same days and sets the criterion beforehand."
+    }
+  }
+}
