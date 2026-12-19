@@ -1,0 +1,26 @@
+{
+  "recursos": [
+    {
+      "id": "a2-prompts",
+      "titulo": "Prompt engineering overview",
+      "autor": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Antes de escribir el pedido, la guía pide definir criterios de éxito y una forma de probarlos. Tomá ese orden: primero qué cuenta como terminado, después el texto.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "o2-prompts",
+      "titulo": "Prompt engineering",
+      "autor": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Cómo dar instrucciones, contexto y ejemplos, y por qué volver a probar cuando cambia el modelo o el pedido. La parte de código es opcional.",
+      "tipo": "documento",
+      "revisado": null
+    }
+  ]
+}

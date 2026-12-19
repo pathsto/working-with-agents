@@ -1,0 +1,35 @@
+{
+  "original": "b2129600ea23",
+  "titulo": "Working with agents",
+  "objetivo": "By the end, you’ll be able to do real work by delegating parts of it to AI agents while keeping what is not delegated: deciding what to do, checking what they deliver and taking responsibility for the result.",
+  "descripcion": "A method for working with AI agents, not a tool. It is for anyone, whether they program or not. It has eight stages in a single path, in order. Each stage can be done by two equivalent routes: without an agent, with prepared cases and simulations, or with an agent of your own. No practice requires paying.",
+  "vertical": {
+    "nombre": "Technology"
+  },
+  "tramos": {
+    "elegir-que-delegar": {
+      "titulo": "Choosing what to delegate"
+    },
+    "pedir-trabajo-claro": {
+      "titulo": "Asking for clear work"
+    },
+    "revisar-y-verificar": {
+      "titulo": "Reviewing and verifying"
+    },
+    "herramientas-y-permisos": {
+      "titulo": "Tools and permissions"
+    },
+    "resolver-con-un-agente": {
+      "titulo": "Solving with an agent"
+    },
+    "medir-y-mejorar": {
+      "titulo": "Measuring and improving"
+    },
+    "coordinar-sin-perder-control": {
+      "titulo": "Coordinating without losing control"
+    },
+    "trabajo-completo": {
+      "titulo": "Complete work and delivery"
+    }
+  }
+}

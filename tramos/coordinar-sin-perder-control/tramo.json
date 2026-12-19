@@ -1,0 +1,39 @@
+{
+  "id": "coordinar-sin-perder-control",
+  "titulo": "Coordinar sin perder control",
+  "version": "0.1.0",
+  "saber_antes": [
+    "Armar una tabla de pruebas con resultados esperados y observados, como en el tramo Medir y mejorar."
+  ],
+  "entender": [
+    "Cómo funcionan dos formas de repartir: un coordinador con especialistas, y uno que genera con otro que evalúa.",
+    "Por qué más agentes no garantizan un mejor resultado y qué cuesta coordinarlos.",
+    "Dónde tiene que quedar la decisión final y por qué el que evalúa también se equivoca."
+  ],
+  "construir": {
+    "que": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea.",
+    "comprobar": "Usá la tabla de pruebas del tramo anterior para las dos versiones y anotá el tiempo de cada una. Si el proceso con dos roles no mejora ninguna prueba pero cuesta más, o si la decisión final terminó en uno de los roles, el reparto no se justifica."
+  },
+  "objetivo": "Repartir un trabajo entre roles, un coordinador con especialistas o uno que hace y otro que revisa, sin perder quién decide, y saber cuándo no conviene repartir.",
+  "proyecto": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "clases": [
+    {
+      "numero": 1,
+      "titulo": "Coordinador y especialistas"
+    },
+    {
+      "numero": 2,
+      "titulo": "Uno hace, otro revisa"
+    },
+    {
+      "numero": 3,
+      "titulo": "Lo que cuesta repartir"
+    },
+    {
+      "numero": 4,
+      "titulo": "Dos roles contra uno",
+      "practica": "Integradora: volvés sobre lo que te costó en las clases 1 a 3, decidís si conviene repartir en un caso nuevo y después comparás tus dos versiones."
+    }
+  ]
+}

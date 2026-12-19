@@ -1,0 +1,26 @@
+{
+  "recursos": [
+    {
+      "id": "o1-guia",
+      "titulo": "A Practical Guide to Building AI Agents (2026)",
+      "autor": "OpenAI",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Las salvaguardas de la guía: clasificar las herramientas por riesgo y pedir intervención humana antes de acciones de alto riesgo. Tomá los criterios; no hace falta programar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "owasp-inyeccion",
+      "titulo": "LLM01:2026 Prompt Injection",
+      "autor": "OWASP GenAI Security Project",
+      "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Qué es la inyección de instrucciones, de dónde puede venir y por qué se defiende en capas y con permisos mínimos. Se estudia con documentos ficticios propios, nunca contra sistemas ajenos.",
+      "tipo": "documento",
+      "revisado": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "recursos": [
+    {
+      "id": "nist-genai",
+      "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
+      "autor": "Chloe Autio, Reva Schwartz, Jesse Dunietz y otros, NIST",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Para la entrega: qué riesgos de la IA generativa nombra el NIST y qué acciones sugiere para gestionarlos. Tomá los riesgos que aplican a tu trabajo; no es una garantía de seguridad.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "o3-evals",
+      "titulo": "Evaluate agent workflows",
+      "autor": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/agent-evals",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Para las pruebas del dossier: casos repetibles que otra persona pueda volver a correr. La parte de código es opcional.",
+      "tipo": "documento",
+      "revisado": null
+    }
+  ]
+}

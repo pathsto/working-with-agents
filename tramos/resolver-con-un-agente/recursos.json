@@ -1,0 +1,26 @@
+{
+  "recursos": [
+    {
+      "id": "a1-agentes",
+      "titulo": "Building effective agents (2024)",
+      "autor": "Erik S. y Barry Zhang, Anthropic",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Distingue los flujos, que siguen rutas fijadas de antemano, de los agentes, que deciden sus pasos, y recomienda empezar por lo más simple. Escrito para quien construye sistemas: tomá la distinción y los costos.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "hf-agentes",
+      "titulo": "Hugging Face Agents Course, Unit 1: Introduction to Agents",
+      "autor": "Hugging Face",
+      "url": "https://huggingface.co/learn/agents-course/en/unit1/introduction",
+      "licencia": "Apache-2.0",
+      "idioma": "en",
+      "por_que": "En inglés. La unidad 1 explica el ciclo de un agente: pensar, actuar y observar. Parte del curso supone programar; para este tramo alcanza con la explicación del ciclo.",
+      "tipo": "curso",
+      "revisado": null
+    }
+  ]
+}

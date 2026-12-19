@@ -1,0 +1,13 @@
+{
+  "original": "9aa171af655f",
+  "recursos": {
+    "a2-prompts": {
+      "titulo": "Prompt engineering overview",
+      "por_que": "Before writing the request, the guide asks you to define success criteria and a way to test them. Take that order: first what counts as done, then the text."
+    },
+    "o2-prompts": {
+      "titulo": "Prompt engineering",
+      "por_que": "How to give instructions, context and examples, and why to test again when the model or the request changes. The code part is optional."
+    }
+  }
+}

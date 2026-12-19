@@ -1,0 +1,13 @@
+{
+  "original": "0b48a4e1af14",
+  "recursos": {
+    "a1-agentes": {
+      "titulo": "Building effective agents (2024)",
+      "por_que": "It distinguishes workflows, which follow predefined paths, from agents, which decide their own steps, and recommends starting with the simplest option. Written for people who build systems: take the distinction and the costs."
+    },
+    "hf-agentes": {
+      "titulo": "Hugging Face Agents Course, Unit 1: Introduction to Agents",
+      "por_que": "Unit 1 explains an agent’s cycle: think, act and observe. Part of the course assumes programming; for this stage the explanation of the cycle is enough."
+    }
+  }
+}

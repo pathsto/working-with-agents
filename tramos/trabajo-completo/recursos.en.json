@@ -1,0 +1,13 @@
+{
+  "original": "bb7c5d7939f4",
+  "recursos": {
+    "nist-genai": {
+      "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
+      "por_que": "For the delivery: which generative AI risks NIST names and which actions it suggests for managing them. Take the risks that apply to your work; it is not a guarantee of safety."
+    },
+    "o3-evals": {
+      "titulo": "Evaluate agent workflows",
+      "por_que": "For the dossier’s tests: repeatable cases that someone else can run again. The code part is optional."
+    }
+  }
+}

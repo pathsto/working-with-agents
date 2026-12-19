@@ -1,0 +1,39 @@
+{
+  "id": "pedir-trabajo-claro",
+  "titulo": "Pedir trabajo claro",
+  "version": "0.1.0",
+  "saber_antes": [
+    "Partir una tarea en lo que decidís vos y lo que delegás, con una razón para cada parte, como en el tramo Elegir qué delegar."
+  ],
+  "entender": [
+    "Qué contexto necesita quien recibe un encargo y qué pasa cuando falta.",
+    "Cómo convertir «que quede bien» en criterios de terminado que se puedan comprobar con sí o no.",
+    "Para qué sirve incluir un ejemplo en un encargo."
+  ],
+  "construir": {
+    "que": "Un encargo de una página para una tarea propia, con contexto, restricciones, un ejemplo y condiciones de terminado.",
+    "comprobar": "Antes de usar el encargo, escribí vos qué resultado esperás. Dáselo a otra persona o a un agente y contrastá lo que vuelve con cada condición de terminado, una por una. Si una condición no se puede decidir con sí o no mirando el resultado, por ejemplo «claro y completo», está mal escrita aunque el resultado parezca bueno."
+  },
+  "objetivo": "Escribir un encargo que otra persona o un agente pueda cumplir sin adivinar: con contexto, restricciones y una definición de terminado que se pueda comprobar.",
+  "proyecto": "Un encargo de una página para una tarea propia, con contexto, restricciones, un ejemplo y condiciones de terminado. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "clases": [
+    {
+      "numero": 1,
+      "titulo": "Lo que quien recibe no sabe"
+    },
+    {
+      "numero": 2,
+      "titulo": "Restricciones y ejemplos"
+    },
+    {
+      "numero": 3,
+      "titulo": "Cuándo está terminado"
+    },
+    {
+      "numero": 4,
+      "titulo": "Un encargo de una página",
+      "practica": "Integradora: volvés sobre lo que te costó en las clases 1 a 3, corregís el encargo de un caso nuevo y después escribís el tuyo."
+    }
+  ]
+}

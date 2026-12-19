@@ -1,0 +1,34 @@
+{
+  "original": "61df83b3aa8f",
+  "titulo": "Coordinating without losing control",
+  "saber_antes": [
+    "Build a test table with expected and observed results, as in the Measuring and improving stage."
+  ],
+  "entender": [
+    "How two ways of splitting work operate: a coordinator with specialists, and one that generates with another that evaluates.",
+    "Why more agents do not guarantee a better result and what coordinating them costs.",
+    "Where the final decision has to stay and why the evaluator can be wrong too."
+  ],
+  "construir": {
+    "que": "A fictional process with two roles and a final human decision, compared with a single run of the same task.",
+    "comprobar": "Use the test table from the previous stage for both versions and write down the time each takes. If the two-role process improves no test but costs more, or if the final decision ended up with one of the roles, the split is not justified."
+  },
+  "objetivo": "Split a piece of work between roles, a coordinator with specialists or one that does and another that reviews, without losing who decides, and know when splitting is not worth it.",
+  "proyecto": "A fictional process with two roles and a final human decision, compared with a single run of the same task. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "clases": {
+    "1": {
+      "titulo": "Coordinator and specialists"
+    },
+    "2": {
+      "titulo": "One does, another reviews"
+    },
+    "3": {
+      "titulo": "What splitting costs"
+    },
+    "4": {
+      "titulo": "Two roles against one",
+      "practica": "Wrap-up: you go back over what was hard for you in classes 1 to 3, decide whether splitting the work pays off in a new case and then compare your two versions."
+    }
+  }
+}

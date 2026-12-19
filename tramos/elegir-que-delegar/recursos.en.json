@@ -1,0 +1,13 @@
+{
+  "original": "a57bd1019495",
+  "recursos": {
+    "o1-guia": {
+      "titulo": "A Practical Guide to Building AI Agents (2026)",
+      "por_que": "A vendor guide on what an agent is, which tasks are worth giving it and when it has to hand control back to a person. It is written for product teams: take the criteria, not the technical part."
+    },
+    "metr-2025": {
+      "titulo": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (2025)",
+      "por_que": "A 2025 trial with experienced developers working on their own repositories: it compares what they believed AI saved them with what was measured. It does not represent people who do not program, nor does it prove that AI always slows people down."
+    }
+  }
+}

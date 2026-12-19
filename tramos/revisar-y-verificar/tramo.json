@@ -1,0 +1,39 @@
+{
+  "id": "revisar-y-verificar",
+  "titulo": "Revisar y verificar",
+  "version": "0.1.0",
+  "saber_antes": [
+    "Escribir un encargo con condiciones de terminado que se comprueban con sí o no, como en el tramo Pedir trabajo claro."
+  ],
+  "entender": [
+    "Cómo distinguir lo que una fuente dice, lo que se infiere de ella y lo que no tiene respaldo.",
+    "Por qué un texto ordenado y seguro puede traer citas o cifras sin respaldo (lo que se llama alucinación o confabulación).",
+    "Cómo armar una lista de chequeo que se pueda repetir con otro resultado."
+  ],
+  "construir": {
+    "que": "Una lista de chequeo y la revisión, afirmación por afirmación, de un resumen ficticio con citas.",
+    "comprobar": "Abrí cada documento citado y marcá si la frase está, si se infiere o si no está. Compará tus marcas con las de otra persona que haya revisado el mismo resumen por su cuenta. Si tu lista da por buena una cita que el documento no contiene, o una cifra que aparece pero con otro sentido, la lista no alcanza."
+  },
+  "objetivo": "Revisar lo que entrega un agente antes de usarlo: distinguir lo que dice la fuente de lo que se infiere, encontrar errores que suenan bien y decidir qué se acepta.",
+  "proyecto": "Una lista de chequeo y la revisión, afirmación por afirmación, de un resumen ficticio con citas. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "clases": [
+    {
+      "numero": 1,
+      "titulo": "Fuente, inferencia y relleno"
+    },
+    {
+      "numero": 2,
+      "titulo": "Citas y cifras que no están"
+    },
+    {
+      "numero": 3,
+      "titulo": "Una lista de chequeo"
+    },
+    {
+      "numero": 4,
+      "titulo": "Revisar un resumen con citas",
+      "practica": "Integradora: volvés sobre lo que te costó en las clases 1 a 3 y revisás con tu lista el resumen de un caso nuevo, distinto del que usaste para armarla."
+    }
+  ]
+}

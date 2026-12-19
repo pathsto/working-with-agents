@@ -1,0 +1,26 @@
+{
+  "recursos": [
+    {
+      "id": "o1-guia",
+      "titulo": "A Practical Guide to Building AI Agents (2026)",
+      "autor": "OpenAI",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Una guía de proveedor sobre qué es un agente, qué tareas conviene darle y cuándo tiene que devolverle el control a una persona. Está pensada para equipos de producto: tomá los criterios, no la parte técnica.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "metr-2025",
+      "titulo": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (2025)",
+      "autor": "Joel Becker, Nate Rush, Beth Barnes y David Rein, METR",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Un ensayo de 2025 con desarrolladores con experiencia en sus propios repositorios: compara lo que creían que la IA les ahorraba con lo que se midió. No representa a quien no programa ni prueba que la IA siempre demore.",
+      "tipo": "articulo",
+      "revisado": null
+    }
+  ]
+}

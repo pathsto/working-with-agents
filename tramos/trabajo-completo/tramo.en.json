@@ -1,0 +1,35 @@
+{
+  "original": "ca45c7d46d98",
+  "titulo": "Complete work and delivery",
+  "saber_antes": [
+    "Decide what to delegate, request, verify, limit permissions, execute, measure and coordinate, as in stages 1 to 7."
+  ],
+  "entender": [
+    "How the decisions from the seven previous stages come together in a single piece of work.",
+    "Which risks remain after verifying and how to state them in the delivery.",
+    "What follow-up work done with agents needs after it is delivered."
+  ],
+  "construir": {
+    "que": "A dossier of a real piece of work, for example summarising regulations or public calls for a team, or sorting repeated enquiries and drafting replies with nothing sent automatically: brief, sources, tests, limits, approval, follow-up and what you would do differently.",
+    "comprobar": "Ask someone else to repeat one of the tests using the dossier and without your help, and to reach the same result. If they cannot, or if the dossier does not say which part of the result is unchecked, evidence is missing even if the work went well."
+  },
+  "objetivo": "Carry out from start to finish a real piece of work you choose, delegating parts to agents and keeping the decision, the control and the responsibility for the result.",
+  "proyecto": "A dossier of a real piece of work, for example summarising regulations or public calls for a team, or sorting repeated enquiries and drafting replies with nothing sent automatically: brief, sources, tests, limits, approval, follow-up and what you would do differently. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "clases": {
+    "1": {
+      "titulo": "Choosing the work",
+      "practica": "You choose a real piece of work that can be shared and needs no technical experience, such as comparing three anonymised quotes, building a FAQ from a set of rules of your own, summarising regulations or public calls for a team, or sorting repeated enquiries and drafting replies, with nothing sent automatically."
+    },
+    "2": {
+      "titulo": "The request and its tests"
+    },
+    "3": {
+      "titulo": "Remaining risks and follow-up"
+    },
+    "4": {
+      "titulo": "A new case, the dossier and the delivery",
+      "practica": "Wrap-up for the whole path: you go back over what was hard for you in the earlier stages, solve a new case end to end without help and then close the dossier of your work and deliver it."
+    }
+  }
+}
