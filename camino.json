@@ -1,8 +1,12 @@
 {
-  "id": "trabajar-con-agentes",
+  "id": "working-with-agents",
   "titulo": "Trabajar con agentes",
   "version": "0.1.0",
   "repo": "pathsto/working-with-agents",
+  "vertical": {
+    "id": "tecnologia",
+    "nombre": "Tecnología"
+  },
   "idiomas": [
     "es",
     "en"
