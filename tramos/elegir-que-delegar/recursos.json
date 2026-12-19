@@ -43,6 +43,28 @@
       "por_que": "En inglés, con edición en castellano dentro del mismo curso. Explica qué es un agente con un ejemplo cotidiano y trae una tabla que ordena los sistemas con IA según cuánto deciden. Parte del curso supone programar; esta página se entiende sin código.",
       "tipo": "curso",
       "revisado": null
+    },
+    {
+      "id": "metr-2025-articulo",
+      "titulo": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (2025), artículo completo",
+      "autor": "Joel Becker, Nate Rush, Elizabeth Barnes y David Rein, METR",
+      "url": "https://arxiv.org/abs/2507.09089",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. El artículo del mismo ensayo de METR, con el detalle que la nota del blog no trae: en qué se les fue el tiempo a los programadores cuando usaban IA (pedir, esperar, revisar) y cuántas de las propuestas aceptaron. Mide programación con experiencia, no otros oficios.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "metr-2026",
+      "titulo": "We are Changing our Developer Productivity Experiment Design (2026)",
+      "autor": "Joel Becker, Nate Rush, Tom Cunningham, David Rein y Khalid Mahamud, METR",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. La continuación del ensayo de 2025 con herramientas de fines de 2025. Sus autores explican por qué los datos nuevos no sirven para medir bien: muchos programadores ya no quisieron trabajar sin IA, ni anotarse ni proponer tareas para hacer sin ella. Muestra lo difícil que es medir, no cuánto ahorra la IA.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una dietética recibe cada lunes por mensaje los pedidos de 25 clientes, escritos como cada uno quiere («dos de las integrales y un kilo de almendras»), y los pasa a una planilla de preparación. ¿Qué forma conviene?",
+      "opciones": [
+        "Un agente que lea los mensajes del lunes y decida cómo armar la planilla, porque cada pedido llega distinto",
+        "Pasos fijos con un paso de IA que pasa cada pedido a una fila, comparada con su mensaje antes de preparar",
+        "Una regla que busque en cada mensaje los nombres de los productos de la lista y copie la cantidad que está al lado"
+      ],
+      "correcta": 1,
+      "explicacion": "Pasos fijos con un paso de IA. Los pasos se escriben todos: leer cada pedido y pasar productos y cantidades a una fila. Lo que no entra en una regla es entender un pedido en texto libre, y ahí va la IA. Un agente no hace falta: cambian los datos de cada pedido, no los pasos. La regla de palabras falla con «las integrales», que no nombra el producto como figura en la lista. La revisión va donde puede estar el error, en ese paso: cada fila contra su mensaje, antes de preparar. Es el criterio de la clase 2: si un solo paso no entra en una regla, la IA va en ese paso y la revisión también."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente tradujo al inglés el reglamento de un club, de cuatro páginas, para un socio nuevo. Quien tiene que decidir si lo usa no lee inglés con soltura. ¿Qué hace?",
+      "opciones": [
+        "Le pide al mismo agente que relea la traducción y confirme que es fiel al reglamento original",
+        "La usa si se lee prolija y natural, porque un texto bien escrito suele ser una traducción correcta",
+        "La compara con el original alguien que lea los dos idiomas; si no hay quien, todavía no la delega"
+      ],
+      "correcta": 2,
+      "explicacion": "Busca quien pueda compararla con el original. Si no hay forma de revisar una parte, todavía no se sabe delegarla. Quien lee los dos idiomas compara párrafo por párrafo y, como mínimo, comprueba montos, horarios y números de artículo contra el original. Pedirle al mismo agente que confirme es preguntarle dos veces a la misma fuente. Que se lea prolija no es una revisión de sí o no: un texto prolijo puede decir otra cosa que el original. Es el criterio de la clase 1: una revisión se contesta con sí o no, contra algo que no hizo el agente."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Coordinás la merienda de un comedor comunitario y querés que un agente arme la lista de compras de la semana. Tenés una planilla con el nombre, la edad, la dirección y las alergias de cada chico que va. ¿Qué le das al agente?",
+      "opciones": [
+        "Cuántos chicos van cada día y cuántos tienen cada alergia, sin nombres ni direcciones",
+        "La planilla completa, para que tenga en cuenta a cada chico, y revisás la lista antes de comprar",
+        "Nada: con datos de chicos de por medio, la lista la tiene que armar siempre una persona"
+      ],
+      "correcta": 0,
+      "explicacion": "Solo las cantidades. Es la primera de las cuatro preguntas de la clase 1: ¿qué tendrías que darle? Para armar una lista de compras alcanza con cuántos chicos van y cuántos tienen cada alergia; los nombres, las direcciones y las alergias de cada uno son datos de otras personas, y de chicos, que no hacen falta. Revisar la lista antes de comprar no arregla nada: los datos ya salieron. Y prohibir todo tampoco hace falta: sin datos que identifiquen a nadie, el agente puede armar la lista y vos la revisás."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la ferretería, parte 4: los borradores para las consultas. ¿Qué escribiste que cronometrás del lado del agente?",
+      "opciones": [
+        "Desde que abro la consulta hasta que mando la respuesta: leer el borrador, comprobarlo en la planilla y corregirlo",
+        "Solo lo que tardo en corregir cada borrador antes de mandarlo, porque escribir la respuesta ya lo hizo el agente",
+        "Lo que tarda el agente en preparar cada borrador, que es la parte del trabajo que le delegué y la que quiero medir bien"
+      ],
+      "correcta": 0,
+      "explicacion": "De punta a punta: desde que abrís la consulta hasta que mandás la respuesta. Del lado del agente entran leer el borrador, comprobar en la planilla que el artículo y el precio sean los que dice y corregirlo si hace falta. Medir solo la corrección deja afuera la lectura y la comprobación, que hacés igual en cada borrador: el agente parecería más barato de lo que es. Medir lo que tarda el agente es el error de la cuenta de tu compañero en el primer bloque: es la parte más chica. El lado a mano se mide igual, de punta a punta, para que las dos cifras digan lo mismo."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la ferretería, parte 4. ¿Contra qué comparás el tiempo que mediste con los borradores del agente?",
+      "opciones": [
+        "Contra los 5 minutos por consulta que calculás que te lleva contestar a mano, que es el dato que ya tenés anotado",
+        "Contra lo que dice tu compañero, que usó el agente toda una semana y conoce bien cómo le fue con las consultas",
+        "Contra consultas parecidas contestadas a mano los mismos días, cronometradas igual y con el criterio anotado antes"
+      ],
+      "correcta": 2,
+      "explicacion": "Contra consultas contestadas a mano en los mismos días, cronometradas igual, y con el criterio anotado antes de mirar los números. Por ejemplo: un día alternás, una consulta a mano y la siguiente con borrador, o mañana a mano y tarde con borrador durante dos o tres días. Los 5 minutos son un cálculo que nunca mediste: comparar un tiempo medido con uno recordado es comparar con una sensación. Lo que dice tu compañero es justamente lo que el ensayo de METR muestra que puede fallar: usar una herramienta una semana no corrige la sensación de ahorro. El criterio va antes, por ejemplo «lo sigo si ahorra al menos un minuto por consulta sin más errores», porque si lo decidís después los números te dan la razón."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la ferretería, parte 4. Además del tiempo, ¿qué anotás en la prueba, y qué no te va a mostrar aunque salga bien?",
+      "respuesta_modelo": "Además del tiempo anoto los errores que encontré en cada borrador antes de mandarlo, de qué tipo eran (un precio viejo, un artículo con otro nombre, decir que hay cuando no hay) y si alguno se me pasó y lo mandé. No me va a mostrar las consultas raras que no llegaron esos días, como un reclamo o un pedido de un artículo que no está en la planilla; tampoco los errores que mi revisión no vio; ni lo que pase si la planilla está desactualizada o si cambia la herramienta. Si sale bien, decido por ahora y lo vuelvo a medir más adelante.",
+      "explicacion": "Un ahorro de tiempo con más errores puede no ser un ahorro: un precio equivocado en un borrador que mandaste le llega a un cliente. Por eso se anotan los errores junto con los minutos. Lo que la prueba no muestra se escribe para no creer que decidió para siempre: con pocos días y consultas comunes, quedan afuera los casos raros, que son los que más cuesta contestar bien. El error más común es anotar solo el tiempo."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la ferretería, parte 1. El agente te devolvió los 150 precios en el orden del PDF, con código y página. ¿Alcanza con comprobar 15 filas al azar?",
+      "opciones": [
+        "Sí: el agente lee todas las filas de la misma manera, así que si esas 15 están bien, las otras 135 también",
+        "Sí, si las 15 son las que el agente marcó como dudosas, porque ahí es donde más probable es que se equivoque",
+        "No: cada fila se lee por separado, y un precio mal leído se cobra en el mostrador antes de que lo veas"
+      ],
+      "correcta": 2,
+      "explicacion": "No alcanza. Cada fila es una lectura aparte: que el agente haya leído bien 15 no dice nada de cuál de las otras leyó mal. Las 15 te dicen más o menos cuántas fallan, no cuáles. Y un precio mal cargado no espera a que lo veas: se cobra en el mostrador, de menos o de más, hasta que alguien lo nota. Por eso acá se revisa todo, y lo que se abarata es la forma: lado a lado y en orden, a unos 20 segundos por fila. Mirar solo las que el agente marcó como dudosas deja afuera justo los errores que no notó, que son los que importan. La pregunta que decide es si un error se deshace y se ve antes de hacer daño."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le vas a pedir a un agente que resuma para tu equipo las bases de una convocatoria pública de 20 páginas: requisitos, fechas y montos. ¿Cómo se lo pedís para poder revisarlo rápido?",
+      "opciones": [
+        "Un resumen corrido de una página, bien escrito, para que el equipo lo lea de una vez y sin saltar",
+        "Cada requisito, fecha y monto en una línea, con la página y el artículo de las bases de donde sale",
+        "El resumen y, al final, una frase del agente que diga que comprobó que todo coincide con las bases publicadas"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada dato con la página y el artículo de donde sale. Así, revisar es ir a esa página y comprobar con sí o no que diga lo mismo, sin buscar en 20 páginas. Un resumen corrido puede estar muy bien escrito, pero para comprobarlo tenés que leer las bases enteras: la revisión cuesta lo mismo que hacerlo. La frase del agente que dice que comprobó todo es preguntarle dos veces a la misma fuente. Y lo que no está en la lista, no lo revisaste: si las bases tienen otro requisito, este pedido no lo trae."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la ferretería, parte 2. ¿Revisás las 40 descripciones o una muestra? Explicá por qué y qué comprobás en cada una.",
+      "respuesta_modelo": "Las 40. Cada descripción es un texto distinto, sale de una ficha distinta y puede fallar de una manera distinta: que 8 estén bien no dice nada de las otras 32. Además se publican: una medida equivocada le llega a un cliente, que compra algo que no le sirve, antes de que yo la vea. Y revisarlas es barato: en cada una comparo con la ficha las medidas y el material, con sí o no, unos 2 minutos. Con las 40, la cuenta sigue dando unos 120 minutos contra 400.",
+      "explicacion": "Revisar todo no quiere decir que delegar no convenga: acá cada revisión es corta y el ahorro sigue siendo grande. La muestra sirve cuando un error se deshace antes de hacer daño o cuando solo vas a usar un conteo; una descripción publicada no cumple ninguna de las dos. Si contestaste «una muestra porque son muchas», mirá qué pasa con la descripción equivocada que la muestra no tocó."
+    }
+  ]
+}

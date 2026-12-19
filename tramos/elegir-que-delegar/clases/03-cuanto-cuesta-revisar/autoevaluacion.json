@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una veterinaria manda cada mes un recordatorio de vacunas a 200 clientes: el mismo texto, con la fecha de la próxima vacuna que figura en su planilla. Le ofrecen un agente que escriba cada mensaje «personalizado», y ella revisaría los 200 antes de mandarlos. ¿Qué conviene?",
+      "opciones": [
+        "Pasos fijos: un texto revisado una vez que se completa con la fecha; revisar 200 textos por mes cuesta más de lo que ahorra",
+        "El agente, revisando una muestra de 20 mensajes al azar cada mes, porque los textos van a ser casi iguales y los errores se repiten",
+        "El agente, revisando los 200 mensajes cada mes, porque cuando escribe un agente la única revisión segura es leer todo lo que escribió"
+      ],
+      "correcta": 0,
+      "explicacion": "Pasos fijos. Es la pregunta de la clase 2: los pasos se escriben todos y lo único que cambia es la fecha, así que un texto revisado una vez repite lo revisado. Con el agente aparece un costo que antes no existía: 200 textos distintos que revisar cada mes. Revisarlos todos se come cualquier ahorro; revisar una muestra no sirve, porque cada texto puede fallar distinto y se manda a un cliente. La cuenta completa incluye la revisión que una forma obliga a hacer."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club de lectura de 400 socios hizo una encuesta en texto libre para elegir los géneros de los libros del año. Un agente agrupó las respuestas por género y contó cuántas pidieron cada uno. ¿Cómo lo revisás?",
+      "opciones": [
+        "Leyendo las 400 respuestas y comprobando el género de cada una, porque la elección afecta a todo el club",
+        "Pidiéndole al agente que vuelva a agrupar las 400 desde cero y comparando los dos conteos que te devuelva",
+        "Con 40 respuestas al azar comparadas con su grupo: si fallan pocas y los más pedidos están lejos, sirve"
+      ],
+      "correcta": 2,
+      "explicacion": "Con una muestra. Lo que vas a usar es un conteo para decidir qué géneros elegir, y unos pocos errores no cambian cuáles son los más pedidos, salvo que estén muy parejos: por eso se mira también la distancia entre ellos. Ninguna respuesta mal agrupada le llega a nadie. Leer las 400 es revisar como si cada error hiciera daño, y cuesta casi lo mismo que agruparlas a mano. Pedirle al agente que repita es preguntarle dos veces a la misma fuente: puede equivocarse igual las dos veces."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un estudio de arquitectura usa un agente que prepara borradores para los 60 correos por semana de sus proveedores. La socia que los revisa dice que revisar cada borrador se come todo el ahorro, y propone que el agente los mande solo, sin revisión. ¿Qué le contestás?",
+      "opciones": [
+        "Que tiene razón: si revisar se come el ahorro, mandar sin revisar es la única manera de que delegar convenga",
+        "Que si revisar cuesta lo mismo que escribir, así no conviene delegarla; sacar la revisión no lo arregla",
+        "Que el agente los mande solo y ella revise una muestra de los correos enviados una vez por semana, por las dudas"
+      ],
+      "correcta": 1,
+      "explicacion": "Que así no conviene delegarla, y que quitar la revisión no es la salida. Un correo mandado no se retira: es la cuarta pregunta de la clase 1, y lo que no se deshace espera aprobación. Revisar una muestra de lo ya enviado llega tarde: el correo equivocado ya salió. Si revisar cuesta lo mismo que escribir, las salidas son otras: escribirlos a mano, delegar solo los que tienen una respuesta fija con un texto aprobado, o pedir los borradores en una forma que se compruebe más rápido."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda de la práctica. Volvé a la prueba de los precios de la ferretería. Ahora el mayorista, además del PDF, manda la lista en una planilla, con una columna de código y otra de precio, y los códigos son los mismos que los de tu planilla. ¿Cómo cambia la cuenta y cómo revisarías? ¿Qué predecís y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Cambia casi todo. Ya no hay que leer un PDF: con los códigos iguales, actualizar los precios son pasos fijos, una fórmula que busca cada código en la planilla del mayorista y trae su precio. No hace falta un agente ni un paso de IA. La revisión también cambia: una fórmula repite lo revisado, así que la compruebo una vez, con unas pocas filas contra la lista y contando que se actualicen 150, y no fila por fila cada mes. Predigo que lleva unos minutos en lugar de una hora. Cambiaría de idea si los códigos del mayorista no coinciden con los míos, o si la planilla trae filas con dos precios o con notas: ahí vuelve a hacer falta leer, y la revisión vuelve a ser fila por fila donde la fórmula no encuentra el código.",
+      "explicacion": "Lo que cambió es la relación entre el material y el trabajo. Con un PDF, cada fila es una lectura que puede fallar distinto, y eso obliga a revisar todo. Con una planilla con los mismos códigos, la lectura desaparece y el trabajo se vuelve una regla: se revisa una vez y se confía en que repite lo revisado. La misma tarea, con otro material, tiene otra cuenta y otra revisión."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Hace un mes que tu socia arma los presupuestos de su taller de costura con un agente, y dice que trabaja «muchísimo más rápido». ¿Qué te dice eso?",
+      "opciones": [
+        "Que vale la pena una prueba con reloj, de punta a punta, contra presupuestos hechos a mano los mismos días",
+        "Que conviene seguir con el agente: un mes de uso diario ya es tiempo suficiente para saber si ahorra o no",
+        "Que hay que dejarlo: la sensación de ahorro con estas herramientas casi siempre esconde que en realidad se tarda más"
+      ],
+      "correcta": 0,
+      "explicacion": "Que es un buen motivo para medir, no una medición. En el ensayo de METR, programadores con experiencia creyeron haber ido más rápido después de usar la IA, y la medición dio lo contrario: usarla no les corrigió la sensación. Pero ese ensayo tampoco dice que la sensación esté siempre equivocada, ni habla de otros oficios: dejarlo sin medir es el mismo error al revés. La prueba cronometra pedir, esperar, revisar y corregir, compara con presupuestos a mano de los mismos días y fija antes el criterio."
+    }
+  ]
+}
