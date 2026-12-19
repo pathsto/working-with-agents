@@ -1,22 +1,22 @@
 ---
-original: aa288a4748a6
+original: e3c7eac38443
 ---
 # What stays on your side
 
 ## What an agent is
 
-OpenAI’s guide to agents describes them as systems that independently accomplish tasks on your behalf. Anthropic draws a useful distinction: a **workflow** follows steps set in advance, while an **agent** uses an AI model to decide for itself which steps to take and which tools to use.
+OpenAI’s guide to agents compares them with ordinary software: a regular program helps you do a piece of work; an agent carries the work out itself, in your place and with a good deal of autonomy. Anthropic draws a useful distinction: a **workflow** follows steps set in advance, while an **agent** uses an AI model to decide for itself which steps to take and which tools to use.
 
 One example of each:
 
 - A program that every Monday at 9 sends the same reminder to the same list follows fixed steps. It decides nothing.
 - An agent that receives “organise the invitation to the meeting” decides whether to open the members’ spreadsheet or last year’s draft first, what to write and whom to send it to.
 
-Both sources agree on one thing: if fixed steps are enough, there is no need for an agent. Anthropic adds that an agent usually costs more time and money, and that its errors can compound from one step to the next.
+Both sources give the same advice: before reaching for an agent, check whether a program with fixed steps can do the task; if it can, the agent is unnecessary. Anthropic adds that an agent usually costs more time and money, and that its errors can compound from one step to the next.
 
 What does not change with any tool: the agent works **on your behalf**. What it sends, your account sends; what it promises, you promised. Delegating a task is not delegating responsibility for the result.
 
-> **Source:** the definition of an agent and the point that a deterministic solution may suffice come from [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), by OpenAI; the difference between workflows and agents, the cost and the compounding errors come from [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), by Erik S. and Barry Zhang, Anthropic. Neither has an open licence: we link to them and summarise them in our own words. The examples are our own.
+> **Source:** the comparison with ordinary software and the advice to try fixed steps first come from [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), by OpenAI; the difference between workflows and agents, the cost and the compounding errors come from [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), by Erik S. and Barry Zhang, Anthropic. Neither has an open licence: we link to them and summarise them in our own words. The examples are our own.
 
 ## The case for this class
 
@@ -56,7 +56,7 @@ Four questions help you decide the column. This reading uses two; the other two 
 - **Whose decision is this?** If it is yours or belongs to the people you represent, you decide it. The agent can help you lay out options, but it does not choose.
 - **Can it be undone if it goes wrong?** If it cannot, the agent can prepare, but the action waits for your approval.
 
-The second question comes from OpenAI’s guide: it recommends human oversight of high-risk actions, those that are sensitive, irreversible or have high stakes, and gives cancelling orders or making payments as examples. It also asks for control to go back to a person when the agent fails several times in a row.
+The second question comes from OpenAI’s guide: it asks for a person to check risky actions, the ones with no way back or with a lot at stake, until there are reasons to trust the agent; one of its examples is making a payment. It also asks for control to go back to a person when the agent fails several times in a row.
 
 > **Source:** the two moments of human oversight come from [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), by OpenAI, which has no open licence, summarised in our own words. The three columns and the questions are our own.
 

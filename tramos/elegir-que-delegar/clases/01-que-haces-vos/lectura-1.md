@@ -2,18 +2,18 @@
 
 ## Qué es un agente
 
-La guía de OpenAI sobre agentes los describe como sistemas que hacen tareas por vos, por su cuenta. Anthropic marca una diferencia útil: un **flujo de trabajo** (*workflow*) sigue pasos fijados de antemano, mientras que un **agente** (*agent*) usa un modelo de IA para decidir él mismo qué pasos dar y qué herramientas usar.
+La guía de OpenAI sobre agentes los compara con el software de siempre: un programa común te ayuda a hacer un trabajo; un agente lo lleva adelante él, en tu lugar y con bastante autonomía. Anthropic marca una diferencia útil: un **flujo de trabajo** (*workflow*) sigue pasos fijados de antemano, mientras que un **agente** (*agent*) usa un modelo de IA para decidir él mismo qué pasos dar y qué herramientas usar.
 
 Un ejemplo de cada uno:
 
 - Un programa que todos los lunes a las 9 manda el mismo recordatorio a la misma lista sigue pasos fijos. No decide nada.
 - Un agente que recibe «organizá la invitación a la asamblea» decide si abre primero la planilla de socios o el borrador del año pasado, qué escribe y a quién se lo manda.
 
-Las dos fuentes coinciden en algo: si alcanza con pasos fijos, no hace falta un agente. Anthropic agrega que un agente suele costar más tiempo y dinero, y que sus errores se pueden ir sumando de un paso al siguiente.
+Las dos fuentes aconsejan lo mismo: antes de pensar en un agente, fijate si un programa con pasos fijos resuelve la tarea; si la resuelve, el agente sobra. Anthropic agrega que un agente suele costar más tiempo y dinero, y que sus errores se pueden ir sumando de un paso al siguiente.
 
 Lo que no cambia con ninguna herramienta: el agente trabaja **en tu nombre**. Lo que manda, lo manda tu cuenta; lo que promete, lo prometiste vos. Delegar una tarea no es delegar la responsabilidad por el resultado.
 
-> **Fuente:** la definición de agente y que una solución de pasos fijos puede alcanzar salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI; la diferencia entre flujo y agente, el costo y los errores que se suman salen de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias. Los ejemplos son propios.
+> **Fuente:** la comparación con el software común y el consejo de probar primero con pasos fijos salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI; la diferencia entre flujo y agente, el costo y los errores que se suman salen de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias. Los ejemplos son propios.
 
 ## El caso de esta clase
 
@@ -53,7 +53,7 @@ Para decidir la columna sirven cuatro preguntas. Esta lectura usa dos; las otras
 - **¿De quién es esta decisión?** Si es tuya o de quienes representás, la decidís vos. El agente puede ayudarte a ordenar opciones, pero no elige.
 - **¿Se puede deshacer si sale mal?** Si no se puede, el agente puede preparar, pero la acción espera tu aprobación.
 
-La segunda pregunta sale de la guía de OpenAI: recomienda que una persona supervise las acciones delicadas, las que no se pueden deshacer o tienen mucho en juego, y da como ejemplos cancelar pedidos o hacer pagos. También pide devolverle el control a una persona cuando el agente falla varias veces seguidas.
+La segunda pregunta sale de la guía de OpenAI: pide que una persona controle las acciones riesgosas, las que no tienen vuelta atrás o arriesgan mucho, mientras no haya razones para confiar en el agente; entre sus ejemplos está hacer un pago. También pide devolverle el control a una persona cuando el agente falla varias veces seguidas.
 
 > **Fuente:** los dos momentos de supervisión humana salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI, sin licencia abierta, resumidos con palabras propias. Las tres columnas y las preguntas son propias de esta clase.
 

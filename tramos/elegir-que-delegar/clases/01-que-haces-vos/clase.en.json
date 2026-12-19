@@ -1,5 +1,5 @@
 {
-  "original": "40766fbc3a70",
+  "original": "f717a1d423e3",
   "titulo": "What you do and what the agent does",
   "objetivos": [
     "Tell an AI agent apart from a program that follows fixed steps",
@@ -20,7 +20,7 @@
   },
   "bibliografia": {
     "o1-guia": {
-      "para_que": "In English, only available in that language. The definition of an agent in the first reading comes from here, as do the two moments when an agent has to hand control back to a person: when it fails several times and before a sensitive action, one that cannot be undone or has high stakes."
+      "para_que": "In English, only available in that language. The comparison between an agent and ordinary software in the first reading comes from here, as do the two moments when an agent has to hand control back to a person: when it fails several times and before a risky action, one with no way back or with a lot at stake."
     },
     "a1-agentes": {
       "para_que": "In English, only available in that language. The difference between a workflow with fixed steps and an agent that decides its own steps comes from here, as does the advice to start with the simplest solution."
