@@ -25,13 +25,6 @@ Los cuatro límites no le quitan al agente lo que lo hace útil: sigue decidiend
 
 > **Fuente:** el ciclo de trabajo del agente, los puntos de control, la condición para parar y mostrar los pasos planeados salen de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic; los dos momentos en que el agente devuelve el control salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias. La tabla de los cuatro límites y los errores comunes son propios de esta clase.
 
-## Para llevarte
-
-- Antes de elegir un agente, preguntate si podés escribir todos los pasos. Si podés, alcanza con pasos fijos, que se revisan una vez y repiten lo revisado.
-- Si un solo paso no entra en una regla, como leer un texto libre, ese paso puede hacerlo la IA dentro de pasos fijos. No es un agente, y la revisión va en ese paso.
-- Un agente conviene cuando el camino depende de lo que va encontrando. Cuesta más y no sabés de antemano qué va a hacer.
-- Con un agente, lo que no podés revisar en los pasos lo fijás en los límites: qué hace solo, qué espera tu aprobación, cuándo para y qué te muestra al final.
-
 ## Decidilo solo
 
 Volvé a la parte 5 del taller: **conseguir el cambio trasero de 9 velocidades** que ya no se fabrica. Ya sabés que pide pasos decididos.
@@ -39,3 +32,10 @@ Volvé a la parte 5 del taller: **conseguir el cambio trasero de 9 velocidades**
 Recordá los datos: el cliente aceptó pagar hasta 60.000 pesos; ninguno de los tres proveedores lo tiene; el agente que te ofrecen puede buscar en internet, leer y mandar correos desde la cuenta del taller y pagar con la tarjeta del taller. En la agenda está el nombre y el teléfono del cliente. Tenés escrito y aprobado un texto para consultar a vendedores, igual para todos: pregunta si tienen el repuesto, el precio y el plazo de envío.
 
 En un papel, escribí los cuatro límites para esta tarea: qué hace solo, qué espera tu aprobación, cuándo para y qué te muestra al final. Para cada uno, anotá qué podría salir mal si no lo escribieras. Con tu papel listo, pasá al chequeo: ahí está la devolución.
+
+## Para llevarte
+
+- Antes de elegir un agente, preguntate si podés escribir todos los pasos. Si podés, alcanza con pasos fijos, que se revisan una vez y repiten lo revisado.
+- Si un solo paso no entra en una regla, como leer un texto libre, ese paso puede hacerlo la IA dentro de pasos fijos. No es un agente, y la revisión va en ese paso.
+- Un agente conviene cuando el camino depende de lo que va encontrando. Cuesta más y no sabés de antemano qué va a hacer.
+- Con un agente, lo que no podés revisar en los pasos lo fijás en los límites: qué hace solo, qué espera tu aprobación, cuándo para y qué te muestra al final.
