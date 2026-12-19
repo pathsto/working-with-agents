@@ -1,0 +1,32 @@
+{
+  "original": "35fd842c8cdc",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. In the sheet for a community garden, one row says: “Watering rota: the agent draws it up; it is reviewed”. You give it to a new volunteer without explaining anything. Does it pass the reader test?",
+      "opciones": [
+        "Yes: the row says the rota is reviewed, and that is what the volunteer needs to know about a delegated part",
+        "Yes, if the volunteer can say who reviews it at the garden, even though that is not written in the sheet",
+        "No: it does not say who reviews, what yes-or-no question, against what or before what; it must be written"
+      ],
+      "explicacion": "It does not pass. The reader test is answered only from what is written, and “it is reviewed” does not say who, or what question, or against what, or before what. A row that passes would be, for example: “The coordinator, before publishing it: does each volunteer have only days they marked as available, and is no day left without anyone?, against the availability list”. Saying it is reviewed is not a review. And if the volunteer guesses who reviews it, the answer comes from what they assume, not from the sheet: another volunteer would assume something else."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A club’s treasurer wants an agent to draft the membership fee reminder, which she then sends to each member. She has the members’ spreadsheet, with each one’s name, phone number and debt. What does she give the agent?",
+      "opciones": [
+        "The fee amount, the due date and how to pay; she fills in each member’s name and debt herself",
+        "The whole spreadsheet, so the agent can put together a different message for each member with their name and debt",
+        "Nothing: since the reminder is about people’s debts, she has to write all of it herself without any agent"
+      ],
+      "explicacion": "She gives it what the part needs: the amount, the due date and how to pay. It is the first question of the sheet from the previous stage: if the part needs data about other people who have not given you permission to share it, it is not delegated that way; that data is removed first. Drafting a reminder does not need anyone’s debt or phone number: the text has a space for the name and the amount, and she fills it in from the spreadsheet. Giving the whole spreadsheet is handing over data about all the members for something that does not need it. And delegating nothing confuses the text with the data: the text can be delegated."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A tenants’ association receives about 15 queries a week by email. It wants an agent with access to that inbox to prepare the replies, which go out in the association’s name. How is it shared out?",
+      "opciones": [
+        "The agent answers and sends only the easy queries, and once a week you read what it sent to correct its course",
+        "The agent prepares each reply; you check it against the right source and you approve the sending",
+        "Nothing is delegated: what goes out in the association’s name has to be written entirely by a committee member"
+      ],
+      "explicacion": "Preparing is delegated; sending waits for your approval, because a sent email cannot be withdrawn and goes out in the association’s name. It is the fifth question of the sheet: what cannot be undone waits for approval. Each draft is reviewed with a yes-or-no question, against something the agent did not make, for example the relevant law or contract, before sending. Reading once a week what has already gone out is reviewing too late: the wrong email has already arrived. And delegating nothing confuses drafting with deciding: the draft can be delegated."
+    }
+  }
+}

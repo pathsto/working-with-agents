@@ -1,0 +1,28 @@
+{
+  "original": "f90fe619fdee",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The square market case, the summary of the rules. What did you write as the why behind “one page”?",
+      "opciones": [
+        "That it is handed out printed on signing up and must be enough for the first Saturday: what is no use stays out",
+        "That short texts are read better and faster, especially on a phone, and that nobody reads long sets of rules",
+        "That the market committee decided it at its meeting, and that is why the single side cannot be changed for anything"
+      ],
+      "explicacion": "The useful why says what changes for the receiver: it goes printed on one side and has to be enough for the first Saturday. With that, the neighbour can decide on her own: the assembly and the election of the committee stay out, and one and a half will not do because it does not fit on the side. “Short texts are read better” is a label: it applies to any text and does not say what to leave out; besides, this one is not read on a phone. “The committee decided it” says who asked for it, not what for: the receiver follows the rule, but cannot apply it to a case you did not foresee."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A neighbourhood club asks an agent for a leaflet for a blood drive it is running with the local hospital. Which of these instructions helps the receiver most in cases you did not foresee?",
+      "opciones": [
+        "“No technical language, and use short, simple and clear sentences throughout the leaflet, from start to finish.”",
+        "“NEVER use technical language: it is very important to us and there are no exceptions of any kind.”",
+        "“No technical language: it is read by neighbours who have never given blood, and many are scared of needles.”"
+      ],
+      "explicacion": "The one that carries the why. Knowing that it is read by people who have never given blood and are scared, the receiver can decide things you did not write: explain how long it takes, avoid words like “extraction”, say what it feels like. With “short and clear sentences” it follows the language rule and nothing more. Capital letters and “it is very important” raise the tone, but do not say why: insisting is not explaining. The most likely mistake is believing that a stronger rule is followed better; what helps is the reason."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Using the colleague test, you gave a co-worker the request “Write up Tuesday’s meeting minutes properly”, with your notes from the meeting attached. She answered: “I put it into a document with the usual format, correct the spelling and send it to the group”. What does that answer tell you about your request, and what do you add?",
+      "respuesta_modelo": "That the request has at least three gaps, one for each assumption. “The usual format”: the request does not say which, so I add that the association’s minutes template is used and I attach it. “Correct the spelling”: it does not say what the minutes are for, and writing them up can mean only correcting or also ordering the notes by topic; I add that these are the minutes to be approved at the next meeting, with the topics in the order they were discussed and each decision with its vote. “Send it to the group”: nobody asked her to send it, and a message to the group cannot be withdrawn; I add that it is not sent: she gives it back to me and I share it after checking it against my notes.",
+      "explicacion": "Every assumption from the reader is something the request does not say, even if the assumption is reasonable. The most important one is sending: it is an action that cannot be undone and nobody asked for it, so the request has to say it is not sent, as you saw in the previous stage. The most common mistake is correcting only what your co-worker assumed wrongly and leaving what she assumed correctly: if someone else reads it tomorrow, they may assume something else. What you learn from the test is not whether your co-worker understood, but what is still to be written."
+    }
+  }
+}

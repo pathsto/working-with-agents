@@ -1,0 +1,73 @@
+{
+  "original": "5f3330dc084c",
+  "titulo": "What the receiver does not know",
+  "objetivos": [
+    "Identify what a request is missing of the four things the receiver does not know: what it is for, who it is for, what has already been decided and what “everyone knows” where you are",
+    "Rewrite a request with that context, without data the task does not need, and with the why behind each instruction",
+    "Apply the colleague test to a request and turn each question or assumption from the reader into a written line",
+    "Classify a wrong result by its origin (the work failed, context was missing or the context was wrong) and decide where it is fixed"
+  ],
+  "saber_antes": [
+    "From the Choosing what to delegate stage: splitting a task into what you decide, what you delegate and what is not delegated, with a reason for each part, and deciding what data you give an agent and what you do not.",
+    "From class 4 of that stage: checking a sheet with the reader test, answering only from what is written."
+  ],
+  "entender": [
+    "What context the receiver of a job needs (what it is for, who it is for, what has already been decided and what “everyone knows” where you are) and what happens when it is missing: the receiver guesses, and guesses the most usual thing.",
+    "How to find what a request is missing before sending it, with the colleague test, and how to tell, when the result comes back wrong, whether the work failed, context was missing or the context was wrong."
+  ],
+  "construir": {
+    "que": "The request for a delegated part of your task, with the four things the receiver does not know, each instruction with its why and a table of where each one is said, tested with the colleague test.",
+    "comprobar": "Before using the request, write what result you expect. Give it to someone else without explaining anything and ask them not to do the task, but to say what they understand they have to do, for whom and with what data, and what they would have to assume. If you have nobody, do the test yourself the next day and note that it is weaker. Also compare your request for the chess tournament with the solution. If the other person had to assume something, even if they assumed correctly, or if the answer came from something you explained out loud, the request fails on that point until you write it down."
+  },
+  "bibliografia": {
+    "a2-buenas-practicas": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. The comparison with someone who knows a lot but is new to your place, the test of showing the request to a colleague with little context and the advice to explain the why behind each instruction come from here."
+    },
+    "o2-prompts": {
+      "para_que": "In English, only available in that language. What context is comes from here: the information the model may need in order to respond and does not have, such as your own data. The code part is not needed."
+    },
+    "a2-prompts": {
+      "para_que": "In English. A short page that asks you to have, before writing the request, a definition of what counts as success and a way to test it. It is what comes in class 3: when it is done."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The market’s call (10 min)",
+      "texto": "Fictional case. You are on the committee of the market in your neighbourhood square. The market is on the first Saturday of every month, from 10 to 18, and if it rains it moves to the following Saturday. It has 40 stalls: 34 taken, almost all crafts and clothes, and only two food stalls. The committee decided that the 6 free ones should be for home-made prepared food, because it is what neighbours ask for most. The rules, 8 pages long, say that each stallholder sells what they make and that selling food requires a food handler’s card. The stall fee is 6,000 pesos per market day, each stallholder brings their own table and gazebo, and signing up is by message to the market’s number or at the committee’s stall, until the Wednesday before. The call is published in the neighbourhood messaging group and on the noticeboard in the square. Last year’s only said “join the market”, and three resellers signed up. You are going to ask an AI agent that does not know the market for the text of the call. On paper, write the request exactly as you would send it. Then note what you think it will misunderstand and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of the Choosing what to delegate stage (5 min)"
+    },
+    "lectura": {
+      "titulo": "What the receiver does not know (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The poster, the rules and the building (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "The colleague test and the why (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The summary, the leaflet and the minutes (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Was context missing, or did the work fail? (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The stall fee, setting up and the register (7 min)"
+    },
+    "practica": {
+      "titulo": "What your request does not say (75 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s advice (20 min)",
+      "pista": "For each statement, ask yourself what the receiver of the request knows from only what is written and what is attached. When a statement says something is already sorted, check whether it reached the request or stayed somewhere else."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}

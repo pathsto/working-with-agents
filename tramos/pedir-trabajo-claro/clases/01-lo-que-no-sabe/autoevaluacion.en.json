@@ -1,0 +1,46 @@
+{
+  "original": "110f76b87023",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A secondary school teacher asks an agent for “10 questions for the history test”. What should she add to the request?",
+      "opciones": [
+        "That the questions be “varied, difficult and well worded”, so the agent knows what level she is looking for",
+        "Which class it is, which topics were covered and what the test is for, with what was decided written as it is",
+        "The full official syllabus for the year, attached, so the agent can pick from it whichever topics it sees fit"
+      ],
+      "explicacion": "What the agent does not know: which class it is, what was covered in class and what the test is for (how long it lasts, whether it is written, whether it is a resit). With that, the questions can belong to this test and not to any test. The adjectives give it no data: “difficult” depends on the class, and the agent does not know the class. The official syllabus looks like context, but it is not the context that matters: it says what should be covered in the year, not what was covered in this class, and the test may end up with topics nobody taught. Context is what the task needs, not whatever is closest to hand."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. You asked an agent to copy the club gym’s timetable into a spreadsheet, with a photo of the noticeboard attached. The spreadsheet has the summer timetable, and the photo you attached was of the summer noticeboard. What was it and what do you change?",
+      "opciones": [
+        "The work failed: the agent should have seen it was the summer timetable; you ask it to redo it more carefully",
+        "Context was missing: you add “it is the winter timetable” to the request and ask it to copy the same photo into the spreadsheet again",
+        "The context was wrong: you take a photo of the winter noticeboard, ask for the spreadsheet again and review what you attach"
+      ],
+      "explicacion": "The context was wrong. The spreadsheet copied what was in the photo correctly: the problem was in what you gave it. It is fixed at the source, with the photo of the current timetable, and from then on you review what you attach before giving it. Asking it to redo it more carefully does not change the photo. And adding “it is winter” to a summer photo asks it to make up times it does not have. The most likely mistake is blaming the agent for using bad data well."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. Using your request, an agent wrote the notice that the reading room of a community library changes its opening hours in July. The committee approved the new hours at its last meeting. How do you review the notice before publishing it?",
+      "opciones": [
+        "You, before publishing it: are the days and hours the ones the committee approved?, against the meeting minutes",
+        "You ask the agent to reread it and confirm that the hours match the ones you gave it in the request",
+        "You read it carefully and, if it is easy to follow and sounds clear for the members, you put it on the noticeboard"
+      ],
+      "explicacion": "With a yes-or-no question, against something the agent did not make, before publishing: it is the review from the previous stage. The minutes are the source of what was decided; if you copied an hour wrongly when writing the request, reviewing against the minutes finds it, and reviewing against the request does not. Having the agent confirm its own notice is asking the same source twice. “Easy to follow and clear” is not answered with yes or no: a clear notice can have the wrong day."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Go back to the market in the square. The call for food stallholders is not written by the agent: you ask a stallholder who has had a stall for ten years, knows the rules, the stall fee, the committee’s stall and almost the whole neighbourhood, but was not at the meeting where the committee decided on the 6 food stalls. What can you take out of your request, what has to stay and why? What do you predict will happen and what evidence would make you change your mind?",
+      "respuesta_modelo": "I can take out what she already knows from being at the market: the day and the time, what each stallholder brings, where the committee’s stall is, and I might not explain the rules to her. What she does not know has to stay: that the 6 stalls are for home-made prepared food and why, because she was not at the meeting. I also keep in writing who it is for and where it is published, and what happened with the resellers if she does not know. The data that goes in the text, such as the stall fee and the deadline, I keep in writing anyway: not so she learns it, but so the text says it exactly and I can review it against what was decided. I predict the call will come out in the neighbourhood’s tone without my asking. I would change my mind if, in the colleague test or on seeing the text, something turns up that I assumed she knew and she did not: for example, if the stall fee changed recently and she puts the old one. Then I write it in again.",
+      "explicacion": "What changed is who receives it: the context needed depends on what that person knows, not on the task alone. That is why the four things are asked every time, for each receiver. What she knows from being at the market can be taken out; what was decided without her cannot. The most common mistake is thinking that someone on the inside knows everything: they know the usual things, not the new ones. Another mistake is taking out the data the text has to state exactly: even if she knows it, written in the request it serves to review the result."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. So that an agent can write the summary of what was decided about the school-leavers’ trip, a father is thinking of giving it the whole conversation from the families’ group, three months of it, with names and phone numbers. What should he give it?",
+      "opciones": [
+        "The whole conversation, so the agent has all the context and takes out only what was decided over those three months",
+        "What was decided, written by him in a few lines, with what the summary is for and who reads it, without names",
+        "No context at all: the agent can keep asking him whatever it needs to know as it writes the summary"
+      ],
+      "explicacion": "What the task needs, written by him: what was decided, what the summary is for and who reads it. The whole conversation carries data about other families that the task does not need, and that is not given: it is the first question of the sheet from the previous stage. Besides, three months of messages contain proposals that were dropped, and someone who was not there does not know which ones were settled: it may summarise as decided what was discussed and abandoned. Expecting the agent to ask is the opposite mistake: what is not in the request, it does not have."
+    }
+  }
+}

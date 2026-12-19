@@ -1,0 +1,28 @@
+{
+  "original": "e0670833e47b",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The square market case. The call says the stall fee is 5,000 pesos per market day. What did you write?",
+      "opciones": [
+        "Context was missing: I add to the request where the fee comes from and that it is a fixed figure, so it is not made up",
+        "The work failed: the request said 6,000 pesos; I correct the call and check each figure against what was decided",
+        "The context was wrong: I review the attached rules, because they may have an old fee that the agent copied correctly"
+      ],
+      "explicacion": "The work failed. Reread the request as the person who received it: it says, exactly, “stall fee of 6,000 pesos per market day”. With that it could be done well. The result is corrected, and the decided data in the call is compared one by one against what the committee decided before publishing it. Adding more explanations to the request changes nothing: the data was already there. Reviewing the rules would make sense if the request did not give the amount; since it does, looking for the mistake in the source is looking where it is not. The most likely mistake is reacting to any bad result by making the request longer."
+    },
+    "c3-2": {
+      "enunciado": "The square market case. The summary says the stalls are set up from 8 to 9:30, and the rules you attached were the ones from before the January change. What did you write?",
+      "opciones": [
+        "The context was wrong: I replace the file with the current rules, ask for that part again and review what I attach",
+        "The work failed: the agent should have searched the internet for a newer version of the rules before summarising them",
+        "Context was missing: I add to the request that the rules may be out of date and that it should check the times before using them"
+      ],
+      "explicacion": "The context was wrong. The summary did its job well with the file it received: the mistake was in what you gave it. It is fixed at the source: the current rules, with the January change, and from then on you review which version you attach before giving it. Expecting the agent to look for a newer version is asking it to guess that yours is old; besides, the assembly’s change may not be anywhere public. Warning it that they “may be out of date” does not give it the right time: the context has to bring it. The most likely mistake is blaming the agent for using bad data well."
+    },
+    "c3-3": {
+      "enunciado": "The square market case. The call is written in the formal register, *usted* (“We cordially invite you to become part of our market”), and in the neighbourhood group everyone uses the informal *vos* and writes with familiarity. What was it, what do you change and what line do you add?",
+      "respuesta_modelo": "Context was missing. The request said where it is published and who reads it, but not how people write in the group: writing a call formally is a reasonable way to do it if nobody told you otherwise, and someone else with the same request could have done the same. It is part of what “everyone knows” where I am. I change the request, not only the text. I add: “In the neighbourhood group everyone uses *vos* and writes with familiarity; write it like that, as if you were telling a neighbour”. Then I ask for the call again or correct it with that line in the request, so the next one comes back right.",
+      "explicacion": "The sign is that someone else with the same request would have done the same: the formal register contradicts nothing you wrote. That is why the fix goes in the request; if you correct the text by hand, next month’s call comes back formal. The most common mistake is calling it the agent’s mistake because it “sounds odd”: it sounds odd to you, because you know how people talk in the group. And the line carries its why: with “as if you were telling a neighbour”, the receiver also adjusts the sentences, not only the verb forms."
+    }
+  }
+}
