@@ -1,0 +1,32 @@
+{
+  "original": "d4bdda2aa628",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Club case, part 4: building the list of the 157 members with an email address. Where did you put it on your paper?",
+      "opciones": [
+        "Delegate and review: the agent filters the register and you check that the list has 157 email addresses",
+        "You decide: who is invited to the meeting is decided by the committee, not by an agent",
+        "Not delegated: the register has the phone numbers and debts of 180 people, and filtering it is a matter of fixed steps"
+      ],
+      "explicacion": "Not delegated. To do it, the agent would need the register, with the phone numbers and debts of 180 people who have not given you permission to share them: the first question already rules it out. Besides, there is no need for an agent: filtering the spreadsheet by the email column is a matter of fixed steps. Counting 157 would not be a good review either: you can have 157 email addresses and one of them belongs to someone who is no longer a member. And who is invited is not decided here: all members are invited, as the register says; the part is only about building the list."
+    },
+    "c3-2": {
+      "enunciado": "Club case, part 6. The enquiry “What time is the meeting and where?” comes in. What do you do?",
+      "opciones": [
+        "Have it answer with a text you wrote and approved beforehand, and check that it uses it only there",
+        "You always answer it yourself: any reply to a member is an email that cannot be recalled",
+        "Let the agent answer however it sees fit, since it is a simple question and the information is in the invitation"
+      ],
+      "explicacion": "With the text you approved. The answer has already been decided and is the same for everyone: Saturday at 10, in the hall. If you wrote the text, what gets sent has already been through your approval; what is left to review is that the agent uses it for the right enquiries. Answering each one yourself also works, but it is not necessary: what cannot be undone is sending something unapproved, and here the text already is approved. Letting it answer freely is the opposite: each reply would be a new text, sent without review."
+    },
+    "c3-3": {
+      "enunciado": "Club case, part 6. The enquiry “Can I vote if I owe three months of dues?” comes in. What do you do?",
+      "opciones": [
+        "Delegate and review: the constitution is public, the agent reads it and you read the reply before sending it",
+        "You do not delegate it: you have to look at that person’s debt and apply the constitution to their case",
+        "You delegate it: the agent looks the member up in the register and replies according to what the dues column says"
+      ],
+      "explicacion": "You do not delegate it: it goes to you decide. It is a decision about a specific person: you have to look at their actual debt and apply the constitution to their case, and whoever replies takes responsibility for that answer. Besides, the agent would need the debt data from the register. That the constitution is public is not enough: the general rule can be read, but applying it to someone is something else. And looking them up in the register to reply gives the agent exactly the data that is not given to it."
+    }
+  }
+}
