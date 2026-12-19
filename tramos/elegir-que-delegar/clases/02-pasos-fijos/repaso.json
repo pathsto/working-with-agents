@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una biblioteca popular quiere que un agente con acceso a su cuenta bancaria pague las facturas de luz y gas que llegan por correo. ¿Cómo se reparte el trabajo?",
+      "opciones": [
+        "El agente paga cada factura apenas llega y vos controlás el extracto del banco a fin de mes",
+        "No se delega nada: pagar las facturas de la biblioteca es tarea de quien tiene la cuenta",
+        "El agente junta las facturas y arma la lista de pagos; cada pago espera tu aprobación"
+      ],
+      "correcta": 2,
+      "explicacion": "El agente prepara y vos aprobás cada pago. Juntar las facturas y armar la lista se puede delegar y revisar: importe, vencimiento y empresa, comparados con cada factura. Pagar no se deshace: una transferencia hecha no se retira. Controlar el extracto a fin de mes es una revisión que llega tarde, cuando el pago equivocado ya salió. Prohibir todo también es un error: preparar la lista no paga nada y te ahorra trabajo. El criterio es el de la clase 1: lo que no se deshace espera tu aprobación; preparar se delega."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Coordinás un grupo de corredores de 30 personas y querés que un agente arme el cronograma de entrenamientos de la temporada. Tenés una planilla con el nombre, la edad y las lesiones que cada persona te contó. ¿Qué le das al agente?",
+      "opciones": [
+        "Los días, horarios y lugares disponibles; las lesiones de cada persona no salen de tu planilla",
+        "La planilla completa, para que adapte el plan a la lesión de cada uno, y lo revisás antes de mandarlo",
+        "Nada: un plan de entrenamiento lo tiene que armar siempre una persona, de principio a fin"
+      ],
+      "correcta": 0,
+      "explicacion": "Solo lo que no identifica a nadie. Es la primera de las cuatro preguntas: ¿qué tendrías que darle? Las lesiones son datos de salud de otras personas que te las contaron a vos, no a un servicio que no controlás. Revisar el cronograma antes de mandarlo no lo arregla: los datos ya salieron. Pero no hace falta prohibir todo: con días, horarios y lugares el agente puede armar el cronograma general, y si alguien necesita un plan distinto lo decidís vos con esa persona."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En la cooperativa de vivienda donde participás, un socio escribe que se quedó sin trabajo y pide pagar la cuota de este mes en dos partes. Tenés un agente que puede leer el reglamento y contestar desde el correo de la cooperativa. ¿Quién le contesta?",
+      "opciones": [
+        "El agente: lee lo que dice el reglamento sobre los pagos en partes y le contesta según eso",
+        "Vos o la comisión: es una excepción para una persona; el agente puede buscarte el artículo",
+        "El agente, con un texto que aprobaste antes, igual para todos los que pidan pagar en partes"
+      ],
+      "correcta": 1,
+      "explicacion": "Vos o la comisión. Es una decisión sobre una persona concreta: mirar su situación, aplicar el reglamento a su caso y hacerse cargo de la respuesta. Que el reglamento esté escrito no alcanza: la regla general se puede leer, pero aplicarla a alguien es otra cosa. Un texto aprobado igual para todos sirve para lo que tiene una sola respuesta, como el horario de una reunión; un pedido de excepción no la tiene. Lo que sí se puede delegar es preparar: que el agente te encuentre el artículo del reglamento que habla de pagos."
+    }
+  ]
+}

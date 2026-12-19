@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un consultorio quiere que, cada vez que alguien saca un turno en su página web, le llegue un mensaje de confirmación con el día, la hora y la dirección. ¿Qué conviene usar?",
+      "opciones": [
+        "Un agente de IA que lea cada turno nuevo y escriba una confirmación pensada para cada paciente",
+        "Un mensaje armado una vez, que el sistema de turnos completa con el día y la hora de cada uno",
+        "Un agente de IA con instrucciones muy detalladas de cada paso, para que no se equivoque nunca"
+      ],
+      "correcta": 1,
+      "explicacion": "Un mensaje fijo que se completa solo. Los pasos se pueden escribir todos de antemano: llega un turno, se toma su día y su hora, se manda el mismo texto con esos datos. Lo que cambia de un paciente a otro es el dato, no los pasos. Un agente sumaría costo y la posibilidad de un error distinto cada vez, sin nada que decidir. Darle instrucciones detalladas de cada paso es el error más tentador: si podés escribir cada paso, ya tenés pasos fijos y no necesitás que nadie los decida."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, parte 2: armar el presupuesto de cada arreglo con la lista de 60 precios. ¿Qué forma conviene?",
+      "opciones": [
+        "Una planilla: marcás los arreglos que lleva la bicicleta y busca los precios y los suma",
+        "Un agente, porque cada bicicleta llega con un problema distinto y cada presupuesto cambia",
+        "A mano y con calculadora, porque un presupuesto es un compromiso con el cliente del taller"
+      ],
+      "correcta": 0,
+      "explicacion": "Una planilla. Buscar cada precio en la lista y sumarlos son pasos fijos. Que cada bicicleta sea distinta cambia qué arreglos lleva, y eso lo decidís vos al revisarla: es tu diagnóstico, no un paso para automatizar. Una vez elegidos los arreglos, la cuenta es siempre la misma. Que el presupuesto comprometa al taller es cierto, pero eso se cuida aprobándolo antes de mandarlo, no haciendo la suma a mano: una fórmula revisada una vez se equivoca menos que una calculadora cada vez."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, parte 1. Esta semana un cliente pidió turno por teléfono, otro lo cambió al jueves y otro lo canceló. ¿El recordatorio del día anterior necesita ahora un agente?",
+      "opciones": [
+        "Sí: como la agenda cambia todo el tiempo, hace falta alguien que decida a quién avisarle",
+        "Sí: un agente puede revisar cada mañana la agenda y decidir si el recordatorio hace falta",
+        "No: si la agenda está al día, el envío la lee igual que siempre y avisa a los de mañana"
+      ],
+      "correcta": 2,
+      "explicacion": "No hace falta. Los cambios son de datos, no de pasos: el envío programado lee la agenda de mañana, sea cual sea, y manda el mismo texto. Lo que hay que cuidar es que la agenda esté al día, que es tu trabajo con o sin agente. El error más común es pensar que si algo cambia seguido hace falta un agente; la pregunta es si cambian los pasos, no si cambian los datos."
+    }
+  ]
+}
