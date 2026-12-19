@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una vecina le pide a un agente el resumen de la reunión de consorcio, a partir del acta, para mandarlo a los propietarios. ¿Qué conviene escribir en el pedido sobre cuándo el resumen está terminado?",
+      "opciones": [
+        "«Que sea claro, completo y fiel a lo que se habló, para que lo entienda bien quien no fue a la reunión»",
+        "Nada por ahora: cuando vuelva lo leo con calma, y si me parece que está bien, se lo mando a los propietarios",
+        "«Que estén las cinco decisiones del acta, cada una con su fecha, y nada que el acta no diga»"
+      ],
+      "correcta": 2,
+      "explicacion": "Condiciones que se contestan con sí o no, comparando el resumen con el acta: se cuentan las decisiones, se mira cada fecha, se busca si hay algo de más. Dos propietarios que las apliquen contestan lo mismo. «Claro, completo y fiel» suena exigente, pero no se puede decidir: a quien lo escribió le parece fiel, y quien no fue no tiene cómo saberlo. El error más probable es el segundo: dejar la decisión para después. Cuando vuelve un resumen prolijo, «me parece bien» casi siempre dice que sí, y nadie comparó nada con el acta. Lo que había que mirar es si alguien puede contestar sí o no sin preguntarte."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la escuela. Para la parte de la que más depende que las familias compren lo que corresponde, una compañera propone tres condiciones. ¿Cuál conviene poner en el pedido?",
+      "opciones": [
+        "«Cada útil figura en la lista de su maestra con la misma cantidad, y no hay ninguno que no figure en ella»",
+        "«Ningún útil está escrito de una manera con la que una familia se pueda confundir en la librería del barrio»",
+        "«Cada lista tiene entre 8 y 12 útiles, que es lo habitual en una escuela primaria para cualquier grado»"
+      ],
+      "correcta": 0,
+      "explicacion": "Se contesta con sí o no comparando cada lista con la de su maestra, y sale de algo: lo que pide cada maestra ya está decidido, y la vez anterior faltaron las tijeras de 2.º. La segunda suena concreta, pero no pasa la prueba de las dos personas: lo que confunde a una familia no confunde a otra, y nadie puede contestarla mirando la lista. La tercera es la trampa: se cuenta, así que se contesta con sí o no, pero no sale de nada. Lo habitual no sabe lo que pidió cada maestra: la de 5.º puede pedir 22 útiles, y una lista con 12 bien elegidos daría sí aunque falte la mitad. Una condición medible sirve si mide lo que importa."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un club de barrio le pide a un agente el fixture del torneo infantil de fútbol, a partir de la planilla de equipos inscriptos y de canchas: «Que quede completo, sin errores y fácil de seguir». Reescribí cada uno de los tres criterios como una condición que se conteste con sí o no, con qué se comprueba y de dónde sale. Inventá los datos que hagan falta.",
+      "respuesta_modelo": "«Completo»: juegan los 12 equipos de la planilla, cada uno contra todos los de su zona una vez, y no aparece ningún equipo que no esté en la planilla. Se comprueba con la planilla al lado, equipo por equipo. Sale de que el año pasado un equipo quedó sin partido la primera fecha. «Sin errores»: ningún equipo juega dos partidos el mismo sábado y ninguna cancha tiene dos partidos a la misma hora. Se comprueba fecha por fecha. Sale de que hay dos canchas y los chicos juegan un partido por día. «Fácil de seguir»: cada fecha en una línea por partido, con día, hora, cancha y los dos equipos. Se comprueba mirando el fixture. Sale de que se pega en la cartelera del club y las familias buscan solo el partido de su hijo.",
+      "explicacion": "Cada condición se contesta con sí o no, dice con qué se mira (la planilla, las fechas, el fixture) y de dónde sale. Fijate en «sin errores»: no se puede comprobar «que no haya errores» en general, pero sí los errores que importan en este caso, como un equipo con dos partidos el mismo día o una cancha ocupada dos veces. El error más común es reemplazar un adjetivo por otro («correcto», «ordenado»): sigue sin poder contestarse con sí o no. Otro error es escribir condiciones que solo se comprueban con algo que no tenés a mano, como «que les guste a los chicos»."
+    }
+  ]
+}

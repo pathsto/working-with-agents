@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la escuela, la quinta condición. ¿Qué escribiste para lo que la maestra no especificó, como «cartuchera completa»?",
+      "opciones": [
+        "«Cada útil que la maestra dejó a medias se completa con lo que suele pedirse en su grado, así las familias saben qué comprar»",
+        "«Lo que la maestra no especificó va como lo escribió, con [consultar a la maestra]: se ve comparando con su lista»",
+        "«Ningún útil de la lista deja dudas sobre qué hay que comprar, así ninguna familia tiene que preguntarle a la maestra»"
+      ],
+      "correcta": 1,
+      "explicacion": "La condición se contesta con sí o no comparando cada lista con la de su maestra: lo que ella escribió a medias, ¿aparece igual y marcado? Sale de lo que pasa si no: la familia compra la cartuchera que inventó quien recibe, y el 2 de marzo Graciela pide otra cosa. Con la marca, la cooperadora sabe qué preguntar antes de imprimir. Completar con lo que suele pedirse es lo que ya salió mal: suena útil, pero agrega datos que nadie decidió, y nadie puede comprobar contra qué. «Ningún útil deja dudas» es el error más probable: dice lo que querés lograr, pero no se puede decidir mirando la lista."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la escuela. Las 7 listas vuelven con una línea al final: «Comprobé las cuatro condiciones del pedido y se cumplen todas». ¿Qué hacés?",
+      "opciones": [
+        "Las contrastás vos, condición por condición; la línea te sirve como pista de dónde mirar, pero no como un sí",
+        "Las das por terminadas: le pediste que comprobara las cuatro condiciones, y dice que lo hizo y que se cumplen",
+        "Le pedís que las compruebe otra vez, con más cuidado, y si de nuevo dice que se cumplen, las das por terminadas"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedirle que compare su trabajo con las condiciones puede atrapar errores, pero su «se cumplen» es la misma fuente revisándose a sí misma. Las condiciones están escritas para que cualquiera pueda contestarlas: contestalas vos, con la lista de cada maestra y la de la cooperadora al lado. Darlas por terminadas porque lo dice confunde un aviso con una comprobación. Pedirle que compruebe dos veces es preguntarle de nuevo a la misma fuente: si se equivocó en un útil, puede volver a equivocarse igual. El error más probable es el segundo, porque la línea suena a trabajo hecho."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé al folleto del centro de jubilados de la clase anterior. El pedido decía: hasta 40 palabras por descripción, porque con letra de 14 puntos no entran las 8 en la hoja; el día, el horario, quién lo da, qué traer y qué se hace la primera clase salen de la grilla, tal cual; palabras de todos los días, y si hace falta una palabra del celular, se explica en la misma frase. ¿Esas restricciones ya sirven como condiciones de terminado? Escribí las condiciones con las que darías el folleto por terminado, cada una con con qué se comprueba.",
+      "respuesta_modelo": "Casi todas se vuelven condiciones, pero no todas sirven tal cual. «Cada descripción tiene hasta 40 palabras»: se cuenta. «Cada dato (día, horario, quién lo da, qué traer, la primera clase) coincide con la fila de su taller en la grilla»: se compara, taller por taller. «Palabras de todos los días» no se contesta con sí o no: la cambio por «cada palabra del celular, como \"aplicación\", está explicada en la misma frase», que se ve leyendo. Y agrego las que ninguna restricción decía: «están los 8 talleres de la grilla, y ninguno más», contando, y «ninguna descripción promete algo que la grilla no dice», comparando. Esa última sale de la clase anterior, cuando el ejemplo de tejido hizo aparecer «Traé…» y «empezás tu…» donde la grilla no los pedía.",
+      "explicacion": "Cada restricción da una condición, pero hay que mirar si se contesta con sí o no: «hasta 40 palabras» sí; «palabras de todos los días», no, hasta que dice qué se mira. Y las restricciones dicen dentro de qué límites trabajar, no lo que el resultado tiene que traer: por eso faltan las condiciones de que estén los 8 talleres, de que cada dato coincida con la grilla y de que no haya nada de más. El error más común es copiar las restricciones como condiciones y dar el folleto por terminado cuando las cumple: unas descripciones de 38 palabras, con el horario del coro equivocado, cumplen todas las restricciones."
+    }
+  ]
+}

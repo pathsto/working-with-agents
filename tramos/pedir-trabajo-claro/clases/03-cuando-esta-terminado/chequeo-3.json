@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la escuela, la hoja. La lista de 5.º ocupa una hoja y un cuarto con letra de 12 puntos; la maestra pidió 22 útiles, y las demás condiciones de 5.º dan sí. ¿Qué escribiste?",
+      "opciones": [
+        "Que la condición se cambia a «hasta una hoja y media» para 5.º: la lista de esa maestra es larga, y no se puede sacar ningún útil",
+        "Que está terminada: falla una sola condición, por un cuarto de hoja, y el resto se imprime en la otra cara de la misma hoja",
+        "Que no está terminada: se acomoda en la hoja, por ejemplo en dos columnas, y se vuelven a contrastar las condiciones de 5.º"
+      ],
+      "correcta": 2,
+      "explicacion": "Una condición da no: la lista no está terminada, aunque las demás den sí. No se puede sacar ningún útil, porque eso rompe la segunda condición; lo que se cambia es cómo se acomoda: dos columnas o menos espacio entre renglones. Después se vuelven a contrastar todas las de 5.º, porque al acomodar se puede perder un renglón. Cambiar la condición para 5.º es el error más tentador: la hoja sigue siendo una sola en la reunión, y la condición sale de ahí, no del largo de la lista. Que falle por poco no la vuelve un sí."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la escuela, la condición de tu compañera. Ella dice que la lista de 2.º es «fácil de leer para las familias»; a vos te parece que no. ¿Qué escribiste?",
+      "opciones": [
+        "Que decide la persona de la comisión que más listas armó en otros años, porque sabe mejor qué entienden las familias",
+        "Que la condición está mal escrita: se reescribe con lo que se rompe si no se cumple, y se contrasta de nuevo",
+        "Que se saca la condición: si dos personas de la comisión no se ponen de acuerdo, es que no importaba"
+      ],
+      "correcta": 1,
+      "explicacion": "Dos personas miran la misma lista y contestan distinto: la condición no se puede decidir, así que está mal escrita. Se reescribe preguntando qué se rompe si la lista no es fácil de leer. Si lo que molesta es, por ejemplo, que en 2.º hay varios útiles en un mismo renglón, la condición queda «cada útil en su propio renglón, con la cantidad en número», y eso se contesta con sí o no. Dejar que decida quien tiene más experiencia no arregla la condición: la próxima vez otra persona contesta distinto. Sacarla sin preguntar qué se rompe puede tirar algo que importa: el desacuerdo dice que está mal escrita, no que sobre."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la escuela, la nota de 3.º. Todas las condiciones de 3.º dan sí, pero la lista volvió sin la nota de Daniel: «Los libros de lectura se compran en la escuela en abril: no los compren ahora.» ¿Cuál de los tres casos es, qué hacés y cómo queda la condición?",
+      "respuesta_modelo": "Todas dan sí y algo está mal: falta una condición. La segunda habla de los útiles, y una nota no es un útil, así que da sí aunque la nota no esté. Si las familias no la leen, algunas van a comprar los libros de lectura ahora, y en abril la escuela los vende. Corrijo la lista de 3.º y agrego al pedido: «Las notas de cada maestra van al pie de su lista, tal cual: dicen cosas que las familias tienen que saber antes de comprar». Se comprueba comparando con la lista de la maestra. Después vuelvo a contrastar las 7 listas con la condición nueva, porque otras maestras también tenían notas, como la de Graciela en 1.º.",
+      "explicacion": "La señal es que el problema es real y ninguna condición lo mira: no es un error que se escapó de una condición, sino una condición que nadie escribió. Por eso no alcanza con corregir esa lista: la próxima vez vuelve a pasar, en 3.º o en otro grado. El error más común es estirar una condición que ya estaba («la segunda incluye las notas») sin escribirlo: quien recibe no tiene cómo saberlo, y la próxima persona que contraste tampoco. La condición nueva lleva su porqué, como toda condición, y se aplica a todas las listas, no solo a la que falló."
+    }
+  ]
+}
