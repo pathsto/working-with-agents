@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La cooperadora de una escuela tiene tres presupuestos de micros para la excursión de fin de año, cada uno en su formato, y la comisión elige uno el viernes. Tenés un agente de IA que lee archivos y escribe textos. ¿Cómo queda la comparación de los presupuestos en tu ficha?",
+      "opciones": [
+        "Delegás y revisás: el agente arma la tabla y vos comprobás tres datos al azar, porque comparar no decide nada y elige la comisión",
+        "Delegás y revisás: el agente arma la tabla con la página de cada dato y vos comprobás todos antes del viernes; elige la comisión",
+        "No se delega: como se decide cómo se gasta la plata de la cooperadora, la comparación la tiene que hacer la comisión desde el principio"
+      ],
+      "correcta": 1,
+      "explicacion": "Delegás y revisás, comprobando todos los datos. Las cinco preguntas, en orden: no hay datos de otras personas que hagan falta; comparar no decide, elegir es de la comisión; los pasos se escriben todos y lo que no entra en una regla es leer formatos distintos; y la revisión es completa, porque con esa tabla se decide plata y cada dato puede estar mal por su cuenta. Pedir la página de cada dato abarata esa revisión sin saltearse ninguno. La muestra es el error de la clase 3: dice más o menos cuántos fallan, no cuáles, y un precio mal leído llega a la decisión. No delegarla es confundir comparar con elegir: la decisión queda en la comisión aunque la tabla la arme el agente."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro de jubilados, parte 3: pedirles a las tres empresas que aclaren lo que falta en sus presupuestos, por ejemplo si la garantía cubre filtraciones. ¿Cómo queda en la ficha?",
+      "opciones": [
+        "Delegás y revisás: el agente escribe y manda los tres mensajes desde la cuenta del centro, y vos leés las respuestas cuando lleguen",
+        "No se delega: hablar con las empresas que cotizan una obra del centro es una decisión de la comisión y la tiene que hacer una persona",
+        "Se parte: el agente redacta un mensaje para cada empresa, vos lo comparás con la tabla y con lo que falta, y el envío lo aprobás vos"
+      ],
+      "correcta": 2,
+      "explicacion": "Se parte en dos. Redactar no decide nada nuevo: lo que hay que preguntar sale de la tabla, de lo que falta en cada presupuesto. Pero mandar es otra cosa: el mensaje sale de la cuenta del centro, con un texto nuevo, y no se retira. Es la quinta pregunta: el agente prepara y vos aprobás. La revisión de cada borrador se contesta con sí o no, contra la tabla: ¿pregunta lo que falta en el presupuesto de esa empresa? Que el agente mande y vos leas las respuestas es revisar tarde. Y no delegar nada confunde preguntar con decidir: preguntar no elige ninguna empresa."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del centro de jubilados, parte 4: transferir el anticipo a la empresa elegida. Escribí su fila completa: en qué columna va, por qué, qué forma tiene si algo se delega y cómo se revisa.",
+      "respuesta_modelo": "Decidís vos. Una transferencia no se deshace y es plata del centro: la hace la tesorería, después de firmar con la empresa. No hace falta un agente: calcular el 30 % del precio es una cuenta. Revisión: la tesorería, antes de transferir, ¿el monto es el 30 % del precio del presupuesto firmado y la cuenta de destino es la de la empresa que firmó?, contra el presupuesto firmado.",
+      "explicacion": "La pregunta que decide es la quinta: lo que no se deshace espera tu aprobación, y acá ni siquiera hay algo que convenga preparar con un agente. La forma más simple que lo resuelve es una cuenta y una transferencia hecha por una persona. El error más común es escribir solo la columna sin la revisión: aunque la parte sea tuya, la ficha dice qué comprobás y contra qué antes de transferir. Otro error es poner la revisión después, como «controlar el extracto»: cuando el dinero salió, ya no evita nada."
+    }
+  ]
+}

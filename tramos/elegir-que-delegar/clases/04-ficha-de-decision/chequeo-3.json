@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro de jubilados, el permiso nuevo. ¿Qué escribiste para la parte 4, transferir el anticipo?",
+      "opciones": [
+        "Que la haga el agente apenas se firme, porque el monto ya está aprobado, y que la tesorería controle el extracto del banco al otro día",
+        "Que la columna no cambia: una transferencia no se deshace y la aprueba la tesorería; conectar el agente a la cuenta no hace falta",
+        "Que la haga el agente solo si el monto coincide con el 30 % del presupuesto firmado, porque esa condición es una regla que se escribe"
+      ],
+      "correcta": 1,
+      "explicacion": "La columna no cambia. Un permiso nuevo no cambia qué se puede deshacer: la transferencia sigue sin vuelta atrás y sigue esperando la aprobación de la tesorería. Tampoco hace falta un agente para hacerla: es una cuenta y un pago. Lo más simple es no conectarlo; si igual lo conectan, la ficha lo escribe como límite: no transfiere sin aprobación. Controlar el extracto al otro día es revisar cuando la plata ya salió. La condición del 30 % parece una revisión, pero la hace el mismo agente que paga y no mira lo que importa: si la cuenta de destino es la de la empresa que firmó."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro de jubilados, el presupuesto corregido. ¿Qué escribiste para las partes 1 y 2, la tabla y la elección?",
+      "opciones": [
+        "Que no cambian: la tabla se revisó entera antes del jueves y la comisión ya eligió con ella, así que lo que sigue es firmar",
+        "Que cambia todo: con un dato nuevo hay que rehacer la ficha completa, desde la primera parte hasta la última, y volver a revisarla",
+        "Que los casilleros de esa empresa se comprueban contra el PDF nuevo, y la elección vuelve a la comisión con esos datos"
+      ],
+      "correcta": 2,
+      "explicacion": "Se revisa de nuevo lo que cambió y la decisión vuelve a quien decide. La revisión del jueves valía para el presupuesto que se revisó: en el nuevo, el precio y el plazo no están comprobados, y otro dato pudo cambiar con el material. Por eso los seis casilleros de esa empresa se comprueban contra el PDF nuevo. Y la comisión eligió con números que ya no son los mismos: es la segunda pregunta, la decisión es suya, y puede confirmarla o cambiarla. El error más probable es el primero: creer que lo revisado sigue revisado. Rehacer toda la ficha es el error contrario: la consulta de la parte 3 ya se hizo y no cambia."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del centro de jubilados. Además de la tabla, la elección y el anticipo, ¿qué otras partes tocan las dos novedades y cuál no? Decí también cómo dejás anotado el cambio en la ficha.",
+      "respuesta_modelo": "El plazo nuevo toca el aviso (parte 5): el salón cierra cuatro semanas y no tres, así que las fechas cambian; las aprueba la comisión y la revisión del aviso se hace contra esas fechas nuevas; si el aviso ya salió, la corrección también espera mi aprobación. Toca los talleres (parte 6): el pedido al agente decía tres semanas y un tope para tres semanas, así que cambian el pedido y el tope, que decide el centro. El permiso nuevo también toca la parte 6: si el agente puede pagar, el límite de que cualquier reserva o pago espera mi aprobación importa más, y lo escribo explícito. El anticipo cambia de monto, pero su fila ya dice que se comprueba contra el presupuesto firmado. La consulta a las empresas (parte 3) no cambia: ya se hizo. En la ficha anoto la fecha, las dos novedades y qué filas cambié.",
+      "explicacion": "Las partes están conectadas: el aviso usa las fechas de la obra y los talleres usan su duración. Por eso un cambio en el presupuesto llega a partes que no hablan de presupuestos. El error más común es mirar solo la parte donde apareció la novedad. Lo que no cambia se dice con su razón, para que el lector sepa que se miró. Y la fecha con lo que cambió le dice a quien lea la ficha con qué versión de la tarea se armó cada fila."
+    }
+  ]
+}

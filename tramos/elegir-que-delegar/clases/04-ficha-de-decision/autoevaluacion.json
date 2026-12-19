@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La coordinadora de un comedor comunitario le da su ficha a un voluntario, sin explicarle nada. Una fila dice: «Lista de compras de la semana: la arma el agente con el menú y las raciones; control antes de comprar». El voluntario no sabe qué contestar. ¿Qué le falta a la fila?",
+      "opciones": [
+        "Quién controla, qué pregunta de sí o no hace y contra qué; por ejemplo, la coordinadora, contra el menú",
+        "Nada: «control antes de comprar» ya dice cuándo se revisa, y eso es lo que importa para que una revisión llegue a tiempo",
+        "Más detalle sobre cómo pedirle la lista al agente, porque con un buen pedido la lista sale bien y el control pasa a sobrar"
+      ],
+      "correcta": 0,
+      "explicacion": "Le faltan quién, qué pregunta y contra qué. «Control antes de comprar» dice una sola de las cuatro cosas de una fila delegada: antes de qué. El voluntario no puede decir quién decide si la lista sirve ni cómo, así que la fila no pasa la prueba del lector, aunque la lista salga bien. Cuándo importa, pero no alcanza: un control sin pregunta ni fuente puede ser una mirada rápida. Y un buen pedido abarata la revisión, no la reemplaza: es lo que viste en la clase 3."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una vecina organiza la fiesta de la cuadra y quiere que un agente consiga un inflable para chicos para el sábado. El agente puede buscar en internet y escribirles a los vendedores desde el correo de ella. ¿Qué le falta a este pedido: «Buscá un inflable para el sábado y reservá el mejor que encuentres»?",
+      "opciones": [
+        "Nada importante: el agente sabe comparar cuál es mejor, y si reserva uno caro, después se puede cancelar la reserva sin problema",
+        "Pasos fijos en lugar de un agente: buscar inflables y reservar siempre el primero que aparece en los resultados",
+        "Límites: busca y compara solo; escribir y reservar esperan su aprobación; para a un tope y le muestra cada opción"
+      ],
+      "correcta": 2,
+      "explicacion": "Le faltan los cuatro límites de la clase 2. El camino depende de lo que encuentre, así que un agente puede servir, pero «el mejor» es una decisión de ella: precio, tamaño y distancia pesan distinto para cada uno. Escribirle a un vendedor desde su correo y reservar no se deshacen del todo: una reserva cancelada puede costar una seña, y el mensaje ya salió. Y sin un tope, «hasta encontrar el mejor» no termina. Pasos fijos con el primer resultado no resuelven la tarea: el primero puede no estar libre el sábado."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una fábrica de pastas imprime las etiquetas con el precio de los 60 productos de su local. Un agente armó las 60 etiquetas desde la lista de precios. ¿Cómo se revisan antes de imprimirlas?",
+      "opciones": [
+        "Todas, cada etiqueta contra la lista de precios, lado a lado y por código, antes de mandarlas a imprimir",
+        "Diez al azar: si esas están bien, el agente leyó bien la lista y las otras cincuenta también van a estar bien",
+        "Pidiéndole al agente que compare cada etiqueta con la lista de precios y que marque las que no coinciden"
+      ],
+      "correcta": 0,
+      "explicacion": "Todas. Un precio en una etiqueta se cobra, y cada etiqueta puede estar mal por su cuenta: una muestra dice más o menos cuántas fallan, no cuáles. Comparar lado a lado, por código, abarata la revisión sin saltearse ninguna. Que el agente compare su propio trabajo es preguntarle dos veces a la misma fuente. Es el criterio de las clases 1 y 3: revisás todo cuando un error le llega a alguien antes de que lo veas, y contra algo que no hizo el agente."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda de la práctica. Volvé a la cooperativa de agua. Ahora la cooperativa decide que los borradores de la parte c se armen solo con las respuestas de las 15 preguntas frecuentes de la parte a, ya publicadas; si una consulta no entra en ninguna, se contesta a mano. ¿Cómo cambian las filas de a y c, y en qué orden se hacen? ¿Qué predecís y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Ahora c depende de a. Un error en una pregunta frecuente ya no queda solo en la web: se repite en cada borrador que la use. Por eso a se revisa entera, cada respuesta contra su artículo, y se termina antes de empezar con c. La revisión de c se abarata: ya no comparo cada borrador con el reglamento, sino que pregunto si usa la respuesta de la pregunta que corresponde a esa consulta, porque esa respuesta ya está aprobada e igual para todos. Mandar sigue siendo mío. Las consultas que no entran en ninguna y las que piden datos de un hogar se contestan a mano. Predigo que c lleva menos tiempo por consulta que antes. Cambiaría de idea si en una prueba chica muchas consultas no entran en ninguna de las 15 o si el agente elige mal la pregunta seguido: ahí revisar cuesta casi lo mismo que contestar, y conviene ampliar las preguntas frecuentes o seguir a mano.",
+      "explicacion": "Lo que cambió es la relación entre las partes: a pasó a ser el material de c. Cuando una parte usa el resultado de otra, la revisión de la primera vale para las dos, y por eso tiene que estar completa y llegar antes. Es el criterio de la clase 1 sobre las respuestas ya decididas e iguales para todos: se pueden delegar, y lo que se revisa es que se usen en el caso que corresponde. El error más común es dejar la ficha de c igual, sin ver que ahora depende de a, o creer que con preguntas aprobadas ya no hace falta revisar nada antes de mandar."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La ficha de una inmobiliaria chica decía: «Borradores de respuesta a consultas: delegás y revisás; los mandás vos». La herramienta suma una opción para que el agente mande solo los borradores que él mismo califica de «alta confianza». ¿Qué hacés con la ficha?",
+      "opciones": [
+        "La dejás como está: la ficha ya decía que esa parte se delega, y la opción nueva solo le ahorra un paso a quien manda",
+        "Volvés a preguntar en esa parte: un mensaje enviado no se retira, así que mandar sigue esperando tu aprobación",
+        "Activás la opción y revisás cada semana una muestra de los mensajes enviados para ver si la confianza del agente acierta"
+      ],
+      "correcta": 1,
+      "explicacion": "Volvés a preguntar en la parte que toca el cambio. Es un permiso nuevo, y un permiso nuevo no cambia qué se puede deshacer: un mensaje a un cliente no se retira. Que el agente califique su propio borrador es preguntarle dos veces a la misma fuente. Dejar la ficha como está es no ver que la opción mueve el envío al lado delegado. Revisar una muestra de lo enviado llega tarde: el mensaje equivocado ya salió. Distinto sería una respuesta fija, escrita y aprobada por vos, igual para todos: esa se puede delegar, revisando que se use en el caso que corresponde. Al final, la ficha anota la fecha y qué cambió."
+    }
+  ]
+}
