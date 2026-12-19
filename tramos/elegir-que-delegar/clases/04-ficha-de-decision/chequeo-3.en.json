@@ -1,0 +1,28 @@
+{
+  "original": "fd249f278a7c",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Pensioners’ centre case, the new permission. What did you write for part 4, transferring the deposit?",
+      "opciones": [
+        "That the agent should make it as soon as the contract is signed, because the amount is already approved, and the treasury checks the bank statement the next day",
+        "That the column does not change: a transfer cannot be undone and the treasury approves it; connecting the agent to the account is not needed",
+        "That the agent should make it only if the amount matches 30% of the signed quote, because that condition is a rule that can be written down"
+      ],
+      "explicacion": "The column does not change. A new permission does not change what can be undone: the transfer still has no way back and still waits for the treasury’s approval. Nor is an agent needed to make it: it is a sum and a payment. The simplest thing is not to connect it; if they connect it anyway, the sheet writes it down as a limit: it does not transfer without approval. Checking the statement the next day is reviewing when the money has already gone. The 30% condition looks like a review, but it is done by the same agent that pays and it does not look at what matters: whether the destination account is that of the firm that signed."
+    },
+    "c3-2": {
+      "enunciado": "Pensioners’ centre case, the corrected quote. What did you write for parts 1 and 2, the table and the choice?",
+      "opciones": [
+        "That they do not change: the whole table was reviewed before Thursday and the committee already chose with it, so what comes next is signing",
+        "That everything changes: with a new item the whole sheet has to be redone, from the first part to the last, and reviewed again",
+        "That the cells for that firm are checked against the new PDF, and the choice goes back to the committee with that data"
+      ],
+      "explicacion": "What changed is reviewed again and the decision goes back to whoever decides. Thursday’s review held for the quote that was reviewed: in the new one, the price and the length of the works have not been checked, and another item may have changed with the material. That is why that firm’s six cells are checked against the new PDF. And the committee chose with figures that are no longer the same: it is the second question, the decision is theirs, and they can confirm it or change it. The most likely mistake is the first one: believing that what was reviewed stays reviewed. Redoing the whole sheet is the opposite mistake: the question in part 3 has already been asked and does not change."
+    },
+    "c3-3": {
+      "enunciado": "Pensioners’ centre case. Besides the table, the choice and the deposit, which other parts do the two developments touch, and which one do they not? Say also how you record the change on the sheet.",
+      "respuesta_modelo": "The new length touches the notice (part 5): the hall closes for four weeks, not three, so the dates change; the committee approves them and the notice is reviewed against those new dates; if the notice has already gone out, the correction also waits for my approval. It touches the workshops (part 6): the request to the agent said three weeks and a cap for three weeks, so the request and the cap change, and the centre decides the cap. The new permission also touches part 6: if the agent can pay, the limit that any booking or payment waits for my approval matters more, and I write it out explicitly. The deposit changes in amount, but its row already says it is checked against the signed quote. The question to the firms (part 3) does not change: it has already been asked. On the sheet I note the date, the two developments and which rows I changed.",
+      "explicacion": "The parts are connected: the notice uses the dates of the works and the workshops use their length. That is why a change in the quote reaches parts that do not talk about quotes. The most common mistake is looking only at the part where the development appeared. What does not change is stated with its reason, so the reader knows it was looked at. And the date, with what changed, tells whoever reads the sheet which version of the task each row was built with."
+    }
+  }
+}

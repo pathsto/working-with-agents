@@ -1,0 +1,32 @@
+{
+  "original": "1f7c659e3f89",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A cooperative copies into a spreadsheet the 120 expense receipts for the month, which it has as photos. By hand it takes about 2 minutes per receipt; checking a row by finding its photo, about 1 minute 45 seconds. Is it worth delegating to an agent?",
+      "opciones": [
+        "Yes, a lot: the agent copies the 120 receipts in a few minutes and saves the cooperative almost four hours of work",
+        "Yes, if 12 rows are reviewed at random instead of the 120, because checking them all eats up the saving from delegating it",
+        "Asked like that, barely; it pays if each row comes with its photo number, in order, and all 120 are reviewed"
+      ],
+      "explicacion": "Asked like that, it saves almost nothing: about 5 minutes to ask for it and 210 to check the 120 rows by finding each photo, against 240 by hand. The way out is changing the form of the request, not removing the review: with the photo number on each row and in the same order, you compare side by side in about 30 seconds per row, around 65 minutes plus the corrections. All 120 are reviewed because they are the cooperative’s expenses and each receipt can be wrong on its own. Looking only at what the agent takes is the mistake from class 3; a sample tells you how many rows fail, not which ones."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Since using an agent for a community library’s monthly newsletter, the person who puts it together says it “takes half the time”. How is that checked?",
+      "opciones": [
+        "A small test: criterion written first; over two newsletters, half the sections by hand and half with the agent, timed",
+        "By asking how long it took before using the agent: if it now takes half of what they remember, the saving has been proved",
+        "There is no need to check it: if they use it every month and feel it takes half the time, several months of experience is a measurement"
+      ],
+      "explicacion": "With a small test. You note beforehand what result would make you keep or drop the agent; over the next two newsletters, half the sections are done by hand and the other half with the agent, timed from start to finish: asking, waiting, reviewing and correcting. You note the mistakes and what the test does not show. Comparing with what they remember is comparing a measured time with a remembered one. And using it for several months does not correct the feeling: that is what the METR trial from class 1 showed."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. You ask an agent to get two tickets for a sold-out concert; it can search the internet and pay with your card. What limits do you write for it?",
+      "opciones": [
+        "That it buys only if the tickets cost less than a certain price, and that it keeps searching the resale sites until it gets them",
+        "Searches and compares alone; payments and personal data await your approval; stops at a cap, says what it tried; shows each listing",
+        "That it searches and pays on its own, and when it finishes shows you the purchase receipt, the seller and the price it paid for the tickets"
+      ],
+      "explicacion": "The four limits from class 2. What it does on its own: it searches resale sites and compares price and seller. What waits for your approval: any payment and any personal data, because they cannot be undone. When it stops: at a cap, for example 20 listings or the day before, and it tells you what it tried. What it shows you: each listing with its link, price and seller, and what it discarded. A price cap does not replace approval and is not a stopping condition, and “until it gets them” may never end. Seeing the receipt after paying is reviewing too late."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "c770bfd277a9",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A school’s parents’ association has three coach quotes for the end-of-year trip, each in its own format, and the committee chooses one on Friday. You have an AI agent that reads files and writes texts. How does comparing the quotes go on your sheet?",
+      "opciones": [
+        "Delegate and review: the agent builds the table and you check three items at random, because comparing decides nothing and the committee chooses",
+        "Delegate and review: the agent builds the table with the page of each item and you check all of them before Friday; the committee chooses",
+        "Not delegated: since what is being decided is how the association’s money gets spent, the committee has to do the comparison from the start"
+      ],
+      "explicacion": "Delegate and review, checking every item. The five questions, in order: no data about other people is needed; comparing does not decide, choosing belongs to the committee; all the steps can be written down and what does not fit into a rule is reading different formats; and the review is complete, because money is decided with that table and each item can be wrong on its own. Asking for the page of each item makes that review cheaper without skipping any. The sample is the mistake from class 3: it tells you roughly how many fail, not which, and a misread price reaches the decision. Not delegating it confuses comparing with choosing: the decision stays with the committee even if the agent builds the table."
+    },
+    "c1-2": {
+      "enunciado": "Pensioners’ centre case, part 3: asking the three firms to clarify what is missing from their quotes, for example whether the guarantee covers leaks. How does it go on the sheet?",
+      "opciones": [
+        "Delegate and review: the agent writes and sends the three messages from the centre’s account, and you read the replies when they come in",
+        "Not delegated: talking to the firms quoting for the centre’s works is a decision for the committee, and a person has to do it",
+        "It splits: the agent drafts a message for each firm, you compare it with the table and with what is missing, and you approve the send"
+      ],
+      "explicacion": "It splits in two. Drafting decides nothing new: what has to be asked comes from the table, from what is missing in each quote. But sending is something else: the message goes out from the centre’s account, with a new text, and cannot be recalled. It is the fifth question: the agent prepares and you approve. The review of each draft is answered with yes or no, against the table: does it ask for what is missing from that firm’s quote? The agent sending and you reading the replies is reviewing too late. And delegating nothing confuses asking with deciding: asking does not choose any firm."
+    },
+    "c1-3": {
+      "enunciado": "Pensioners’ centre case, part 4: transferring the deposit to the chosen firm. Write its complete row: which column it goes in, why, what form it has if anything is delegated, and how it is reviewed.",
+      "respuesta_modelo": "You decide. A transfer cannot be undone and it is the centre’s money: the treasury makes it, after signing with the firm. No agent is needed: working out 30% of the price is a sum. Review: the treasury, before transferring, is the amount 30% of the price in the signed quote and is the destination account that of the firm that signed?, against the signed quote.",
+      "explicacion": "The question that decides is the fifth: what cannot be undone waits for your approval, and here there is not even anything worth preparing with an agent. The simplest form that solves it is a sum and a transfer made by a person. The most common mistake is writing only the column without the review: even when the part is yours, the sheet says what you check and against what before transferring. Another mistake is putting the review afterwards, such as “check the bank statement”: once the money has gone, it no longer prevents anything."
+    }
+  }
+}
