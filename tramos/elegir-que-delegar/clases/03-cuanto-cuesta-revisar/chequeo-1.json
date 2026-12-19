@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En un vivero, pasar a una planilla los 300 remitos de compras del año lleva unas tres horas a mano. Un agente lo hace en cinco minutos. Comprobar cada fila contra su remito lleva unos 30 segundos. ¿Cuánto tiempo ahorra delegarlo?",
+      "opciones": [
+        "Casi tres horas: lo que a mano llevaba tres horas, con el agente sale en cinco minutos",
+        "Unos veinticinco minutos, y menos si al comprobar aparecen filas para corregir",
+        "Nada: un trabajo que después hay que revisar conviene hacerlo a mano desde el principio"
+      ],
+      "correcta": 1,
+      "explicacion": "Unos veinticinco minutos, o menos. La cuenta completa no es tres horas contra cinco minutos: comprobar 300 filas a 30 segundos son 150 minutos, y con los cinco del agente son 155, contra 180 a mano. Si al revisar aparecen errores, corregirlos se come una parte de esos veinticinco minutos. El error más común es mirar solo lo que tarda el agente. El error contrario es pensar que revisar anula siempre el ahorro: en las descripciones de la ferretería, revisar es mucho más rápido que escribir y el ahorro es grande. Lo que decide es cuánto cuesta comprobar comparado con hacer."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la ferretería, parte 2. Tu compañero dice: «Con el agente, las 40 descripciones salen en 3 minutos en vez de 400». ¿Qué le falta a esa cuenta?",
+      "opciones": [
+        "Lo que lleva pedirlas con las fichas, comprobar cada una contra su ficha y corregir las que fallan",
+        "Nada: compara lo que tarda cada forma, y el agente las escribe en tres minutos como él dice",
+        "Que las descripciones de un agente hay que reescribirlas todas, así que el ahorro termina siendo cero"
+      ],
+      "correcta": 0,
+      "explicacion": "Le faltan pedir, revisar y corregir. Con esas partes, la cuenta da unos 120 minutos contra 400: sigue conviniendo, pero no es lo mismo que 3 contra 400. Si mañana la revisión resultara más cara, por ejemplo porque las fichas vienen en otro idioma, con su cuenta no se daría cuenta. Decir que hay que reescribirlas todas es el error contrario: comprobar una descripción contra su ficha lleva 2 minutos y solo se corrigen las que fallan."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la ferretería, parte 1: los 150 precios nuevos del PDF. Si el agente te devuelve la planilla en su propio orden y para comprobar cada fila tenés que buscar el artículo en el PDF, ¿cuánto ahorra delegarlo? Hacé la cuenta con los datos del caso y decí qué parte de la cuenta pesa más.",
+      "respuesta_modelo": "A mano: 150 filas a unos 50 segundos, cerca de 125 minutos. Delegado: pedirlo, unos 5 minutos; comprobar 150 filas buscando cada artículo en el PDF, a 40 segundos, unos 100 minutos; y corregir las filas que estén mal, unos minutos más. En total, cerca de 110 minutos o algo más: ahorra unos 15 minutos, quizá menos. Lo que más pesa es la revisión, porque buscar cada artículo en un PDF desordenado cuesta casi lo mismo que pasarlo a mano.",
+      "explicacion": "Así pedido, casi no conviene, y la razón está en la revisión, no en el agente. Si respondiste «unas dos horas», contaste solo lo que tarda el agente. Si respondiste «nada», revisá la cuenta: algo ahorra, aunque poco. Como lo caro es comprobar, la pregunta que sigue es si se puede pedir el resultado de una forma que se compruebe más rápido. De eso trata el bloque siguiente."
+    }
+  ]
+}

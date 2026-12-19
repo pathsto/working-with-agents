@@ -1,0 +1,134 @@
+{
+  "id": "elegir-que-delegar/03",
+  "titulo": "Cuánto cuesta revisar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1: cómo es una revisión que sirve (se contesta con sí o no, compara con algo que no hizo el agente y llega antes de usar el resultado).",
+    "De la clase 2: elegir la forma de cada parte delegada (pasos fijos, pasos fijos con un paso de IA o un agente) y saber en qué paso puede estar el error."
+  ],
+  "entender": [
+    "Cuánto cuesta de verdad delegar una parte: lo que lleva pedirla, esperar, revisarla y corregirla, comparado con hacerla.",
+    "Por qué sentir que una herramienta ahorra tiempo no prueba que lo ahorre, y cómo se mide con una prueba chica antes de decidir."
+  ],
+  "construir": {
+    "que": "La ficha de las clases 1 y 2, con la cuenta de cada parte delegada (pedir, revisar y corregir, contra hacerla vos), el tipo de revisión que lleva y una prueba medida para la parte donde la cuenta te deja más dudas.",
+    "comprobar": "Contrastá tu cuenta del caso de la radio con la solución y el resultado de tu prueba de los precios con la predicción que anotaste antes. Si una parte delegada no tiene en su cuenta el tiempo de revisar, o si la prueba compara un tiempo medido con uno recordado, la ficha falla aunque la decisión final sea la misma."
+  },
+  "objetivos": [
+    "Calcular el costo completo de delegar una parte (pedir, esperar, revisar y corregir) y compararlo con hacerla",
+    "Elegir para cada parte delegada entre revisar todo, revisar una muestra o revisar solo lo que vas a usar",
+    "Pedir un resultado en una forma que se compruebe rápido, con su fuente al lado de cada dato",
+    "Diseñar una prueba chica que mida el ahorro antes de decidir, en lugar de suponerlo"
+  ],
+  "requiere": ["elegir-que-delegar/02"],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "metr-2025-articulo",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen, adaptados, los costos que aparecieron al grabar la pantalla de los programadores: más tiempo para pedir, esperar y revisar, menos de la mitad de las propuestas aceptadas y retoques aun en las aceptadas."
+    },
+    {
+      "ref": "metr-2025",
+      "grupo": "base",
+      "para_que": "En inglés. La nota del mismo ensayo: lo que esperaban ahorrar, lo que creyeron haber ahorrado y lo que se midió, lo que sus autores dicen que el ensayo no muestra y el aviso de que el resultado quedó viejo."
+    },
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la idea de sumar complejidad solo cuando se comprueba que mejora el resultado, y de medir antes de seguir."
+    },
+    {
+      "ref": "metr-2026",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Los mismos autores cuentan por qué tuvieron que cambiar la prueba en 2026: mucha gente ya no quería trabajar sin IA y eso torcía la medición. Sirve para ver qué puede arruinar una prueba como la de esta clase."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La ferretería (10 min)",
+      "texto": "Caso propio y ficticio. Llevás la administración de una ferretería de barrio. Te ofrecen un agente de IA que lee archivos PDF, escribe textos, consulta la planilla de precios y prepara borradores de respuesta. Tu compañero de mostrador dice que con él estas cuatro tareas «salen en minutos»: pasar a la planilla los 150 precios nuevos que manda el mayorista en un PDF (a mano, unas 2 horas), escribir las descripciones de 40 productos nuevos para la tienda en línea (unos 10 minutos cada una), resumir el contrato de alquiler del local, de 14 páginas, para decidir si lo renovás (leerlo, cerca de una hora) y contestar las consultas por mensaje, unas 25 por día (unos 5 minutos cada una). Para cada tarea, ¿cuánto tiempo calculás que te ahorraría de verdad y qué tendrías que hacer vos con lo que te devuelve? ¿Qué te haría cambiar de idea? Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de las clases 1 y 2 (5 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "La cuenta completa (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Remitos, descripciones y precios (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Revisar menos sin revisar peor (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "Todo, una muestra o lo que vas a usar (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Medir en vez de suponer (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "La prueba de las consultas (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "La cuenta y la prueba (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate qué entra en la cuenta y qué quedó afuera, y si la revisión compara con algo que no hizo el agente. Cuando aparece una muestra, fijate para qué se usa: para medir o para dar por revisado todo lo demás.",
+      "titulo": "La cuenta que armó otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

@@ -30,7 +30,8 @@
     },
     {
       "numero": 3,
-      "titulo": "Cuánto cuesta revisar"
+      "titulo": "Cuánto cuesta revisar",
+      "carpeta": "03-cuanto-cuesta-revisar"
     },
     {
       "numero": 4,
