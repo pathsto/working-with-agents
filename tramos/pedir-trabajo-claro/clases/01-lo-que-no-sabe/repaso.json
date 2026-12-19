@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En la ficha de una huerta comunitaria, una fila dice: «Planilla de turnos de riego: la arma el agente; se revisa». Se la das a un voluntario nuevo sin explicarle nada. ¿Pasa la prueba del lector?",
+      "opciones": [
+        "Sí: la fila dice que la planilla se revisa, y eso es lo que el voluntario necesita saber de una parte delegada",
+        "Sí, si el voluntario sabe decir quién la revisa en la huerta, aunque eso no figure escrito en la ficha",
+        "No: no dice quién revisa, qué pregunta de sí o no hace, contra qué ni antes de qué; hay que escribirlo"
+      ],
+      "correcta": 2,
+      "explicacion": "No pasa. La prueba del lector se contesta solo con lo escrito, y «se revisa» no dice quién, ni qué pregunta, ni contra qué, ni antes de qué. Una fila que pasa sería, por ejemplo: «La coordinadora, antes de publicarla: ¿cada voluntario tiene solo días que anotó como disponibles y ningún día queda sin nadie?, contra la lista de disponibilidad». Decir que se revisa no es una revisión. Y si el voluntario adivina quién la revisa, lo que contesta sale de lo que supone, no de la ficha: otro voluntario supondría otra cosa."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La tesorera de un club quiere que un agente redacte el recordatorio de la cuota social, que después manda ella a cada socio. Tiene la planilla de socios, con nombre, teléfono y deuda de cada uno. ¿Qué le da al agente?",
+      "opciones": [
+        "El monto de la cuota, el vencimiento y cómo se paga; el nombre y la deuda de cada socio los pone ella",
+        "La planilla entera, para que el agente arme un mensaje distinto para cada socio con su nombre y su deuda",
+        "Nada: como el recordatorio habla de deudas de personas, lo tiene que escribir ella entero sin ningún agente"
+      ],
+      "correcta": 0,
+      "explicacion": "Le da lo que la parte necesita: el monto, el vencimiento y cómo se paga. Es la primera pregunta de la ficha del tramo anterior: si la parte necesita datos de otras personas que no te dieron permiso para compartir, así no se delega; se sacan esos datos antes. Para redactar un recordatorio no hacen falta la deuda ni el teléfono de nadie: el texto lleva un espacio para el nombre y el monto, y ella lo completa con la planilla. Dar la planilla entera es pasarle datos de todos los socios para algo que no los necesita. Y no delegar nada confunde el texto con los datos: el texto se puede delegar."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una asociación de inquilinos recibe por correo unas 15 consultas por semana. Quiere que un agente con acceso a ese correo prepare las respuestas, que salen a nombre de la asociación. ¿Cómo se reparte?",
+      "opciones": [
+        "El agente responde y manda solo las consultas fáciles, y vos leés una vez por semana lo que mandó para corregir el rumbo",
+        "El agente prepara cada respuesta; vos la comprobás contra la fuente que corresponde y el envío lo aprobás vos",
+        "No se delega nada: lo que sale a nombre de la asociación lo tiene que escribir entero una persona de la comisión"
+      ],
+      "correcta": 1,
+      "explicacion": "Preparar se delega; mandar espera tu aprobación, porque un correo enviado no se retira y sale a nombre de la asociación. Es la quinta pregunta de la ficha: lo que no se deshace espera aprobación. Cada borrador se revisa con una pregunta de sí o no, contra algo que no hizo el agente, por ejemplo la ley o el contrato que corresponde, antes de mandar. Leer una vez por semana lo que ya salió es revisar tarde: el correo equivocado ya llegó. Y no delegar nada confunde redactar con decidir: el borrador se puede delegar."
+    }
+  ]
+}

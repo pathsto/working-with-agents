@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la feria de la plaza. La convocatoria dice que el canon es de 5.000 pesos por fecha. ¿Qué escribiste?",
+      "opciones": [
+        "Faltó contexto: agrego al pedido de dónde sale el canon y que es un dato que no se cambia, para que no lo invente",
+        "Falló el trabajo: el pedido decía 6.000 pesos; corrijo la convocatoria y comparo cada dato contra lo decidido",
+        "El contexto estaba mal: reviso el reglamento adjunto, porque puede tener un canon viejo que el agente copió bien"
+      ],
+      "correcta": 1,
+      "explicacion": "Falló el trabajo. Releé el pedido como quien lo recibió: dice, tal cual, «canon de 6.000 pesos por fecha». Con eso se podía hacer bien. Se corrige el resultado, y los datos decididos de la convocatoria se comparan uno por uno contra lo que decidió la comisión antes de publicarla. Agregar más explicaciones al pedido no cambia nada: el dato ya estaba. Revisar el reglamento sería razonable si el pedido no dijera el monto; como lo dice, buscar el error en la fuente es buscarlo donde no está. El error más probable es reaccionar a cualquier resultado malo alargando el pedido."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la feria de la plaza. El resumen dice que los puestos se arman de 8 a 9:30, y el reglamento que adjuntaste era el de antes del cambio de enero. ¿Qué escribiste?",
+      "opciones": [
+        "El contexto estaba mal: cambio el archivo por el reglamento vigente, pido de nuevo esa parte y reviso lo que adjunto",
+        "Falló el trabajo: el agente tendría que haber buscado en internet si había un reglamento más nuevo antes de resumirlo",
+        "Faltó contexto: agrego al pedido que el reglamento puede estar viejo y que revise bien los horarios antes de usarlos"
+      ],
+      "correcta": 0,
+      "explicacion": "El contexto estaba mal. El resumen hizo bien su trabajo con el archivo que recibió: el error estaba en lo que le diste. Se arregla en la fuente: el reglamento vigente, con el cambio de enero, y desde ahí revisás qué versión adjuntás antes de darla. Esperar que el agente busque una versión más nueva es pedirle que adivine que la tuya es vieja; el cambio de la asamblea, además, puede no estar en ningún lado público. Avisarle que «puede estar viejo» no le da el horario correcto: lo tiene que traer el contexto. El error más probable es culpar al agente por usar bien un dato malo."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la feria de la plaza. La convocatoria está escrita de usted («Lo invitamos cordialmente a formar parte de nuestra feria»), y en el grupo del barrio todos se escriben de vos y con confianza. ¿Qué fue, qué cambiás y qué línea agregás?",
+      "respuesta_modelo": "Faltó contexto. El pedido decía dónde se publica y quién lo lee, pero no cómo se escribe en el grupo: escribir de usted una convocatoria es una manera razonable de hacerlo si nadie te dijo otra cosa, y otra persona con el mismo pedido podría haber hecho lo mismo. Es de lo que en mi lugar «todos saben». Cambio el pedido, no solo el texto. Agrego: «En el grupo del barrio todos se escriben de vos y con confianza; escribilo así, como si se lo contaras a un vecino». Después pido de nuevo la convocatoria o la corrijo con esa línea en el pedido, así la próxima vuelve bien.",
+      "explicacion": "La señal es que otra persona con el mismo pedido habría hecho lo mismo: el trato de usted no contradice nada de lo que escribiste. Por eso el arreglo va en el pedido; si corregís el texto a mano, la convocatoria del mes que viene vuelve de usted. El error más común es llamarlo un error del agente porque «suena raro»: suena raro para vos, que sabés cómo se habla en el grupo. Y la línea lleva su porqué: con «como si se lo contaras a un vecino», quien recibe también ajusta las frases, no solo cambia los verbos."
+    }
+  ]
+}

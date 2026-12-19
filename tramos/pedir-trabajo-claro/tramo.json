@@ -20,7 +20,8 @@
   "clases": [
     {
       "numero": 1,
-      "titulo": "Lo que quien recibe no sabe"
+      "titulo": "Lo que quien recibe no sabe",
+      "carpeta": "01-lo-que-no-sabe"
     },
     {
       "numero": 2,
