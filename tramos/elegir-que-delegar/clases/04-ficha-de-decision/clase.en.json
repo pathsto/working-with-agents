@@ -1,0 +1,78 @@
+{
+  "original": "767c53aa5cec",
+  "titulo": "The decision sheet",
+  "objetivos": [
+    "Build a complete decision sheet for a task, with a reason for each part",
+    "Apply in order the five questions of the sheet: what you give it, whose decision it is, which form, how it is reviewed and what it costs, and whether it can be undone",
+    "Write each review with who reviews, what yes-or-no question they ask, against what and before what",
+    "Check a sheet with a reader who does not know the task and correct the rows they cannot answer",
+    "Identify which rows of a sheet change when the material, who decides, what the agent can do or an already reviewed result changes"
+  ],
+  "saber_antes": [
+    "From class 1: splitting the parts of a task into you decide, delegate and review, and not delegated, with the four questions, and writing a review that is answered with yes or no.",
+    "From class 2: choosing the form of each delegated part (fixed steps, fixed steps with an AI step, or an agent) and writing the four limits of an agent.",
+    "From class 3: working out the full sum for a delegated part, choosing between reviewing everything, a sample or only what you are going to use, and designing a small test."
+  ],
+  "entender": [
+    "How the decisions from classes 1 to 3 come together in a single sheet, in an order that skips none of them.",
+    "Why a sheet only works if someone else, without explanations, can say who decides whether each result is good enough and how, and why it has to be looked at again when the relationship between the parts changes."
+  ],
+  "construir": {
+    "que": "The complete decision sheet for your real task: each part in its column, with the question that decides it, its form, how it is reviewed (who, what question, against what and before what) and its sum, tested with a reader who does not know the task.",
+    "comprobar": "Give the sheet to someone else without explaining anything and ask them to say, only from what is written, who decides whether the result of each delegated part is good enough and how. If you have nobody to give it to, do the test yourself the next day and note that it is a weaker test. Also compare your sheet for the cooperative with the solution. If for some delegated part the reader cannot say it from what is written, or if an action that cannot be undone ended up on the delegated side without approval, the sheet fails even if the task went well."
+  },
+  "bibliografia": {
+    "o1-guia": {
+      "para_que": "In English, only available in that language. Human oversight before an action that has no way back or puts a lot at stake, such as a payment, and the idea of first checking whether fixed steps are enough, come from here."
+    },
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. Looking for the simplest solution that works, giving the agent a condition for stopping and measuring how it performs in order to adjust again come from here."
+    },
+    "metr-2025": {
+      "para_que": "In English. The page for the trial from class 1 now warns that its results are out of date: an example of how a careful conclusion also holds only for now."
+    },
+    "metr-2026": {
+      "para_que": "In English, only available in that language. The same authors explain why they had to change their test in 2026: many developers no longer wanted to work without AI, and that skewed the measurement. It is useful for seeing how a change in the surroundings forces you to review what had already been decided."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The pensioners’ centre roof (10 min)",
+      "texto": "Fictional case. You are on the committee of a neighbourhood pensioners’ centre, in charge of the treasury. The roof of the hall leaks and it has to be fixed before winter. There are three quotes in PDF, and you have an AI agent that reads PDF files, writes texts, searches the internet and sends emails and messages from the centre’s account; it has no access to the bank account. The quotes have to be compared, the firm chosen, the firms asked for clarifications, the deposit transferred, the 210 members told that the hall closes for three weeks, and another place found for the workshops while the works last. On paper, build your decision sheet: what you do, what you delegate and what is not delegated, with a reason for each part and how you would review what is delegated. What would make you change your mind? Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of classes 2 and 3 (5 min)"
+    },
+    "lectura": {
+      "titulo": "The complete sheet (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Quotes, questions and deposit (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "A sheet that makes sense without you (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The notice and the reader (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "When the relationship between the parts changes (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The corrected quote and the new permission (7 min)"
+    },
+    "practica": {
+      "titulo": "Your decision sheet (75 min)"
+    },
+    "error": {
+      "titulo": "The sheet someone else made (20 min)",
+      "pista": "Ask the five questions in order for each statement. When a statement says who decides, how it is reviewed or what the agent does, check whether what it describes really does it or only names it."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}

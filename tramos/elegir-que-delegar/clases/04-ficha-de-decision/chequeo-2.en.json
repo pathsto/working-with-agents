@@ -1,0 +1,28 @@
+{
+  "original": "977d52fb04b6",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Pensioners’ centre case, part 5: the notice to members. What did you write under “how it is reviewed”?",
+      "opciones": [
+        "The committee reads it before it is sent and gives the go-ahead if it is easy to follow, clear and sounds friendly for the centre’s 210 members",
+        "The agent rereads it, confirms that the dates are the ones in the committee’s minutes and then sends it to the group of 160",
+        "You, before sending it: are the closing dates the ones the committee approved?, against the minutes; you approve sending it to the group"
+      ],
+      "explicacion": "You, with a yes-or-no question against the minutes, before sending; and the send, on another row, with your approval. That way the reader can answer who decides whether it is good enough (you) and how (the dates against the minutes). A message to the group reaches 160 people at once and cannot be recalled: that is why the part splits, and drafting goes to delegate and review while sending goes to you approve. The copy for the noticeboard comes from the same reviewed text. “That it is easy to follow and sounds friendly” is not answered with yes or no: a friendly notice can have the wrong date. The agent confirming the dates is asking the same source twice, and on top of that it sends the message itself."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. You give your sheet to a colleague without explaining anything. On a row that only says “Meeting summary: the agent does it; it is reviewed”, she answers: “The secretary reviews it, comparing it with her notes”. What do you conclude?",
+      "opciones": [
+        "That the row passes the test, because your colleague was able to say who reviews the summary and what it is compared against",
+        "That the row fails: the answer comes from what your colleague assumed, not from what is written, and you complete it",
+        "That the test does not work with her, because she knows how the team works and does not read the sheet like an outside reader"
+      ],
+      "explicacion": "The row fails, even though the answer sounds reasonable. The test asks for answers only from what is written, and “it is reviewed” does not say who, or what question, or against what. Your colleague filled the gap with what she knows about the team: tomorrow someone else would fill it differently, and maybe nobody would review it. It is the most likely mistake: taking a good answer from the reader as proof that the sheet is fine. What you have to look at is where the answer came from. Her knowing the team does not invalidate the test: that is why she is asked to say “it does not say” when it is not written."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. On the sheet of a children’s football league, a row says: “Fixture list for the tournament: the agent builds it with the spreadsheet of booked pitches and the list of teams; check: review it properly”. Rewrite the review so that it passes the reader test.",
+      "respuesta_modelo": "The tournament coordinator, before publishing it: does each match have a date, a time and a pitch that appear in the bookings spreadsheet, and does no team play twice on the same day?, against the spreadsheet of booked pitches and the list of teams.",
+      "explicacion": "The new review says the four things: who (the coordinator), what yes-or-no question, against what (the spreadsheet and the list, which the agent did not make) and before what (publishing). “Review it properly” tells the reader nothing: they do not know who, or what is looked at. If you wrote “check there are no mistakes”, it is still not answered with yes or no: it has to say which mistake and against what it is looked for."
+    }
+  }
+}

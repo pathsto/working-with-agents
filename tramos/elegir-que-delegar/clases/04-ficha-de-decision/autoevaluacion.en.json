@@ -1,0 +1,46 @@
+{
+  "original": "39d5011d054b",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. The coordinator of a community kitchen gives her sheet to a volunteer, without explaining anything. One row says: “Weekly shopping list: the agent builds it from the menu and the portions; check before buying”. The volunteer does not know what to answer. What is the row missing?",
+      "opciones": [
+        "Who checks, what yes-or-no question they ask and against what; for example, the coordinator, against the menu",
+        "Nothing: “check before buying” already says when it is reviewed, and that is what matters for a review to come in time",
+        "More detail on how to ask the agent for the list, because with a good request the list comes out right and the check is no longer needed"
+      ],
+      "explicacion": "It is missing who, what question and against what. “Check before buying” says only one of the four things in a delegated row: before what. The volunteer cannot say who decides whether the list is good enough or how, so the row does not pass the reader test, even if the list comes out right. When matters, but it is not enough: a check with no question and no source can be a quick glance. And a good request makes the review cheaper, it does not replace it: that is what you saw in class 3."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A neighbour is organising the street party and wants an agent to get a bouncy castle for the children for Saturday. The agent can search the internet and write to sellers from her email. What is this request missing: “Find a bouncy castle for Saturday and book the best one you find”?",
+      "opciones": [
+        "Nothing important: the agent knows how to compare which one is best, and if it books an expensive one, the booking can be cancelled later without any trouble",
+        "Fixed steps instead of an agent: search for bouncy castles and always book the first one that appears in the results",
+        "Limits: it searches and compares on its own; writing and booking wait for her approval; it stops at a cap and shows her each option"
+      ],
+      "explicacion": "It is missing the four limits from class 2. The path depends on what it finds, so an agent can be useful, but “the best one” is her decision: price, size and distance weigh differently for each person. Writing to a seller from her email and booking cannot be fully undone: a cancelled booking can cost a deposit, and the message has already gone. And without a cap, “until it finds the best one” does not end. Fixed steps with the first result do not solve the task: the first one may not be free on Saturday."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A fresh pasta maker prints the price labels for the 60 products in its shop. An agent made the 60 labels from the price list. How are they reviewed before printing?",
+      "opciones": [
+        "All of them, each label against the price list, side by side and by code, before sending them to print",
+        "Ten at random: if those are right, the agent read the list properly and the other fifty will be right too",
+        "By asking the agent to compare each label with the price list and to mark the ones that do not match"
+      ],
+      "explicacion": "All of them. A price on a label gets charged, and each label can be wrong on its own: a sample tells you roughly how many fail, not which. Comparing side by side, by code, makes the review cheaper without skipping any. The agent comparing its own work is asking the same source twice. It is the criterion from classes 1 and 3: you review everything when a mistake reaches someone before you see it, and against something the agent did not make."
+    },
+    "final-4": {
+      "enunciado": "Unaided variant of the practice. Go back to the water cooperative. Now the cooperative decides that the drafts in part c are built only from the answers to the 15 frequently asked questions in part a, already published; if an enquiry does not fit any of them, it is answered by hand. How do the rows for a and c change, and in what order are they done? What do you predict, and what evidence would make you change your mind?",
+      "respuesta_modelo": "Now c depends on a. A mistake in a frequently asked question no longer stays only on the website: it is repeated in every draft that uses it. That is why a is reviewed in full, each answer against its article, and finished before starting on c. The review of c becomes cheaper: I no longer compare each draft with the rules, but ask whether it uses the answer to the question that matches that enquiry, because that answer is already approved and the same for everyone. Sending is still mine. Enquiries that fit none of them and those that need a household’s data are answered by hand. I predict that c takes less time per enquiry than before. I would change my mind if in a small test many enquiries fit none of the 15 or the agent often picks the wrong question: then reviewing costs almost as much as answering, and it is better to extend the frequently asked questions or keep doing it by hand.",
+      "explicacion": "What changed is the relationship between the parts: a became the material for c. When one part uses the result of another, the review of the first holds for both, and that is why it has to be complete and come first. It is the criterion from class 1 about answers that are already decided and the same for everyone: they can be delegated, and what is reviewed is that they are used in the case they belong to. The most common mistake is leaving the sheet for c as it was, without seeing that it now depends on a, or believing that with approved questions nothing needs reviewing before sending."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. The sheet of a small estate agency said: “Draft replies to enquiries: delegate and review; you send them”. The tool adds an option for the agent to send on its own the drafts it rates itself as “high confidence”. What do you do with the sheet?",
+      "opciones": [
+        "You leave it as it is: the sheet already said that part is delegated, and the new option only saves the person sending a step",
+        "You ask again for that part: a message that has been sent cannot be recalled, so sending still waits for your approval",
+        "You turn on the option and every week review a sample of the messages sent to see whether the agent’s confidence is right"
+      ],
+      "explicacion": "You ask again for the part the change touches. It is a new permission, and a new permission does not change what can be undone: a message to a client cannot be recalled. The agent rating its own draft is asking the same source twice. Leaving the sheet as it is means not seeing that the option moves sending to the delegated side. Reviewing a sample of what was sent comes too late: the wrong message has already gone. It would be different for a fixed answer, written and approved by you, the same for everyone: that can be delegated, reviewing that it is used in the case it belongs to. At the end, the sheet notes the date and what changed."
+    }
+  }
+}
