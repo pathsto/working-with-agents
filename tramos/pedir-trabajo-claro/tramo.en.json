@@ -1,5 +1,5 @@
 {
-  "original": "e95eba909e76",
+  "original": "699bfb6da378",
   "titulo": "Asking for clear work",
   "saber_antes": [
     "Split a task into what you decide and what you delegate, with a reason for each part, as in the Choosing what to delegate stage."
@@ -21,13 +21,14 @@
       "titulo": "What the receiver does not know"
     },
     "2": {
-      "titulo": "Constraints and limits"
+      "titulo": "Constraints and examples"
     },
     "3": {
       "titulo": "When it is done"
     },
     "4": {
-      "titulo": "A one-page request"
+      "titulo": "A one-page request",
+      "practica": "Wrap-up: you go back over what was hard for you in classes 1 to 3, fix the brief of a new case and then write your own."
     }
   }
 }

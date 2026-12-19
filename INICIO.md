@@ -19,6 +19,17 @@ Es un método, no una herramienta. Es para cualquier persona, programe o no. Son
 
 Las dos vías piden las mismas decisiones y se evalúan igual. Ninguna práctica exige pagar ni crear cuentas.
 
+## Trabajos reales, sin experiencia técnica
+
+Se practica con trabajos que cualquiera tiene a mano, sin programar. Por ejemplo:
+
+- Comparar tres presupuestos, con nombres y datos de contacto quitados.
+- Armar preguntas frecuentes desde un reglamento propio.
+- Resumir una norma o las bases de una convocatoria pública para un equipo.
+- Clasificar consultas que se repiten y redactar borradores de respuesta, que revisás y enviás vos: nada sale solo.
+
+En el tramo 1 decidís qué delegar en uno de ellos y en el tramo 8 hacés uno de punta a punta.
+
 ## Reglas del camino
 
 - Lo que se delega se revisa antes de usarlo. La decisión y la responsabilidad no se delegan.

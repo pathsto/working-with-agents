@@ -1,5 +1,5 @@
 {
-  "original": "a6221bc24e38",
+  "original": "f94cdfdd26db",
   "titulo": "Reviewing and verifying",
   "saber_antes": [
     "Write a request with conditions for done that are checked with yes or no, as in the Asking for clear work stage."
@@ -27,7 +27,8 @@
       "titulo": "A checklist"
     },
     "4": {
-      "titulo": "Reviewing a summary with quotes"
+      "titulo": "Reviewing a summary with quotes",
+      "practica": "Wrap-up: you go back over what was hard for you in classes 1 to 3 and use your checklist on the summary of a new case, different from the one you built it with."
     }
   }
 }

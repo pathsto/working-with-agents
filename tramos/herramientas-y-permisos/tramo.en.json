@@ -1,5 +1,5 @@
 {
-  "original": "d716e7016155",
+  "original": "7859ece4752d",
   "titulo": "Tools and permissions",
   "saber_antes": [
     "Review a result claim by claim with a checklist, as in the Reviewing and verifying stage."
@@ -27,7 +27,8 @@
       "titulo": "Instructions that are not yours"
     },
     "4": {
-      "titulo": "The permission map"
+      "titulo": "The permission map",
+      "practica": "Wrap-up: you go back over what was hard for you in classes 1 to 3, build the map for the email agent and test it with a new case you have not seen in the stage."
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "original": "e11588541030",
+  "original": "61df83b3aa8f",
   "titulo": "Coordinating without losing control",
   "saber_antes": [
     "Build a test table with expected and observed results, as in the Measuring and improving stage."
@@ -27,7 +27,8 @@
       "titulo": "What splitting costs"
     },
     "4": {
-      "titulo": "Two roles against one"
+      "titulo": "Two roles against one",
+      "practica": "Wrap-up: you go back over what was hard for you in classes 1 to 3, decide whether splitting the work pays off in a new case and then compare your two versions."
     }
   }
 }

@@ -1,24 +1,24 @@
 {
-  "original": "770c600c60f1",
+  "original": "c4f37273f3ec",
   "titulo": "Solving with an agent",
   "saber_antes": [
     "Decide what to delegate, write the request, review the result and set permissions, as in stages 1 to 4."
   ],
   "entender": [
-    "How a workflow with fixed steps differs from an agent that decides its steps, and when each one fits.",
+    "What the plan of a task holds before running it: the steps you expect, a time budget and the checkpoints where you review before going on.",
     "What a trace is and how to read it to know what the agent did and in what order.",
-    "Why work with an agent needs a time budget and a condition for stopping."
+    "Why work with an agent needs a condition for stopping and what you do when it is met."
   ],
   "construir": {
-    "que": "The plan for a task of your own, with a time budget, a stopping condition and a review, and its execution with an agent of your own or with the stage’s simulation.",
-    "comprobar": "Before starting, write down which steps you expect and how long. When done, compare the trace, or the simulation sheet, with your plan, step by step. If the work went on after the stopping condition, or if there is a step in the trace you cannot explain, the plan did not control the execution."
+    "que": "The plan of a task of your own, with a time budget, checkpoints, a stopping condition and a review, and its run with an agent of your own or with the stage’s simulation.",
+    "comprobar": "Before starting, write down which steps you expect, how long and at which points you will review. When it is done, compare the trace, or the simulation sheet, with your plan, step by step. If the work went past a checkpoint without a review, if it kept going after the stopping condition, or if there is a step in the trace you cannot explain, the plan did not control the run."
   },
-  "objetivo": "Plan and carry out a task with an agent, with a time limit, a condition for stopping and a review, and read what it did step by step.",
-  "proyecto": "The plan for a task of your own, with a time budget, a stopping condition and a review, and its execution with an agent of your own or with the stage’s simulation. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
+  "objetivo": "Plan and carry out a task with an agent, with a time limit, checkpoints, a condition for stopping and a review, and read what it did step by step.",
+  "proyecto": "The plan of a task of your own, with a time budget, checkpoints, a stopping condition and a review, and its run with an agent of your own or with the stage’s simulation. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
   "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {
-      "titulo": "Fixed steps or decided steps"
+      "titulo": "The plan before running"
     },
     "2": {
       "titulo": "Reading a trace"
@@ -27,7 +27,8 @@
       "titulo": "When to stop"
     },
     "4": {
-      "titulo": "A task from start to finish"
+      "titulo": "A task from start to finish",
+      "practica": "Wrap-up: you go back over what was hard for you in classes 1 to 3, plan and read the trace of a new case and then carry out your own task."
     }
   }
 }

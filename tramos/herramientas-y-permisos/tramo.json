@@ -32,7 +32,8 @@
     },
     {
       "numero": 4,
-      "titulo": "El mapa de permisos"
+      "titulo": "El mapa de permisos",
+      "practica": "Integradora: volvés sobre lo que te costó en las clases 1 a 3, armás el mapa para el agente de correos y lo probás con un caso nuevo que no viste en el tramo."
     }
   ]
 }

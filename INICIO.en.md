@@ -1,5 +1,5 @@
 ---
-original: 6db30f35f7dd
+original: bbcf64896cd4
 ---
 # Working with agents
 
@@ -21,6 +21,17 @@ It is a method, not a tool. It is for anyone, whether they program or not. It ha
 - **With an agent of your own:** if you have access to one, you do the same practice with it.
 
 Both routes ask for the same decisions and are assessed the same way. No practice requires paying or creating accounts.
+
+## Real work, no technical experience needed
+
+You practice with work anyone has at hand, without programming. For example:
+
+- Comparing three quotes, with names and contact details removed.
+- Building a FAQ from a set of rules of your own.
+- Summarising a regulation or the terms of a public call for a team.
+- Sorting enquiries that keep coming back and drafting replies, which you review and send yourself: nothing goes out on its own.
+
+In stage 1 you decide what to delegate in one of them and in stage 8 you do one end to end.
 
 ## Path rules
 
