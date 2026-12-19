@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro de jubilados, el aviso de inscripción. Volvió un párrafo de unas 120 palabras en letra chica, que nadie lee entero parado frente a la cartelera. ¿Qué escribiste?",
+      "opciones": [
+        "Una restricción: por ejemplo, «hasta 50 palabras, en letra grande, porque se lee parado frente a la cartelera»",
+        "Un ejemplo: adjunto el aviso corto de otra institución, así quien recibe ve cuánto tiene que medir y lo imita",
+        "Un dato: agrego que lo leen socios de entre 65 y 90 años, y con eso quien recibe ya sabe que tiene que ser corto"
+      ],
+      "correcta": 0,
+      "explicacion": "El largo se puede medir: se arregla con una restricción que diga dónde está el límite y de dónde sale, que es cómo se lee una cartelera. El número exacto lo decidís vos; lo que importa es que se pueda cumplir y comprobar sin adivinar. Un ejemplo también muestra un largo, pero dar una medida es más directo, y el aviso de otra institución trae sus datos y su tono, que se pueden copiar. Decir quién lo lee es contexto útil, pero no dice cuánto: «corto» para quien recibe puede seguir siendo 90 palabras. El error más probable es arreglar con contexto algo que se puede medir."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro de jubilados, el aviso de inscripción. Empieza «Se informa a los señores asociados que el período de inscripción…», y en el centro se habla simple y de vos. ¿Qué escribiste?",
+      "opciones": [
+        "Una restricción: «que el aviso sea cálido, cercano y simple», así quien recibe sabe qué tono se busca en el centro",
+        "Un ejemplo: la de tejido, diciendo que tome el trato de vos y las palabras, y no el orden, el largo ni el «traé»",
+        "Un ejemplo: la de tejido con «escribilo como esta», que ya funcionó en el folleto y muestra el tono del centro"
+      ],
+      "correcta": 1,
+      "explicacion": "El tono cuesta describir: se arregla con un ejemplo, diciendo qué tomar de él. La descripción de tejido muestra cómo se habla en el centro, pero es una descripción de taller, no un aviso: si nadie dice qué tomar, el aviso puede volver con «En la primera clase…» o con un «Traé…», y con el largo de tejido. «Cálido, cercano y simple» son adjetivos: un aviso que empieza «Se informa» puede parecerle cercano a quien lo escribió. Y «escribilo como esta» es el pedido que ya viste fallar en el folleto, ahora con un ejemplo que ni siquiera es del mismo tipo de texto."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del centro de jubilados, el aviso de inscripción. No dice que los talleres son gratis para los socios con la cuota al día, y en la secretaría te preguntan cuánto cuesta cada taller. ¿Qué agregás al pedido, por qué y con qué línea?",
+      "respuesta_modelo": "Un dato de contexto. El pedido no decía nada del costo, y quien recibe no tenía cómo saberlo: con lo que le di, era razonable no mencionarlo. Es lo que ya está decidido, la tercera de las cuatro cosas de la clase anterior. Ni una restricción como «no te olvides del costo» ni un ejemplo le dan el dato. Agrego, entre los datos que van tal cual: «Los talleres son gratis para los socios con la cuota al día; la cuota es de 2.500 pesos por mes. Que el aviso lo diga, porque en la secretaría preguntan cuánto cuesta cada taller.» Después pido de nuevo el aviso o lo corrijo, con la línea ya en el pedido.",
+      "explicacion": "La señal es que quien recibe no podía saberlo: no es un problema de largo ni de tono, sino un dato que nunca llegó. Por eso no lo arregla ninguna de las dos herramientas de esta clase. El error más común es escribir una restricción que nombra el tema sin traer el dato («mencioná el costo»): quien recibe sabe que tiene que hablar del costo, pero no cuánto es, y lo inventa o pone «consultar». La línea lleva su porqué, como toda instrucción: con «en la secretaría preguntan», quien recibe entiende que el costo tiene que verse, no quedar escondido al final."
+    }
+  ]
+}

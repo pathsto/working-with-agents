@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club de barrio le pide a un agente de IA el texto de la placa que va a poner en la entrada por sus 50 años. ¿Qué conviene escribir en el pedido sobre el largo del texto?",
+      "opciones": [
+        "«Que sea breve, emotivo y cuidado, porque es una placa para siempre», así sabe el tono además del largo",
+        "Nada: un agente sabe cuánto texto suele llevar una placa así y va a escribir lo que corresponde a ese tipo de placa",
+        "«Hasta 30 palabras, porque la placa mide 30 por 20 centímetros y la letra tiene que leerse desde la puerta»"
+      ],
+      "correcta": 2,
+      "explicacion": "Una medida y de dónde sale: hasta 30 palabras, por el tamaño de la placa y la distancia desde donde se lee. Con eso quien recibe puede cumplir el límite sin adivinar, y vos podés comprobarlo contando. «Breve, emotivo y cuidado» parece un pedido completo, pero «breve» no dice cuánto: puede volver un texto de 60 palabras que no entra. El error más probable es el segundo: suponer que lo habitual sirve. Lo que suele llevar una placa no sabe nada de esta placa, de su tamaño ni de dónde va. Lo que había que mirar es si quien recibe puede saber dónde está el límite."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro de jubilados. Una compañera de la comisión quiere agregar al pedido del folleto la línea «que las descripciones sean alegres». ¿Qué hacés con esa línea?",
+      "opciones": [
+        "Preguntás qué se rompe si no son alegres. Si no hay nada que señalar, es un gusto: se muestra con un ejemplo o se saca",
+        "La dejás tal cual: cuantas más indicaciones de tono tenga el pedido, más se parece el folleto a lo que quiere la comisión",
+        "La convertís en una medida, como «al menos dos signos de exclamación por descripción», así se puede cumplir sin adivinar"
+      ],
+      "correcta": 0,
+      "explicacion": "Primero se pregunta de dónde sale. Si no son alegres, no se rompe nada que se pueda señalar: el folleto entra en la hoja, los socios lo entienden y los datos están bien. Entonces es un gusto. Si la comisión lo quiere igual, se muestra mejor con una descripción que tenga ese tono que con un adjetivo. Medirlo con signos de exclamación es el error más tentador: se puede cumplir sin adivinar, pero no sale de nada, y el folleto puede volver lleno de signos sin ser más alegre. Una medida sirve cuando dice algo que importa, como lo que entra en la hoja."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un comedor comunitario le pide a un agente el menú de la semana para la pizarra de la entrada: «Que sea corto, claro y sin cosas raras». Reescribí cada uno de los tres pedidos vagos como una restricción que se pueda cumplir sin adivinar, con de dónde sale. Inventá los datos que hagan falta.",
+      "respuesta_modelo": "«Corto»: un renglón por día, con el plato principal y el postre, hasta 8 palabras por renglón, porque la pizarra mide un metro por sesenta centímetros, se escribe a tiza con letra grande y se lee desde la fila. «Claro»: los platos con el nombre que usa la gente del barrio, por ejemplo «guiso de lentejas» y no «estofado de legumbres», porque lo leen familias con chicos y la cocinera los anuncia así. «Sin cosas raras»: solo platos que se puedan hacer con lo que hay en el depósito esta semana, según la lista que adjunto, porque se cocina con lo que se dona y no se compra nada aparte.",
+      "explicacion": "Cada restricción tiene que decir una medida o una regla que se pueda cumplir sin adivinar, y de dónde sale: la pizarra, quien la lee, lo que hay en el depósito. Fijate en «sin cosas raras»: el problema no era el gusto de nadie, sino que se cocina con donaciones. Dicho así, quien recibe sabe qué hacer, no solo qué evitar. El error más común es reemplazar un adjetivo por otro («breve», «simple», «sencillo»): sigue sin decir dónde está el límite. Otro error es poner una medida sin su porqué: si la pizarra cambia, nadie sabe si la medida sigue valiendo."
+    }
+  ]
+}
