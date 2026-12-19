@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la feria de la plaza, el resumen del reglamento. ¿Qué escribiste como porqué de «una página»?",
+      "opciones": [
+        "Que se entrega impreso al anotarse y tiene que alcanzar para el primer sábado: lo que no sirve ese día queda afuera",
+        "Que los textos cortos se leen mejor y más rápido, sobre todo en el celular, y que nadie lee reglamentos largos",
+        "Que lo decidió la comisión de la feria en su reunión, y que por eso la carilla única no se puede cambiar por nada"
+      ],
+      "correcta": 0,
+      "explicacion": "El porqué que sirve dice qué cambia para quien recibe: va impreso en una carilla y tiene que alcanzar para el primer sábado. Con eso la vecina puede decidir sola: la asamblea y la elección de la comisión quedan afuera, y una y media no sirve porque no entra en la carilla. «Los textos cortos se leen mejor» es una etiqueta: vale para cualquier texto y no dice qué dejar afuera; además, este no se lee en el celular. «Lo decidió la comisión» dice quién lo pidió, no para qué: quien recibe cumple la regla, pero no puede aplicarla a un caso que no previste."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club de barrio pide a un agente un folleto para una colecta de sangre que hace con el hospital de la zona. ¿Cuál de estas instrucciones ayuda más a quien recibe en casos que no previste?",
+      "opciones": [
+        "«Nada de lenguaje técnico, y usá frases cortas, simples y claras en todo el folleto, de principio a fin.»",
+        "«NUNCA uses lenguaje técnico: es muy importante para nosotros y no tiene excepciones de ningún tipo.»",
+        "«Nada de lenguaje técnico: lo leen vecinos que nunca donaron y a muchos les dan miedo las agujas.»"
+      ],
+      "correcta": 2,
+      "explicacion": "La que trae el porqué. Sabiendo que lo leen personas que nunca donaron y tienen miedo, quien recibe puede decidir cosas que no escribiste: explicar cuánto dura, evitar palabras como «extracción», contar qué se siente. Con «frases cortas y claras» cumple la regla del lenguaje y nada más. Las mayúsculas y «es muy importante» suben el tono, pero no dicen por qué: insistir no es explicar. El error más probable es creer que una regla más fuerte se cumple mejor; lo que ayuda es la razón."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Le diste a una compañera, con la prueba del colega, el pedido «Pasá a limpio el acta de la reunión del martes», con tus notas de la reunión adjuntas. Contestó: «Lo paso a un documento con el formato de siempre, corrijo la ortografía y lo mando al grupo». ¿Qué te dice esa respuesta sobre tu pedido, y qué agregás?",
+      "respuesta_modelo": "Que el pedido tiene al menos tres huecos, uno por cada suposición. «El formato de siempre»: el pedido no dice cuál, así que agrego que se usa el modelo de acta de la asociación y lo adjunto. «Corrijo la ortografía»: no dice para qué es el acta, y pasar a limpio puede ser solo corregir o también ordenar las notas por tema; agrego que es el acta que se aprueba en la próxima reunión, con los temas en el orden en que se trataron y cada decisión con su votación. «Lo mando al grupo»: nadie le pidió mandarla, y un mensaje al grupo no se retira; agrego que no se manda: me la devuelve a mí y la comparto yo después de revisarla contra mis notas.",
+      "explicacion": "Cada suposición de quien lee es algo que el pedido no dice, aunque la suposición sea razonable. La más importante es la del envío: es una acción que no se deshace y nadie la pidió, y por eso el pedido tiene que decir que no se manda, como viste en el tramo anterior. El error más común es corregir solo lo que la compañera supuso mal y dejar lo que supuso bien: si mañana lo lee otra persona, puede suponer otra cosa. Lo que se aprende con la prueba no es si la compañera entendió, sino qué falta escribir."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "pedir-trabajo-claro/01",
+  "titulo": "Lo que quien recibe no sabe",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo Elegir qué delegar: partir una tarea en lo que decidís vos, lo que delegás y lo que no se delega, con una razón para cada parte, y decidir qué datos le das a un agente y cuáles no.",
+    "De la clase 4 de ese tramo: comprobar una ficha con la prueba del lector, contestando solo con lo que está escrito."
+  ],
+  "entender": [
+    "Qué contexto necesita quien recibe un encargo (para qué es, para quién, qué ya está decidido y lo que en tu lugar «todos saben») y qué pasa cuando falta: quien recibe adivina, y adivina lo más habitual.",
+    "Cómo encontrar lo que falta en un pedido antes de mandarlo, con la prueba del colega, y cómo saber, cuando el resultado vuelve mal, si falló el trabajo, faltó contexto o el contexto estaba mal."
+  ],
+  "construir": {
+    "que": "El pedido de una parte delegada de tu tarea, con las cuatro cosas que quien recibe no sabe, cada instrucción con su porqué y una tabla de dónde dice cada una, probado con la prueba del colega.",
+    "comprobar": "Antes de usar el pedido, escribí qué resultado esperás. Dáselo a otra persona sin explicarle nada y pedile que no haga la tarea, sino que diga qué entiende que tiene que hacer, para quién y con qué datos, y qué tendría que suponer. Si no tenés a quién, hacé la prueba vos al día siguiente y anotá que es más débil. Contrastá además tu pedido del torneo de ajedrez con la solución. Si la otra persona tuvo que suponer algo, aunque haya supuesto bien, o si la respuesta salió de algo que le explicaste de palabra, el pedido falla en ese punto hasta que lo escribas."
+  },
+  "objetivos": [
+    "Identificar en un pedido qué falta de las cuatro cosas que quien recibe no sabe: para qué es, para quién es, qué ya está decidido y lo que en tu lugar «todos saben»",
+    "Reescribir un pedido con ese contexto, sin datos que la tarea no necesita, y con el porqué de cada instrucción",
+    "Aplicar la prueba del colega a un pedido y convertir cada pregunta o suposición del lector en una línea escrita",
+    "Clasificar un resultado equivocado según su origen (falló el trabajo, faltó contexto o el contexto estaba mal) y decidir dónde se arregla"
+  ],
+  "requiere": ["elegir-que-delegar/04"],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "a2-buenas-practicas",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. De acá salen la comparación con una persona que sabe mucho pero es nueva en tu lugar, la prueba de mostrarle el pedido a un colega con poco contexto y el consejo de explicar el porqué de cada instrucción."
+    },
+    {
+      "ref": "o2-prompts",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale qué es el contexto: la información que el modelo puede necesitar para responder y que no tiene, como tus propios datos. La parte de código no hace falta."
+    },
+    {
+      "ref": "a2-prompts",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Una página corta que pide tener, antes de escribir el pedido, una definición de qué cuenta como éxito y una manera de probarla. Es lo que viene en la clase 3: cuándo está terminado."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La convocatoria de la feria (10 min)",
+      "texto": "Caso propio y ficticio. Estás en la comisión de la feria de la plaza de tu barrio. La feria es el primer sábado de cada mes, de 10 a 18, y si llueve pasa al sábado siguiente. Tiene 40 puestos: 34 ocupados, casi todos de artesanías y ropa, y solo dos de comida. La comisión decidió que los 6 libres sean para comida casera elaborada, porque es lo que más piden los vecinos. El reglamento, de 8 páginas, dice que cada feriante vende lo que produce y que para vender comida hace falta el carnet de manipulación de alimentos. El canon es de 6.000 pesos por fecha, cada feriante trae su mesa y su gazebo, y la inscripción es por mensaje al número de la feria o en el puesto de la comisión, hasta el miércoles anterior. La convocatoria se publica en el grupo de mensajería del barrio y en la cartelera de la plaza. La del año pasado decía solo «sumate a la feria», y se anotaron tres revendedores. Le vas a pedir el texto de la convocatoria a un agente de IA que no conoce la feria. Escribí en un papel el pedido tal como se lo mandarías. Después anotá qué creés que va a entender mal y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso del tramo Elegir qué delegar (5 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Lo que quien recibe no sabe (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El cartel, el reglamento y el edificio (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "La prueba del colega y el porqué (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El resumen, el folleto y el acta (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "¿Faltó contexto o falló el trabajo? (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El canon, el armado y el trato (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Lo que tu pedido no dice (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate qué sabe quien recibe el pedido solo con lo que está escrito y lo que se adjunta. Cuando una afirmación dice que algo ya está resuelto, fijate si llegó al pedido o quedó en otro lado.",
+      "titulo": "Los consejos de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

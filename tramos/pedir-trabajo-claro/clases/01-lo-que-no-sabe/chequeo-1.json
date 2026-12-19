@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una veterinaria de barrio le pide a un agente de IA «un texto para el cartel de la jornada de vacunación antirrábica gratuita». El día, el horario y a quién está dirigida ya están decididos. ¿Qué más tiene que llevar el pedido?",
+      "opciones": [
+        "Nada más: un agente sabe cómo son estas jornadas y va a poner el día y el horario que suelen tener",
+        "Para qué es el cartel, para quién es y los datos ya decididos, escritos tal cual en el mismo pedido",
+        "Indicaciones de tono y de estilo, bien detalladas, porque un pedido largo y cuidado da mejores carteles"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que el agente no sabe: para qué es, para quién y lo que ya está decidido, escrito tal cual. El día, el horario y a quién está dirigida no se deducen: si no están, el agente los deja en blanco o pone lo más habitual, y un cartel con la fecha inventada es peor que ninguno. El error más probable es el primero: confundir saber cómo suele ser un cartel con saber cómo es este. Un pedido largo sobre el tono tampoco lo arregla: puede ser muy cuidado y no traer ni un dato. Lo que hay que mirar es qué sabe quien recibe, no cuánto escribiste."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la feria de la plaza. Para la convocatoria a feriantes de comida, ¿cómo conviene darle el reglamento de 8 páginas al agente?",
+      "opciones": [
+        "Adjuntarlo y nada más: el agente lee las 8 páginas enteras y saca solo lo que importa para la convocatoria",
+        "No darlo: la convocatoria no tiene que hablar del reglamento, que los feriantes nuevos leen después de anotarse",
+        "Adjuntarlo y escribir qué dos reglas importan para este texto y por qué: vender lo que se produce y el carnet"
+      ],
+      "correcta": 2,
+      "explicacion": "Adjuntarlo y decir qué mirar. El reglamento tiene asamblea, comisión, sanciones y armado: sin decir qué importa para una convocatoria, quien recibe elige por su cuenta, y puede poner las sanciones y olvidar el carnet. Las dos reglas que importan salen de lo que sabés vos: el carnet es un requisito para vender comida, y que no se revende es lo que falló el año pasado. No darlo es el error contrario: sin el reglamento, quien recibe no sabe que hace falta el carnet, y te pueden escribir personas que no van a poder anotarse."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. En un edificio de 12 departamentos, le pedís a un agente: «Armá el cronograma de limpieza de las partes comunes». Escribí qué le falta al pedido en cada una de las cuatro cosas que quien recibe no sabe, con un dato inventado para cada una.",
+      "respuesta_modelo": "Para qué es: que la limpieza de la entrada, la escalera y la terraza se reparta entre los vecinos, porque se dejó de pagar a la empresa de limpieza. Para quién es: los 12 departamentos; lo leen en la cartelera del hall, y hay vecinos mayores que no pueden subir a limpiar la terraza. Qué ya está decidido: lo aprobó la reunión de consorcio; una semana por departamento, de lunes a lunes, empezando por el 1.º A, y la terraza solo el primer sábado del mes. Lo que «todos saben»: «el cuartito» es donde están los baldes y la escoba, y la otra vez el cronograma no decía qué pasaba con los feriados y nadie limpió. Lo que no le das: los teléfonos y los nombres de los vecinos; alcanza con el número de cada departamento.",
+      "explicacion": "Cada una de las cuatro cosas cambia el resultado. Sin para qué, el agente puede armar un cronograma para una empresa de limpieza. Sin para quién, no sabe que hay vecinos que no pueden hacer ciertas tareas. Sin lo decidido, inventa la duración de cada turno y el orden. Sin lo que «todos saben», usa palabras que no son las del edificio y repite lo que salió mal. El error más común es contestar con indicaciones de formato («que sea una tabla clara»): el formato importa, pero no le dice nada de tu edificio. Si escribiste los nombres de los vecinos, fijate que el cronograma funciona igual con el número de cada departamento."
+    }
+  ]
+}

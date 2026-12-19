@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una profesora de un secundario le pide a un agente «10 preguntas para la prueba de historia». ¿Qué le conviene agregar al pedido?",
+      "opciones": [
+        "Que las preguntas sean «variadas, difíciles y bien redactadas», para que el agente sepa qué nivel busca ella",
+        "Qué curso es, qué temas se vieron en clase y para qué es la prueba, con lo ya decidido escrito tal cual",
+        "El programa oficial completo del año, adjunto, para que el agente elija de ahí los temas que le parezcan"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que el agente no sabe: qué curso es, qué se vio en clase y para qué es la prueba (cuánto dura, si es escrita, si es para recuperar). Con eso las preguntas pueden ser de esta prueba y no de una cualquiera. Los adjetivos no le dan ningún dato: «difícil» depende del curso, y el agente no lo conoce. El programa oficial parece contexto, pero no es el que importa: dice lo que se debería ver en el año, no lo que se vio en esta clase, y la prueba puede salir con temas que nadie dio. El contexto es lo que la tarea necesita, no lo que haya más a mano."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le pediste a un agente que pasara a una planilla los horarios del gimnasio del club, con una foto de la cartelera adjunta. La planilla trae los horarios de verano, y la foto que adjuntaste era de la cartelera de verano. ¿Qué fue y qué cambiás?",
+      "opciones": [
+        "Falló el trabajo: el agente tendría que haber visto que eran horarios de verano; le pedís que lo rehaga con más cuidado",
+        "Faltó contexto: agregás al pedido «son los horarios de invierno» y le pedís que vuelva a pasar la misma foto a la planilla",
+        "El contexto estaba mal: sacás una foto de la cartelera de invierno, pedís de nuevo la planilla y revisás lo que adjuntás"
+      ],
+      "correcta": 2,
+      "explicacion": "El contexto estaba mal. La planilla copió bien lo que había en la foto: el problema estaba en lo que le diste. Se arregla en la fuente, con la foto de los horarios vigentes, y desde ahí revisás lo que adjuntás antes de darlo. Pedirle que lo rehaga con más cuidado no cambia la foto. Y agregar «son de invierno» a una foto de verano le pide que invente los horarios que no tiene. El error más probable es culpar al agente por usar bien un dato malo."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Con tu pedido, un agente escribió el aviso de que la sala de lectura de una biblioteca popular cambia de horario en julio. La comisión aprobó los horarios nuevos en su última reunión. ¿Cómo revisás el aviso antes de publicarlo?",
+      "opciones": [
+        "Vos, antes de publicarlo: ¿los días y los horarios son los que aprobó la comisión?, contra el acta de la reunión",
+        "Le pedís al agente que lo relea y que confirme que los horarios coinciden con los que le pasaste en el pedido",
+        "Lo leés con atención y, si se entiende bien y suena claro para los socios, lo publicás en la cartelera"
+      ],
+      "correcta": 0,
+      "explicacion": "Con una pregunta de sí o no, contra algo que no hizo el agente, antes de publicar: es la revisión del tramo anterior. El acta es la fuente de lo decidido; si al escribir el pedido copiaste mal un horario, revisar contra el acta lo encuentra, y revisar contra el pedido no. Que el agente confirme su propio aviso es preguntarle dos veces a la misma fuente. «Que se entienda y suene claro» no se contesta con sí o no: un aviso claro puede tener mal el día."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé a la feria de la plaza. La convocatoria a feriantes de comida no la escribe el agente: se la pedís a una feriante que tiene un puesto hace diez años, conoce el reglamento, el canon, el puesto de la comisión y a casi todo el barrio, pero no fue a la reunión donde la comisión decidió los 6 puestos de comida. ¿Qué de tu pedido podés sacar, qué tiene que quedar y por qué? ¿Qué predecís que va a pasar y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Puedo sacar lo que ella ya sabe por estar en la feria: el día y el horario, qué trae cada feriante, dónde está el puesto de la comisión, y podría no explicarle el reglamento. Tiene que quedar lo que no sabe: que los 6 puestos son para comida casera elaborada y por qué, porque no estuvo en la reunión. También dejo escrito para quién es y dónde se publica, y lo que pasó con los revendedores si no lo sabe. Los datos que van en el texto, como el canon y el plazo, los dejo escritos igual: no para que los aprenda, sino para que el texto los diga tal cual y yo pueda revisarlo contra lo decidido. Predigo que la convocatoria va a salir con el tono del barrio sin que lo pida. Cambiaría de idea si en la prueba del colega, o al ver el texto, aparece algo que suponía que ella sabía y no sabía: por ejemplo, si el canon cambió hace poco y ella pone el viejo. Entonces vuelvo a escribirlo.",
+      "explicacion": "Lo que cambió es quién recibe: el contexto que hace falta depende de lo que sabe esa persona, no de la tarea sola. Por eso las cuatro cosas se preguntan cada vez, para cada quien recibe. Lo que ella sabe por estar en la feria se puede sacar; lo que se decidió sin ella, no. El error más común es pensar que alguien de adentro lo sabe todo: conoce lo de siempre, no lo nuevo. Otro error es sacar los datos que el texto tiene que decir tal cual: aunque ella los sepa, escritos en el pedido sirven para revisar el resultado."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Para que un agente escriba el resumen de lo que se decidió sobre el viaje de egresados, un padre piensa darle la conversación entera del grupo de familias, de tres meses, con nombres y teléfonos. ¿Qué le conviene darle?",
+      "opciones": [
+        "La conversación entera, así el agente tiene todo el contexto y saca solo lo que se decidió en esos tres meses",
+        "Lo que se decidió, escrito por él en pocas líneas, con para qué es el resumen y quién lo lee, sin nombres",
+        "Nada de contexto: que el agente le vaya preguntando lo que necesite saber a medida que escribe el resumen"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que la tarea necesita, escrito por él: qué se decidió, para qué es el resumen y quién lo lee. La conversación entera trae datos de otras familias que la tarea no necesita, y eso no se da: es la primera pregunta de la ficha del tramo anterior. Además, en tres meses de mensajes hay propuestas que se descartaron, y quien no estuvo no sabe cuáles quedaron firmes: puede resumir como decidido lo que se discutió y se dejó. Esperar que el agente pregunte es el error contrario: lo que no está en el pedido, no lo tiene."
+    }
+  ]
+}

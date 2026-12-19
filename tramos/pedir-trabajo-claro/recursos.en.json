@@ -1,5 +1,5 @@
 {
-  "original": "9aa171af655f",
+  "original": "e2ee23012af0",
   "recursos": {
     "a2-prompts": {
       "titulo": "Prompt engineering overview",
@@ -8,6 +8,10 @@
     "o2-prompts": {
       "titulo": "Prompt engineering",
       "por_que": "How to give instructions, context and examples, and why to test again when the model or the request changes. The code part is optional."
+    },
+    "a2-buenas-practicas": {
+      "titulo": "Prompting best practices",
+      "por_que": "With an edition in Spanish in the same documentation. The general principles section suggests picturing the model as someone who knows a lot but is new to your place, proposes testing the request with a colleague who does not know the task, and advises explaining why you ask for each thing. The rest of the page is technical and changes with each model: take those principles."
     }
   }
 }

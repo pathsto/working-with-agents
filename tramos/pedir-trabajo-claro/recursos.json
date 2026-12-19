@@ -21,6 +21,17 @@
       "por_que": "En inglés. Cómo dar instrucciones, contexto y ejemplos, y por qué volver a probar cuando cambia el modelo o el pedido. La parte de código es opcional.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "a2-buenas-practicas",
+      "titulo": "Prompting best practices",
+      "autor": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en castellano en la misma documentación. La sección de principios generales propone imaginar al modelo como una persona que sabe mucho pero es nueva en tu lugar, sugiere probar el pedido con un compañero que no conozca la tarea y aconseja explicar por qué pedís cada cosa. El resto de la página es técnico y cambia con cada modelo: tomá esos principios.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }
