@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro de jubilados, el folleto. ¿Qué escribiste como línea para lo que se hace la primera clase?",
+      "opciones": [
+        "«No copies el ejemplo al pie de la letra: cada taller es distinto, así que adaptá bien cada descripción a lo que es su taller»",
+        "«La primera clase va con la línea de cada profesor, sin agregar qué empezás: el socio se anota por eso, y si no pasa, no vuelve»",
+        "«Sacá la frase de la primera clase en todas: es la que más se presta a inventar, y sin ella el folleto no promete nada que falte»"
+      ],
+      "correcta": 1,
+      "explicacion": "La línea que sirve dice de dónde sale el dato (la línea de cada profesor en la grilla), qué no se agrega (lo que «empezás») y por qué: el socio se anota por lo que promete el folleto, y si el jueves no hay agenda de contactos, se siente engañado. Con esa razón, quien recibe tampoco inventa una canción para el coro. «Adaptá cada descripción a su taller» suena bien, pero no dice qué hacer: quien recibe ya creía que estaba adaptando. Sacar la frase de la primera clase arregla el invento a costa de lo que más gustó de la descripción de tejido: saber qué vas a hacer. El error más probable es tratar un dato copiado como un problema de tono."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un consultorio odontológico le pide a un agente los mensajes de recordatorio de turno de la semana, con este ejemplo: «Hola, Carla: te esperamos el martes a las 17 con la doctora Paz. Si no podés venir, avisanos.» ¿Qué riesgo tiene el ejemplo así como está, y cómo se arregla?",
+      "opciones": [
+        "Ninguno: un ejemplo concreto, con nombre, día y doctora, es justamente lo que mejor le muestra a quien recibe el tono buscado",
+        "Que es corto: conviene un ejemplo más largo y completo, con más datos del turno, así quien recibe tiene de dónde tomar el patrón",
+        "Que el nombre, el día y la doctora se pueden colar en otros mensajes: se marcan como lugares a completar y de dónde salen"
+      ],
+      "correcta": 2,
+      "explicacion": "En el ejemplo hay forma (el saludo, el orden, el «avisanos») y hay datos de un turno (Carla, el martes, la doctora Paz). Quien recibe no sabe cuáles son cuáles: puede mandar a todos con la doctora Paz, aunque la mitad de los turnos sean con otro odontólogo. Se arregla marcando los datos como lugares para completar, por ejemplo [nombre], [día y hora], [profesional], y diciendo que salen de la agenda. Es cierto que un ejemplo concreto muestra bien el tono: el problema no es que sea concreto, sino que nadie dijo qué parte es tono. Y uno más largo trae más datos para copiar, no menos."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del centro de jubilados. El profesor de coro también escribió una descripción que gustó: «Coro, con Hugo. Viernes de 16 a 18. Para quienes ya cantaron en algún coro. En la primera clase hacemos una prueba de voz corta para saber en qué cuerda vas.» ¿Qué ganás si la agregás como segundo ejemplo, junto a la de tejido? ¿Alcanza con los dos ejemplos, o igual hacen falta las líneas de qué tomar y de dónde sale cada dato?",
+      "respuesta_modelo": "Gano que quien recibe ve qué cambia de un taller a otro. Con los dos ejemplos, lo que se repite es el orden, el largo y el trato de vos: eso es la forma. Lo que cambia es lo que hay que traer (en tejido, agujas y lana; en coro, nada, y no aparece la frase), si hace falta experiencia y qué se hace la primera clase: eso sale de cada taller. Con un solo ejemplo, todo parecía receta. Igual dejo las dos líneas, porque dos ejemplos no cubren todos los casos: el taller de celular pide traer algo que no es material de trabajo, el propio celular cargado, y ninguno de los dos ejemplos muestra eso. Y antes de agregarlo compruebo que el de coro cumple las restricciones: tiene 31 palabras y ninguna palabra difícil.",
+      "explicacion": "Ejemplos variados muestran qué es patrón y qué es dato de cada caso: es lo que aconsejan las dos guías. El segundo ejemplo sirve porque es distinto en lo que importa: no pide traer nada y pide experiencia. Si agregaras otro igual al de tejido, con materiales y para principiantes, la receta quedaría más fuerte, no más clara. El error más común es creer que con más ejemplos ya no hace falta decir nada: los ejemplos muestran, pero no dicen de dónde sale cada dato. Y cada ejemplo nuevo se revisa contra las restricciones, como cualquier parte del pedido."
+    }
+  ]
+}

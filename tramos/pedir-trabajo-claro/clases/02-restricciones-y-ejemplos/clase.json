@@ -1,0 +1,131 @@
+{
+  "id": "pedir-trabajo-claro/02",
+  "titulo": "Restricciones y ejemplos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: escribir un pedido con las cuatro cosas que quien recibe no sabe (para qué es, para quién es, qué ya está decidido y lo que en tu lugar «todos saben»), cada instrucción con su porqué, y distinguir si un resultado malo vino del trabajo, de un contexto que faltó o de un contexto equivocado.",
+    "Del tramo Elegir qué delegar: decidir qué datos se le dan a un agente y cuáles no, y pedir el resultado en una forma que se pueda comprobar."
+  ],
+  "entender": [
+    "Qué es una restricción en un pedido (un límite del resultado que sale de tu situación: dónde va, quién lo lee, qué ya se decidió, qué no se toca) y por qué «corto» o «claro» no lo son hasta que dicen una medida y de dónde sale.",
+    "Para qué sirve un ejemplo en un pedido (mostrar la forma, el tono y el orden que cuesta describir) y qué riesgo trae: quien recibe copia también lo que no querías, por eso el pedido dice qué tomar del ejemplo y de dónde sale cada dato.",
+    "Cuándo un problema del resultado se arregla con una restricción, cuándo con un ejemplo y cuándo con un dato que faltaba."
+  ],
+  "construir": {
+    "que": "Tu pedido de la clase 1, con sus restricciones (cada una con su medida y de dónde sale) y un ejemplo con lo que hay que tomar de él y lo que no, probado para ver qué se copia del ejemplo.",
+    "comprobar": "Antes de usar el pedido, escribí qué resultado esperás y qué creés que se va a copiar del ejemplo. Después pasalo por la vía que elijas: con tu agente, o dándoselo a otra persona para que escriba una sola parte, o marcando vos en el ejemplo cada rasgo como «se copia» o «no se copia». Contrastá además tu pedido de las reseñas de la biblioteca con la solución. Si una restricción no se puede cumplir sin adivinar, como «que sea corto», o si el ejemplo no cumple tus propias restricciones, el pedido falla en ese punto aunque el resultado parezca bueno."
+  },
+  "objetivos": [
+    "Convertir pedidos vagos como «corto» o «claro» en restricciones que se puedan cumplir sin adivinar, cada una con su medida y de dónde sale",
+    "Distinguir una restricción de un gusto, preguntando qué se rompe si no se cumple",
+    "Elegir un ejemplo para un pedido y escribir qué hay que tomar de él y de dónde sale cada dato",
+    "Comprobar antes de mandar un pedido que el ejemplo cumple las restricciones y no trae datos de otro caso",
+    "Decidir si un problema del resultado se arregla con una restricción, con un ejemplo o con un dato que faltaba"
+  ],
+  "requiere": ["pedir-trabajo-claro/01"],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "a2-buenas-practicas",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. De acá salen el consejo de decir qué formato y qué restricciones querés, el de decir qué hacer en vez de qué no hacer, y lo que la clase usa de los ejemplos: que muestran forma, tono y estructura, y que conviene que sean parecidos a tu caso y variados para que no se copie lo que no querías."
+    },
+    {
+      "ref": "o2-prompts",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale qué es pedir con ejemplos (*few-shot*): unos pocos ejemplos de entrada y resultado, de los que el modelo toma el patrón, con el consejo de que muestren casos variados. La parte de código no hace falta."
+    },
+    {
+      "ref": "a2-prompts",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Una página corta que pide tener, antes de escribir el pedido, una definición de qué cuenta como éxito y una manera de probarla. Es lo que viene en la clase 3: cuándo está terminado."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El folleto de los talleres (10 min)",
+      "texto": "Caso propio y ficticio. Estás en la comisión del centro de jubilados de tu barrio, que tiene 180 socios, la mayoría de entre 65 y 90 años. Hay que hacer el folleto de los 8 talleres del segundo cuatrimestre: una descripción por taller. La comisión ya armó la grilla, que dice para cada taller el día, el horario, quién lo da, qué hay que traer y qué se hace la primera clase. El folleto es una hoja A4 impresa de las dos caras, con letra de 14 puntos como mínimo, porque muchos socios leen con dificultad: con esa letra entran 8 descripciones de hasta 40 palabras cada una. En el folleto anterior, cada profesor escribió la suya a su manera: unas tenían 15 palabras y otras 90, y no entraban en la hoja; la del taller de celular usaba «app» y «descargar» sin explicarlas, y varios socios dijeron que no se anotaban porque «eso no es para mí». A todos les gustó la descripción del taller de tejido, que escribió la profesora: «Tejido, con Marta. Martes de 15 a 17. En la primera clase aprendés a montar los puntos y empezás tu bufanda. Traé dos agujas del número 5 y un ovillo de lana gruesa. No hace falta saber tejer.» Le vas a pedir las 8 descripciones a un agente de IA, con la grilla adjunta. Escribí en un papel qué le pedís sobre cómo tienen que ser las descripciones, si le pasás la de tejido y qué le decís de ella. Después anotá qué creés que va a salir mal y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de la clase 1 y del tramo anterior (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Lo que limita el resultado (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "La placa, la hoja y el menú (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Lo que un ejemplo muestra y lo que se copia (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La primera clase, el turno y la receta (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "¿Restricción, ejemplo o un dato que faltaba? (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El largo, el tono y la cuota (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Lo que se copia de tu ejemplo (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate dos cosas: si quien recibe puede cumplir la restricción sin adivinar, y qué copiaría del ejemplo si nadie le dice qué tomar. Cuando una afirmación dice que algo no hace falta, fijate qué pasaría en el folleto si lo sacás.",
+      "titulo": "Los consejos de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

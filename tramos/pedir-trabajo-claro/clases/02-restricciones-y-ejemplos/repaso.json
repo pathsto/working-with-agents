@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En el pedido de la lista de materiales para pintar un aula, la directora de una escuela escribió «nada de pintura al aceite». ¿Qué cambia si agrega «porque los chicos vuelven al aula al día siguiente»?",
+      "opciones": [
+        "Nada que importe: la regla ya estaba escrita en el pedido, y quien recibe la iba a cumplir igual con la razón o sin ella",
+        "Que quien recibe puede aplicar la razón a lo que no estaba escrito: deja afuera también barnices y solventes de olor fuerte",
+        "Que conviene escribir la regla en mayúsculas y al principio del pedido, así se ve más clara y quien recibe no la pasa por alto"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la razón, quien recibe sabe qué se busca: que el aula se pueda usar al día siguiente. Entonces deja afuera también el barniz y los solventes de olor fuerte, y elige productos que se secan rápido, aunque nadie los nombró. Sin la razón, cumple la regla y nada más: no usa pintura al aceite, y quizás pone un barniz que tarda dos días en perder el olor. Las mayúsculas suben el tono, pero no dicen por qué: insistir no es explicar. Lo que había que mirar es si la instrucción dice qué cambia para quien recibe, no si se ve fuerte."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un padre le pide a un agente «el texto para la rifa de la cooperadora». Vuelve un texto prolijo con tres premios y un precio del número que nadie decidió. ¿Qué fue y dónde se arregla?",
+      "opciones": [
+        "Falló el agente: tendría que haber preguntado los premios y el precio antes de escribir; se le pide de nuevo con más cuidado",
+        "Falló el trabajo, pero se arregla rápido: se corrigen a mano los premios y el precio en el texto que volvió, y se publica",
+        "Faltó contexto: el pedido no decía premios, precio ni para qué es la plata; se agregan y se pide o se corrige de nuevo"
+      ],
+      "correcta": 2,
+      "explicacion": "Faltó contexto. Releé el pedido como quien lo recibió: no dice los premios, el precio ni para qué se junta la plata. Con eso, lo razonable era poner lo habitual en una rifa, y otra persona con el mismo pedido habría hecho lo mismo. Se arregla en el pedido: los datos decididos tal cual, para qué es y quién lo lee; después se pide de nuevo o se corrige el texto. Esperar que el agente pregunte es contar con algo que no pasa: lo que no está en el pedido, no lo tiene. Y corregir a mano solo el texto sirve para esta rifa: la próxima vuelve igual."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una vecina le pide a un agente que pase a una planilla los 60 recibos de luz de un edificio, que tiene escaneados, con el número de departamento, el período y el monto. Comprobar cada fila buscando su recibo entre los escaneos le lleva casi lo mismo que pasarla a mano. ¿Qué cambia en el pedido?",
+      "opciones": [
+        "Que cada fila lleve el número de página del escaneo, en el mismo orden de los recibos, para comprobarla lado a lado",
+        "Que el agente revise él mismo cada fila dos veces antes de devolverla, así ella puede comprobar solo una muestra",
+        "Nada: si comprobar cuesta lo mismo que hacer, no conviene delegarlo, y la planilla la arma ella sola a mano"
+      ],
+      "correcta": 0,
+      "explicacion": "Se cambia la forma del pedido para que comprobar sea más barato: con el número de página y el mismo orden, cada fila se compara al lado de su recibo sin buscarlo. Es una restricción de forma con su razón, y la razón es la revisión. Que el agente se revise solo no es una comprobación: es preguntarle dos veces a la misma fuente, y una muestra dice cuántas filas fallan, no cuáles. Dejar de delegar sin mirar la forma es rendirse antes de tiempo: cuando comprobar cuesta casi lo mismo que hacer, primero se busca una forma de pedirlo que se compruebe rápido."
+    }
+  ]
+}

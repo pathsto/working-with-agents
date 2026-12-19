@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una cooperativa de agua le pide a un agente el aviso de un corte programado, que se manda a los socios por mensaje de texto. El sistema que usa la cooperativa corta en dos los mensajes de más de 160 caracteres, y la segunda parte a veces llega horas después. ¿Qué conviene poner en el pedido sobre el largo?",
+      "opciones": [
+        "«Que sea muy breve y vaya bien al grano, porque nadie lee los mensajes largos», así quien recibe sabe que el aviso tiene que ser corto",
+        "El aviso de corte de la empresa de luz como ejemplo, con «escribilo como este», así quien recibe ve el largo que tiene que tener",
+        "«Hasta 160 caracteres, porque el sistema corta los más largos y la segunda parte llega tarde»; y en esos 160, el día y el horario"
+      ],
+      "correcta": 2,
+      "explicacion": "Una medida que se cumple sin adivinar, con de dónde sale: el sistema corta a los 160 caracteres. Con la razón, quien recibe entiende además que lo importante tiene que entrar en esos 160, no quedar para una segunda parte que llega tarde. «Muy breve» no dice dónde está el límite: un aviso de 200 caracteres puede parecerle breve a quien lo escribe. El aviso de la empresa de luz muestra un largo, pero no el de este sistema, y trae sus datos y su forma sin que nadie diga qué tomar. Lo que se puede medir, se mide."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una profesora le pide a un agente cinco consignas para un trabajo práctico de 4.º año, y como ejemplo pega una consigna que le salió bien en 2.º año, sobre la Revolución de Mayo. Vuelven cinco consignas con el vocabulario de 2.º año, y cuatro son sobre la Revolución de Mayo. ¿Qué pasó y cómo se arregla?",
+      "opciones": [
+        "El ejemplo trajo su tema y su nivel como si fueran forma: el pedido dice qué tomar de él y que tema y nivel salen del programa de 4.º",
+        "Faltó una restricción de nivel: se agrega «que las consignas sean más difíciles que la del ejemplo», y se le pide de nuevo al agente",
+        "El problema es el ejemplo en sí: con un ejemplo, un agente siempre copia de más; conviene sacarlo y describir la consigna con palabras"
+      ],
+      "correcta": 0,
+      "explicacion": "Con un solo ejemplo, todo parece patrón: el tema y el nivel de la consigna de 2.º año eran datos de ese caso, y quien recibe los tomó como forma. Se arregla diciendo qué tomar del ejemplo (cómo está armada la consigna: qué se pide, en qué orden, qué se entrega) y de dónde salen los datos: los temas y el nivel, del programa de 4.º, que va adjunto. «Más difíciles» no dice cuánto ni en qué, y no trae los temas. Sacar el ejemplo pierde lo que sí funcionó: la forma de la consigna. El problema no es usar un ejemplo, sino no decir qué parte es la forma."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una mutual pide a un agente 30 respuestas para las preguntas frecuentes de su sitio. El pedido dice «cada respuesta, hasta tres renglones, porque se tienen que leer en el celular sin abrir nada», y el ejemplo que adjunta tiene dos renglones. Vuelven 29 respuestas bien y una de seis renglones. ¿Qué fue y qué hacés?",
+      "opciones": [
+        "Faltó contexto: el pedido no explicaba bien por qué tres renglones; se agrega más razón y se piden de nuevo las 30 respuestas",
+        "Falló el trabajo: el pedido y el ejemplo decían lo mismo; se corrige esa respuesta y se miden todas antes de publicarlas",
+        "El ejemplo estaba mal: con dos renglones, quien recibe no sabía si el límite era dos o tres; se cambia por uno de tres renglones"
+      ],
+      "correcta": 1,
+      "explicacion": "Falló el trabajo. Releé el pedido como quien lo recibió: la restricción tiene medida y razón, y el ejemplo la cumple. Con eso se podía hacer bien. Se corrige esa respuesta y, como pasó una vez, se miden las 30 antes de publicar. Alargar la razón no cambia nada: ya estaba. Y un ejemplo de dos renglones no contradice un límite de tres: cumplir una restricción no obliga a llegar justo al límite. El error más probable es reaccionar a cualquier resultado malo tocando el pedido, cuando el pedido estaba bien."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé al folleto del centro de jubilados. Esta vez las descripciones no las escribe un agente: la comisión le pide a cada uno de los 8 profesores que escriba la de su propio taller, con la grilla y la descripción de tejido como ejemplo. Cada profesor conoce bien su taller, pero no sabe cómo es la hoja ni qué escriben los demás. ¿Qué de tu pedido cambia y qué tiene que quedar, y por qué? ¿Qué predecís que va a pasar y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Cambia de dónde viene el riesgo. Con un agente, el riesgo era que copiara datos del ejemplo; cada profesor conoce su taller, así que es difícil que el de coro ponga «traé dos agujas». Igual dejo la línea de que los datos salen de la grilla, porque un profesor puede escribir el horario que le parece y no el decidido. El riesgo nuevo es que cada uno escriba a su manera, como en el folleto anterior: por eso la restricción de 40 palabras con su porqué (la hoja y la letra) y la de las palabras de todos los días pesan más que antes, porque ninguno ve las otras siete. El ejemplo de tejido sirve para que las 8 tengan el mismo orden y el mismo trato, con la línea de qué tomar. Predigo datos más precisos y largos más dispares. Me haría cambiar de idea que vuelvan las 8 dentro de las 40 palabras y con el mismo orden: entonces el ejemplo alcanzaba. O que alguna traiga un dato distinto de la grilla: entonces hay que comprobar los datos uno por uno contra la grilla, como con un agente.",
+      "explicacion": "Lo que cambió es quién recibe, y son ocho personas que no se ven entre sí. Las restricciones y el ejemplo no dependen solo de la tarea: dependen de qué sabe y qué no sabe quien recibe. Un profesor sabe su taller (los datos copiados del ejemplo son menos probables) y no sabe la hoja ni a los demás (el largo y el orden son más probables de fallar). El error más común es sacar las restricciones porque «son personas y entienden»: fue con personas que el folleto anterior salió de 15 a 90 palabras. Otro error es sacar la línea de la grilla porque cada uno sabe su horario: lo decidido se escribe tal cual aunque quien recibe crea saberlo."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una asociación de inquilinos quiere que un agente prepare borradores de respuesta a las consultas que llegan, y piensa pegar como ejemplos tres respuestas que ya mandó, con el nombre, la dirección y el monto del alquiler de cada inquilino. ¿Qué le conviene hacer?",
+      "opciones": [
+        "Pegarlas tal cual: son ejemplos reales del mismo trabajo, que es lo más parecido al caso que se puede conseguir para un agente",
+        "No usar ejemplos: como las respuestas reales tienen datos de personas, no sirven, y conviene describir el tono con palabras",
+        "Usarlas con nombre, dirección y monto cambiados por inventados o por lugares para completar, y decir qué tomar de ellas"
+      ],
+      "correcta": 2,
+      "explicacion": "Las tres respuestas sirven como ejemplo: muestran el tono y el orden de lo que la asociación manda, y son variadas. Pero traen datos de personas que la tarea no necesita, y eso no se da, como viste en el tramo anterior. Además, esos datos se pueden colar en los borradores nuevos. Se cambian por inventados o por lugares para completar, como [nombre] o [monto], y se dice qué tomar de cada respuesta. Pegarlas tal cual confunde un ejemplo parecido con uno que se puede compartir. Y descartarlas pierde lo que mejor muestra cómo responde la asociación: el problema son los datos, no los ejemplos."
+    }
+  ]
+}
