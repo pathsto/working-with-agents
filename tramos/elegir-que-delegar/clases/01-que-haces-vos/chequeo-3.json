@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del club, parte 4: armar la lista de los 157 socios con correo. ¿Dónde la pusiste en tu papel?",
+      "opciones": [
+        "Delegás y revisás: el agente filtra el padrón y vos comprobás que la lista tenga 157 correos",
+        "Decidís vos: a quién se invita a la asamblea lo decide la comisión, no un agente",
+        "No se delega: el padrón tiene teléfonos y deudas de 180 personas, y filtrarlo son pasos fijos"
+      ],
+      "correcta": 2,
+      "explicacion": "No se delega. Para hacerla, el agente necesitaría el padrón, con teléfonos y deudas de 180 personas que no te dieron permiso para compartirlos: la primera pregunta ya la descarta. Además no hace falta un agente: filtrar la planilla por la columna de correo son pasos fijos. Contar 157 tampoco sería una buena revisión: podés tener 157 correos y que uno sea de alguien que ya no es socio. Y a quién se invita no se decide acá: van todos los socios, lo dice el padrón; la parte es solo armar la lista."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del club, parte 6. Llega la consulta «¿A qué hora es la asamblea y dónde?». ¿Qué hacés?",
+      "opciones": [
+        "Que conteste con un texto que escribiste y aprobaste antes, y revisás que lo use solo ahí",
+        "La contestás vos siempre: cualquier respuesta a un socio es un correo que no se puede retirar",
+        "Que el agente conteste como le parezca, porque es una pregunta simple y el dato está en la invitación"
+      ],
+      "correcta": 0,
+      "explicacion": "Con el texto que aprobaste. La respuesta ya está decidida y es igual para todos: sábado a las 10, en el salón. Si vos escribiste el texto, lo que se envía ya pasó por tu aprobación; lo que queda por revisar es que el agente lo use en las consultas que corresponde. Contestar vos cada una también funciona, pero no hace falta: lo que no se deshace es mandar algo no aprobado, y acá el texto ya lo está. Dejar que conteste libremente es lo contrario: cada respuesta sería un texto nuevo, enviado sin revisar."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Caso del club, parte 6. Llega la consulta «¿Puedo votar si debo tres cuotas?». ¿Qué hacés?",
+      "opciones": [
+        "Delegás y revisás: el estatuto es público, el agente lo lee y vos leés la respuesta antes de mandarla",
+        "No la delegás: hay que mirar la deuda de esa persona y aplicar el estatuto a su caso",
+        "La delegás: el agente busca al socio en el padrón y le contesta según lo que diga la columna de cuotas"
+      ],
+      "correcta": 1,
+      "explicacion": "No la delegás: va a decidís vos. Es una decisión sobre una persona concreta: hay que mirar su deuda real y aplicar el estatuto a su caso, y quien responde se hace cargo de esa respuesta. Además, el agente necesitaría los datos de deuda del padrón. Que el estatuto sea público no alcanza: la regla general sí se puede leer, pero aplicarla a alguien es otra cosa. Y buscar en el padrón para contestarle le da al agente justo los datos que no se le dan."
+    }
+  ]
+}

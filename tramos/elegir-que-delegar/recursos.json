@@ -12,6 +12,17 @@
       "revisado": null
     },
     {
+      "id": "a1-agentes",
+      "titulo": "Building effective agents (2024)",
+      "autor": "Erik S. y Barry Zhang, Anthropic",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Distingue los flujos de pasos fijos de los agentes que deciden sus propios pasos, y recomienda empezar por la solución más simple. Escrito para quien construye sistemas: tomá la distinción y sus costos.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "metr-2025",
       "titulo": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (2025)",
       "autor": "Joel Becker, Nate Rush, Beth Barnes y David Rein, METR",

@@ -20,7 +20,8 @@
   "clases": [
     {
       "numero": 1,
-      "titulo": "Qué hacés vos y qué hace el agente"
+      "titulo": "Qué hacés vos y qué hace el agente",
+      "carpeta": "01-que-haces-vos"
     },
     {
       "numero": 2,

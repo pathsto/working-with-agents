@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Alquilás un departamento y la inmobiliaria te escribió proponiendo renovar el contrato con un aumento. Tenés un agente con acceso a tu correo. ¿Cómo repartís la respuesta?",
+      "opciones": [
+        "Delegás y revisás: el agente contesta aceptando y vos leés la respuesta en la carpeta de enviados",
+        "El agente prepara un borrador; el aumento lo decidís vos y el envío espera tu aprobación",
+        "No usás el agente para nada: los temas de contratos nunca se tocan con un agente de IA"
+      ],
+      "correcta": 1,
+      "explicacion": "Borrador del agente, decisión y envío tuyos. Aceptar un aumento es una decisión tuya y te compromete; además, un correo enviado no se retira. Leer la respuesta después de mandarla no revisa nada: ya aceptaste. Prohibir el agente por completo no hace falta: redactar un borrador que vas a leer y corregir no decide ni compromete nada. Lo que había que separar es la parte que decide y la que no se deshace de la que solo prepara."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un comedor comunitario anotó a mano en un cuaderno 60 donaciones recibidas: alimento, cantidad y fecha, sin nombres. Le pide a un agente que las pase a una planilla. ¿Cuál es una revisión que sirve?",
+      "opciones": [
+        "Contar que la planilla tenga 60 filas, una por cada donación anotada en el cuaderno",
+        "Pedirle al agente que relea el cuaderno entero y confirme que copió todo bien",
+        "Comparar cada fila de la planilla con su renglón del cuaderno: alimento, cantidad y fecha"
+      ],
+      "correcta": 2,
+      "explicacion": "Fila por fila contra el cuaderno. Cada comparación se contesta con sí o no y usa algo que no hizo el agente. Contar 60 filas solo prueba que hay 60: una cantidad mal copiada o una fecha cambiada pasan igual. Pedirle al agente que confirme es preguntarle dos veces a la misma fuente. Fijate que acá la tarea sí se puede delegar: no hay datos de personas y copiar se revisa contra el original, aunque revisar todas las filas lleve un rato."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Das clases y tenés que escribir cartas de recomendación para tres ex alumnos. Pensás darle a un agente sus legajos, con notas, faltas y observaciones, para que redacte las cartas. ¿Qué conviene?",
+      "opciones": [
+        "Así no: escribí vos qué decir de cada uno, sin datos que los identifiquen, y delegá solo la redacción",
+        "Delegás y revisás: le das los legajos completos y leés con cuidado cada carta antes de firmarla",
+        "Decidís vos todo: una carta de recomendación es personal y no se escribe con ayuda de nadie"
+      ],
+      "correcta": 0,
+      "explicacion": "Así no, pero se puede con otro reparto. La primera pregunta, qué tendrías que darle, descarta pasar los legajos: son datos de tus ex alumnos y no te dieron permiso para compartirlos. Leer las cartas antes de firmarlas no arregla eso: los datos ya salieron. Pero la carta no está prohibida: qué decir de cada persona lo decidís vos, y con eso escrito sin datos que identifiquen a nadie, la redacción se puede delegar y revisar. Partir la tarea es lo que destraba el caso."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda de la práctica. Volvé a la escuela de música. Ahora el agente no puede mandar nada: solo deja el aviso en un borrador, y quien está en la secretaría de la escuela lo lee y lo manda al grupo. ¿Dónde va ahora la parte d, quién aprueba el envío y qué tendrías que comprobar? ¿Qué evidencia te haría cambiar esa decisión?",
+      "respuesta_modelo": "La parte del agente pasa a ser solo preparar el borrador: delegás y revisás. El envío lo aprueba quien está en la secretaría, que pasa a ser quien decide antes de lo que no se deshace. Hay que comprobar que esa persona sepa que está aprobando, no solo reenviando: que tenga los horarios aprobados para comparar y que lea el texto antes de mandarlo. Cambiaría la decisión si viera que el borrador se reenvía sin leerlo, por ejemplo si el mensaje sale minutos después de que el agente lo deja, siempre igual a como lo dejó: entonces la aprobación no existe y hay que volver a ponerla en otra persona o en otro momento.",
+      "explicacion": "Lo que cambió es quién tiene en la mano la acción que no se deshace. La pregunta sigue siendo la misma, ¿se puede deshacer?, pero la aprobación se mudó a otra persona. Una aprobación solo cuenta si quien aprueba compara con algo y puede decir que no; si el paso se volvió automático, el envío quedó sin revisión aunque haya una persona en el medio."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Cada primer día del mes, un club manda el mismo recordatorio de cuota, con el mismo texto, a la misma lista de socios. ¿Qué conviene usar?",
+      "opciones": [
+        "Un agente de IA, porque puede decidir cada mes cuál es el mejor momento para mandarlo",
+        "Nada automático: cada envío tiene que hacerlo una persona, a mano, todos los meses",
+        "Un envío programado: texto, lista y fecha son siempre iguales; no hay nada que decidir"
+      ],
+      "correcta": 2,
+      "explicacion": "Un envío programado. Un agente sirve cuando hay pasos que decidir; acá no hay ninguno: mismo texto, misma lista, misma fecha. Si alcanza con pasos fijos, un agente suma costo y la posibilidad de errores sin agregar nada. Hacerlo a mano cada mes tampoco es necesario: el texto y la lista ya se aprobaron una vez, y lo que hay que revisar es que la lista siga al día."
+    }
+  ]
+}
