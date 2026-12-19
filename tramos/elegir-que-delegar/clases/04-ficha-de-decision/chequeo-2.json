@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro de jubilados, parte 5: el aviso a los socios. ¿Qué escribiste en «cómo se revisa»?",
+      "opciones": [
+        "La comisión lo lee antes de mandarlo y da el visto bueno si se entiende bien, es claro y suena amable para los 210 socios del centro",
+        "El agente lo relee, confirma que las fechas sean las del acta de la comisión y después lo manda al grupo de los 160",
+        "Vos, antes de mandarlo: ¿las fechas de cierre son las que aprobó la comisión?, contra el acta; el envío al grupo lo aprobás vos"
+      ],
+      "correcta": 2,
+      "explicacion": "Vos, con una pregunta de sí o no contra el acta, antes de mandar; y el envío, en otra fila, con tu aprobación. Así el lector puede contestar quién decide si sirve (vos) y cómo (las fechas contra el acta). Un mensaje al grupo llega a 160 personas a la vez y no se retira: por eso la parte se parte, y redactar va a delegás y revisás mientras que mandar va a aprobás vos. La copia para la cartelera sale del mismo texto revisado. «Que se entienda y suene amable» no se contesta con sí o no: un aviso amable puede tener mal la fecha. Que el agente confirme las fechas es preguntarle dos veces a la misma fuente, y además manda él."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le das tu ficha a una compañera sin explicarle nada. En una fila que dice solo «Resumen de la reunión: lo hace el agente; se revisa», ella contesta: «Lo revisa la secretaria, comparándolo con sus notas». ¿Qué concluís?",
+      "opciones": [
+        "Que esa fila pasa la prueba, porque tu compañera supo decir quién revisa el resumen y contra qué se compara",
+        "Que esa fila falla: la respuesta sale de lo que tu compañera supuso, no de lo que está escrito, y la completás",
+        "Que la prueba no sirve con ella, porque conoce cómo trabaja el equipo y no lee la ficha como un lector de afuera"
+      ],
+      "correcta": 1,
+      "explicacion": "La fila falla, aunque la respuesta suene razonable. La prueba pide contestar solo con lo escrito, y «se revisa» no dice quién, ni qué pregunta, ni contra qué. Tu compañera completó el hueco con lo que sabe del equipo: mañana otra persona lo completaría distinto, y quizá nadie lo revisaría. Es el error más probable: tomar una buena respuesta del lector como prueba de que la ficha está bien. Lo que hay que mirar es de dónde salió la respuesta. Que conozca al equipo no invalida la prueba: por eso se le pide que diga «no lo dice» cuando no está escrito."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. En la ficha de una liga de fútbol infantil, una fila dice: «Calendario de partidos del torneo: lo arma el agente con la planilla de canchas reservadas y la lista de equipos; control: revisarlo bien». Reescribí la revisión para que pase la prueba del lector.",
+      "respuesta_modelo": "La coordinadora del torneo, antes de publicarlo: ¿cada partido tiene una fecha, una hora y una cancha que figuran en la planilla de reservas, y ningún equipo juega dos veces el mismo día?, contra la planilla de canchas reservadas y la lista de equipos.",
+      "explicacion": "La revisión nueva dice las cuatro cosas: quién (la coordinadora), qué pregunta de sí o no, contra qué (la planilla y la lista, que no hizo el agente) y antes de qué (publicar). «Revisarlo bien» no le dice nada al lector: no sabe quién, ni qué mira. Si escribiste «revisar que no haya errores», todavía no se contesta con sí o no: falta decir qué error y contra qué se busca."
+    }
+  ]
+}

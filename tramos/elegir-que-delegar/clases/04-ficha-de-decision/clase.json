@@ -1,0 +1,136 @@
+{
+  "id": "elegir-que-delegar/04",
+  "titulo": "La ficha de decisión",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1: repartir las partes de una tarea en decidís vos, delegás y revisás, y no se delega, con las cuatro preguntas, y escribir una revisión que se contesta con sí o no.",
+    "De la clase 2: elegir la forma de cada parte delegada (pasos fijos, pasos fijos con un paso de IA o un agente) y escribir los cuatro límites de un agente.",
+    "De la clase 3: hacer la cuenta completa de una parte delegada, elegir entre revisar todo, una muestra o solo lo que vas a usar, y diseñar una prueba chica."
+  ],
+  "entender": [
+    "Cómo se juntan en una sola ficha las decisiones de las clases 1 a 3, en un orden que no se saltea ninguna.",
+    "Por qué una ficha sirve solo si otra persona, sin explicaciones, puede decir quién decide si cada resultado sirve y cómo, y por qué hay que volver a mirarla cuando cambia la relación entre las partes."
+  ],
+  "construir": {
+    "que": "La ficha de decisión completa de tu tarea real: cada parte en su columna, con la pregunta que la decide, su forma, cómo se revisa (quién, qué pregunta, contra qué y antes de qué) y su cuenta, probada con un lector que no conoce la tarea.",
+    "comprobar": "Dale la ficha a otra persona sin explicarle nada y pedile que diga, solo con lo escrito, quién decide si el resultado de cada parte delegada sirve y cómo. Si no tenés a quién, hacé la prueba vos al día siguiente y anotá que es una prueba más débil. Contrastá además tu ficha de la cooperativa con la solución. Si en alguna parte delegada el lector no lo puede decir con lo escrito, o si una acción que no se puede deshacer quedó del lado delegado sin aprobación, la ficha falla aunque la tarea haya salido bien."
+  },
+  "objetivos": [
+    "Armar una ficha de decisión completa para una tarea, con una razón para cada parte",
+    "Aplicar en orden las cinco preguntas de la ficha: qué le das, de quién es la decisión, qué forma, cómo se revisa y cuánto cuesta, y si se puede deshacer",
+    "Escribir cada revisión con quién revisa, qué pregunta de sí o no hace, contra qué y antes de qué",
+    "Comprobar una ficha con un lector que no conoce la tarea y corregir las filas que no puede contestar",
+    "Identificar qué filas de una ficha cambian cuando cambia el material, quien decide, lo que puede hacer el agente o un resultado ya revisado"
+  ],
+  "requiere": ["elegir-que-delegar/03"],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "o1-guia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen el control de una persona antes de una acción que no tiene vuelta atrás o arriesga mucho, como un pago, y la idea de comprobar primero si alcanza con pasos fijos."
+    },
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen buscar la solución más simple que funcione, ponerle al agente una condición para parar y medir cómo funciona para volver a ajustar."
+    },
+    {
+      "ref": "metr-2025",
+      "grupo": "base",
+      "para_que": "En inglés. La página del ensayo de la clase 1 hoy avisa que sus resultados quedaron desactualizados: un ejemplo de que una conclusión cuidadosa también vale por ahora."
+    },
+    {
+      "ref": "metr-2026",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Los mismos autores cuentan por qué tuvieron que cambiar su prueba en 2026: muchos programadores ya no querían trabajar sin IA, y eso torcía la medición. Sirve para ver cómo un cambio alrededor obliga a revisar lo que ya estaba decidido."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El techo del centro de jubilados (10 min)",
+      "texto": "Caso propio y ficticio. Estás en la comisión de un centro de jubilados de barrio, a cargo de la tesorería. El techo del salón se llueve y hay que arreglarlo antes del invierno. Hay tres presupuestos en PDF, y tenés un agente de IA que lee archivos PDF, escribe textos, busca en internet y manda correos y mensajes desde la cuenta del centro; no tiene acceso a la cuenta del banco. Hay que comparar los presupuestos, elegir la empresa, pedirles aclaraciones, transferir el anticipo, avisar a los 210 socios que el salón cierra tres semanas y conseguir otro lugar para los talleres mientras dure la obra. Armá en un papel tu ficha de decisión: qué hacés vos, qué delegás y qué no se delega, con una razón para cada parte y cómo revisarías lo delegado. ¿Qué te haría cambiar de idea? Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de las clases 2 y 3 (5 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "La ficha completa (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Presupuestos, consultas y anticipo (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Una ficha que se entiende sin vos (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El aviso y el lector (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Cuando cambia la relación entre las partes (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El presupuesto corregido y el permiso nuevo (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Tu ficha de decisión (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Hacé las cinco preguntas en orden para cada afirmación. Cuando una afirmación dice quién decide, cómo se revisa o qué hace el agente, fijate si lo que describe lo cumple de verdad o solo lo nombra.",
+      "titulo": "La ficha que armó otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una cooperativa pasa a una planilla los 120 tickets de gastos del mes, que tiene en fotos. A mano lleva unos 2 minutos por ticket; comprobar una fila buscando su foto, cerca de 1 minuto y 45 segundos. ¿Conviene delegarlo en un agente?",
+      "opciones": [
+        "Sí, y mucho: el agente pasa los 120 tickets en unos minutos y le ahorra a la cooperativa casi cuatro horas de trabajo",
+        "Sí, si se revisan 12 filas al azar en lugar de las 120, porque comprobarlas todas se come el ahorro de delegarlo",
+        "Así pedido, apenas; conviene si se pide cada fila con su número de foto y en el mismo orden, y se revisan las 120"
+      ],
+      "correcta": 2,
+      "explicacion": "Así pedido, casi no ahorra: unos 5 minutos para pedirlo y 210 para comprobar las 120 filas buscando cada foto, contra 240 a mano. La salida es cambiar la forma del pedido, no sacar la revisión: con el número de foto en cada fila y en el mismo orden, se compara lado a lado en unos 30 segundos por fila, cerca de 65 minutos más las correcciones. Se revisan las 120 porque son gastos de la cooperativa y cada ticket puede estar mal por su cuenta. Mirar solo lo que tarda el agente es el error de la clase 3; una muestra dice cuántas filas fallan, no cuáles."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Desde que usa un agente para el boletín mensual de una biblioteca popular, quien lo arma dice que «le lleva la mitad». ¿Cómo se comprueba?",
+      "opciones": [
+        "Con una prueba chica: criterio escrito antes; en dos boletines, la mitad de las secciones a mano y la otra con el agente, con reloj",
+        "Preguntándole cuánto tardaba antes de usar el agente: si ahora le lleva la mitad de lo que recuerda, el ahorro ya está comprobado",
+        "No hace falta comprobarlo: si lo usa todos los meses y nota que le lleva la mitad, la experiencia de varios meses ya es una medición"
+      ],
+      "correcta": 0,
+      "explicacion": "Con una prueba chica. Se anota antes qué resultado haría seguir o dejar el agente; en los dos boletines siguientes, la mitad de las secciones se hace a mano y la otra con el agente, cronometrando de punta a punta: pedir, esperar, revisar y corregir. Se anotan los errores y lo que la prueba no muestra. Comparar con lo que recuerda es comparar un tiempo medido con uno recordado. Y usarlo varios meses no corrige la sensación: es lo que mostró el ensayo de METR de la clase 1."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le pedís a un agente que consiga dos entradas para un recital agotado; puede buscar en internet y pagar con tu tarjeta. ¿Qué límites le escribís?",
+      "opciones": [
+        "Que compre solo si las entradas cuestan menos de cierto precio, y que siga buscando en las reventas hasta conseguirlas",
+        "Busca y compara solo; pagos y datos personales esperan tu aprobación; para a un tope y cuenta qué probó; muestra cada publicación",
+        "Que busque y pague solo, y que al terminar te muestre el comprobante de la compra, el vendedor y el precio que pagó por las entradas"
+      ],
+      "correcta": 1,
+      "explicacion": "Los cuatro límites de la clase 2. Qué hace solo: busca reventas y compara precio y vendedor. Qué espera tu aprobación: cualquier pago y cualquier dato personal, porque no se deshacen. Cuándo para: a un tope, por ejemplo 20 publicaciones o hasta el día anterior, y te cuenta qué probó. Qué te muestra: cada publicación con su enlace, precio y vendedor, y lo que descartó. Un tope de precio no reemplaza la aprobación ni es una condición para parar, y «hasta conseguirlas» puede no terminar nunca. Ver el comprobante después de pagar es revisar tarde."
+    }
+  ]
+}
