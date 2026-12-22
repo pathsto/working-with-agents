@@ -1,0 +1,28 @@
+{
+  "original": "f5286f6d28f3",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A club asks an agent for the leaflet for its winter activities. The times and the teachers are in the annual programme, which is 12 pages long; the winter ones are pages 7 and 8. The committee decided yesterday that there is no swimming this winter, and the programme still includes it. How do you put the request together?",
+      "opciones": [
+        "You attach the programme and write “all the data is there”, so the page stays short and you repeat nothing",
+        "You attach the programme, say to look at pages 7 and 8, and write on the page that there is no swimming this winter",
+        "You copy the winter times and teachers into the request, without swimming, so the receiver opens no other file"
+      ],
+      "explicacion": "What is already written elsewhere is attached, with what to look at in it; what the attachment does not say, or says out of date, is written on the page. “All the data is there” is the most likely mistake: it sounds tidy, but the leaflet comes out with swimming, and the receiver has to guess which part of 12 pages matters. Copying the times works today, but it fills the page and leaves the data in two places: if a time changes in the programme, the request is out of date. What you had to look at is what the attachment knows and what it does not."
+    },
+    "c1-2": {
+      "enunciado": "The shelter case. A fellow committee member says the request is long and proposes taking out the whys of the limits, such as “in February, two people without a key waited outside”. What do you do?",
+      "opciones": [
+        "You leave them, kept short: with them, the receiver knows what to protect when something comes up that the limit did not foresee",
+        "You take them out: the limits already have their measure, and a measure is met just the same with or without the reason written",
+        "You move them to an attached file with the story behind each limit, so the page stays short and they are not lost"
+      ],
+      "explicacion": "The why is what the receiver uses when the rule is not enough. If a shift has nobody with a key, knowing that in February someone was left outside tells them that this is not something to cover up. Taking them out is the most tempting mistake, because the limit can be counted just the same, but the measure does not say what matters when it cannot be met. Sending them to an attachment moves them away from the line they explain. If you have to shorten it, what breaks nothing goes first, such as “make it neat”, and then what can be attached."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A photography club is going to ask an agent for the labels for its exhibition. These are the loose notes of the person organising it: (a) “each label measures 10 by 7 centimetres: about 30 words fit”; (b) “the title, the author and the year are in the entry spreadsheet”; (c) “the ones from the last exhibition looked nice”; (d) “the people who come do not know about photography”; (e) “the spreadsheet also has each author’s phone number”; (f) “last time one label came out with another author’s name”. Say which part of the request each note goes in and how you would write it, or whether it is left out.",
+      "respuesta_modelo": "(a) Limits: “up to 30 words, because the label measures 10 by 7 centimetres”. (b) What has been decided: “I’m attaching the spreadsheet: the title, the author and the year come from there, exactly as they are”. (c) Example: I attach a label from the last exhibition and say what to take, the order of the data and the length; the title, the author and the year belong to that photo. (d) What I need and what for: “they are read by people who do not know about photography”; a limit also comes from there, “if a technical word is needed, it is explained in the same sentence”. (e) Left out: I remove the phone number column before attaching the spreadsheet. (f) When it is done: “the title, the author and the year on each label match that photo’s row in the spreadsheet”. It is checked label by label. I add that there is one label per photo in the spreadsheet and no more.",
+      "explicacion": "Each note answers one part’s question: who reads it goes in 1, what is not made up in 2, the measure in 3, what people liked in 4 and what went wrong in 5. The most common mistake is in (f): telling it as a story in part 1. What went wrong is useful if it becomes a condition that would have found it. Another mistake is to leave (c) as it is: “they looked nice” does not say what to take. And in (e) it is not enough not to mention the phone numbers: if the whole spreadsheet goes, they go too."
+    }
+  }
+}

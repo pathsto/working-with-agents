@@ -1,0 +1,28 @@
+{
+  "original": "c21cd6c2e4ca",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The shelter case, the third person. On Tuesday and Friday mornings there have to be three people, because the vet is going to come. Which lines does it touch?",
+      "opciones": [
+        "Only the limit on people per shift, with its why: the other parts do not say how many go on each shift",
+        "The limit with its why, and the example, which shows two per cell; and you check whether the list is enough",
+        "The limit, and condition 3, which now has to say how many people go on each of the week’s 10 shifts"
+      ],
+      "explicacion": "The limit becomes: “two people per shift; three on Tuesday and Friday mornings, because the vet comes and one stays with them”. The example always shows two names per cell, and on those two shifts it contradicts the limit: you add “each cell has as many names as the limit asks for”. Condition 3 is not touched, because it names the limits without repeating them. And you still have to look at whether it can be done: on Tuesday morning exactly three can come, Ana, Fede and Iván, and on Friday morning, the same three. All three have to be put on both days. It is enough: 22 places are needed, and Ana reaches her 3 shifts with Thursday morning, where she is the only one with a key. The most likely mistake is to stop at the limit, which is the line that names the change."
+    },
+    "c3-2": {
+      "enunciado": "The shelter case, Caro’s key. Caro gave back their key and can still make the same days. What do you change?",
+      "opciones": [
+        "The key limit: “at least one with a key, not counting Caro”, so that the receiver does not get confused",
+        "The March rota, where Caro appears with the mark (key) on Wednesday: the example is no longer true",
+        "The key column on the list, and nothing on the page; then you check whether the shifts are still covered"
+      ],
+      "explicacion": "It is a piece of data in the source, and it lives in only one place: the list. The page says to look there for who has a key, so it is not touched. Then you have to see whether it can be met: on Wednesday morning and Friday evening the only key left is Dani’s, and on Thursday evening, Beto’s. With Monday morning, Dani reaches 3 shifts: it is enough. Adding “not counting Caro” leaves the data in two places, and when they are given another key you have to remember to take it out. The March rota is not touched either: the request already says that the form is taken from there, and that the names belong to that week."
+    },
+    "c3-3": {
+      "enunciado": "The shelter case, “it should be fair”. A fellow committee member asks to add to the conditions “The rota should be fair to everyone”. Do you add it? Answer with the three questions from the block and write what you say to them.",
+      "respuesta_modelo": "As it stands, no: “fair” is not answered with yes or no, and two volunteers can answer differently. First I ask them what breaks if it is not fair. If what worries them is that someone takes on too many shifts, as in January, it is already there: it is the limit of 3 per person, and adding it again contributes nothing. If something else worries them, for example that someone who volunteered is left without any shift and loses heart, nobody is looking at that. Then something is missing, and it goes in written as a limit: “each volunteer has at least one shift, because whoever volunteers and does not appear on the rota stops volunteering”. Condition 3 already checks all the limits, so I do not touch it. Before adding it I look at whether it can be done: there are 20 places for 8 people, and it is enough.",
+      "explicacion": "The word does not go in, but it can be hiding something that matters. That is why you do not say “no” straight away or add it just in case: you ask what breaks. The most common mistake is to add it because nobody is against it being fair; the next time someone compares the rota, they will not be able to answer it. The other mistake is to discard it because “the cap of 3 is already there”: the cap covers nobody having too many, not someone being left out. If after asking nothing new breaks, it is not added, and you tell them so with the line that already covers it."
+    }
+  }
+}

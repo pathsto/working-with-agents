@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una comisión le pide a un agente el informe de la colecta con «hasta 2 páginas, porque se imprime en una sola hoja, de los dos lados». Vuelve un informe de dos páginas y media, con todos los datos bien. ¿Qué hacés?",
+      "opciones": [
+        "No lo das por terminado: se recorta o se acomoda hasta que entre en la hoja, y el límite queda como estaba",
+        "Lo das por terminado: los datos están bien, que es lo que importa, y media página más no le cambia nada a nadie",
+        "Pasás el límite a «hasta 3 páginas»: si con todos los datos no entró en dos, la medida estaba mal calculada"
+      ],
+      "correcta": 0,
+      "explicacion": "Una condición da no, así que no está terminado, aunque todo lo demás esté bien. El límite sale de la hoja, y la hoja no cambió: se recorta o se acomoda el informe y se vuelve a contrastar. Cambiarlo a 3 páginas porque el resultado no entró es la trampa de la clase 3: la condición deja de comprobar algo. Se cambiaría si cambiara aquello de lo que sale, por ejemplo si decidieran imprimir dos hojas, y se anotaría por qué. Darlo por terminado porque los datos están bien deja media página sin imprimir."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un centro cultural le pide a un agente el programa del mes, a partir de la planilla de actividades, y agrega: «que quede completo y sin errores». ¿Cómo queda mejor esa última línea?",
+      "opciones": [
+        "«Que no falte ninguna actividad importante y que esté todo revisado con mucho cuidado antes de entregarlo»",
+        "«Que tenga entre 10 y 15 actividades y ninguna falta de ortografía, para que se pueda publicar tal como está»",
+        "«Están las 14 actividades de la planilla, con el día, la hora y la sala que dice ahí, y ninguna que no figure»"
+      ],
+      "correcta": 2,
+      "explicacion": "Se contesta con sí o no con la planilla al lado, y dos personas contestan lo mismo: están las 14, cada una con sus datos, y nada de más. La primera cambia unos adjetivos por otros: «importante» y «con mucho cuidado» no se pueden comprobar. La segunda es la más tentadora, porque se puede contar, pero no mira lo que importa: un programa con 12 actividades y la sala equivocada la cumple. Lo que había que mirar es si la condición compara el resultado con su fuente."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una biblioteca le encarga a un agente el aviso de un taller de encuadernación: «hasta 60 palabras, porque va en un cartel chico». Adjunta como ejemplo el aviso de un taller de acuarela, de 50 palabras, que dice «los materiales están incluidos». El aviso vuelve con 55 palabras y dice que los materiales están incluidos. En encuadernación, cada persona lleva los suyos, y el encargo no lo decía. ¿Qué cambiás en el encargo?",
+      "opciones": [
+        "El límite: con hasta 80 palabras, quien recibe habría tenido lugar para explicar bien cómo son los materiales",
+        "Agregás que cada persona lleva sus materiales, y que del ejemplo se toman el orden y el tono, no los datos",
+        "Nada: se corrige esa frase en el aviso, porque el error fue de quien lo escribió, y el encargo sirve como está"
+      ],
+      "correcta": 1,
+      "explicacion": "Faltaba un dato que quien recibe no podía saber, y el ejemplo traía uno que parecía servir: lo copió. Se arregla en el encargo, con el dato y con qué tomar del ejemplo. El límite se cumplió y no tiene nada que ver: con 80 palabras diría lo mismo, más largo. Corregir solo la frase arregla este aviso, pero el error no fue de quien lo escribió: con ese encargo, otra persona podría haber hecho lo mismo, y el próximo taller vuelve igual."
+    }
+  ]
+}

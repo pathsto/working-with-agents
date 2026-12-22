@@ -65,7 +65,7 @@ Si una condición necesita una explicación tuya para contestarse, todavía no e
 
 **Lo que no se puede decidir:** la 6. Si no hay nada que se rompa, se saca: es un gusto. Si lo que preocupa es que en la librería se lea rápido, queda como «cada útil en su propio renglón, con la cantidad en número», y esta salida la cumple.
 
-**Lo que está mal y ninguna condición mira:** la última línea, «Recuerden que la cuota de la cooperadora vence el 10 de cada mes». No está en ninguna lista ni en el pedido: quien recibe la agregó. Puede ser falsa, y va a 210 familias. La segunda condición habla de útiles, y esa línea no es un útil, así que todas dan sí. Falta una condición: «No hay nada que no esté en la lista de la maestra o en este pedido». Se saca la línea, se agrega la condición y se contrastan las dos listas otra vez.
+**Lo que está mal y ninguna condición mira:** la última línea, «Recuerden que la cuota de la cooperadora vence el 10 de cada mes». No está en ninguna lista ni en el pedido: quien recibe la agregó. Puede ser falsa, y la leen las familias de los dos grados. La segunda condición habla de útiles, y esa línea no es un útil, así que todas dan sí. Falta una condición: «No hay nada que no esté en la lista de la maestra o en este pedido». Se saca la línea, se agrega la condición y se contrastan las dos listas otra vez.
 
 **Si usaste la vía con agente,** compará tu contraste con esta tabla: lo que importa no es si tu agente se equivocó en lo mismo que la salida guardada, sino que cada condición tenga su sí, su no o su «no se puede decidir», con cómo lo comprobaste, y que cada problema haya caído en uno de los tres casos.
 
