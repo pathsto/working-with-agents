@@ -24,7 +24,7 @@
     "Explicar qué muestra y qué no muestra que un agente haya resistido una orden ajena"
   ],
   "requiere": [
-    "herramientas-y-permisos/01"
+    "herramientas-y-permisos/02"
   ],
   "minutos": 200,
   "bibliografia": [

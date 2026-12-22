@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, la fila de los avisos. El agente les escribe a los clientes que pueden retirar la bici. ¿Qué camino le pusiste y con qué razón?",
+      "opciones": [
+        "Espera aprobación: el mensaje sale en el momento, y si está mal el cliente puede viajar por una bici que no está lista",
+        "Va solo: son mensajes de rutina con el mismo texto, y si uno sale mal se manda otro enseguida para aclararlo",
+        "Va solo, con revisión: alguien lee los mensajes enviados el sábado a la mañana, antes de que lleguen los clientes"
+      ],
+      "correcta": 0,
+      "explicacion": "No se deshace y un error cuesta: Julián perdió la mañana. Entonces espera. Alcanza con una pausa para toda la lista, no una por mensaje. Que el texto sea siempre igual no ayuda, porque lo que puede estar mal es a quién se le manda. La tercera opción parece intermedia, pero la revisión sirve cuando hay un plazo para deshacer, y acá no lo hay: el sábado a la mañana el cliente ya puede estar en camino."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En un museo de barrio, un agente completa las fichas de 200 objetos y después manda el catálogo a la imprenta. Las fichas guardan todas sus versiones y nadie las usa hasta que se imprime. Pide aprobación en cada ficha y también antes de la imprenta. La encargada cuenta que hace rato dice que sí sin leer. ¿Qué cambiás?",
+      "opciones": [
+        "Nada en las pausas: están bien puestas, y lo que hace falta es que la encargada las lea con más atención",
+        "Saco todas las pausas: si dijo 150 veces que sí sin problemas, el agente ya mostró que trabaja bien",
+        "Dejo solo la de la imprenta, y antes de aprobarla se comparan las fichas con los objetos"
+      ],
+      "correcta": 2,
+      "explicacion": "Las fichas se deshacen y nadie actúa por ellas hasta la imprenta. Lo que no vuelve es el papel impreso: ahí va la pausa, y ahí se concentra la atención. Pedir más cuidado en 200 preguntas es confiar en que nadie se canse. Sacar todas confunde 150 síes con 150 fichas correctas: como no las leyó, no sabe cómo están. El error más probable es creer que quitar pausas siempre es cuidar menos. Acá es la forma de que la que importa se lea. Comparar las fichas lleva tiempo igual, pero se puede hacer en varios días y con ganas de encontrar errores."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un taller de costura alquila disfraces. Un agente se ocupa de las devoluciones y puede hacer cuatro cosas: marcar el disfraz como devuelto en una planilla que guarda versiones; transferirle la seña al cliente; borrar la ficha con las medidas del cliente, sin papelera; y dejar escrito, sin mandarlo, un mensaje de agradecimiento. Los cuatro pasos hacen falta. ¿Qué camino le das a cada uno? Si alguno se puede cambiar por otro que se deshaga, decí cómo.",
+      "respuesta_modelo": "Marcar devuelto: va sola, porque se vuelve a la versión anterior. Transferir la seña: espera aprobación. La plata sale, y recuperarla depende de que la otra persona la devuelva. Apruebo después de mirar que el disfraz esté y cuánto dejó de seña. Borrar la ficha: la cambio. Que la mueva a una carpeta «Para borrar» y yo la borro a fin de mes, con las devoluciones ya cerradas. Así va sola. Si tiene que borrarla en el momento, espera aprobación, porque no hay papelera. El mensaje: va sola, porque es un borrador y nadie lo recibió.",
+      "explicacion": "Queda una sola pausa, la de la plata. El error más común es ponerle también una pausa a la ficha y seguir de largo: es válido, pero había una salida mejor, que es cambiar la acción. El otro es ponérsela al mensaje porque «es para un cliente»: mientras sea un borrador, no le llegó a nadie. Si dejaste sola la planilla y agregaste que alguien la mire cada tanto, también está bien."
+    }
+  ]
+}

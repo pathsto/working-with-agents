@@ -1,5 +1,5 @@
 ---
-original: c507854cc121
+original: 24660500578a
 ---
 # Suppose it did what the note said
 
@@ -22,7 +22,7 @@ Do not ask “will it do what I say?”. Ask:
 It is as if you lent that person the tools for a while. That takes you back to two things you have already used:
 
 - **The permission.** What no step uses is not connected. That is from class 1, and it weighs more here: what the agent cannot do, it cannot do on someone else’s orders either.
-- **The pause.** What the task does use and cannot be undone waits for a person. The pause is firmer if it is in the tool: the agent prepares and someone else presses the button.
+- **The pause.** What the task does use and cannot be undone waits for a person. That is from class 2. The pause is firmer if it is in the tool: the agent prepares and someone else presses the button.
 
 ## The three things together
 

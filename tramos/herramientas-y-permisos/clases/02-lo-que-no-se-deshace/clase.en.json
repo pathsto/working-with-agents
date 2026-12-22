@@ -1,0 +1,75 @@
+{
+  "original": "2fa870e12471",
+  "titulo": "What cannot be undone",
+  "objetivos": [
+    "Classify an agent’s action as can be undone, can be undone within a time limit or cannot be undone, with three questions and without going by the name of the button",
+    "Swap an action that cannot be undone for one that can, when the tool allows it",
+    "Decide which actions go on their own, which go with a review and which wait for approval, and justify each pause",
+    "Write an approval request that can be rejected, and approve it or not after comparing it with its source"
+  ],
+  "saber_antes": [
+    "From the class Read, change, send: saying what is different after an action and where, and giving an agent only the permissions some step of the task uses.",
+    "From the same class: why an instruction written in the prompt does not replace a permission.",
+    "From the Reviewing and verifying stage: checking a statement against its source before accepting it."
+  ],
+  "entender": [
+    "What the difference is between undoing an action and correcting its consequences, and why a time limit for undoing is only useful if someone looks before it runs out.",
+    "Why the pause goes where an action cannot be undone and a mistake is costly, and why asking for approval for everything is not safer.",
+    "What an approval request has to bring so that it can be rejected, and how far a yes goes."
+  ],
+  "construir": {
+    "que": "A table with the actions of a task of yours that change or send something: whether each one can be undone and until when, whether it goes on its own, on its own with a review or waits for approval, and who reviews or approves. And the approval request for the most delicate one.",
+    "comprobar": "Put a mistake on purpose in your approval request, for example a quantity or a name, and give it to another person along with its source. If they do not find it, first check whether the request is missing something needed to compare it. Also compare your table for the music school with the solution. If an action that reaches another person was left as “can be undone”, or if a review does not say who or when, the table is badly made even if the task went well."
+  },
+  "bibliografia": {
+    "o1-guia": {
+      "para_que": "In English, only available in that language. That being able to reverse an action counts when rating the risk of a tool, and the advice that a person should step in on sensitive, irreversible or high-stakes actions, come from here."
+    },
+    "google-papelera": {
+      "para_que": "In Spanish and in English. The 30-day limit of Drive’s trash, what happens when it is emptied and who can still see a shared file while it is there come from here. It works as an example of what you have to find out about each tool."
+    },
+    "a3-aprobar": {
+      "para_que": "In English, only available in that language. The term approval fatigue and the figure of 93% of prompts accepted come from here. Read the beginning, where it sets out the problem; the rest explains that company’s own solution for its programming tool, which the class does not use."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The workshop’s Friday (10 min)",
+      "texto": "Fictional case. You work in a neighbourhood bicycle workshop. Every Friday, an AI agent closes the week and does four things. In a spreadsheet, it marks as finished the orders that the workshop noted as ready on a sheet of paper. It sends those customers a message so that they collect their bike on Saturday. It sends to the trash the old photos of the bikes, which are kept in case there is a complaint. And it confirms with the supplier an order for the missing parts. In an ordinary week that is about 9 orders, 9 messages, 40 photos and 1 parts order. All four things are needed. On paper, write before which of them you would want the agent to stop and ask you, and which you would let it do on its own, with a reason for each. Also note which of the four you think would be hardest to fix if it goes wrong, and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of what came before (6 min)"
+    },
+    "lectura": {
+      "titulo": "Undoing is not correcting (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The pastries, the wedding and the gym (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Where the pause goes (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The notices, the museum and the costumes (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "What you approve when you approve (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The seven, the eighth and 17:55 (7 min)"
+    },
+    "practica": {
+      "titulo": "Where you put the pause (80 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s pauses (20 min)",
+      "pista": "For each statement, ask yourself what the other person may already have done, who would look before a time limit runs out and whether anyone compared the request with its source."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (20 min)"
+    }
+  }
+}

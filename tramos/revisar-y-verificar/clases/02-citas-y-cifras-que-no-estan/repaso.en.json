@@ -1,0 +1,28 @@
+{
+  "original": "e5821dadb124",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A vegetable garden’s record says: “In March the soil in the beds was changed. In February 12 kilos were harvested; in April, 20”. A summary says: “The new soil improved the harvest”. What do you do with that sentence before passing the summary on to the garden group? Write how it would read and why.",
+      "respuesta_modelo": "I change it. The record gives a date and two amounts; it does not say why the harvest went up. It would read: “After the soil was changed, 8 kilos more were harvested in April than in February”. If the cause matters to the group, I leave it as a question: the weather, the watering or what there was to harvest may also have changed.",
+      "explicacion": "“Improved” adds a cause the record does not give: it is filler. Something happening afterwards does not mean it happened because of it. The subtraction, on the other hand, is an inference: 20 minus 12 is 8, with no outside data. The most common mistake is leaving the sentence because both amounts and the date are true. In this class you will make the same comparison with texts that also cite where they took each thing from."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. You are going to ask an agent for a table with the price and the warranty of five fridges, based on five leaflets. Two leaflets do not give the warranty. You need to compare all five. What do you put in the request?",
+      "opciones": [
+        "“If a leaflet does not give the warranty, put the one that brand usually gives and say so below the table”",
+        "“If a leaflet does not give the warranty, leave that fridge out, so that the table is even and complete”",
+        "“If a leaflet does not give the warranty, write [the leaflet does not say], do not fill it in and tell me which one it is”"
+      ],
+      "explicacion": "With the mark you see what is missing and you decide whether to ask at the shop. The warranty “that brand usually gives” is the most likely mistake, because it looks cautious: it brings in something no leaflet says, and the note below does not let you check it. Taking out the two fridges hides the gap and leaves you without the comparison you needed. Asking for what is missing to be visible is what makes a quick review possible later."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A plant nursery asks an agent for the cards for its plants, based on a spreadsheet with the data for each one. It gives an example card: “Lavender. Full sun. Watering: once a week”. Back come 20 tidy cards, and they all say “Watering: once a week”. In the spreadsheet, the watering changes from one plant to another. What happened and what do you change?",
+      "opciones": [
+        "The lavender’s watering was taken as part of the form. The request has to say that each watering comes from the spreadsheet",
+        "The agent could not read the spreadsheet. The 20 plants have to be typed into the request, one below the other",
+        "The example was not needed. It has to come out of the request, so that the agent makes each card only from what it reads"
+      ],
+      "explicacion": "What you take from the example is the form: the order, the length, the tone. The data for each case comes from its source, and the request says so. Taking out the example is the most likely mistake: it may stop the watering from being copied, but you lose the form you wanted. That it could not read the spreadsheet does not hold, because the names of the 20 plants came from there. And notice how it is found out: by comparing each card with the spreadsheet. A repeated, tidy piece of data goes unnoticed if you only look at the cards."
+    }
+  }
+}

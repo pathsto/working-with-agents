@@ -1,0 +1,136 @@
+{
+  "id": "herramientas-y-permisos/02",
+  "titulo": "Lo que no se deshace",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase Leer, cambiar, enviar: decir qué es distinto después de una acción y dónde, y darle a un agente solo los permisos que algún paso de la tarea usa.",
+    "De la misma clase: por qué una instrucción escrita en el prompt no reemplaza un permiso.",
+    "Del tramo Revisar y verificar: contrastar una afirmación con su fuente antes de darla por buena."
+  ],
+  "entender": [
+    "Qué diferencia hay entre deshacer una acción y corregir sus consecuencias, y por qué un plazo para deshacer solo sirve si alguien mira antes de que venza.",
+    "Por qué la pausa va donde una acción no se deshace y un error cuesta, y por qué pedir aprobación por todo no es más seguro.",
+    "Qué tiene que traer un pedido de aprobación para que se pueda rechazar, y hasta dónde llega un sí."
+  ],
+  "construir": {
+    "que": "Una tabla con las acciones de una tarea tuya que cambian o envían algo: si cada una se deshace y hasta cuándo, si va sola, sola con revisión o espera aprobación, y quién revisa o aprueba. Y el pedido de aprobación de la más delicada.",
+    "comprobar": "Poné un error a propósito en tu pedido de aprobación, por ejemplo una cantidad o un nombre, y dáselo a otra persona junto con su fuente. Si no lo encuentra, revisá primero si al pedido le falta algo para poder compararlo. Contrastá además tu tabla de la escuela de música con la solución. Si una acción que le llega a otra persona quedó como «se deshace», o si una revisión no dice quién ni cuándo, la tabla está mal hecha aunque la tarea haya salido bien."
+  },
+  "objetivos": [
+    "Clasificar una acción de un agente en se deshace, se deshace con plazo o no se deshace, con tres preguntas y sin guiarte por el nombre del botón",
+    "Cambiar una acción que no se deshace por otra que sí, cuando la herramienta lo permite",
+    "Decidir qué acciones van solas, cuáles van con revisión y cuáles esperan aprobación, y justificar cada pausa",
+    "Escribir un pedido de aprobación que se pueda rechazar, y aprobarlo o no después de compararlo con su fuente"
+  ],
+  "requiere": [
+    "herramientas-y-permisos/01"
+  ],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "o1-guia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que poder revertir una acción cuenta para medir el riesgo de una herramienta, y el consejo de que una persona intervenga en las acciones delicadas, irreversibles o de mucho impacto."
+    },
+    {
+      "ref": "google-papelera",
+      "grupo": "base",
+      "para_que": "En castellano y en inglés. De acá salen el plazo de 30 días de la papelera de Drive, qué pasa al vaciarla y quién sigue viendo un archivo compartido mientras está ahí. Sirve de ejemplo de lo que hay que averiguar de cada herramienta."
+    },
+    {
+      "ref": "a3-aprobar",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen el término approval fatigue y el dato del 93 % de pedidos aceptados. Leé el comienzo, donde plantea el problema; el resto explica una solución propia de esa empresa para su herramienta de programar, que la clase no usa."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El viernes del taller (10 min)",
+      "texto": "Caso propio y ficticio. Trabajás en un taller de bicicletas de barrio. Todos los viernes, un agente de IA cierra la semana y hace cuatro cosas. Marca como terminadas, en una planilla, las órdenes que el taller anotó como listas en una hoja de papel. Les manda un mensaje a esos clientes para que retiren la bici el sábado. Manda a la papelera las fotos viejas de las bicis, que se guardan por si hay un reclamo. Y le confirma al proveedor un pedido con los repuestos que faltan. En una semana común son unas 9 órdenes, 9 mensajes, 40 fotos y 1 pedido. Las cuatro cosas hacen falta. Escribí en un papel antes de cuáles querrías que el agente se detenga y te pregunte, y cuáles dejarías que haga solo, con una razón para cada una. Anotá también cuál de las cuatro creés que sería más difícil de arreglar si sale mal, y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de lo anterior (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Deshacer no es corregir (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Las facturas, el casamiento y el gimnasio (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Dónde va la pausa (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "Los avisos, el museo y los disfraces (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Qué se aprueba cuando se aprueba (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "Los siete, el octavo y las 17:55 (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Dónde ponés la pausa (80 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate qué pudo haber hecho ya la otra persona, quién miraría antes de que venza un plazo y si alguien comparó el pedido con su fuente.",
+      "titulo": "Las pausas de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (20 min)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, los siete avisos. El agente escribe: «Hay 7 bicis terminadas esta semana. ¿Mando los avisos?». ¿Qué contestaste?",
+      "opciones": [
+        "Que sí, si en la hoja del banco también hay 7 terminadas: la cantidad coincide y el texto es el de siempre",
+        "Que todavía no: que mande los nombres, las órdenes y el texto, y lo comparo con la hoja del banco",
+        "Que no: después de lo de Julián, los avisos los escribe y los manda siempre una persona del taller"
+      ],
+      "correcta": 1,
+      "explicacion": "Con un número no se puede encontrar un error. Pueden ser 7 y que uno sea el equivocado: contar compara cuántos, no cuáles. Esa es la opción más tentadora, porque incluye abrir la hoja. La tercera vuelve a hacer todo a mano por un error que la pausa ya permite encontrar: el agente puede seguir preparando los avisos. Había que preguntarse si, con lo que dice el pedido, podrías llegar a decir que no."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del taller, el octavo aviso. Aprobaste 7 y el agente suma la orden 131, que Rita acaba de anotar. Tu compañero dice: «Ya está aprobado, que lo sume». ¿Qué contestaste?",
+      "opciones": [
+        "Que los 7 pueden salir, y que el octavo espera hasta que lo compare con la hoja del banco",
+        "Que lo sume: el dato es de Rita, el texto es el mismo y lo aprobado era mandar los avisos de hoy",
+        "Que los 8 vuelven a empezar: al cambiar la lista, lo que aprobé antes deja de valer también para los 7"
+      ],
+      "correcta": 0,
+      "explicacion": "El sí fue para los 7 que viste. La 131 no estaba, y comprobarla lleva medio minuto. Que el dato sea de Rita es lo que dice el agente: lo sabés cuando abrís la hoja. El error más probable es creer que aprobaste una tarea, «los avisos de hoy», cuando aprobaste una lista. Volver a revisar los 7 no agrega nada, porque ni sus nombres ni su texto cambiaron."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del taller, las 17:55. El pedido al proveedor espera desde las 16:20, nadie contestó y el taller ya cerró. El agente propone confirmarlo a las 17:55, porque hasta las 18 se puede anular. ¿Qué decidiste, qué se pierde y qué cambiarías para el viernes que viene?",
+      "respuesta_modelo": "No se confirma. Que nadie haya contestado no es un sí: puede que nadie lo haya visto. Y que se pueda anular hasta las 18 no ayuda, porque son cinco minutos y no hay nadie mirando. Se pierde el fin de semana: los repuestos se piden el lunes y algún arreglo se atrasa. Es un costo chico y se puede remontar. Para el viernes que viene, el agente prepara el pedido antes, a las 16, y queda escrito quién lo aprueba antes de cerrar y quién lo cubre si no está.",
+      "explicacion": "La propuesta suena razonable porque usa el plazo, y es el plazo lo que la hace mala: está elegida para que casi no quede tiempo de anular. El error más común es aceptarla por no perder el viernes. Se compara lo que cuesta esperar, un par de días, con lo que cuesta un pedido equivocado que se cobra y no se devuelve. Si escribiste que en un caso urgente harías otra cosa, tiene sentido, siempre que digas qué se pierde por esperar y que se decida antes, no a las 17:55."
+    }
+  ]
+}

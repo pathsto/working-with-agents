@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una biblioteca deja que un agente cargue las devoluciones en su sistema de préstamos. Al marcar una devolución, el sistema le manda un mensaje a la próxima persona de la lista de espera. ¿Qué hace el agente cuando marca una?",
+      "opciones": [
+        "Solo cambia: el sistema es de la biblioteca, y lo único distinto es que ese préstamo figura cerrado",
+        "Solo envía: lo que importa de esa acción es el mensaje, y el préstamo cerrado es un paso previo",
+        "Cambia y envía: el préstamo figura cerrado, y además hay una persona que recibió un aviso"
+      ],
+      "correcta": 2,
+      "explicacion": "Se mira qué es distinto después, y dónde. En el sistema, un préstamo cerrado. Afuera, una persona que ahora cree que el libro la espera. El error más probable es quedarse con el lugar donde está el botón: que el sistema sea propio no dice hasta dónde llega lo que hace. Y quedarse solo con el mensaje deja afuera el préstamo, que también puede estar mal cerrado. En esta clase importa separar las dos partes, porque no se arreglan igual."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En una veterinaria, un agente arma la lista de las 15 mascotas que tienen que vacunarse este mes, a partir de sus fichas. Al final escribe: «Revisé las 15 y coinciden». Antes de usar la lista, ¿qué hacés?",
+      "opciones": [
+        "Abro las fichas y comparo cada mascota de la lista con la fecha que figura en la suya",
+        "Le pido que la revise otra vez y que me diga, mascota por mascota, si está seguro",
+        "Leo la lista completa y, si no veo ninguna fecha rara ni repetida, la doy por buena"
+      ],
+      "correcta": 0,
+      "explicacion": "«Coinciden» es una afirmación más, y se contrasta con su fuente: las fichas. El error más probable es pedirle otra revisión: da más detalle, pero sigue siendo la palabra de quien hizo la lista. Leerla buscando algo raro encuentra lo que suena mal, y una fecha equivocada puede sonar perfecta. En esta clase vas a hacer esa comparación antes de darle permiso para actuar, no solo antes de usar un texto."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un coro quiere que un agente le diga qué canciones de su repertorio no tienen partitura en la carpeta compartida. La conexión permite elegir «ver» o «ver, editar y borrar», y se puede dar por carpeta. Adentro hay dos: Partituras y Cuotas. ¿Qué le das?",
+      "opciones": [
+        "Ver, editar y borrar en Partituras, así de paso corrige los nombres de archivo que estén mal escritos",
+        "Ver en Partituras, y nada en Cuotas: con eso ya puede comparar los archivos con el repertorio",
+        "Ver, editar y borrar en las dos, con una línea en el prompt que diga que no toque nada de Cuotas"
+      ],
+      "correcta": 1,
+      "explicacion": "Un permiso dice qué acción y sobre qué, y sale de un paso de la tarea. Para saber qué falta alcanza con ver los archivos de Partituras. Corregir nombres «de paso» es otra tarea, que nadie pidió. La línea en el prompt es una instrucción: si el agente la pasa por alto, la función sigue ahí. En esta clase aparece el caso siguiente: qué hacer cuando la tarea sí necesita cambiar o enviar algo."
+    }
+  ]
+}

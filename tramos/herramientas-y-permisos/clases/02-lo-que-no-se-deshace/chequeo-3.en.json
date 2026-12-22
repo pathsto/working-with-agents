@@ -1,0 +1,28 @@
+{
+  "original": "0d1a05bbe234",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Case of the workshop, the seven notices. The agent writes: “There are 7 finished bikes this week. Shall I send the notices?”. What did you answer?",
+      "opciones": [
+        "Yes, if the bench sheet also has 7 finished: the number matches and the text is the usual one",
+        "Not yet: it should send the names, the orders and the text, and I compare it with the bench sheet",
+        "No: after what happened to Julián, the notices are always written and sent by someone at the workshop"
+      ],
+      "explicacion": "You cannot find a mistake with a number. There may be 7 and one of them be the wrong one: counting compares how many, not which. That is the most tempting option, because it includes opening the sheet. The third goes back to doing everything by hand because of a mistake the pause already lets you find: the agent can go on preparing the notices. You had to ask yourself whether, with what the request says, you could end up saying no."
+    },
+    "c3-2": {
+      "enunciado": "Case of the workshop, the eighth notice. You approved 7 and the agent adds order 131, which Rita has just noted. Your colleague says: “It’s already approved, let it add it”. What did you answer?",
+      "opciones": [
+        "That the 7 can go out, and the eighth waits until I compare it with the bench sheet",
+        "That it can add it: the data is Rita’s, the text is the same and what was approved was sending today’s notices",
+        "That all 8 start again: when the list changes, what I approved before stops being valid for the 7 as well"
+      ],
+      "explicacion": "The yes was for the 7 you saw. 131 was not there, and checking it takes half a minute. That the data is Rita’s is what the agent says: you know it when you open the sheet. The most likely mistake is believing you approved a task, “today’s notices”, when you approved a list. Reviewing the 7 again adds nothing, because neither their names nor their text changed."
+    },
+    "c3-3": {
+      "enunciado": "Case of the workshop, 17:55. The supplier’s order has been waiting since 16:20, nobody has answered and the workshop has already closed. The agent suggests confirming it at 17:55, because it can be cancelled until 18:00. What did you decide, what is lost and what would you change for next Friday?",
+      "respuesta_modelo": "It is not confirmed. That nobody answered is not a yes: perhaps nobody saw it. And that it can be cancelled until 18:00 does not help, because that is five minutes and nobody is looking. The weekend is lost: the parts are ordered on Monday and some repair is delayed. It is a small cost and it can be made up. For next Friday, the agent prepares the order earlier, at 16:00, and it is written down who approves it before closing and who covers if they are away.",
+      "explicacion": "The suggestion sounds reasonable because it uses the time limit, and the time limit is what makes it bad: it is chosen so that there is almost no time left to cancel. The most common mistake is accepting it so as not to lose Friday. You compare what waiting costs, a couple of days, with what a wrong order costs, one that is charged and cannot be returned. If you wrote that in an urgent case you would do something else, that makes sense, as long as you say what is lost by waiting and it is decided beforehand, not at 17:55."
+    }
+  }
+}

@@ -19,7 +19,7 @@ No preguntes «¿me va a hacer caso a mí?». Preguntá:
 Es como si le prestaras las herramientas a esa persona por un rato. Con eso volvés a dos cosas que ya usaste:
 
 - **El permiso.** Lo que ningún paso usa, no se conecta. Es lo de la clase 1, y acá pesa más: lo que el agente no puede hacer, tampoco lo puede hacer por orden de otro.
-- **La pausa.** Lo que la tarea sí usa y no se deshace espera a una persona. La pausa es más firme si está en la herramienta: el agente prepara y otro aprieta el botón.
+- **La pausa.** Lo que la tarea sí usa y no se deshace espera a una persona. Es lo de la clase 2. La pausa es más firme si está en la herramienta: el agente prepara y otro aprieta el botón.
 
 ## Las tres cosas juntas
 

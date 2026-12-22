@@ -1,6 +1,14 @@
 {
-  "original": "c4463f474822",
+  "original": "147618393632",
   "recursos": {
+    "google-papelera": {
+      "titulo": "Delete files in Google Drive",
+      "por_que": "With an edition in Spanish in the same help centre. It explains how long a file stays in the trash, what happens when it is emptied and who can still see the file in the meantime. It works as a real example of a time limit for undoing; you do not need to have an account."
+    },
+    "a3-aprobar": {
+      "titulo": "How we built Claude Code auto mode: a safer way to skip permissions",
+      "por_que": "It tells why asking for permission at every step ends in approval fatigue (approving without paying attention), with a figure from its own programming tool. Take the problem it describes, not the technical solution."
+    },
     "o1-guia": {
       "titulo": "A Practical Guide to Building AI Agents (2026)",
       "por_que": "The guide’s guardrails (the limits and checks put on an agent): rate tools by risk and ask for human intervention before high-risk actions. Take the criteria; no programming needed."

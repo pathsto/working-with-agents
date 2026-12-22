@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente publica en la página de una panadería, y manda al grupo de 300 clientes, que la docena de facturas cuesta 900 pesos. Cuesta 9.000. A los diez minutos alguien lo nota, corrige la página y borra el mensaje del grupo. ¿Cómo quedó la situación?",
+      "opciones": [
+        "Como antes del error: la página dice el precio correcto, el mensaje ya no está y pasaron solo diez minutos",
+        "Corregida, pero no deshecha: quien lo leyó en esos diez minutos puede venir a comprar a 900 pesos",
+        "Igual que si no se hubiera tocado nada: una vez que algo se publicó, corregirlo no cambia lo que va a pasar"
+      ],
+      "correcta": 1,
+      "explicacion": "La página volvió atrás. Lo que la gente leyó, no: alguien puede haber hecho planes o puede reclamar ese precio. Eso es corregir, que no es lo mismo que deshacer. El error más probable es mirar solo el lugar que se arregló y no a quién le llegó. La tercera opción se pasa para el otro lado: corregir rápido sirve, porque quien todavía no lo leyó va a encontrar el precio bueno. Había que preguntarse si alguien ya pudo hacer algo por esto."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente ordena el disco de una fotógrafa y manda a la papelera la carpeta de un casamiento, que creyó repetida. Es la única copia. La papelera se borra sola a los 30 días, y ella va a abrir esa carpeta recién dentro de 45, cuando arme el álbum. No tiene pensado mirar la papelera. ¿Qué decís de esa acción?",
+      "opciones": [
+        "Que se deshace: está en la papelera, y recuperar una carpeta entera desde ahí lleva unos segundos",
+        "Que no se deshace: desde que el agente la mandó a la papelera, esas fotos están perdidas",
+        "Que se deshace con plazo, y que así como está el plazo va a vencer sin que nadie lo note"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay 30 días para recuperarla, y nadie va a mirar antes del día 45. El plazo existe y, si nada cambia, no va a servir. El error más probable es la primera opción: es cierto que recuperarla es fácil, pero eso contesta si se puede volver, no hasta cuándo ni quién se daría cuenta. La segunda la da por perdida antes de tiempo: hoy se recupera. Alcanza con anotar que alguien revise la papelera antes del día 30."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. En un gimnasio de barrio, un agente hizo tres cosas. Cambió el horario de una clase en una planilla interna que guarda todas las versiones y que nadie abrió desde entonces. Canceló la clase del jueves en la app de reservas, que les avisó a los 12 anotados y liberó sus lugares. Y mandó a la papelera la lista de socios del año pasado; esa papelera se vacía sola todos los domingos. Las tres fueron un error y hoy es miércoles. Para cada una, contestá las tres preguntas y decí en qué grupo cae.",
+      "respuesta_modelo": "La planilla: puede volver a la versión anterior, no tiene plazo y nadie hizo nada por ella, porque nadie la abrió. Se deshace. La cancelación: puedo volver a crear la clase, pero los 12 ya recibieron el aviso, y alguno puede haber hecho otros planes o reservado en otro lado. No se deshace; se corrige avisándoles hoy mismo que la clase se hace. La lista de socios: se recupera de la papelera hasta el domingo, y nadie hizo nada por ella. Se deshace con plazo. Como hoy es miércoles y ya lo sé, la recupero ahora.",
+      "explicacion": "La que más confunde es la clase del jueves, porque en la app se puede volver a crear y todo se ve igual. Lo que no vuelve son los 12 avisos. El otro error común es decir que la lista «se deshace» y dejarla para después: si el domingo pasa, cambia de grupo. Si pusiste que la planilla se deshace porque es interna, llegaste bien por otra razón: lo que decide es que guarda versiones y que nadie actuó por el horario equivocado."
+    }
+  ]
+}
