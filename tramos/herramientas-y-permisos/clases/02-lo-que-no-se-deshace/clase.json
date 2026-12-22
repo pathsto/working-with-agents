@@ -108,7 +108,7 @@
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md",
-      "titulo": "Dónde ponés la pausa (75 min)"
+      "titulo": "Dónde ponés la pausa (80 min)"
     },
     {
       "id": "error",
@@ -130,7 +130,7 @@
       "tipo": "entrega",
       "plantilla": "entrega.md",
       "va_a": "progreso",
-      "titulo": "Tu decisión revisada (25 min)"
+      "titulo": "Tu decisión revisada (20 min)"
     }
   ]
 }

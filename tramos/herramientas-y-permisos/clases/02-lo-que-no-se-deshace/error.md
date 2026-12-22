@@ -10,7 +10,7 @@ Un compañero escribió estas notas para la próxima persona que use el agente, 
 4. Confirmar el pedido al proveedor puede ir sin pausa: hasta las 18 se anula sin costo, así que un error se deshace.
 5. Marcar órdenes en la planilla puede ir sin pausa: si una está mal, se vuelve a la versión anterior, y los avisos no salen de ahí.
 6. Para vaciar la papelera no hace falta pensar una pausa: ningún paso del viernes la necesita, así que esa función no se le da.
-7. Si el pedido de aprobación trae la lista, dice que sale de la hoja del banco y avisa qué no se deshace, ya se puede aprobar.
+7. Si el pedido de aprobación dice qué se manda y a quién, de dónde sale, qué no se deshace y qué quedó dudoso, ya se puede aprobar.
 8. Si aprobaste una lista de avisos y después se agrega un cliente, hay que pedir aprobación por ese cliente, aunque los otros estén bien.
 
 Antes de razonar cada una, anotá tu primer veredicto: correcta o equivocada. Después aplicá lo de la clase: si puede volver, hasta cuándo y quién miraría, si alguien ya hizo algo, y qué se comparó antes de decir que sí. Para cada afirmación equivocada, escribí qué la refuta, con un caso concreto del taller donde fallaría, y cómo la escribirías vos. Para cada afirmación correcta, señalá qué la respalda. Guardá tu dictamen antes de abrir la solución.

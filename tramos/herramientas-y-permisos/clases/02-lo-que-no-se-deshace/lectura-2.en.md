@@ -1,5 +1,5 @@
 ---
-original: dc04fb26fcaf
+original: 38a628c1a6c4
 ---
 # Where the pause goes
 
@@ -9,11 +9,11 @@ An **approval point** is a pause: the agent leaves the action prepared and does 
 
 After a Friday like the workshop’s, it is tempting to put a pause on every step. Do the sum: 9 orders, 9 notices, 40 photos and 1 parts order are 59 questions. You look at the first ones. By number 30, the easiest thing is to say yes without reading, and the one that mattered may be number 31.
 
-This is called **approval fatigue**: getting tired of approving, so that you pay less attention to what you approve. Anthropic describes it in its own programming tool and says that users accept 93% of permission prompts. That number does not say how many were accepted without looking, or how many were wrong. It shows that the answer is almost always yes, and then it is easy to stop reading.
+This is called **approval fatigue**: getting tired of approving, so that you pay less attention to what you approve. Anthropic describes it in its own programming tool and says that users accept 93% of permission prompts. That number does not say how many were accepted without looking, or how many were wrong. It shows that in that tool the answer is almost always yes, and then it is easy to stop reading.
 
 A pause is worth something if there are few of them and they are where they are needed.
 
-> **Source:** the term and the 93% come from [How we built Claude Code auto mode](https://www.anthropic.com/engineering/claude-code-auto-mode), by Anthropic, which has no open licence: we link to it and summarise it in our own words. The company is talking about its own product, and in that passage it does not explain how it worked the figure out. The workshop’s sum is our own.
+> **Source:** the term and the 93% come from [How we built Claude Code auto mode](https://www.anthropic.com/research/claude-code-auto-mode), by Anthropic, which has no open licence: we link to it and summarise it in our own words. The company is talking about its own product, and in that passage it does not explain how it worked the figure out. The workshop’s sum is our own.
 
 ## Four questions, in order
 
@@ -24,9 +24,9 @@ For each action:
 3. **Can it be undone?** With the three questions from the previous block.
 4. **If it cannot be undone, does a mistake cost someone something?** Money, time, data, trust.
 
-And depending on your answers, the action takes one of three routes:
+And depending on your answers, the action takes one of three paths:
 
-| Route | When | What has to be written down |
+| Path | When | What has to be written down |
 | --- | --- | --- |
 | **On its own** | It can be undone, or a mistake costs nobody anything | Nothing else |
 | **On its own, with a review** | It can be undone within a time limit, and someone is going to look before it runs out | Who looks and when |
@@ -34,11 +34,11 @@ And depending on your answers, the action takes one of three routes:
 
 OpenAI’s guide points the same way: it asks for a person to step in on actions that are sensitive, irreversible or high-stakes, at least until there is more confidence in the agent, and gives as examples cancelling orders, authorising large refunds and making payments.
 
-> **Source:** the examples and the advice on human intervention come from [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), by OpenAI, which has no open licence: we link to it and summarise it in our own words. The four questions and the three routes are our own.
+> **Source:** the examples and the advice on human intervention come from [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), by OpenAI, which has no open licence: we link to it and summarise it in our own words. The four questions and the three paths are our own.
 
 ## Friday, once more
 
-| Action | Route | Why |
+| Action | Path | Why |
 | --- | --- | --- |
 | Marking the orders in the spreadsheet | On its own | You go back to the previous version |
 | Moving photos to the trash | On its own, with a review | There are 30 days. Rita looks at them the following Monday |
@@ -56,4 +56,4 @@ Writing in the prompt “ask me before confirming” is an instruction, and the 
 
 ## The missing row
 
-On paper, fill in the row for the notices: which route it takes and **the reason**. There is an argument against that sounds good: they are routine messages, always the same, and if one goes wrong you send another. The check that follows puts it to the test.
+On paper, fill in the row for the notices: which path it takes and **the reason**. There is an argument against that sounds good: they are routine messages, always the same, and if one goes wrong you send another. The check that follows puts it to the test.

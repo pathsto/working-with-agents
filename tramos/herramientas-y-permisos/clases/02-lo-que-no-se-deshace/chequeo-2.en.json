@@ -2,7 +2,7 @@
   "original": "6e146b2ee781",
   "preguntas": {
     "c2-1": {
-      "enunciado": "Case of the workshop, the row for the notices. The agent writes to the customers telling them they can collect their bike. Which route did you give it and for what reason?",
+      "enunciado": "Case of the workshop, the row for the notices. The agent writes to the customers telling them they can collect their bike. Which path did you give it and for what reason?",
       "opciones": [
         "It waits for approval: the message goes out immediately, and if it is wrong the customer may travel for a bike that is not ready",
         "It goes on its own: they are routine messages with the same text, and if one goes wrong another is sent straight away to clear it up",
@@ -20,7 +20,7 @@
       "explicacion": "The records can be undone and nobody acts on them until the printer’s. What does not come back is the printed paper: the pause goes there, and so does the attention. Asking for more care over 200 questions is trusting that nobody gets tired. Removing them all confuses 150 yeses with 150 correct records: as they were not read, nobody knows how they are. The most likely mistake is believing that removing pauses always means taking less care. Here it is the way to get the one that matters read. Comparing the records still takes time, but it can be done over several days and with a will to find mistakes."
     },
     "c2-3": {
-      "enunciado": "Fictional case. A sewing workshop rents out costumes. An agent takes care of the returns and can do four things: mark the costume as returned in a spreadsheet that keeps versions; transfer the deposit back to the customer; delete the record with the customer’s measurements, with no trash; and leave a thank-you message written, without sending it. All four steps are needed. Which route do you give each one? If any can be swapped for one that can be undone, say how.",
+      "enunciado": "Fictional case. A sewing workshop rents out costumes. An agent takes care of the returns and can do four things: mark the costume as returned in a spreadsheet that keeps versions; transfer the deposit back to the customer; delete the record with the customer’s measurements, with no trash; and leave a thank-you message written, without sending it. All four steps are needed. Which path do you give each one? If any can be swapped for one that can be undone, say how.",
       "respuesta_modelo": "Marking it returned: on its own, because you go back to the previous version. Transferring the deposit: it waits for approval. The money leaves, and getting it back depends on the other person returning it. I approve after checking that the costume is there and how much deposit was left. Deleting the record: I swap it. The agent moves it to a “To delete” folder and I delete it at the end of the month, with the returns already closed. That way it goes on its own. If it has to delete it there and then, it waits for approval, because there is no trash. The message: on its own, because it is a draft and nobody received it.",
       "explicacion": "Only one pause is left, the one for the money. The most common mistake is to put a pause on the record as well and move on: it is valid, but there was a better way out, which is swapping the action. The other is to put one on the message because “it’s for a customer”: while it is a draft, it has not reached anyone. If you let the spreadsheet go on its own and added that someone looks at it now and then, that is fine too."
     }

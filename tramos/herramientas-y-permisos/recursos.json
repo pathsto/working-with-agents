@@ -15,7 +15,7 @@
       "id": "a3-aprobar",
       "titulo": "How we built Claude Code auto mode: a safer way to skip permissions",
       "autor": "Anthropic",
-      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "url": "https://www.anthropic.com/research/claude-code-auto-mode",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
       "por_que": "En inglés. Cuenta por qué pedir permiso a cada paso termina en approval fatigue (aprobar sin prestar atención), con un dato de su propia herramienta para programar. Tomá el problema que describe, no la solución técnica.",

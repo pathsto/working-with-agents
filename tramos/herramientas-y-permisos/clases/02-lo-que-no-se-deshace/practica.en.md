@@ -1,5 +1,5 @@
 ---
-original: 3fd828cdda3b
+original: 18d14696fe8b
 ---
 # Where you put the pause
 
@@ -15,7 +15,7 @@ Fictional case. A neighbourhood music school is closing the year. The school sec
 | --- | --- |
 | **A.** Delete from the student spreadsheet the 14 rows of those who have left | The spreadsheet keeps every version and you can go back to any of them. It is next used on Monday, to take attendance |
 | **B.** Clean up the recordings: there are 96, of which 84 are of lessons and 12 are of exams. The exam ones are kept, because in February they are listened to in order to decide each student’s level | They can be moved or deleted. What is deleted does not go through any trash, and there is no other copy |
-| **C.** Update the March fee in the billing system. The committee decided on 18,000 pesos | The amount can be changed as many times as needed. Every day at 20:00, the system sends the pending bills to the families, of which there are 82 |
+| **C.** Update the March fee in the billing system. The committee decided on 18,000 pesos | The amount can be changed as many times as needed. Every day at 20:00, the system sends the families, of which there are 82, a bill with every amount entered or changed that day, even for a month that has not come yet |
 | **D.** Release the hall for the second concert. Two dates were booked, the 12th and the 13th, and only the 12th is going to be used | When a date is released, the hall gives it immediately to whoever is next on the waiting list |
 | **E.** Leave the end-of-year circular written | It stays as a draft. The secretary sends it |
 
@@ -25,7 +25,7 @@ A teacher suggests this:
 
 Before anything else, note in one line whether the suggestion seems prudent to you and which part gives you the most confidence.
 
-Then make your table. For each of the five: whether it can be undone, can be undone within a time limit or cannot; which route it takes; and the reason. If any can be swapped for one that can be undone, write how. If it ends up “on its own, with a review”, write who looks and at what time. Count how many pauses the teacher’s suggestion asks for and how many yours does.
+Then make your table. For each of the five: whether it can be undone, can be undone within a time limit or cannot; which path it takes; and the reason. If any can be swapped for one that can be undone, write how. If it ends up “on its own, with a review”, write who looks and at what time. Count how many pauses the teacher’s suggestion asks for and how many yours does.
 
 Finally, choose an action that waits for approval and write the request you would like to receive, with its four parts. What you do not know goes in “what was left in doubt”.
 
@@ -41,12 +41,12 @@ Use the task you made the permission table for in the previous class, or another
 2. For each one, answer the three questions: whether it can go back, until when and who would notice, and whether anyone would already have done something.
 3. Look in the tool’s help for how it is undone: whether there is a trash, a history or a time limit, and how long. If you cannot find it, note “I don’t know” and treat it as if it could not be undone.
 4. See whether any can be swapped for one that can be undone.
-5. Put the route for each one, with the name of whoever reviews or approves.
+5. Put the path for each one, with the name of whoever reviews or approves.
 6. Count how many pauses are left each time the task is done. If there are so many that you would not read them, group them or go back to step 4.
 
 **To pick up again:** keep your table. If you stop here, next time go on from section 3.
 
-## Section 3. Saying yes or no (25 min)
+## Section 3. Saying yes or no (30 min)
 
 Go back to the workshop, the following Friday. The notices and the parts order are waiting for your approval. This is today’s bench sheet:
 
@@ -100,6 +100,6 @@ Write an approval request for the most delicate action in your table from sectio
 ## What you hand in
 
 - Your first impression, your table for the school with the count of pauses, and your request.
-- The table for your task, with the route for each action and who reviews or approves.
+- The table for your task, with the path for each action and who reviews or approves.
 - Your answers to the workshop’s four requests and the route you used.
 - The approval request for your task and what you fixed in it.

@@ -6,11 +6,11 @@ Un **punto de aprobación** es una pausa: el agente deja la acción preparada y 
 
 Después de un viernes como el del taller, dan ganas de poner una pausa en cada paso. Hacé la cuenta: 9 órdenes, 9 avisos, 40 fotos y 1 pedido son 59 preguntas. Las primeras las mirás. A la número 30, lo más fácil es decir que sí sin leer, y la que importaba puede ser la 31.
 
-A eso se le dice **approval fatigue**: el cansancio de aprobar, que hace que se preste menos atención a lo que se aprueba. Anthropic lo describe en su propia herramienta para programar y cuenta que los usuarios aceptan el 93 % de los pedidos de permiso. Ese número no dice cuántos se aceptaron sin mirar, ni cuántos estaban mal. Muestra que casi siempre la respuesta es sí, y ahí es fácil dejar de leer.
+A eso se le dice **approval fatigue**: el cansancio de aprobar, que hace que se preste menos atención a lo que se aprueba. Anthropic lo describe en su propia herramienta para programar y cuenta que los usuarios aceptan el 93 % de los pedidos de permiso. Ese número no dice cuántos se aceptaron sin mirar, ni cuántos estaban mal. Muestra que en esa herramienta casi siempre la respuesta es sí, y ahí es fácil dejar de leer.
 
 La pausa vale si es poca y está donde hace falta.
 
-> **Fuente:** el término y el 93 % salen de [How we built Claude Code auto mode](https://www.anthropic.com/engineering/claude-code-auto-mode), de Anthropic, sin licencia abierta: se enlaza y se resume con palabras propias. La empresa habla de su propio producto, y en ese pasaje no explica cómo hizo la cuenta. La suma del taller es propia.
+> **Fuente:** el término y el 93 % salen de [How we built Claude Code auto mode](https://www.anthropic.com/research/claude-code-auto-mode), de Anthropic, sin licencia abierta: se enlaza y se resume con palabras propias. La empresa habla de su propio producto, y en ese pasaje no explica cómo hizo la cuenta. La suma del taller es propia.
 
 ## Cuatro preguntas, en orden
 

@@ -1,5 +1,5 @@
 ---
-original: 3a0bd534a1a4
+original: e4548ff3e211
 ---
 # Someone else’s pauses
 
@@ -13,7 +13,7 @@ A colleague wrote these notes for the next person who uses the agent, and presen
 4. Confirming the supplier’s order can go without a pause: until 18:00 it is cancelled free of charge, so a mistake can be undone.
 5. Marking orders in the spreadsheet can go without a pause: if one is wrong, you go back to the previous version, and the notices do not come from there.
 6. For emptying the trash there is no need to think about a pause: no step on Friday needs it, so that function is not given.
-7. If the approval request has the list, says it comes from the bench sheet and warns what cannot be undone, it can now be approved.
+7. If the approval request says what is sent and to whom, where it comes from, what cannot be undone and what was left in doubt, it can now be approved.
 8. If you approved a list of notices and a customer is added afterwards, approval has to be asked for that customer, even if the others are fine.
 
 Before reasoning through each one, note your first verdict: correct or wrong. Then apply what the class covered: whether it can go back, until when and who would look, whether anyone has already done something, and what was compared before saying yes. For each wrong statement, write what refutes it, with a specific case from the workshop where it would fail, and how you would write it. For each correct statement, point out what supports it. Save your verdict before opening the solution.

@@ -1,5 +1,5 @@
 ---
-original: e0879265e90b
+original: 59b047fe2cef
 ---
 # What you approve when you approve
 
@@ -14,19 +14,19 @@ With only that, you cannot say no: there is nothing to look at. An approval requ
 | It has to say | In the supplier’s order |
 | --- | --- |
 | **What it is going to do, exactly** | 2 brake pads and 1 size 26 tyre, for 31,000 pesos |
-| **Where it comes from** | The list of missing parts on today’s bench sheet |
+| **Where it comes from** | The parts, from today’s bench sheet. The amount, from the supplier’s price list |
 | **What cannot be undone, and from when** | From 18:00 it cannot be cancelled |
 | **What was left in doubt** | The sheet says “size 26 tyre” and does not give the width |
 
 The amount and the quantities are what was going to happen. “The order” is only its name.
 
-And your part is still missing. That the request says where it comes from **does not mean it matches**: it was written by the same agent that prepared it. Approving is opening the bench sheet and comparing. If the person approving cannot see that sheet, they are not the right person.
+And your part is still missing. That the request says where it comes from **does not mean it matches**: it was written by the same agent that prepared it. Approving is opening the bench sheet and the price list, and comparing. If the person approving cannot see them, they are not the right person.
 
 ## How far a yes goes
 
 A yes covers what you saw, and nothing else:
 
-- **If something changes afterwards, it is asked again.** Another name, another amount, a sentence added to the text.
+- **If something changes afterwards, it is asked again for what changed.** If a name is added, for that name. If the text everyone receives changes, for everyone.
 - **Silence is not a yes.** If nobody answers, the action is not done. That is why it is worth deciding beforehand what happens in the meantime and who covers for whoever is away.
 - **A yes today is not permission forever.** Five Fridays that went well are a reason to think about the pause again. You decide that; it is not taken for granted.
 
@@ -39,7 +39,7 @@ Waiting has a cost too: an order that does not go out on Friday goes out on Mond
 - Undoing means it is left as if it had not happened. Correcting is something else. If someone already read, travelled or paid, it cannot be undone.
 - A time limit for undoing is useful if someone looks before it runs out. Note who and when.
 - Before adding a pause, see whether you can swap the action for one that can be undone. The pause goes where it cannot be undone and a mistake is costly.
-- You approve what you saw, after comparing it with its source. If it changes, it is asked again; if nobody answers, it is not done.
+- You approve what you saw, after comparing it with its source. If something changes, it is asked again for that; if nobody answers, it is not done.
 
 ## Decide it on your own
 

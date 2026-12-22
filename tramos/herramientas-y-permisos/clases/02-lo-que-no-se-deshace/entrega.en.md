@@ -1,9 +1,9 @@
 ---
-original: 870d4897817b
+original: 323b2e5cb85f
 ---
 # Your decision, revised
 
-## Go back to the workshop (10 min)
+## Go back to the workshop (8 min)
 
 Copy what you wrote in the opening question without changing it. Then answer:
 
@@ -12,9 +12,9 @@ Copy what you wrote in the opening question without changing it. Then answer:
 - Something I thought could be undone and cannot is… (or the other way round). What showed me was…
 - What changed my decision, or what supported it, was… (for example, Julián’s trip, the time limit nobody watched, the sum of 59 questions or the amount that becomes something sent at 20:00).
 
-## Your table (10 min)
+## Your table (7 min)
 
-Write out clean the table for your task: each action that changes or sends, whether it can be undone and until when, its route, and who reviews or approves.
+Write out clean the table for your task: each action that changes or sends, whether it can be undone and until when, its path, and who reviews or approves.
 
 Then answer:
 

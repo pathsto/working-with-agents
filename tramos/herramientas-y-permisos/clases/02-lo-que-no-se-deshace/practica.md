@@ -12,7 +12,7 @@ Caso propio y ficticio. Una escuela de música de barrio cierra el año. La secr
 | --- | --- |
 | **A.** Borrar de la planilla de alumnos las 14 filas de quienes se dieron de baja | La planilla guarda cada versión y se puede volver a cualquiera. Se vuelve a usar el lunes, para tomar lista |
 | **B.** Limpiar las grabaciones: hay 96, de las cuales 84 son de clases y 12 son de exámenes. Las de exámenes se guardan, porque en febrero se escuchan para decidir el nivel de cada alumno | Se puede mover o borrar. Lo que se borra no pasa por ninguna papelera, y no hay otra copia |
-| **C.** Actualizar la cuota de marzo en el sistema de cobros. La comisión decidió 18.000 pesos | El importe se puede cambiar las veces que haga falta. Todos los días a las 20, el sistema les manda los recibos pendientes a las familias, que son 82 |
+| **C.** Actualizar la cuota de marzo en el sistema de cobros. La comisión decidió 18.000 pesos | El importe se puede cambiar las veces que haga falta. Todos los días a las 20, el sistema les manda a las familias, que son 82, un recibo con cada importe que se cargó o cambió ese día, aunque sea de un mes que todavía no llegó |
 | **D.** Liberar la sala del segundo concierto. Había dos fechas reservadas, el 12 y el 13, y se usa solo la del 12 | Al liberar una fecha, la sala se la da en el momento a quien sigue en la lista de espera |
 | **E.** Dejar escrita la circular de fin de año | Queda como borrador. La manda la secretaria |
 
@@ -43,7 +43,7 @@ Usá la tarea para la que armaste la tabla de permisos en la clase anterior, u o
 
 **Para retomar:** dejá guardada tu tabla. Si cortás acá, la próxima vez seguí por el tramo 3.
 
-## Tramo 3. Decir que sí o que no (25 min)
+## Tramo 3. Decir que sí o que no (30 min)
 
 Volvé al taller, el viernes siguiente. Los avisos y el pedido esperan tu aprobación. Esta es la hoja del banco de hoy:
 

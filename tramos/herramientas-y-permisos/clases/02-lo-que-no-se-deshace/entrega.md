@@ -1,6 +1,6 @@
 # Tu decisión revisada
 
-## Volvé al taller (10 min)
+## Volvé al taller (8 min)
 
 Copiá lo que escribiste en la pregunta previa sin cambiarlo. Después contestá:
 
@@ -9,7 +9,7 @@ Copiá lo que escribiste en la pregunta previa sin cambiarlo. Después contestá
 - Algo que creí que se podía deshacer y no se puede es… (o al revés). Lo que me lo mostró fue…
 - Lo que cambió mi decisión, o lo que la sostuvo, fue… (por ejemplo, el viaje de Julián, el plazo que nadie miró, la cuenta de 59 preguntas o el importe que se vuelve un envío a las 20).
 
-## Tu tabla (10 min)
+## Tu tabla (7 min)
 
 Dejá en limpio la tabla de tu tarea: cada acción que cambia o envía, si se deshace y hasta cuándo, su camino, y quién revisa o aprueba.
 

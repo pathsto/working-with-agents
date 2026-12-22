@@ -1,5 +1,5 @@
 {
-  "original": "53f2dd0a0cfd",
+  "original": "2fa870e12471",
   "titulo": "What cannot be undone",
   "objetivos": [
     "Classify an agent’s action as can be undone, can be undone within a time limit or cannot be undone, with three questions and without going by the name of the button",
@@ -59,7 +59,7 @@
       "titulo": "The seven, the eighth and 17:55 (7 min)"
     },
     "practica": {
-      "titulo": "Where you put the pause (75 min)"
+      "titulo": "Where you put the pause (80 min)"
     },
     "error": {
       "titulo": "Someone else’s pauses (20 min)",
@@ -69,7 +69,7 @@
       "titulo": "New cases (20 min)"
     },
     "entrega": {
-      "titulo": "Your decision, revised (25 min)"
+      "titulo": "Your decision, revised (20 min)"
     }
   }
 }
