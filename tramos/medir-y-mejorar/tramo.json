@@ -20,7 +20,8 @@
   "clases": [
     {
       "numero": 1,
-      "titulo": "Casos que se repiten"
+      "titulo": "Casos que se repiten",
+      "carpeta": "01-casos-que-se-repiten"
     },
     {
       "numero": 2,

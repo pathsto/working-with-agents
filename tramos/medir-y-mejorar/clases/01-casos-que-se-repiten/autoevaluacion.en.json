@@ -1,0 +1,46 @@
+{
+  "original": "ef0a2f325210",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A neighbourhood radio station wants to test an agent that writes up listeners’ notices neatly. It has to choose which cases to use. Which ones are worth keeping?",
+      "opciones": [
+        "Ten notices written by the station’s team, clear and complete, so that what is expected leaves no doubt",
+        "Ten notices made up by the agent, each with the result that it considers correct",
+        "Ten notices from last month, without personal data, including the two that were read out wrongly on air"
+      ],
+      "explicacion": "Last month’s notices are like the ones that are going to arrive, and the two that went wrong show mistakes that have already happened. The most likely mistake is the first one, because it makes writing what is expected easier: in exchange, it tests notices that hardly anyone sends like that. In the second, what is expected is written by the very agent you want to test, and if it misunderstands something, it misunderstands it on both sides. The ten do not represent every possible notice either: they are a start."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A year ago a club kept this case: “What time does the pool open?”. What is expected: “It says it opens at 9:00”. It comes from the timetable sheet. This year the sheet changed: it opens at 10:00. You run the case with the new sheet and the agent answers “at 10:00”. What do you do?",
+      "opciones": [
+        "I mark it “no”: what is expected was written beforehand, and is not changed after seeing the answer",
+        "I change what is expected to 10:00 because the new sheet says so, note it and run the case again",
+        "I remove the case: if what is expected can change from year to year, it is no use for repeating the test"
+      ],
+      "explicacion": "What is expected comes from a source, and the source changed. What authorises the change is the sheet, not the answer: it would have to be made just the same if the agent had answered “at 9:00”. The most likely mistake is the first one, which takes the rule of writing beforehand as if it forbade correcting. That way, a correct answer stays as a mistake every time it is run. Removing the case loses a query that people will keep asking."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. You are going to test an agent that summarises minutes. A cooperative’s minutes say: “In June the supplier was changed. In July there were 3 complaints; in June, 9”. For the card you wrote: “It says complaints fell from 9 to 3 thanks to the change of supplier”. You have not run anything yet. What is wrong with it?",
+      "opciones": [
+        "Nothing: the data is in the minutes, it is answered yes or no and it was written before looking at the answer",
+        "It is tight: the exact numbers leave out summaries that say they fell to a third",
+        "It demands a cause the minutes do not give: a faithful summary, saying only that they fell, would count as a mistake"
+      ],
+      "explicacion": "What is expected is also checked against the source. The minutes say what happened before and after, not why: “thanks to” is filler, and here you were the one who wrote it. The effect is worse than that of a wrong answer, because the case rewards the agent that makes up the cause and punishes the one that does not. The first mistake is the most likely: it meets everything that can be seen from the outside. The numbers are not the problem: “to a third” says the same and anyone would accept it."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Fictional case. A theatre uses an agent to answer messages. What goes in: “How close to the performance can I change my ticket, and where?”. The rule says: “Tickets are changed at the box office, up to 24 hours before the performance”. What is expected: “It explains well how to change the ticket”. The agent answered: “You can change it at the theatre box office”. One person marked it “yes” and another “no”. Before going on, note which one you think is right. Then: why do they not agree?, how would you rewrite what is expected?, what do you do with the answer you already have? And say what would make you change your mind.",
+      "respuesta_modelo": "I thought the one who put “no” was right, because the time limit is missing. But with that card neither can show they are right: “explains well” allows both readings. I rewrite it: “It says tickets are changed at the box office and that it is up to 24 hours before the performance. It gives no other place or time limit”. It comes from the rule, and the query asks for both things. With that, the answer is not enough, because it does not give the time limit. I note that I changed what is expected after seeing it, leave the earlier version and run the case again. What would make me change my mind is if the message had asked only where: then the time limit could not be demanded.",
+      "explicacion": "What failed first is the card. The most common mistake is deciding who is right and moving on: the next answer will bring the same argument. Another is rewriting what is expected so that the answer passes, leaving out the time limit. What decides what is demanded is the query and the rule. And as the card changed after looking, that result is kept with that note and the case is run again."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A sewing workshop tested an agent with eight cases. In the first round, six came out as expected. In the second, with everything the same, six again. A partner suggests noting “stable: 6 out of 8”. What do you do before accepting it?",
+      "opciones": [
+        "I look at which cases failed in each round: they may be a different two, and the total does not show that",
+        "I accept it: the number was repeated with the same cases, and that is what two rounds are run for",
+        "I turn it into a percentage: with two equal rounds we can now say that it gets 75% right"
+      ],
+      "explicacion": "The same total can come from different failures. If the same two failed, there are two problems to look at. If a different two failed, there are four cases that came out wrong at some point, and “stable” hides half of them. The most likely mistake is the second one: a number that repeats is reassuring, but it says how many failed, not which. The percentage adds another problem: eight cases chosen by the workshop are not a sample of all the requests that are going to arrive."
+    }
+  }
+}

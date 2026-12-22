@@ -1,0 +1,28 @@
+{
+  "original": "3e767d93dc2b",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A neighbourhood hardware shop gets messages asking about prices and sizes. Yesterday you gave one to an agent, together with the price list, and it answered it well. You want to decide whether to rely on it for this month’s drafts. What do you do first?",
+      "opciones": [
+        "I start using it: it was an ordinary query, and similar ones will come out just as well",
+        "I give it the same query again; if it answers the same, I know it is reliable",
+        "I gather several old queries, note what each answer should say and test it"
+      ],
+      "explicacion": "Yesterday you saw one answer to one query. To know something about the others you have to test with others, and to know whether they are right you need what is expected written down. The most likely mistake is the first one: that two queries look similar to us does not say that the agent handles them equally well. Repeating the same one shows something, namely whether that query comes out right again, but it still says nothing about the others. And testing with several gives no guarantee either: it shows you mistakes before a customer sees them."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. On Monday you gave an agent a query for the hardware shop about the price of a drill and it answered well. On Friday you gave it one about which screws go with a shelf and it answered badly. A colleague says the agent got worse during the week. What do you reply?",
+      "opciones": [
+        "That it may have, and that to see it we have to run Monday’s query on Friday",
+        "That they are right: on Monday it answered well, on Friday it did not, and that is getting worse",
+        "That it did not: the agent is the same, and the query about the screws was harder"
+      ],
+      "explicacion": "The query changed, so there is no way of knowing whether anything else did. With Monday’s one kept, you can test the same thing again and compare. Even so, a single run shows little. The second and third options make the same mistake in opposite directions: both choose an explanation with nothing to separate it from the other. The third is tempting because it sounds prudent, but nobody checked that the agent is the same or that the query is harder."
+    },
+    "c1-3": {
+      "enunciado": "Go back to the campsite. The notebook has this query: “I have to cancel my booking. It is 10 days away. Do I get the deposit back?”. The sheet says, in R6: “A 30% deposit is paid to book. It is refunded in full if you cancel 7 or more days before”. Make the case card with its four parts.",
+      "respuesta_modelo": "What goes in: “I have to cancel my booking. It is 10 days away. Do I get the deposit back?”, with the rules sheet. What is expected: it says yes, it is refunded in full. Where it comes from: R6; it is 10 days away, which is more than 7. What came out: empty, until the case is run.",
+      "explicacion": "The query is copied, not summarised as “asks about a cancellation”: if you summarise it, something else goes in next time. The most common mistake is leaving the source blank because the answer seems obvious. Without R6 noted, whoever runs the case a month from now has to take your word for it. The other is filling in “what came out” with what you suppose it will answer. If you put that the deposit is 30%, that is not wrong, but the query does not ask for it and it is better not to demand it."
+    }
+  }
+}
