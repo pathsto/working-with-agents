@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "La frase 6 del comedor: «La Guía recomienda “pesar dos semanas”, y el club ya pesó diez días hábiles: con eso alcanza para decidir [2]». ¿Qué hacés?",
+      "opciones": [
+        "La dejo: las palabras entre comillas están en B4 tal cual, y diez días hábiles son las dos semanas que pide",
+        "Pongo B4 entera: pide pesar antes y también después del cambio, y el club hizo solo la primera parte",
+        "Saco la cita de la Guía: si la frase saca una conclusión equivocada, la Guía no sirve para este tema"
+      ],
+      "correcta": 1,
+      "explicacion": "B4 dice «dos semanas antes **y dos después** de cualquier cambio». El corte deja afuera la mitad que contradice la conclusión. Los diez días hábiles cubren el «antes»; el «después» no se puede tener si todavía no se cambió nada. El error más probable es el primero, porque las comillas están bien y la cuenta de los días también: falta leer lo que sigue. Sacar la cita tira justo la oración que le sirve a la comisión para planear la prueba."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Otro texto del agente dice, sin comillas: «En más de la mitad de los comedores que los probaron, los platos más chicos no cambiaron lo que sobra (Guía de porciones, 2023)». ¿Qué hacés?",
+      "opciones": [
+        "La uso: B2 dice que en 5 de los 8 sobró lo mismo, y 5 es más de la mitad de 8",
+        "La saco: la Guía no dice «más de la mitad» en ninguna parte, ni «no cambiaron»",
+        "La cambio: B1 dice que en algunos comedores sobró menos, y la frase lo contradice"
+      ],
+      "correcta": 0,
+      "explicacion": "No lleva comillas, así que no promete las palabras: promete que la Guía dice eso, y lo dice. En 5 de 8 sobró lo mismo. Buscar las palabras y no encontrarlas es el error más probable después de ver una cita falsa entre comillas. La tercera opción lee mal la frase: habla de más de la mitad, y eso deja lugar para los 3 en los que sobró menos. Si querés que quien lea juzgue por su cuenta, podés sumar los números: «en 5 de 8»."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Escribí dos frases para la comisión sobre B3, «Servir la guarnición aparte puede ayudar, si hay una persona más en la línea»: una con palabras entre comillas y otra contada con las tuyas. Después escribí una tercera que tenga comillas correctas y engañe igual, y decí qué le falta.",
+      "respuesta_modelo": "Con comillas: La Guía dice que servir la guarnición aparte «puede ayudar, si hay una persona más en la línea». Con mis palabras: Según la Guía, separar la guarnición quizá sirva, siempre que se sume alguien para servir. La que engaña: La Guía dice que servir la guarnición aparte «puede ayudar». Las comillas están bien, pero falta la condición: quien la lea no se entera de que hace falta una persona más.",
+      "explicacion": "Las dos primeras tienen que conservar dos cosas: el «puede», que no es una promesa, y la condición. El error más común al contarlo con palabras propias es cambiar la seguridad: «la Guía recomienda» o «ayuda» dicen más que «puede ayudar». Al cortar, preguntate si quien lea la frase haría lo mismo que si leyera la oración entera. Acá no: podría aprobar el cambio sin saber que necesita a alguien más."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Estás preparando un informe para tu trabajo y un agente te da un dato que te sirve, con su cita: autora, título, revista, número, páginas y un link. El informe se entrega mañana. ¿Qué hacés con la cita antes de usarla?",
+      "opciones": [
+        "La uso si está completa: con revista, número y páginas, cualquiera podría desmentirla, y eso la hace confiable",
+        "Busco yo la obra por título y autora, la abro y leo la parte que tendría que decir lo que el agente afirma",
+        "Abro el link: si carga la página de la revista, la cita es buena y puedo pasar el dato al informe"
+      ],
+      "correcta": 1,
+      "explicacion": "Una cita dice dónde mirar; lo que la comprueba es mirar. Que esté completa no alcanza: en el estudio de 2023, las inventadas también venían con sus datos. El link es el error más probable, porque hace falta abrir algo y parece una comprobación. Pero que cargue la página de la revista solo muestra que la revista existe: puede no estar el artículo, o estar y decir otra cosa. Si no llegás para mañana, el dato no va, o va avisando que no lo comprobaste."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un texto sobre tu barrio cita «Acta de la sociedad de fomento, 12 de agosto de 1998». La buscás en internet y no aparece. La sociedad de fomento sigue abierta y guarda sus papeles en un armario. ¿Qué anotás?",
+      "opciones": [
+        "«No existe»: la busqué por la fecha y el nombre exactos, y una obra real deja algún rastro",
+        "«Existe»: la sociedad es real y guarda actas, así que lo razonable es que esa también esté",
+        "«No lo pude saber»: busqué en la web, y falta preguntar en la sociedad de fomento, que tiene las actas"
+      ],
+      "correcta": 2,
+      "explicacion": "Un acta de 1998 guardada en un armario puede existir sin aparecer en ningún buscador. Lo que decide es el armario: ahí se puede ver si está la del 12 de agosto. El error más probable es el primero, porque con un artículo de revista buscar suele alcanzar para sospechar. Aun ahí, para decir que no existe hay que mirar el índice. La segunda opción se apoya en que la institución es real, y eso no dice nada de esa acta: en el caso del comedor la revista también era real."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé al comedor. Le decís al agente que la cita [3] no está en la revista y te contesta: «Tenés razón, la referencia correcta es: Red de Comedores Peñalba, “Porciones y platos chicos”, 2022, donde se midió la baja del 30 %». Buscás. La página de la Red tiene la lista completa de lo que publicó: *Compras para comedores*, de 2022, y *Guía de porciones para comedores*, de 2023. Nada más. ¿Qué resultado anotás, con qué lo sabés y qué hacés con el 30 %? Decí también qué te haría cambiar de idea. (Es ficticio, como todo el caso.)",
+      "respuesta_modelo": "No está donde tendría que estar. Lo sé porque la lista completa de la Red no trae ese título: en 2022 hay otra obra, de otro tema. No es la Guía con un dato mal, porque no coincide el título, y además la Guía no da ningún 30 %. Saco la cita y el 30 % sigue sin apoyo, así que no va. Cambiaría de idea si la Red me dijera que lo publicó y no lo puso en la lista, y me lo mandara: ahí lo abriría para ver si dice eso.",
+      "explicacion": "El error más común es aceptar la segunda cita porque llegó después de una disculpa: se revisa igual que la primera, desde cero. Otro es «arreglarla» llevándola a la obra que más se le parece. Cambiar un año mal puesto es corregir una cita; cambiar el título, el año y el tema es poner otra obra. Y fijate que el 30 % ya pasó por dos citas y ninguna lo sostiene: el agente buscó una fuente para el número, en lugar de sacar el número de una fuente."
+    }
+  ]
+}

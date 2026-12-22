@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "La frase B: «Eso equivale a más de 5.000 kilos por año [1]». El informe pesó 10 días de mayo, con 24 kilos por día en promedio. ¿Qué hacés con la cifra?",
+      "opciones": [
+        "La uso con la cita: es una cuenta hecha con el dato del informe, igual que los gramos por almuerzo",
+        "La saco y no la vuelvo a usar: de lo que no se pesó no se puede decir nada, ni siquiera aproximado",
+        "No se la atribuyo al informe: necesita los días que abre el comedor y suponer que todos son como esos"
+      ],
+      "correcta": 2,
+      "explicacion": "Para llegar a 5.000 hay que multiplicar 24 por más de 208 días. El informe no dice cuántos días abre el comedor ni si en invierno o en diciembre sobra lo mismo. Con esos dos agregados a la vista, la comisión puede hacer una estimación, y la firma la comisión. El error más probable es el primero: los gramos por almuerzo salen de dos datos del informe, y esta cifra necesita dos de afuera. La segunda opción se pasa: estimar está bien si se dice qué se supuso."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "La frase C: «Con platos más chicos, tres de cada ocho comedores de la Red tiran menos comida [2]». La Guía dice que la prueba se hizo en 8 comedores de la Red y que en 3 sobró menos. ¿Cómo la dejás?",
+      "opciones": [
+        "«De los 8 comedores de la Red que hicieron la prueba con platos más chicos, en 3 sobró menos comida»",
+        "«Con platos más chicos, el 37,5 % de los comedores de la Red reduce la comida que se tira»",
+        "«Los platos más chicos funcionan en tres de cada ocho casos, según la prueba que hizo la Red»"
+      ],
+      "correcta": 0,
+      "explicacion": "«3 de los 8 que probaron» habla de esos ocho. «Tres de cada ocho comedores de la Red» habla de todos los de la Red, y no sabemos cuántos son ni si a los demás les pasaría lo mismo. Cambia el total, aunque los dos números sean los de la Guía. El 37,5 % es el error más probable, porque parece más preciso: es la misma cuenta con el mismo total equivocado. La tercera convierte ocho comedores en una regla para cualquiera."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "¿Qué hacés con la frase A, «quedaron en los platos, en promedio, 24 kilos por día»? ¿Y qué queda en pie de «conviene comprar platos más chicos este mes»? Escribí en dos o tres oraciones lo que le llevarías a la comisión, con sus citas.",
+      "respuesta_modelo": "La A sale del informe: 240 kilos divididos por 10 días dan 24, es de lo que quedó en los platos y dice «en los días del pesaje». La uso con la cuenta. La recomendación se apoyaba en C, y C bien escrita dice que en 3 de 8 comedores sobró menos y en 5, lo mismo: no alcanza para comprar. Llevaría esto: «En los diez días del pesaje quedaron, en promedio, 24 kilos por día en los platos, y lo que más quedó fue la guarnición [1]. En la prueba de la Red, los platos más chicos ayudaron en 3 de 8 comedores [2]. Antes de comprar, propongo probar con platos prestados y pesar otras dos semanas, como recomienda la Guía [2]».",
+      "explicacion": "El error más común es sentir que con A y B, que hablan de muchos kilos, la compra ya está justificada. Los kilos muestran que hay un problema; no dicen que los platos lo resuelvan. Eso solo lo decía C. Otro error es ir al otro extremo y decir que los platos chicos no sirven: en 3 comedores sobró menos. Fijate que la prueba con platos prestados es una propuesta tuya. La Guía recomienda pesar antes y después, y es lo único que se le puede atribuir."
+    }
+  ]
+}

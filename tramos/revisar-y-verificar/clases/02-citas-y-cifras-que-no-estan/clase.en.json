@@ -1,0 +1,83 @@
+{
+  "original": "c43b8bc98616",
+  "titulo": "Quotes and figures that are not there",
+  "objetivos": [
+    "Check whether a citation exists and say how you know, telling “it does not exist” from “I did not find it”",
+    "Compare a sentence with the whole sentence in the cited work and spot what changed: who says it, whom it is about, under what condition",
+    "Check a figure by redoing the sum and naming what it is of, out of what total and from when",
+    "Decide what to do with each citation according to the result: use it, correct it, replace the sentence, take it out or ask"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: splitting an answer into claims, pointing to the sentence that supports each one or writing the sum, and recognising filler that adds and filler that twists.",
+    "From the Asking for clear work stage: asking for what the source does not say to be marked, instead of filled in."
+  ],
+  "entender": [
+    "Why a complete citation, link and all, can be of a work that does not exist, and what you have to look at to be able to say so.",
+    "Why a quote can have the exact words and mislead all the same.",
+    "Why a figure can come from a correct sum and be wrongly used: what it is of, or out of what total, has changed."
+  ],
+  "construir": {
+    "que": "The record of three real citations: for each one, whether it exists and how you know, the whole sentence from the work and, if it has a figure, what it is of and out of what total.",
+    "comprobar": "Give someone else one of the three citations and your record, and ask them to reach the same sentence without asking you anything. Also compare your tables for the station case with the solution. If you took the minutes that are not on the internet as non-existent, or accepted the 54 spaces because the sum looked done, your way of checking still fails there."
+  },
+  "bibliografia": {
+    "walters-citas": {
+      "para_que": "In English, only available in that language. The figures on made-up citations, what is said about links and the criterion for taking a work as real, that title and author match, come from here. The abstract and the Methods and Results sections are enough."
+    },
+    "jergas-citas": {
+      "para_que": "In English, only available in that language. It shows that people cite badly too: it brings together 28 studies on medical journals and separates serious errors from minor ones. The abstract and the discussion are enough."
+    },
+    "liu-buscadores": {
+      "para_que": "In English, only available in that language. The question of whether a page supports the sentence next to it comes from here, and so does the figure for how many citations did in four search engines from 2023. Section 1 is enough."
+    },
+    "sift-cuatro-pasos": {
+      "para_que": "In English, only available in that language. A short method for reviewing what you find on the internet. The class uses its fourth step: going back to the original context."
+    },
+    "doi-que-es": {
+      "para_que": "In English, only available in that language. What an article’s DOI code is and how you open it."
+    },
+    "nist-genai": {
+      "para_que": "In English, only available in that language. Section 2.2 explains what confabulation is and warns that there can also be made-up citations justifying the answer."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Four sentences with their sources (10 min)",
+      "texto": "Fictional case. You are on the committee of a club’s canteen. A lot of food comes back on the plates and someone suggests buying smaller ones. You asked an agent for a text with its sources to help you decide. It says, among other things: “On the days of the weighing, 120 grams per lunch were left on the plates, on average [1]. ‘Smaller plates reduce what is left over’, states the Guide [2]. 40% of the food that is served ends up in the bin [1]. A study measured a 30% drop with smaller plates [3]”. The citations are: [1] the canteen’s weighing report, from 2025; [2] the *Portion Guide for Canteens* by the Red de Comedores Peñalba, a network of canteens, from 2023; [3] R. Quilmar, “Small plate, few leftovers”, *Canteen Notebooks*, no. 8, 2021, pages 14 to 19. The first two documents are in a folder and you have not opened them yet. On paper, put the four sentences in order from the one you trust most to the one you trust least, and note why. Then write, for each one, what you would do to check it and what you would have to see to accept it. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review: the garden, the fridges and the nursery (6 min)"
+    },
+    "lectura": {
+      "titulo": "Does it exist? (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The link, the cupboard and the second citation (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Does it say that? (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The two weeks and the side dish (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Does the figure come from there? (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The figures in the second text (7 min)"
+    },
+    "practica": {
+      "titulo": "Citation by citation (80 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s review (20 min)",
+      "pista": "For each note, separate what the person checked from what they concluded. For figures, read the sentence slowly and name the total it speaks about. For quotes, go back to the whole sentence."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}

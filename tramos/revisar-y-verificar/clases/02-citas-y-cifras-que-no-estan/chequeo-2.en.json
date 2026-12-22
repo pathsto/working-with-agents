@@ -1,0 +1,28 @@
+{
+  "original": "bac4973d6b71",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Sentence 6 about the canteen: “The Guide recommends ‘weighing for two weeks’, and the club has already weighed for ten working days: that is enough to decide [2]”. What do you do?",
+      "opciones": [
+        "I leave it: the words in quotation marks are in B4 as they stand, and ten working days are the two weeks it asks for",
+        "I put in the whole of B4: it asks for weighing before the change and also after, and the club did only the first part",
+        "I take out the citation of the Guide: if the sentence draws a wrong conclusion, the Guide is no use for this topic"
+      ],
+      "explicacion": "B4 says “two weeks before **and two after** any change”. The cut leaves out the half that contradicts the conclusion. The ten working days cover the “before”; you cannot have the “after” if nothing has been changed yet. The most likely mistake is the first, because the quotation marks are right and so is the count of days: what is missing is reading what comes next. Taking out the citation throws away the very sentence the committee can use to plan the trial."
+    },
+    "c2-2": {
+      "enunciado": "Another text by the agent says, without quotation marks: “In more than half of the canteens that tried them, smaller plates did not change how much was left over (Portion Guide, 2023)”. What do you do?",
+      "opciones": [
+        "I use it: B2 says that in 5 of the 8 the same amount was left over, and 5 is more than half of 8",
+        "I take it out: the Guide does not say “more than half” anywhere, or “did not change”",
+        "I change it: B1 says that in some canteens less was left over, and the sentence contradicts that"
+      ],
+      "explicacion": "It has no quotation marks, so it does not promise the words: it promises that the Guide says that, and it does. In 5 of 8 the same amount was left over. Looking for the words and not finding them is the most likely mistake after seeing a false quote in quotation marks. The third option misreads the sentence: it speaks of more than half, and that leaves room for the 3 where less was left over. If you want readers to judge for themselves, you can add the numbers: “in 5 of 8”."
+    },
+    "c2-3": {
+      "enunciado": "Write two sentences for the committee about B3, “Serving the side dish separately can help, if there is one more person on the serving line”: one with words in quotation marks and one told in your own. Then write a third one that has correct quotation marks and misleads all the same, and say what it is missing.",
+      "respuesta_modelo": "With quotation marks: The Guide says that serving the side dish separately “can help, if there is one more person on the serving line”. In my words: According to the Guide, separating the side dish may be useful, as long as someone is added to serve. The one that misleads: The Guide says that serving the side dish separately “can help”. The quotation marks are right, but the condition is missing: whoever reads it does not find out that one more person is needed.",
+      "explicacion": "The first two have to keep two things: the “can”, which is not a promise, and the condition. The most common mistake when putting it in your own words is changing the degree of certainty: “the Guide recommends” or “it helps” say more than “can help”. When you cut, ask yourself whether someone reading the sentence would do the same as if they read the whole of it. Here they would not: they might approve the change without knowing that they need someone else."
+    }
+  }
+}

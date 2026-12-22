@@ -1,0 +1,150 @@
+{
+  "id": "revisar-y-verificar/02",
+  "titulo": "Citas y cifras que no están",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: partir una respuesta en afirmaciones, señalar la oración que apoya cada una o escribir la cuenta, y reconocer el relleno que agrega y el que tuerce.",
+    "Del tramo Pedir trabajo claro: pedir que se marque lo que la fuente no dice, en lugar de completarlo."
+  ],
+  "entender": [
+    "Por qué una cita completa, con link y todo, puede ser de una obra que no existe, y qué hace falta mirar para afirmarlo.",
+    "Por qué una cita puede tener las palabras exactas y engañar igual.",
+    "Por qué una cifra puede salir de una cuenta correcta y estar mal usada: cambió de qué es o sobre qué total."
+  ],
+  "construir": {
+    "que": "El registro de tres citas reales: para cada una, si existe y con qué lo sabés, la oración entera de la obra y, si trae una cifra, de qué es y sobre qué total.",
+    "comprobar": "Dale a otra persona una de las tres citas y tu registro, y pedile que llegue a la misma oración sin preguntarte nada. Contrastá además tus tablas del caso de la estación con la solución. Si diste por inexistente el acta que no está en internet, o por buenos los 54 lugares porque la cuenta parecía hecha, tu manera de comprobar todavía falla ahí."
+  },
+  "objetivos": [
+    "Comprobar si una cita existe y decir con qué lo sabés, distinguiendo «no existe» de «no la encontré»",
+    "Comparar una frase con la oración entera de la obra citada y detectar qué cambió: quién lo dice, de quiénes habla, con qué condición",
+    "Comprobar una cifra rehaciendo la cuenta y nombrando de qué es, sobre qué total y de cuándo",
+    "Decidir qué hacer con cada cita según el resultado: usarla, corregirla, reemplazar la frase, sacarla o preguntar"
+  ],
+  "requiere": [
+    "revisar-y-verificar/01"
+  ],
+  "minutos": 205,
+  "bibliografia": [
+    {
+      "ref": "walters-citas",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen las cifras sobre citas inventadas, lo que se dice de los links y el criterio para dar una obra por real: que coincidan título y autor. Alcanza con el resumen y las secciones Methods y Results."
+    },
+    {
+      "ref": "jergas-citas",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. Muestra que las personas también citan mal: junta 28 estudios sobre revistas médicas y separa los errores graves de los leves. Alcanza con el resumen y la discusión."
+    },
+    {
+      "ref": "liu-buscadores",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la pregunta de si una página sostiene la frase que tiene al lado, y la cifra de cuántas citas lo hacían en cuatro buscadores de 2023. Alcanza con la sección 1."
+    },
+    {
+      "ref": "sift-cuatro-pasos",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. Un método corto para revisar lo que se encuentra en internet. La clase usa su cuarto paso: volver al contexto original."
+    },
+    {
+      "ref": "doi-que-es",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. Qué es el código DOI de un artículo y cómo se abre."
+    },
+    {
+      "ref": "nist-genai",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. La sección 2.2 explica qué es la confabulación y advierte que también puede haber citas inventadas que justifican la respuesta."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "Cuatro frases con sus fuentes (10 min)",
+      "texto": "Caso propio y ficticio. Estás en la comisión del comedor de un club. Mucha comida vuelve en los platos y alguien propone comprar platos más chicos. Le pediste a un agente un texto con sus fuentes para decidirlo. Dice, entre otras cosas: «En los días del pesaje quedaron en los platos, en promedio, 120 gramos por almuerzo [1]. “Los platos más chicos reducen lo que sobra”, afirma la Guía [2]. El 40 % de la comida que se sirve termina en la basura [1]. Un estudio midió una baja del 30 % con platos más chicos [3]». Las citas son: [1] el informe de pesaje del comedor, de 2025; [2] la *Guía de porciones para comedores* de la Red de Comedores Peñalba, de 2023; [3] R. Quilmar, «Plato chico, poca sobra», *Cuadernos del Comedor*, n.º 8, 2021, páginas 14 a 19. Los dos primeros documentos están en una carpeta y todavía no los abriste. En un papel, ordená las cuatro frases de la que más confianza te da a la que menos, y anotá por qué. Después escribí, para cada una, qué harías para comprobarla y qué tendrías que ver para darla por buena. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso: la huerta, las heladeras y el vivero (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "¿Existe? (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El link, el armario y la segunda cita (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "¿Dice eso? (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "Las dos semanas y la guarnición (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "¿La cifra sale de ahí? (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "Las cifras del segundo texto (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Cita por cita (80 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "titulo": "La revisión de otra persona (20 min)",
+      "pista": "Para cada nota, separá lo que la persona comprobó de lo que concluyó. En las cifras, leé la frase despacio y nombrá el total del que habla. En las citas, volvé a la oración entera."
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

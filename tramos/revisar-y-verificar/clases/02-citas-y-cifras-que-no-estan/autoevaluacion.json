@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una escuela anotó: «En marzo, el 20 % de los chicos sacaba libros de la biblioteca. En octubre, el 30 %». Un agente escribe: «Entre marzo y octubre, el porcentaje de chicos que sacan libros aumentó un 10 % (registro de la escuela)». ¿Qué hacés?",
+      "opciones": [
+        "La dejo: los dos porcentajes están en el registro, y 30 menos 20 da los 10 que dice la frase",
+        "La cambio por «pasó del 20 % al 30 %»: un aumento del 10 % sobre 20 habría llegado solo a 22",
+        "La saco: el registro no dice cuánto aumentó, y una cifra que calculó el agente no se puede citar"
+      ],
+      "correcta": 1,
+      "explicacion": "La resta da 10, pero son 10 **puntos**, no un 10 %. Un aumento «del 10 %» se calcula sobre el valor de partida: el 10 % de 20 es 2. De 20 a 30 subió la mitad de lo que había, un 50 %. Es la pregunta por el total: ¿10 % de qué? Dejarla es el error más probable, porque la cuenta parece hecha. Sacarla es de más: una cifra calculada sirve si la cuenta sale de la fuente. Escribir los dos valores evita la confusión."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un texto dice: «Las rondas de lectura duran mejor con grupos de hasta 12 personas (Biblioteca Los Aromos, *Cómo armar una ronda de lectura*, 2018, p. 40)». Buscás y encontrás, de esa misma biblioteca, *Cómo armar una ronda de lectura*, de 2020. Tiene 24 páginas y es la única edición. ¿Qué anotás y qué hacés?",
+      "opciones": [
+        "Es inventada: la página 40 no puede existir en un cuaderno de 24. Saco la cita y la frase del texto",
+        "Existe y es de 2020: corrijo el año, saco la página y dejo la frase, porque el tema coincide con el título",
+        "Existe, con dos datos mal: los corrijo, y busco en las 24 páginas si dice lo de los grupos de hasta 12"
+      ],
+      "correcta": 2,
+      "explicacion": "Coinciden título y autor: es la misma obra, con el año y la página mal. Eso contesta la primera pregunta. La segunda sigue abierta: hay que ver si dice «hasta 12» y con qué condiciones. El error más probable es la segunda opción, porque corregir los datos da la sensación de haber terminado. La primera tira una obra que existe por un dato imposible: la página prueba que la cita está mal escrita, no que la obra no exista. Si leés las 24 páginas y no está, ahí sí sale la frase."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El informe de una oficina municipal de defensa del consumidor dice: «Según la empresa de agua, el 80 % de los reclamos se resuelve en el día. No tuvimos acceso a esos registros». Un agente escribe: «El 80 % de los reclamos se resuelve en el día, informó la oficina de defensa del consumidor». ¿Cómo la dejás?",
+      "opciones": [
+        "Igual: el informe existe, la cifra está escrita en él con esas palabras y la cita dice de dónde salió",
+        "«La empresa dice que el 80 % se resuelve en el día; la oficina aclara que no pudo ver los registros»",
+        "«El 80 % de los reclamos se resuelve en el día, según los registros de la empresa de agua»"
+      ],
+      "correcta": 1,
+      "explicacion": "El número, el total y la obra están bien. Lo que cambió es **quién lo dice**: pasó de la empresa, que habla de sí misma, a la oficina que la controla, y eso le da un peso que no tiene. La oración de al lado, la que avisa que no vieron los registros, es la que lo muestra. La tercera opción es el error más probable, porque corrige quién habla, pero cita unos registros que nadie vio: lo que hay es lo que la empresa dijo, contado en el informe."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. En junio el comedor usó platos más chicos y volvió a pesar otros 10 días hábiles. El nuevo informe dice: «Se sirvieron 1.500 almuerzos. Quedaron 195 kilos en los platos». El agente escribe: «Con los platos más chicos, lo que queda en los platos bajó casi un 19 %». El pesaje de mayo daba 2.000 almuerzos y 240 kilos. Antes de hacer cuentas, anotá si creés que la frase se puede usar. Después comprobá la cifra, escribí lo que dirías a la comisión y decí qué evidencia te haría cambiar de idea. (Es ficticio.)",
+      "respuesta_modelo": "Creía que se podía usar, porque la resta da: 240 menos 195 son 45 kilos, y 45 de 240 es un 18,75 %. Pero en junio se sirvieron menos almuerzos. Por almuerzo, en mayo quedaron 120 gramos (240.000 entre 2.000) y en junio, 130 (195.000 entre 1.500): por persona sobró más. Diría: «En junio quedaron 45 kilos menos en total, pero se sirvieron 500 almuerzos menos. Por almuerzo pasó de 120 a 130 gramos. Estos dos pesajes no muestran que los platos más chicos hayan reducido lo que sobra». Me haría cambiar de idea que los almuerzos de junio estuvieran mal contados: con más de 1.625, lo que quedó por almuerzo habría bajado.",
+      "explicacion": "La cifra está bien calculada y contesta otra pregunta. Comparar kilos totales sirve si se sirvió la misma cantidad de almuerzos; si no, se compara por almuerzo. El error más común es revisar la división, ver que da y seguir. Otro es darla vuelta y decir que los platos chicos aumentan lo que sobra: también pudo cambiar el menú o quién vino a comer, y dos pesajes no separan una cosa de la otra. Si tu primera impresión fue usarla, anotá qué te la hizo cambiar: mirar el total."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente te preparó dos páginas con doce citas para que tu grupo decida hoy a la tarde si alquila un salón. Tenés tiempo de revisar cuatro. ¿Qué hacés?",
+      "opciones": [
+        "Reviso las que, si fueran falsas, cambiarían la decisión, y aviso cuáles quedaron sin revisar",
+        "Reviso cuatro al azar: si las cuatro están bien, las otras ocho vienen del mismo agente y también",
+        "Le pido al agente que me diga cuáles son las cuatro menos seguras, y reviso esas antes de la reunión"
+      ],
+      "correcta": 0,
+      "explicacion": "El tiempo va donde un error cuesta más: el precio del alquiler pesa y la historia del salón, no. Y avisar cuáles faltan permite que el grupo no las tome por comprobadas. Es la cuenta que hacías al decidir qué delegar: revisar cuesta, y el error que no ves también. Mirar cuatro al azar es el error más probable, porque parece justo. Puede darte una idea de cómo viene el texto, pero cuatro buenas no comprueban las otras ocho. Pedirle al agente las dudosas deja la elección en manos de quien pudo equivocarse sin notarlo."
+    }
+  ]
+}

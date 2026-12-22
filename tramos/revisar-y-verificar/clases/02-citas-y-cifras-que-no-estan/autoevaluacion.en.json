@@ -1,0 +1,46 @@
+{
+  "original": "388739496cec",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A school noted: “In March, 20% of the children borrowed books from the library. In October, 30%”. An agent writes: “Between March and October, the percentage of children who borrow books increased by 10% (school record)”. What do you do?",
+      "opciones": [
+        "I leave it: both percentages are in the record, and 30 minus 20 gives the 10 the sentence states",
+        "I change it to “went from 20% to 30%”: an increase of 10% on 20 would only have reached 22",
+        "I take it out: the record does not say how much it increased, and a figure the agent worked out cannot be cited"
+      ],
+      "explicacion": "The subtraction gives 10, but that is 10 **points**, not 10%. An increase “of 10%” is worked out on the starting value: 10% of 20 is 2. From 20 to 30 it went up by half of what there was, 50%. It is the question about the total: 10% of what? Leaving it is the most likely mistake, because the sum looks done. Taking it out is too much: a figure that was worked out is fine if the sum comes from the source. Writing both values avoids the confusion."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A text says: “Reading circles last better with groups of up to 12 people (Biblioteca Los Aromos, *How to set up a reading circle*, 2018, p. 40)”. You search and find, from that same library, *How to set up a reading circle*, from 2020. It has 24 pages and it is the only edition. What do you note down and what do you do?",
+      "opciones": [
+        "It is made up: page 40 cannot exist in a 24-page booklet. I take the citation and the sentence out of the text",
+        "It exists and is from 2020: I correct the year, take out the page and leave the sentence, because the topic matches the title",
+        "It exists, with two wrong details: I correct them, and look through the 24 pages for the part about groups of up to 12"
+      ],
+      "explicacion": "Title and author match: it is the same work, with the year and the page wrong. That answers the first question. The second is still open: you have to see whether it says “up to 12” and under what conditions. The most likely mistake is the second option, because correcting the details feels like having finished. The first throws away a work that exists because of an impossible detail: the page proves that the citation is badly written, not that the work does not exist. If you read the 24 pages and it is not there, then the sentence does come out."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. The report of a municipal consumer protection office says: “According to the water company, 80% of complaints are resolved the same day. We did not have access to those records”. An agent writes: “80% of complaints are resolved the same day, the consumer protection office reported”. How do you leave it?",
+      "opciones": [
+        "As it is: the report exists, the figure is written in it in those words and the citation says where it came from",
+        "“The company says that 80% are resolved the same day; the office points out that it could not see the records”",
+        "“80% of complaints are resolved the same day, according to the water company’s records”"
+      ],
+      "explicacion": "The number, the total and the work are right. What changed is **who says it**: it went from the company, which is talking about itself, to the office that oversees it, and that gives it a weight it does not have. The sentence next to it, the one warning that they did not see the records, is what shows this. The third option is the most likely mistake, because it corrects who is speaking, but it cites records nobody saw: what there is is what the company said, as told in the report."
+    },
+    "final-4": {
+      "enunciado": "Version without help. In June the canteen used smaller plates and weighed again for another 10 working days. The new report says: “1,500 lunches were served. 195 kilos were left on the plates”. The agent writes: “With smaller plates, what is left on the plates dropped by almost 19%”. The May weighing gave 2,000 lunches and 240 kilos. Before doing any sums, note whether you think the sentence can be used. Then check the figure, write what you would tell the committee and say what evidence would make you change your mind. (It is fictional.)",
+      "respuesta_modelo": "I thought it could be used, because the subtraction works: 240 minus 195 is 45 kilos, and 45 out of 240 is 18.75%. But in June fewer lunches were served. Per lunch, in May 120 grams were left (240,000 divided by 2,000) and in June, 130 (195,000 divided by 1,500): more was left over per person. I would say: “In June 45 kilos less were left in total, but 500 fewer lunches were served. Per lunch it went from 120 to 130 grams. These two weighings do not show that smaller plates have reduced what is left over”. What would make me change my mind is the June lunches having been counted wrong: with more than 1,625, what was left per lunch would have gone down.",
+      "explicacion": "The figure is worked out correctly and answers another question. Comparing total kilos is useful if the same number of lunches was served; if not, you compare per lunch. The most common mistake is reviewing the division, seeing that it works and moving on. Another is turning it round and saying that small plates increase what is left over: the menu or who came to eat may also have changed, and two weighings do not separate one thing from the other. If your first impression was to use it, note what changed it: looking at the total."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. An agent prepared two pages with twelve citations for you, so that your group can decide this afternoon whether to rent a hall. You have time to review four. What do you do?",
+      "opciones": [
+        "I review the ones that, if false, would change the decision, and say which ones were left unreviewed",
+        "I review four at random: if all four are right, the other eight come from the same agent and are right too",
+        "I ask the agent to tell me which four are the least certain, and review those before the meeting"
+      ],
+      "explicacion": "The time goes where a mistake costs most: the rent matters and the history of the hall does not. And saying which ones are missing lets the group not take them as checked. It is the sum you did when deciding what to delegate: reviewing costs something, and so does the mistake you do not see. Looking at four at random is the most likely mistake, because it seems fair. It can give you an idea of how the text is doing, but four good ones do not check the other eight. Asking the agent for the doubtful ones leaves the choice to whoever may have gone wrong without noticing."
+    }
+  }
+}
