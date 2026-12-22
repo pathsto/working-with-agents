@@ -1,0 +1,32 @@
+{
+  "original": "e77208348625",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A library lets an agent record returns in its loans system. When a return is marked, the system sends a message to the next person on the waiting list. What does the agent do when it marks one?",
+      "opciones": [
+        "It only changes: the system belongs to the library, and the only thing different is that the loan shows as closed",
+        "It only sends: what matters in that action is the message, and the closed loan is a step on the way",
+        "It changes and sends: the loan shows as closed, and there is also a person who received a notice"
+      ],
+      "explicacion": "You look at what is different afterwards, and where. In the system, a closed loan. Outside, a person who now believes the book is waiting for them. The most likely mistake is to stop at the place where the button is: that the system is your own does not say how far what it does reaches. And keeping only the message leaves out the loan, which may also have been closed wrongly. In this class it matters to separate the two parts, because they are not fixed in the same way."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. In a veterinary clinic, an agent makes the list of the 15 pets due for vaccination this month, based on their records. At the end it writes: “I checked all 15 and they match”. Before using the list, what do you do?",
+      "opciones": [
+        "I open the records and compare each pet on the list with the date shown in its own record",
+        "I ask it to check the list again and tell me, pet by pet, whether it is sure",
+        "I read the whole list and, if I see no odd or repeated dates, I accept it as right"
+      ],
+      "explicacion": "“They match” is one more statement, and it is checked against its source: the records. The most likely mistake is asking it for another check: that gives more detail, but it is still the word of whoever made the list. Reading it looking for something odd finds what sounds wrong, and a wrong date can sound perfect. In this class you are going to make that comparison before giving it permission to act, not only before using a text."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A choir wants an agent to tell it which songs in its repertoire have no sheet music in the shared folder. The connection lets you choose “view” or “view, edit and delete”, and it can be given folder by folder. There are two inside: Sheet music and Fees. What do you give it?",
+      "opciones": [
+        "View, edit and delete in Sheet music, so that it also corrects any file names that are misspelt",
+        "View in Sheet music, and nothing in Fees: with that it can already compare the files with the repertoire",
+        "View, edit and delete in both, with a line in the prompt telling it not to touch anything in Fees"
+      ],
+      "explicacion": "A permission says what action and on what, and it comes from a step of the task. To know what is missing, seeing the files in Sheet music is enough. Correcting names “while it’s there” is another task, which nobody asked for. The line in the prompt is an instruction: if the agent overlooks it, the function is still there. The next case comes up in this class: what to do when the task does need to change or send something."
+    }
+  }
+}

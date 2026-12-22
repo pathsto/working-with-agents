@@ -25,7 +25,8 @@
     },
     {
       "numero": 2,
-      "titulo": "Lo que no se deshace"
+      "titulo": "Lo que no se deshace",
+      "carpeta": "02-lo-que-no-se-deshace"
     },
     {
       "numero": 3,

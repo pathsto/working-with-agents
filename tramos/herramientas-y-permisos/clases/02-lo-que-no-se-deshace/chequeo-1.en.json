@@ -1,0 +1,28 @@
+{
+  "original": "c65350ff7d6a",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An agent publishes on a bakery’s page, and sends to its group of 300 customers, that a dozen pastries costs 900 pesos. They cost 9,000. Ten minutes later someone notices, corrects the page and deletes the message from the group. How do things stand?",
+      "opciones": [
+        "As before the mistake: the page gives the right price, the message is gone and only ten minutes went by",
+        "Corrected, but not undone: whoever read it in those ten minutes may come to buy at 900 pesos",
+        "The same as if nothing had been touched: once something is published, correcting it does not change what will happen"
+      ],
+      "explicacion": "The page went back. What people read did not: someone may have made plans or may demand that price. That is correcting, which is not the same as undoing. The most likely mistake is looking only at the place that was fixed and not at who it reached. The third option goes too far the other way: correcting quickly is useful, because whoever has not read it yet will find the right price. You had to ask yourself whether anyone could already have done something because of it."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. An agent tidies a photographer’s disk and sends to the trash the folder of a wedding, which it took for a duplicate. It is the only copy. The trash is deleted by itself after 30 days, and she is not going to open that folder until 45 days from now, when she puts the album together. She has no plans to look in the trash. What do you say about that action?",
+      "opciones": [
+        "That it can be undone: it is in the trash, and recovering a whole folder from there takes a few seconds",
+        "That it cannot be undone: from the moment the agent sent it to the trash, those photos are lost",
+        "That it can be undone within a time limit, and as things stand the limit will run out unnoticed"
+      ],
+      "explicacion": "There are 30 days to recover it, and nobody is going to look before day 45. The time limit exists and, if nothing changes, it will be no use. The most likely mistake is the first option: it is true that recovering it is easy, but that answers whether it can go back, not until when or who would notice. The second gives it up for lost too soon: today it can be recovered. It is enough to note that someone should check the trash before day 30."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. In a neighbourhood gym, an agent did three things. It changed the time of a class in an internal spreadsheet that keeps every version and that nobody has opened since. It cancelled Thursday’s class in the booking app, which notified the 12 people signed up and released their places. And it sent last year’s list of members to the trash; that trash is emptied by itself every Sunday. All three were a mistake and today is Wednesday. For each one, answer the three questions and say which group it falls into.",
+      "respuesta_modelo": "The spreadsheet: it can go back to the previous version, it has no time limit and nobody did anything because of it, since nobody opened it. It can be undone. The cancellation: I can create the class again, but the 12 already received the notice, and some may have made other plans or booked elsewhere. It cannot be undone; it is corrected by telling them today that the class is on. The list of members: it can be recovered from the trash until Sunday, and nobody did anything because of it. It can be undone within a time limit. As today is Wednesday and I already know, I recover it now.",
+      "explicacion": "The most confusing one is Thursday’s class, because in the app it can be created again and everything looks the same. What does not come back is the 12 notices. The other common mistake is saying that the list “can be undone” and leaving it for later: if Sunday goes by, it changes group. If you put that the spreadsheet can be undone because it is internal, you got there for a different reason: what decides is that it keeps versions and that nobody acted on the wrong time."
+    }
+  }
+}
