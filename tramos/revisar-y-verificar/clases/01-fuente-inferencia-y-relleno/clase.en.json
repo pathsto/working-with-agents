@@ -1,0 +1,77 @@
+{
+  "original": "a1df81562960",
+  "titulo": "Source, inference and filler",
+  "objetivos": [
+    "Split an answer into claims and classify each one as source, inference or filler, pointing to the sentence that supports it",
+    "Write the step of an inference and check that it needs no data the source does not give",
+    "Spot the two forms of filler: adding what the source does not say and twisting what it does say",
+    "Decide what to do with each sentence according to its label and to how much it weighs in what you are going to decide"
+  ],
+  "saber_antes": [
+    "From the Asking for clear work stage: writing conditions for done that are answered yes or no by looking at the result and its source, and knowing what to do when they are all yes and something is still wrong.",
+    "From the Choosing what to delegate stage: asking for a result with its source next to it, and knowing that asking the same source twice is not checking."
+  ],
+  "entender": [
+    "What the difference is between what a source says, what is inferred from it and filler: what has no support in the source, even if it sounds just as confident.",
+    "Why an inference holds only if you can write the step without adding any data, and which words tend to hide data that was added.",
+    "Why the label says what support a sentence has and not whether it is true, and what you do with each one."
+  ],
+  "construir": {
+    "que": "The classification, sentence by sentence, of an answer based on a document of yours: each sentence with its label, the sentence in the source or the step that supports it, and what you decided to do with it.",
+    "comprobar": "Give someone else the document and the answer, without your labels, and ask them to classify each sentence. Where you do not agree, go back to the source together: the label is decided by pointing to the sentence or writing the step, not by arguing about what sounds better. Also compare your classification of the tree report with the solution. If you marked as an inference a cause the report does not give, or as filler a sum that can be done with its numbers, your way of classifying still fails there."
+  },
+  "bibliografia": {
+    "ais-atribucion": {
+      "para_que": "In English, only available in that language. The test used in the class comes from here: putting “according to the source” in front of the sentence and seeing whether it holds. So does the point that a sum done with the source’s data counts as support, and that having support is not the same as being true. Sections 1 and 3.1 are enough."
+    },
+    "maynez-fidelidad": {
+      "para_que": "In English, only available in that language. The two forms of filler, twisting what is there and adding what is not, come from here, and so does the figure on how much of what was added was false in the summaries they studied. Sections 1 and 2 are enough."
+    },
+    "nist-genai": {
+      "para_que": "In English, only available in that language. Section 2.2 explains what confabulation is, why it appears and why the confident tone of the answer makes people believe it."
+    },
+    "a3-alucinaciones": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. What you can ask an agent for so that there is less filler, for example to look for a quote from the source for each claim and withdraw any claim that has none, with the caveat that this does not eliminate it."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The tool library report (10 min)",
+      "texto": "Fictional case. You are on the committee of a neighbourhood tool library: neighbours take out a drill or a ladder, use it and bring it back. There is a members’ meeting on Saturday. You gave an AI agent the report for the half-year and asked it to tell you how the library had done. The report says, among other things: “From March to August there were 96 loans. 3 tools broke: an angle grinder, a sander and a ladder. On 1 August a sign reminding people of the time limit was put up on the door. In July there were 4 late returns; in August, 1. Over the half-year, 7 people asked whether tools could be picked up on Saturdays”. The agent’s answer includes these four sentences: “Between March and August the library made 96 loans”, “Three tools broke, through misuse”, “The sign on the door reduced late returns” and “The neighbours are asking for the library to open on Saturdays”. On paper, for each sentence, write whether you would read it out at the meeting as it is, change it or take it out, and why. Then note which one you are least sure about and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of the previous stages (6 min)"
+    },
+    "lectura": {
+      "titulo": "Three labels (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The rink, the subtraction and the opening hours (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Writing the step (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Saturdays, the volunteers and the sign (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "What you do with each one (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The reasons for opening on Saturday (7 min)"
+    },
+    "practica": {
+      "titulo": "Sentence by sentence (75 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s labels (20 min)",
+      "pista": "Do not stop at whether the sentence sounds reasonable. For each statement, go back to the report and look for the exact sentence. When the report says nothing about a topic, ask yourself what can be concluded from that silence."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}

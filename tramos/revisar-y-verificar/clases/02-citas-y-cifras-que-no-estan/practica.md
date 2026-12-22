@@ -61,7 +61,7 @@ Después, las frases. Si una frase tiene dos afirmaciones, son dos filas. En las
 | Frase | La oración que la apoya, entera, o la cuenta | ¿Dice lo mismo? | Qué hago |
 | --- | --- | --- | --- |
 
-Cuando termines, escribí el texto que le darías a la cooperadora, en seis oraciones como máximo, con sus citas. Tiene que decir también lo que no se sabe.
+Cuando termines, escribí el texto que le darías a la cooperadora, en unas seis oraciones, con sus citas. Tiene que decir también lo que no se sabe.
 
 Antes de abrir la solución, anotá de qué fila estás menos seguro y por qué.
 

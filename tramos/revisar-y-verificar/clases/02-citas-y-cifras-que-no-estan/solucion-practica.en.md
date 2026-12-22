@@ -1,5 +1,5 @@
 ---
-original: 9ef6a785227f
+original: eeaa64fbabb5
 ---
 # A reference answer
 
@@ -22,7 +22,7 @@ original: 9ef6a785227f
 | --- | --- | --- | --- |
 | 1. An average of 45, for 30 spaces | C1, C2 and C3 | Yes | I use it |
 | 2. Without rain, 54 | C1, C2 and C4: 45 × 10 = 450; 24 × 3 = 72; 450 − 72 = 378; 378 ÷ 7 = 54 | Yes, it is a sum | I use it, with the sum |
-| 3. 70% of passengers do not find a space | D3: 35 out of 50 is 70% | No. It is of the 50 who come by bicycle, not of the 200, and it happened to them “at some point” | I replace it |
+| 3. 70% of passengers do not find a space | D3: 35 out of 50 is 70% | No. It is of the 50 who come by bicycle at least once a week, not of the 200, and it happened to them “at some point” | I replace it |
 | 4. With a roof 60 more would come | D4: “60 said they would come by bicycle if there were a space with a roof **and with lighting**” | No. It is what 60 said, and with two conditions | I replace it |
 | 5a. “A roof is what users ask for most” | E2 | The words are exact, but the “but” was cut | I use it with the whole sentence |
 | 5b. That is why it attracts more people | E2 says they did not measure it | No | I take it out |
@@ -33,11 +33,13 @@ original: 9ef6a785227f
 
 **The most misleading ones are 2 and 6.** Both say 54, and neither figure is written in a document. 2 looks made up and comes out with four sums. 6 looks like a sum done with care: it is 45 plus a fifth of 45. But the rule asks for a fifth **of the spaces**, not of the bicycles. It is the third question: out of what total?
 
+**For the ones that do not hold, taking out and replacing are both valid**, if what is left is supported and the association does not miss anything it needs to decide.
+
 **8 is not crossed out as false.** It may be true, and if it is, it changes the whole discussion. You ask before the meeting.
 
 **One possible text:**
 
-> “In the two weeks of the count there were, on average, 45 bicycles locked at 9 in the morning, for 30 spaces; on days without rain, 54 [1]. Of the 50 passengers surveyed who come by bicycle, 35 said that at some point they had not found a space [2]. The Manual advises that one in every five spaces should be free [3]: for 45 bicycles that would be 57, and on days without rain more would be needed. A roof is what users ask for most, but the Manual points out that they did not measure whether more people come with a roof [3]. Of 150 people surveyed who do not come by bicycle, 60 said they would if there were a roof and lighting; we do not know how many would really do it [2]. We still have to confirm with the secretary whether the purchase of materials has been approved.”
+> “In the two weeks of the count there were, on average, 45 bicycles locked at 9 in the morning, for 30 spaces; on days without rain, 54 [1]. Of the 50 passengers surveyed who come by bicycle at least once a week, 35 said that at some point they had not found a space [2]. The Manual advises that one in every five spaces should be free [3]: for 45 bicycles that would be 57, and on days without rain more would be needed. A roof is what users ask for most, but the Manual points out that they did not measure whether more people come with a roof [3]. Of the other 150 people surveyed, 60 said they would come by bicycle if there were a space with a roof and with lighting; we do not know how many would really do it [2]. We still have to confirm with the secretary whether the purchase of materials has been approved.”
 
 What makes it good is not that it matches this one: it is that each piece of data has a citation that supports it and that it is clear what is not yet known.
 

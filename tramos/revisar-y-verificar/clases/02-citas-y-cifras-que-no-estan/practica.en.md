@@ -1,5 +1,5 @@
 ---
-original: fde5ed4d3275
+original: 6b99b7f63dfe
 ---
 # Citation by citation
 
@@ -64,7 +64,7 @@ Then, the sentences. If a sentence has two claims, that is two rows. For figures
 | Sentence | The sentence that supports it, whole, or the sum | Does it say the same? | What I do |
 | --- | --- | --- | --- |
 
-When you finish, write the text you would give the association, in six sentences at most, with its citations. It also has to say what is not known.
+When you finish, write the text you would give the association, in about six sentences, with its citations. It also has to say what is not known.
 
 Before opening the solution, note which row you are least sure about and why.
 

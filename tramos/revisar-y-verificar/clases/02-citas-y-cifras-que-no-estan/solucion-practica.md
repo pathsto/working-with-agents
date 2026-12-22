@@ -19,7 +19,7 @@ La [4] y la [5] dieron lo mismo en el buscador: nada. La diferencia está en el 
 | --- | --- | --- | --- |
 | 1. Promedio de 45, para 30 lugares | C1, C2 y C3 | Sí | La uso |
 | 2. Sin lluvia, 54 | C1, C2 y C4: 45 × 10 = 450; 24 × 3 = 72; 450 − 72 = 378; 378 ÷ 7 = 54 | Sí, es una cuenta | La uso, con la cuenta |
-| 3. El 70 % de los pasajeros no encuentra lugar | D3: 35 de 50 da 70 % | No. Es de los 50 que llegan en bicicleta, no de los 200, y a ellos les pasó «alguna vez» | La reemplazo |
+| 3. El 70 % de los pasajeros no encuentra lugar | D3: 35 de 50 da 70 % | No. Es de los 50 que llegan en bicicleta al menos una vez por semana, no de los 200, y a ellos les pasó «alguna vez» | La reemplazo |
 | 4. Con un techo vendrían 60 más | D4: «60 dijeron que vendrían en bicicleta si hubiera un lugar con techo **y con luz**» | No. Es lo que 60 dijeron, y con dos condiciones | La reemplazo |
 | 5a. «El techo es lo que más piden los usuarios» | E2 | Las palabras son exactas, pero se cortó el «pero» | La uso con la oración entera |
 | 5b. Por eso atrae a más gente | E2 dice que no lo midieron | No | La saco |
@@ -30,11 +30,13 @@ La [4] y la [5] dieron lo mismo en el buscador: nada. La diferencia está en el 
 
 **Las que más engañan son la 2 y la 6.** Las dos dicen 54, y ninguna de las dos cifras está escrita en un documento. La 2 parece inventada y sale con cuatro cuentas. La 6 parece una cuenta hecha con cuidado: es 45 más un quinto de 45. Pero la regla pide un quinto **de los lugares**, no de las bicicletas. Es la tercera pregunta: ¿sobre qué total?
 
+**En las que no se sostienen, sacar o reemplazar valen las dos**, si lo que queda está apoyado y la cooperadora no se pierde nada que necesite para decidir.
+
 **La 8 no se tacha como falsa.** Puede ser cierta, y si lo es cambia toda la discusión. Se pregunta antes de la reunión.
 
 **Un texto posible:**
 
-> «En las dos semanas del conteo hubo, en promedio, 45 bicicletas atadas a las 9 de la mañana, para 30 lugares; los días sin lluvia, 54 [1]. De los 50 pasajeros encuestados que llegan en bicicleta, 35 dijeron que alguna vez no encontraron lugar [2]. El Manual aconseja que quede libre uno de cada cinco lugares [3]: para 45 bicicletas serían 57, y los días sin lluvia harían falta más. El techo es lo que más piden los usuarios, pero el Manual aclara que no midieron si con techo viene más gente [3]. De 150 encuestados que no llegan en bicicleta, 60 dijeron que lo harían si hubiera techo y luz; no sabemos cuántos lo harían de verdad [2]. Falta confirmar con la secretaria si ya se aprobó la compra de materiales.»
+> «En las dos semanas del conteo hubo, en promedio, 45 bicicletas atadas a las 9 de la mañana, para 30 lugares; los días sin lluvia, 54 [1]. De los 50 pasajeros encuestados que llegan en bicicleta al menos una vez por semana, 35 dijeron que alguna vez no encontraron lugar [2]. El Manual aconseja que quede libre uno de cada cinco lugares [3]: para 45 bicicletas serían 57, y los días sin lluvia harían falta más. El techo es lo que más piden los usuarios, pero el Manual aclara que no midieron si con techo viene más gente [3]. De los otros 150 encuestados, 60 dijeron que vendrían en bicicleta si hubiera un lugar con techo y con luz; no sabemos cuántos lo harían de verdad [2]. Falta confirmar con la secretaria si ya se aprobó la compra de materiales.»
 
 Lo que lo hace bueno no es que coincida con este: es que cada dato lleve una cita que lo sostiene y que se note qué falta saber.
 

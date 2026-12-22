@@ -76,6 +76,39 @@
       "por_que": "En inglés. Cómo revisar no solo el resultado de un agente sino también los pasos que hizo. Tomá la idea de casos y criterios que se repiten; la parte de código es opcional.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "ais-atribucion",
+      "titulo": "Measuring Attribution in Natural Language Generation Models",
+      "autor": "Hannah Rashkin, Vitaly Nikolaev, Matthew Lamm y otros, Computational Linguistics (2023)",
+      "url": "https://aclanthology.org/2023.cl-4.2/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Propone una prueba para saber si una frase tiene apoyo en un documento: anteponerle «según el documento» y ver si se puede afirmar. Aclara que eso no dice si el documento es confiable. Es un artículo académico: alcanza con las secciones 1 y 3.1.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "maynez-fidelidad",
+      "titulo": "On Faithfulness and Factuality in Abstractive Summarization",
+      "autor": "Joshua Maynez, Shashi Narayan, Bernd Bohnet y Ryan McDonald, ACL 2020",
+      "url": "https://aclanthology.org/2020.acl-main.173/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio en el que personas marcaron, en resúmenes automáticos de noticias, lo que el documento no apoyaba, separado en lo que tuerce la información y lo que la agrega. Es de 2020 y con resúmenes de una oración: sirve para saber qué buscar, no para saber cuánto falla un agente de hoy.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "a3-alucinaciones",
+      "titulo": "Reduce hallucinations",
+      "autor": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en castellano en la misma documentación. Qué se le puede pedir a un modelo para que haya menos afirmaciones sin apoyo: que pueda decir «no sé», que trabaje con citas del documento y que retire lo que no pueda respaldar. Aclara que nada de eso las elimina.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }
