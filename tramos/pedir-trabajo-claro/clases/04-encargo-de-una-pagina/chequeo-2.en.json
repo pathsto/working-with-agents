@@ -1,0 +1,28 @@
+{
+  "original": "887ad517c09c",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A residents’ committee is going to ask an agent for a sheet with the neighbourhood’s services. The request says: “it is done if each service has its phone number and its opening hours”. It attaches a list with the services and their phone numbers, without opening hours. What is it best to do before sending it?",
+      "opciones": [
+        "Send it like this: on seeing that the hours are missing, the agent will ask for them or look them up by itself",
+        "Add “do not make up any opening hours” and send it: with that line it can no longer come back with wrong data",
+        "Get the opening hours and add them to the list, or stop asking for them, and only then send the request"
+      ],
+      "explicacion": "The condition asks for something nobody gave: it cannot be met or checked with what there is. It is fixed before sending: you get the data or you stop asking for it. Adding “do not make up” is the most tempting mistake, and it is not a bad line, but it does not bring the hours: the sheet comes back without them and is still not done. Sending it like this counts on the agent asking; it may do, or it may fill in usual opening hours that look just like real ones. What you had to look at is what the receiver was going to meet the condition with."
+    },
+    "c2-2": {
+      "enunciado": "The shelter case, part 6. What did you write for a shift that cannot be covered within the limits?",
+      "opciones": [
+        "To mark it on the rota, with what is missing, without putting in anyone who cannot come, and tell me: I solve it",
+        "To look for the best possible solution with the volunteers there are, so that the rota comes out fully covered",
+        "That the key is not needed on that shift: if nobody who can come has one, the limit cannot be demanded of it"
+      ],
+      "explicacion": "Three things: what stays in view (the mark [key missing] in the cell), what cannot be done to cover it up (putting someone on a shift they cannot do) and who decides (you, who can lend a key). Condition 3 is completed so that it is still answered with yes or no: each shift meets the limits or has its mark. “The best possible solution” is the most likely mistake: it sounds useful and leaves the decision to someone who has no way of solving it, so a complete and false rota can come back. Dropping the requirement on that shift repeats February: two people at the door, with no key and no warning."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A library asks for the sign with its January opening hours. The request says: “It is for the window; it is read from the pavement. I’m attaching the spreadsheet with the hours for each day of the week. In January films are not lent: say so. Up to 6 lines, because it is read in passing. I consider it done if: 1. each time matches the spreadsheet; 2. it says which days it closes for public holidays; 3. it has up to 6 lines”. Do the two cross-readings. What do you find in each one and how do you fix it?",
+      "respuesta_modelo": "From each condition to the page: 1 is met and checked with the spreadsheet; 3, by counting. 2 has nothing to be met with: the spreadsheet has the hours for each day of the week, not the public holidays. I find out which days it closes and write it in what has been decided, or I take the condition out. From each line to the conditions: if a time goes wrong, 1 gives no; if it is too long, 3 does. But if the sign does not say that films are not lent in January, none gives no, and someone goes to the library for nothing. I add: “It says that films are not lent in January”. “It is for the window; it is read from the pavement” is half covered by the 6 lines: if the font size matters, a limit with its measure is missing.",
+      "explicacion": "Each reading finds a different problem. The first, a condition that asks for what nobody gave (the public holidays). The second, a line that matters and that nobody is going to look at (the films). The most common mistake is to do only one: whoever reads only the conditions does not see that the films are missing, because they are not there. Another mistake is to think that, since the request asks for it, it is settled: asking for it helps it come back right, but if there is no condition, the day it is missing nobody notices."
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "original": "ef9897ad2844",
+  "titulo": "A one-page request",
+  "objetivos": [
+    "Build a one-page request with each thing in only one part, and decide what is written and what is attached",
+    "Check a request with two cross-readings: from each condition to the page and from each line to the conditions",
+    "Write what the receiver has to do when something cannot be met, and who decides it",
+    "Correct the request for a new case in which the parts contradict each other",
+    "Identify which lines of a request a change touches and which stay as they are"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: writing what the receiver does not know, leaving out data the task does not need and telling whether the work failed, context was missing or the context was wrong.",
+    "From class 2: writing limits with their measure and where they come from, and saying what to take from an example.",
+    "From class 3: writing conditions for done that are answered with yes or no, with what each one is checked with, and comparing a result condition by condition."
+  ],
+  "entender": [
+    "How the parts from classes 1 to 3 come together on one page, what is written, what is attached and why each piece of data goes in only one place.",
+    "Why a request can fail even if each part is well written, and how the two cross-readings find it.",
+    "Which lines of the request a change touches, and why the request says what to do when something cannot be met."
+  ],
+  "construir": {
+    "que": "A one-page request for a task of your own, with context, limits, an example, conditions for done and what to do if something cannot be done, tested with the two cross-readings and with a reader or an agent.",
+    "comprobar": "Before using the request, write what result you expect. Give it to another person or to an agent and compare what comes back with each condition for done, one by one. If you have nobody, repeat the two readings the next day and note that it is a weaker test. Also compare your correction of the recyclables sheet with the solution. If a condition asks for something that is not on the page or in the attachments, or if an important line can go wrong without any condition giving no, the request fails even if the result looks good."
+  },
+  "bibliografia": {
+    "o2-prompts": {
+      "para_que": "In English, only available in that language. Splitting a request into sections with headings (instructions, examples, context) comes from here, with the caveat that the best order may vary. The code part is not needed."
+    },
+    "a2-prompts": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. A short page that asks for the success criteria to be there before writing the request: that is why the class starts writing with part 5."
+    },
+    "a2-buenas-practicas": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. In a sample request for programming it tells the model to say so if the task cannot be done, instead of dodging the problem. The class takes that idea to other requests."
+    },
+    "a2-criterios": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. The first section says that most cases need several criteria at once, and not just one. The rest of the page builds tests with code: it is not needed."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The shelter’s rota (10 min)",
+      "texto": "Fictional case. You coordinate a neighbourhood shelter with 18 dogs. From Monday to Friday there are two shifts a day, morning and evening, covered by 8 volunteers. The rota for the week from Monday 6 to Friday 10 April has to be put together; it is printed on an A4 sheet and stuck to the door. You have a list that says which shifts each volunteer can do and whether they have a key. The committee decided that there should be two people per shift, at least one with a key, and up to 3 shifts per person. In February, two people without a key waited at the door and the dogs ate two hours late. In January, two volunteers stopped coming because they had been given five shifts in one week. People liked how easy the March rota was to read. You also have a spreadsheet with each volunteer’s phone number and address, and why they cannot make certain times. You are going to ask an AI agent that reads files and builds tables for the rota. On paper, write the complete request, exactly as you would send it, on one page at most, and note what you attach and what you do not. Then note what you think will go wrong and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of classes 1 to 3 (6 min)"
+    },
+    "lectura": {
+      "titulo": "The whole page (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The programme, the whys and the exhibition (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Two cross-readings (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The phone numbers, the key and the sign (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "When something changes, which lines it touches (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Three pieces of news at the shelter (7 min)"
+    },
+    "practica": {
+      "titulo": "Your one-page request (75 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s advice (20 min)",
+      "pista": "For each statement, follow the piece of data it talks about from one part of the request to another: where it is written, what checks it and what happens if it changes or if it cannot be met."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}
