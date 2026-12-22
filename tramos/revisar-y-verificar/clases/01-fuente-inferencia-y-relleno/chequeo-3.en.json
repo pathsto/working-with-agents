@@ -1,0 +1,28 @@
+{
+  "original": "591d34eb62c8",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Sentence B: “With the four volunteers there are, there are enough to staff Saturday as well”. On Saturday the meeting votes on whether to open that day. What do you do with the sentence?",
+      "opciones": [
+        "I use it as an inference: there are four, two are needed per day, so there are more than enough people for a third day",
+        "I ask the volunteers before using it: the report says how many there are, not whether any of them can do one more day",
+        "I take it out without saying anything: it is filler, and only sentences supported by the report are read at the meeting"
+      ],
+      "explicacion": "The step “four people, two per day, enough for another day” needs outside data: that one of them can and wants to come on Saturdays. They already cover two days in pairs, and the report does not say they have time to spare. It is filler, and it is the one that weighs most: without volunteers there is no Saturday. That is why taking it out is not enough: it would hide what the meeting has to know. And it is easy to find out: there are four of them and you know them. The most likely mistake is the first, because the sum seems to add up; but it counts people and the sentence is about availability."
+    },
+    "c3-2": {
+      "enunciado": "Sentence C: “The seven people who asked about Saturday cannot come during the week”. What do you do with it?",
+      "opciones": [
+        "I take it out, and from now on we note who asks and which days they can come, so that we know next time",
+        "I leave it as an inference: if someone asks about Saturday, it is because they cannot come on the other days",
+        "I ask the agent to tell me which sentence it took it from, and if it points to F11, I leave it as it is written"
+      ],
+      "explicacion": "F11 says that seven people asked and that nobody noted down who they were. It does not say why they asked: Saturday may suit someone better and they may still come on a Tuesday. Unlike with sentence B, here there is nobody to ask, because we do not know who they are. It comes out, and you start noting down what was missing. Leaving it as an inference is the most likely mistake: the reason seems obvious, but it is outside data. And the agent pointing to F11 fixes nothing: the sentence exists and does not say that."
+    },
+    "c3-3": {
+      "enunciado": "Which label does sentence A get, and what is left standing of the recommendation to open on Saturdays from 10:00 to 13:00? Write in two or three sentences what you would take to the meeting instead of the recommendation.",
+      "respuesta_modelo": "A is an inference: F1 says Tuesdays and Thursdays from 17:00 to 20:00, and two days of three hours make six. It is right, but it does not hold up the recommendation: opening six hours is neither a lot nor a little. The ones that held it up were B and C, and both are filler. The recommendation is left without support, and the hours of 10:00 to 13:00 do not come from anywhere either. I would take this to the meeting: “Over the half-year, seven people asked whether tools could be picked up on Saturdays. We do not know how many would come or whether there are volunteers for that day; I have already asked them and they will answer on Friday. If one of them can, I suggest trying it for a month and counting the loans”.",
+      "explicacion": "The recommendation being left without support does not mean that opening on Saturdays is a bad idea: it means this report is not enough to know. The most common mistake is rescuing it because the first sentence is right: a correctly labelled reason that does not hold up the decision adds nothing. The other mistake is turning it round and recommending not to open, which has no support either. Notice that the suggestion to try it for a month is yours and is presented as a suggestion, not as something the report said."
+    }
+  }
+}

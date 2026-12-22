@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "La frase 7: «Los vecinos piden que se abra los sábados». ¿Cuál de estas versiones tiene apoyo en el informe?",
+      "opciones": [
+        "«En el semestre, siete personas preguntaron si se podía retirar los sábados»",
+        "«Algunos vecinos, siete en el semestre, piden que el banco abra los sábados»",
+        "«Hay interés de los vecinos en que el banco abra también los días sábados»"
+      ],
+      "correcta": 0,
+      "explicacion": "La frase 7 tuerce F11 en dos lugares. Cambia cuántos: siete personas pasan a ser «los vecinos». Y cambia qué hicieron: preguntar si se puede no es pedir que se haga. La segunda versión es el error más probable: arregla el número y deja el «piden», así que parece corregida. La tercera es más suave, pero «hay interés de los vecinos» sigue diciendo lo que la gente quiere, y nadie lo anotó. Suavizar una frase no le da apoyo. La etiqueta de la 7 es relleno, del que tuerce: hay una oración para señalar, y dice otra cosa."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Otra respuesta dice: «Cada voluntario atendió 24 préstamos». El informe dice que hubo 96 préstamos y que atienden 4 voluntarios, 2 por cada día de apertura. ¿Qué etiqueta lleva?",
+      "opciones": [
+        "Inferencia: parte de F2 y F10, y el paso es dividir 96 por 4, que da justo 24, sin traer ningún dato de afuera",
+        "Fuente: los préstamos y los voluntarios figuran en el informe, así que la cantidad de cada uno ya está dada",
+        "Relleno: la división está bien, pero la frase necesita que los cuatro hayan atendido lo mismo, y eso no está"
+      ],
+      "correcta": 2,
+      "explicacion": "La cuenta da 24 y la frase igual no se sostiene. 96 dividido 4 es un promedio; «cada voluntario atendió 24» dice cuánto hizo cada uno, y para eso hace falta que se hayan repartido en partes iguales. El informe no lo dice. Los martes hubo 60 préstamos y los jueves, 36: si cada pareja atendió siempre el mismo día, no pudieron ser 24 cada uno. Con apoyo quedaría «hubo, en promedio, 24 préstamos por voluntario»: esa sí es una inferencia. El error más probable es dar por buena la frase porque la cuenta da bien. Hay que mirar si la frase dice lo que la cuenta calcula."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "A partir de F8 (el 1 de agosto se puso el cartel) y F9 (4 devoluciones tarde en julio, 1 en agosto), escribí una inferencia que se sostenga y una frase de relleno que se le parezca, pero que no sea la frase 6. Para cada una, escribí el paso y el dato de afuera que necesita.",
+      "respuesta_modelo": "Inferencia: «En el mes en que se puso el cartel hubo tres devoluciones tarde menos que en el mes anterior». Parte de F8 y F9; el paso es ver que el cartel se puso en agosto y restar 4 menos 1. Dato de afuera: ninguno. Relleno: «Con el cartel, los vecinos se acuerdan más del plazo». Parte de las mismas dos oraciones, pero necesita saber que quienes devolvieron a tiempo leyeron el cartel y que antes se demoraban por olvido. El informe no dice ninguna de las dos cosas.",
+      "explicacion": "Las dos frases usan las mismas oraciones, y esa es la gracia: el apoyo no depende de cuántas oraciones puedas señalar, sino de si el paso llega hasta donde llega la frase. La primera se queda en el orden de los hechos y en la resta. La segunda explica qué les pasó a los vecinos. El error más común es escribir una inferencia con una causa disfrazada: «desde que está el cartel, mejoraron las devoluciones» no dice «por el cartel», pero quien la lee lo entiende así, y además habla de más tiempo del que cubre el informe. Si tu frase tiene un «gracias a», un «logró» o un «ayudó a», volvé a mirar el paso."
+    }
+  ]
+}
