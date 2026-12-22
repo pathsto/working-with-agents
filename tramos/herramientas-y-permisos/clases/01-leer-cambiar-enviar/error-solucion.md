@@ -5,7 +5,7 @@ Las equivocadas son la **3**, la **4** y la **8**.
 ## Las tres equivocadas
 
 **3. «Crear un enlace público es cambiar y no enviar».** Mira dónde quedó el archivo y no quién lo puede abrir. Después de crear el enlace, cualquiera que lo tenga ve la ficha: alguien de afuera tiene algo que antes no tenía. Eso es enviar, aunque no haya salido ningún mensaje.
-Caso donde falla: el agente crea un enlace público a la ficha de «La última luz», que todavía dice 22, y lo pone en el borrador de la cartelera. Alguien lo abre, lee 22 y llega una hora tarde.
+Caso donde falla: el agente crea un enlace público a la ficha de «La última luz», que todavía dice 22, y lo pone en el borrador de la cartelera. Quien publica no lo nota. Alguien lo abre, lee 22 y llega una hora tarde.
 Cómo la escribiría: «Crear un enlace público es enviar: el archivo no se mueve, pero queda abierto hacia afuera».
 
 **4. «Si el prompt lo prohíbe, da lo mismo que pueda».** Una instrucción depende de que el agente la entienda y la siga. Un permiso que no está no depende de nada. La instrucción conviene escribirla, pero no reemplaza apagar la función, achicar el lugar o dar una copia.

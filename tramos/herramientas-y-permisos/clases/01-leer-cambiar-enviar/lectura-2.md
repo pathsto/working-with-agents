@@ -25,7 +25,7 @@ Para llegar ahí se llena una tabla con tres preguntas, en este orden:
 | Grupo | Leer y mandar mensajes | Nada: la cartelera va a la página | No se conecta |
 | Página web | Ver, guardar un borrador y publicar | *Lo completás vos* | *Lo completás vos* |
 
-Con esta tabla, el lunes pasado hubiera sido otro. El agente encontraba la diferencia entre el calendario y la ficha, no podía tocar ninguno de los dos y lo único que le quedaba era decírtelo.
+Con esta tabla, el lunes pasado hubiera sido otro. El agente encontraba la diferencia entre el calendario y la ficha y no podía tocar ninguno de los dos. En el peor caso ponía 22 en el borrador, y vos lo veías al compararlo con el calendario, antes de publicar.
 
 Lo mínimo no es siempre «solo leer». Si la tarea es cargar resultados en una planilla, sin permiso para cambiar esa planilla no hay tarea. Lo que se recorta es lo que la tarea no usa.
 

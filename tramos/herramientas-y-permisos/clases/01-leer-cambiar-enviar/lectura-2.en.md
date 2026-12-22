@@ -1,5 +1,5 @@
 ---
-original: d761cfc2ed31
+original: 5480c0fe118d
 ---
 # What it can do, what it needs and what you give it
 
@@ -28,7 +28,7 @@ To get there you fill in a table with three questions, in this order:
 | Group | Read and send messages | Nothing: the listings go on the page | Not connected |
 | Web page | See, save a draft and publish | *You complete it* | *You complete it* |
 
-With this table, last Monday would have been different. The agent would have found the difference between the calendar and the sheet, would not have been able to touch either, and the only thing left for it would have been to tell you.
+With this table, last Monday would have been different. The agent would have found the difference between the calendar and the sheet and would not have been able to touch either. At worst it would have put 22:00 in the draft, and you would have seen it when comparing it with the calendar, before publishing.
 
 The minimum is not always “read only”. If the task is to enter results in a spreadsheet, without permission to change that spreadsheet there is no task. What gets cut is what the task does not use.
 

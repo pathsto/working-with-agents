@@ -14,7 +14,7 @@ Estás en el equipo de una sala de teatro de barrio, de 60 butacas.
 
 | Dato | Valor |
 | --- | --- |
-| La tarea | Cada lunes, preparar la cartelera de jueves a domingo: qué obra va, qué día, a qué hora, cuánto dura y desde qué edad. Con eso se actualiza la página web |
+| La tarea | Cada lunes, preparar la cartelera de jueves a domingo: qué obra va, qué día, a qué hora, cuánto dura y desde qué edad. Con eso se actualiza la página web. El agente la deja cargada en la página para que la compares |
 | De dónde salen los datos | El día y la hora, del calendario de la sala. La duración y la edad, de la ficha de cada obra |
 | Quién la publica | Hasta ahora, vos: comparás la cartelera con el calendario y la publicás |
 | El calendario de la sala | Las funciones y los ensayos. Cada función tiene como invitados a los integrantes del elenco: si el evento cambia, el calendario les avisa solo |
@@ -43,6 +43,8 @@ Para saber qué es una acción no mires el nombre del botón. Preguntate **qué 
 | **Leer** | En tus archivos, nada. Pero el agente, y el servicio donde funciona, ahora tienen esa información | Lo que leyó puede aparecer en lo que produce. Y si había datos de otras personas, ya se los diste |
 | **Cambiar** | Algo en un lugar tuyo: se creó, se modificó o se borró | Quien use ese lugar va a encontrar otra cosa, y puede no enterarse de que cambió |
 | **Enviar** | Alguien de afuera tiene algo que antes no tenía, o recibió un pedido tuyo | Esa persona o ese servicio lo lee, lo guarda o actúa. Ya no depende solo de vos |
+
+Lo que el agente lee también llega al servicio donde funciona. En esta clase lo contamos como consecuencia de leer; «enviar» es que le llegue a alguien más.
 
 Una misma acción puede ser de dos tipos. Mirá el calendario y la carpeta, resueltos:
 

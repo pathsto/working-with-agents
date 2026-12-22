@@ -1,5 +1,5 @@
 ---
-original: d447b8aca21f
+original: 75638e892fea
 ---
 # What is different afterwards
 
@@ -17,7 +17,7 @@ You are on the team of a neighbourhood theatre with 60 seats.
 
 | Data | Value |
 | --- | --- |
-| The task | Every Monday, prepare the listings from Thursday to Sunday: which play is on, which day, at what time, how long it lasts and from what age. The web page is updated with that |
+| The task | Every Monday, prepare the listings from Thursday to Sunday: which play is on, which day, at what time, how long it lasts and from what age. The web page is updated with that. The agent leaves them loaded on the page so that you can compare them |
 | Where the data comes from | The day and time, from the theatre’s calendar. The length and age, from each play’s information sheet |
 | Who publishes it | So far, you: you compare the listings with the calendar and publish them |
 | The theatre’s calendar | The performances and the rehearsals. Each performance has the members of the cast as guests: if the event changes, the calendar notifies them by itself |
@@ -46,6 +46,8 @@ To find out what an action is, do not look at the name of the button. Ask yourse
 | **Read** | In your files, nothing. But the agent, and the service it runs on, now have that information | What it read may turn up in what it produces. And if there was other people’s data, you have already given it away |
 | **Change** | Something in a place of yours: it was created, modified or deleted | Whoever uses that place will find something else, and may not find out that it changed |
 | **Send** | Someone outside has something they did not have before, or received a request from you | That person or service reads it, keeps it or acts. It no longer depends only on you |
+
+What the agent reads also reaches the service it runs on. In this class we count that as a consequence of reading; “sending” is when it reaches someone else.
 
 A single action can be of two types. Look at the calendar and the folder, worked out:
 

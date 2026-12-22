@@ -1,5 +1,5 @@
 ---
-original: 9c83a6c4776d
+original: 0dc472febff4
 ---
 # Someone else’s rules: solution
 
@@ -8,7 +8,7 @@ The wrong ones are **3**, **4** and **8**.
 ## The three wrong ones
 
 **3. “Creating a public link is changing and not sending”.** It looks at where the file stayed and not at who can open it. After the link is created, anyone who has it sees the sheet: someone outside has something they did not have before. That is sending, even if no message went out.
-Case where it fails: the agent creates a public link to the sheet for “The Last Light”, which still says 22:00, and puts it in the draft of the listings. Someone opens it, reads 22:00 and arrives an hour late.
+Case where it fails: the agent creates a public link to the sheet for “The Last Light”, which still says 22:00, and puts it in the draft of the listings. Whoever publishes does not notice. Someone opens it, reads 22:00 and arrives an hour late.
 How I would write it: “Creating a public link is sending: the file does not move, but it is left open to the outside”.
 
 **4. “If the prompt forbids it, it makes no difference that it can”.** An instruction depends on the agent understanding it and following it. A permission that is not there does not depend on anything. The instruction is worth writing, but it does not replace turning off the function, making the place smaller or giving a copy.

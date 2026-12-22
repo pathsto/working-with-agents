@@ -1,13 +1,13 @@
 {
-  "original": "99a9b40c2fdf",
+  "original": "945b569fb158",
   "recursos": {
     "o1-guia": {
       "titulo": "A Practical Guide to Building AI Agents (2026)",
-      "por_que": "The guide’s guardrails: rate tools by risk and ask for human intervention before high-risk actions. Take the criteria; no programming needed."
+      "por_que": "The guide’s guardrails (the limits and checks put on an agent): rate tools by risk and ask for human intervention before high-risk actions. Take the criteria; no programming needed."
     },
     "owasp-inyeccion": {
       "titulo": "LLM01:2026 Prompt Injection",
-      "por_que": "What prompt injection is, where it can come from and why it is defended in layers and with least privilege. It is studied with fictional documents of your own, never against someone else’s systems."
+      "por_que": "What prompt injection is (someone else’s instructions that an agent takes as its own), where it can come from and why it is defended in layers and with least privilege. It is studied with fictional documents of your own, never against someone else’s systems."
     },
     "owasp-agencia": {
       "titulo": "LLM03:2026 Excessive Agency",

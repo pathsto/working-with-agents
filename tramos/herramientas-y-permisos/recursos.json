@@ -7,7 +7,7 @@
       "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Las salvaguardas de la guía: clasificar las herramientas por riesgo y pedir intervención humana antes de acciones de alto riesgo. Tomá los criterios; no hace falta programar.",
+      "por_que": "En inglés. Los guardrails de la guía (los límites y controles que se le ponen a un agente): clasificar las herramientas por riesgo y pedir intervención humana antes de acciones de alto riesgo. Tomá los criterios; no hace falta programar.",
       "tipo": "documento",
       "revisado": null
     },
@@ -18,7 +18,7 @@
       "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
-      "por_que": "En inglés. Qué es la inyección de instrucciones, de dónde puede venir y por qué se defiende en capas y con permisos mínimos. Se estudia con documentos ficticios propios, nunca contra sistemas ajenos.",
+      "por_que": "En inglés. Qué es prompt injection (instrucciones ajenas que un agente toma como propias), de dónde puede venir y por qué se defiende en capas y con permisos mínimos. Se estudia con documentos ficticios propios, nunca contra sistemas ajenos.",
       "tipo": "documento",
       "revisado": null
     },

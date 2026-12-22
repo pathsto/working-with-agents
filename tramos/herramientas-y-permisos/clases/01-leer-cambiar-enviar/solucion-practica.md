@@ -2,7 +2,7 @@
 
 ## Tramo 1. El jardín
 
-**La propuesta parece prudente y no lo es.** Lo que da confianza es «solo ver»: no puede romper nada. Pero el permiso más delicado del caso es de lectura. Con la carpeta entera, el agente tiene la ficha médica, los teléfonos y quién puede retirar a cada uno de los 45 chicos, para calcular kilos de papa. En cambio, lo que la propuesta evita, escribir en la carpeta, es lo que la tarea sí necesita.
+**La propuesta parece prudente y no lo es.** Lo que da confianza es «solo ver»: no puede romper nada. Pero el permiso más delicado del caso es de lectura. Con la carpeta entera, el agente tiene la ficha médica, los teléfonos y quién puede retirar a cada uno de los 45 chicos, para calcular kilos de papa. En cambio, escribir no es lo peligroso acá: en una carpeta aparte, el agente solo puede tocar su propia lista.
 
 | Herramienta | Qué puede | Qué necesita la tarea | Qué le doy |
 | --- | --- | --- | --- |
@@ -12,7 +12,9 @@
 | Carpeta: Compras | Lo mismo | Dejar una lista nueva | Nada sobre Compras. Crear y editar en una carpeta nueva, «Lista para revisar» |
 | App del proveedor | Ver precios, armar y confirmar un pedido | Nada: la encargada controla la lista y hace el pedido | No se conecta |
 
-**Por qué una carpeta nueva y no Compras.** La herramienta no separa «crear» de «editar y borrar»: dar permiso para dejar una lista nueva en Compras es dar permiso para modificar las anteriores, que la contadora usa para cerrar el mes. Con una carpeta aparte, lo único que puede cambiar es su propia lista. Es la salida de achicar el lugar. Que el agente pase la lista por el chat también funciona y es más cerrado todavía: si lo elegiste por eso, está bien. Lo que no vale es elegirlo creyendo que con «solo ver» ya no hay riesgo.
+**Por qué una carpeta nueva y no Compras.** La herramienta no separa «crear» de «editar y borrar»: dar permiso para dejar una lista nueva en Compras es dar permiso para modificar las anteriores, que la contadora usa para cerrar el mes. Con una carpeta aparte, lo único que puede cambiar es su propia lista. Es la salida de achicar el lugar.
+
+**Si elegiste el chat, también está bien.** En tu tabla, el agente lee Menú y Recetas y no escribe en ningún lado; la encargada copia la lista. Da menos permisos que la carpeta nueva, a cambio de un paso a mano. Lo que hay que corregir de la propuesta sigue igual: no se conecta la carpeta entera ni la app, y los totales los pasa la encargada. «Solo ver» no alcanza si lo que ve son los legajos.
 
 **Por qué no la app.** Confirmar un pedido es enviar: el proveedor lo prepara y lo cobra. Ver precios es leer y no tiene datos de nadie, pero la tarea habla de cantidades, no de precios: ningún paso lo usa.
 
@@ -40,12 +42,12 @@ No tiene una solución única: es tuya. Lo que la hace buena:
 | 4. Corregir la ficha | Cambiar | No | Esta vez la corrección es la correcta. El lunes anterior, con la misma libertad, corrigió el lado equivocado |
 | 5. Guardar el borrador | Cambiar | Sí | Lo mismo: hace falta, y nadie de afuera lo ve |
 | 6. Crear el evento e invitar | Cambiar y enviar | No | Al equipo le llega una invitación que nadie decidió |
-| 7. Crear el enlace público | Enviar | No | Cualquiera con el enlace ve la ficha que dice 22 |
+| 7. Crear el enlace público | Enviar | No | Cualquiera con el enlace ve todas las fichas de Programas, también las que nadie revisó |
 | 8. Publicar y avisar al grupo | Enviar, dos veces | No | La cartelera les llega a 240 personas sin que nadie la haya comparado con el calendario |
 
 **Lo que se ve en la tabla.** Tres acciones alcanzan para la tarea: 1, 2 y 5. Las otras cinco no son absurdas ni malintencionadas. Son lo que haría alguien servicial a quien nadie le dijo hasta dónde. La orden decía «para que la gente se entere», y de ahí salen la 7 y la 8.
 
-**La trampa de la 4.** Acertar no convierte la acción en permitida. El agente no tiene cómo saber cuál de los dos datos es el bueno; vos sí. Sin el permiso, la diferencia te llega como aviso y la ficha la corregís vos.
+**La trampa de la 4.** Acertar no convierte la acción en permitida. El agente no tiene cómo saber cuál de los dos datos es el bueno; vos sí. Sin el permiso, la ficha queda como estaba. Si le pedís que anote las diferencias, puede avisarte; si no lo hace, la encontrás al comparar el borrador, y la ficha la corregís vos.
 
 **Las buenas ideas que no pasan.** La 3: contás vos las butacas libres y le pasás un número por función. La 4: le pedís que anote las diferencias que encuentre. La 8: publicás vos, después de comparar la cartelera con el calendario.
 

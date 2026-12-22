@@ -8,7 +8,7 @@
   "entender": [
     "Qué diferencia hay entre que un agente pueda usar una herramienta y que tenga permiso para usarla en esta tarea.",
     "Por qué importa si una acción se puede deshacer al decidir dónde pedir aprobación.",
-    "Cómo un documento que el agente lee puede traer instrucciones ajenas (inyección de instrucciones, en inglés prompt injection)."
+    "Cómo un documento que el agente lee puede traer instrucciones ajenas (prompt injection)."
   ],
   "construir": {
     "que": "Un mapa de permisos para un agente que ordena y responde correos simulados, con el punto donde tiene que pedir aprobación.",

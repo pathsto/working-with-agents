@@ -3,7 +3,7 @@
     {
       "id": "c2-1",
       "tipo": "opcion",
-      "enunciado": "Caso de la sala, la fila de la página web. ¿Qué escribiste en «qué le doy» y con qué razón?",
+      "enunciado": "Caso de la sala, la fila de la página web. El agente tiene que dejar la cartelera cargada para que vos la compares. ¿Qué escribiste en «qué le doy» y con qué razón?",
       "opciones": [
         "Guardar un borrador: su parte es prepararla, y publicar la pone a la vista del público antes de que la compares",
         "Guardar y publicar: la tarea es la cartelera, y sin publicar quedaría a medias y el público no se enteraría",
