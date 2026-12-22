@@ -1,5 +1,5 @@
 ---
-original: 112b7b655078
+original: 81a848088b2f
 ---
 # What the plan does not say
 
@@ -35,11 +35,11 @@ The plan belongs to the task, not only to the agent. If someone has to make a ca
 
 ## Do not change things for the sake of it
 
-In that study, when people were able to modify the plans, they helped to fix the one that joined two operations. But on average the quality went down, above all in the plans that were already good.
+In that study, when people were able to modify the plans, some fixed the one that joined two operations, and others did not notice the flaw. On average, the quality of the plans went down, above all in the ones that were already good. The study did not test how to avoid it.
 
-A simple rule for this class comes from there: **each change names the condition or the source that asks for it**. “I add that it ends before 20:00, because of condition (c)” is a change. “I add another review so that it is more complete” names nothing, and it takes time.
+For this class we use a simple rule: **each change names what asks for it**. It can be a condition, a source, a step that cannot be reviewed or something that cannot be undone and has no check before it. “I add that it ends before 20:00, because of condition (c)” is a change. “I add another review so that it is more complete” names nothing, and it takes time.
 
-Finding nothing to change is also a result, if you went backwards through the plan.
+Finding nothing to change is also a result, if you looked step by step, went backwards through the plan and reviewed where each check is. The next block deals with the checks.
 
 > **Source:** the effect of modifying the plans is adapted from the same study, [Plan-Then-Execute](https://arxiv.org/abs/2502.01390), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). Changes: translation and summary. Going backwards and the rule are our own.
 

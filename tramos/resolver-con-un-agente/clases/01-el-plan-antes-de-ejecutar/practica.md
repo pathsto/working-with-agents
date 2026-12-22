@@ -35,7 +35,7 @@ Después:
 1. Para cada paso, escribí de dónde saca lo que usa y qué deja. Marcá los que haya que partir o precisar.
 2. Hacé el recorrido al revés: las cinco condiciones y las tres filas de la tabla. ¿Qué paso se ocupa de cada una?
 3. Marcá lo que no se deshace y decí qué tiene que estar comprobado antes.
-4. Escribí el plan corregido, con quién hace cada paso, los controles enteros (qué se compara, con qué, quién) y tus minutos. Al lado de cada cambio, anotá la condición o la fuente que lo pide.
+4. Escribí el plan corregido, con quién hace cada paso, los controles enteros (qué se compara, con qué, quién) y tus minutos. Al lado de cada cambio, anotá qué lo pide: una condición, una fuente, un paso que no se puede revisar o algo que no se deshace.
 5. Predecí qué hubiera pasado con el plan original: cuántas remeras se pedían, por cuánta plata y en qué paso alguien se daba cuenta.
 
 Al abrir la solución vas a encontrar una hoja que cuenta qué pasó según lo que decía cada plan. Buscá ahí el tuyo.
@@ -85,7 +85,7 @@ Usá este plan guardado. Es un texto propio y ficticio, escrito para esta clase 
 1. Qué paso se ocupa de cada condición y de cada cosa para mirar.
 2. Qué no se deshace y qué se comprueba antes.
 3. Probá el plan con este caso: hay dos rompecabezas de animales iguales, los dos en el local. Uno figura «bueno» y el otro, «a reparar». Seguí los pasos con el dedo. ¿Se dona alguno? ¿Cuál queda?
-4. Qué cambiarías. Al lado de cada cambio, la condición o la fuente que lo pide. Si un cambio no nombra ninguna, sacalo.
+4. Qué cambiarías. Al lado de cada cambio, qué lo pide, como en el tramo 1. Si no lo pide nada, sacalo.
 5. Qué esperabas ver y no estaba, o al revés.
 
 **Para retomar:** dejá guardados el plan que revisaste y tus cambios. Si cortás acá, la próxima vez seguí por el tramo 3.

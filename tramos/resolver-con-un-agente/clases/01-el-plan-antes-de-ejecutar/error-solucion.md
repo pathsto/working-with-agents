@@ -22,7 +22,7 @@ Cómo la escribiría: «El plan aprobado dice dónde se controla. Los controles 
 - **2. Qué se compara con qué.** Sin eso, «reviso» no deja nada para mirar.
 - **5. Un paso que no es del agente.** El plan es de la tarea. Si el cuaderno no figura, nadie se acuerda de pasarlo.
 - **6. La grilla, antes del programa.** Se parece a la 4 porque también habla de cuándo controlar. Acá el control llega a tiempo: una hora equivocada todavía no se copió.
-- **7. Dejar el plan como está.** Se parece a la 8 porque las dos aceptan algo sin tocarlo. En la 7 hubo una revisión, el recorrido, que no encontró nada. En la 8, la revisión del borrador no se hizo.
+- **7. Dejar el plan como está.** Se parece a la 8 porque las dos aceptan algo sin tocarlo. En la 7 el plan se revisó entero: los pasos, los controles y el recorrido. En la 8, la revisión del borrador no se hizo.
 
 ## Qué había que mirar
 

@@ -32,11 +32,11 @@ El plan es de la tarea, no solo del agente. Si hace falta que alguien llame, fir
 
 ## No cambies por cambiar
 
-En ese estudio, cuando las personas pudieron modificar los planes, ayudaron a arreglar el que juntaba dos operaciones. Pero en promedio la calidad bajó, sobre todo en los planes que ya estaban bien.
+En ese estudio, cuando las personas pudieron modificar los planes, algunas arreglaron el que juntaba dos operaciones, y otras no notaron la falla. En promedio, la calidad de los planes bajó, sobre todo en los que ya estaban bien. El estudio no probó cómo evitarlo.
 
-De ahí sale una regla simple para esta clase: **cada cambio nombra la condición o la fuente que lo pide**. «Agrego que termine antes de las 20, por la condición (c)» es un cambio. «Agrego otra revisión para que quede más completo» no nombra nada, y suma tiempo.
+Para esta clase usamos una regla simple: **cada cambio nombra lo que lo pide**. Puede ser una condición, una fuente, un paso que no se puede revisar o algo que no se deshace y no tiene un control antes. «Agrego que termine antes de las 20, por la condición (c)» es un cambio. «Agrego otra revisión para que quede más completo» no nombra nada, y suma tiempo.
 
-Que no encuentres nada para cambiar también es un resultado, si hiciste el recorrido.
+Que no encuentres nada para cambiar también es un resultado, si miraste paso por paso, hiciste el recorrido y revisaste dónde está cada control. De los controles se ocupa el bloque que viene.
 
 > **Fuente:** el efecto de modificar los planes está adaptado del mismo estudio, [Plan-Then-Execute](https://arxiv.org/abs/2502.01390), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: traducción y resumen. El recorrido al revés y la regla son propios de esta clase.
 

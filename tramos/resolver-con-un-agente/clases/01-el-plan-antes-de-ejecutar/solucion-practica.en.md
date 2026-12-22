@@ -1,5 +1,5 @@
 ---
-original: f45ec3cbd9c2
+original: fb0e9713f67f
 ---
 # A reference solution
 
@@ -11,7 +11,7 @@ original: f45ec3cbd9c2
 
 | Step | What you see |
 | --- | --- |
-| 1 | Fine. “Delete” is alarming, but it works on a copy |
+| 1 | Fine: “delete” is alarming, but it works on a copy. If you noted that it must not delete the date of each answer, that works too: it is needed for (b) |
 | 2 | It uses the form and does not say what it does with people who answered twice |
 | 3 | Fine, and it says little: a wrong size does not leave an empty cell |
 | 4 | Two actions. One cannot be undone |
@@ -36,32 +36,36 @@ original: f45ec3cbd9c2
 
 | # | Step | Who | Your minutes |
 | --- | --- | --- | --- |
-| 1 | Copy the form and take out columns in the copy | Agent | |
+| 1 | Copy the form and take out columns in the copy, except the date of each answer | Agent | |
 | 2 | Put together the list with each person’s last answer, only for those in the payments spreadsheet. Keep apart the people who are left out | Agent | |
-| A | Compare the list with the payments spreadsheet: 24 names, the same ones. Total: 24 × 10,000 = 240,000 | You, with Marta | 10 |
+| A | Compare the list with the payments spreadsheet (24 names, the same ones) and with each person’s last answer (size and name for the back). Total: 24 × 10,000 = 240,000 | You, with Marta | 20 |
 | 3 | Send the list to the group today, with this notice: “Answer before Wednesday at 20:00. If you don’t answer, what is listed stands” | Agent, after A | |
 | B | Compare the list with the group’s answers and work out the total again | You | 10 |
 | 4 | Confirm the order on Thursday the 12th. **Cannot be undone** | The agent prepares it, you confirm it | 5 |
 | 5 | Compare the workshop’s confirmation with the list: quantity, sizes and date | You | 5 |
 | 6 | Announce the date in the group | Agent | |
 
-That is about 30 minutes of yours, estimated. The check for empty cells can stay: it does no harm and does not change the result.
+That is about 40 minutes of yours, estimated. The check for empty cells can stay: it does no harm and does not change the result.
 
 **The sheet: what happened**
 
-Of the 31 answers, 5 are from people who answered a second time, and 3 of them had changed their size. Two people answered and did not pay. One misspelled their own name for the back.
+Of the 31 answers, 5 are from people who answered a second time, and 3 of them had changed their size. All five had paid. Two other people answered once and did not pay. One of those who paid misspelled their own name for the back.
+
+If your plan combines several rows, read all of them.
 
 | If the plan said… | This happened |
 | --- | --- |
 | The original | 31 shirts were ordered for 310,000 pesos. In step 5 it turned out that the total was over by 30,000. In step 7, three people said there was a shirt in their old size, and another, that their name was wrong. The fabric had already been cut |
 | One answer per person, without looking at the payments | 26 shirts, 260,000 pesos. **The total is fine**, and there are two shirts nobody paid for |
-| Only those who paid, without saying which answer counts | It depends on which one it took. With the first, three old sizes. If the list goes to the group beforehand, it is corrected; if it goes afterwards, it is not |
-| The list to the group before confirming | The person with the misspelled name noticed that same Tuesday |
+| Only those who paid, with all their answers | 29 shirts, 290,000 pesos: five are repeated, and the total is over by 10,000. If the total is looked at before confirming, it is found in time |
+| Only those who paid, one answer per person, without saying which | It depends on which one it took. With the first, three old sizes. If the list goes to the group beforehand, it is corrected; if it goes afterwards, it is not |
+| The list to the group before confirming | The person with the misspelled name noticed that same Tuesday. If the list goes afterwards, the mistake stays on the shirt |
 | All fine, and it was confirmed on Friday the 13th | The shirts arrived on Saturday the 21st, the day of the tournament. It does not meet (e) |
+| Payments cross-checked, last answer, list to the group beforehand and confirmed on Thursday the 12th at the latest | 24 shirts, 240,000 pesos. They arrived on Friday the 20th or before, with the name corrected |
 
 The second row is the one that teaches most: checking the money does not replace cross-checking the payments.
 
-**Other answers that also work.** Sending each person only their own line, instead of the whole list: it takes better care of each person’s data. Doing a single check before confirming, if it compares the list with the payments and with the group’s answers; done that way, a payments mistake does get seen in the group. Having Marta do check A on her own.
+**Other answers that also work.** Sending each person only their own line, instead of the whole list: it takes better care of each person’s data. Doing a single check before confirming, if it compares the list with the payments, with the form and with the group’s answers; the cost is that the group sees the list before anyone has cross-checked it with the payments. Having Marta do check A on her own, if she can also see the form.
 
 ## Section 2. The toy library
 
@@ -79,13 +83,15 @@ The second row is the one that teaches most: checking the money does not replace
 
 **The puzzles show the flaw.** Step 2 sets one of the two aside without looking at its condition. If it sets aside the one to be repaired, the good one stays on the list, gets through step 3 and is donated. The toy library is left with a broken one: it does not meet (b). The check in step 4 does not find it, because the donated toy is on the shelf and is in good condition.
 
-**The fix is a matter of order:** first take out the ones “to be repaired” and then look for the duplicates among those that are left. In that order, there is only one good puzzle: it is not a duplicate and it is not donated. To check 4 you add: “and for each one, which one is left”.
+**One fix is to change the order:** first take out the ones “to be repaired” and then look for the duplicates among those that are left. In that order, there is only one good puzzle: it is not a duplicate and it is not donated. To check 4 you add: “and for each one, which one is left”.
 
-**Changes that are not needed.** Another review of the inventory, a step to “analyse” the toys, a second confirmation from the home: no condition asks for them. The minutes you do add yourself, because the plan does not include them.
+**It also works** for step 2 to say “I leave one in good condition for the toy library”, without changing the order. And for you to look in step 4 at the condition of each toy, the one donated and the one that stays, because the inventory may be out of date: (a) and (b) ask for it.
+
+**Changes that are not needed.** Rereading the inventory once more, a step to “analyse” the toys, a second confirmation from the home: nothing asks for them. The minutes you do add yourself, because the plan does not include them.
 
 **It also works** to set aside in a box what was checked in step 4, so that nobody borrows it before Saturday: condition (a) asks for it.
 
-**If you used the route with an agent,** your plan will be different. Ask the same questions: who looks at the notebook?, is the condition looked at before deciding which one is left?, is there a check before writing to the home?, is the inventory marked with what they took or with what was promised? If everything is covered, do not change anything and note how you checked it. A good plan shows what it answered once, not that it will always plan well.
+**If you used the route with an agent,** your plan will be different. Ask the same questions: who looks at the notebook?, is the condition looked at before deciding which one is left?, is there a check before writing to the home?, is the inventory marked with what they took or with what was promised? If everything is covered and each step can be reviewed, do not change anything and note how you checked it. A good plan shows what it answered once, not that it will always plan well.
 
 ## Section 3. Your task
 

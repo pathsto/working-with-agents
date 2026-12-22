@@ -1,5 +1,5 @@
 {
-  "original": "b43008e1e9c6",
+  "original": "9dd8fa0699f3",
   "preguntas": {
     "c2-1": {
       "enunciado": "The choirs’ case, the row for the notes notebook. Which step takes care of it and what did you change?",
@@ -11,7 +11,7 @@
       "explicacion": "The agent does not know that the notebook exists. The spreadsheet has a time for each choir, so it does not notice that anything is missing and has nothing to ask. That is the most likely mistake: trusting that what is missing will be noticed. The step at the end finds the problem, but with the 300 programmes paid for. If you noted that you ask Elsa to do it, or that you dictate the changes to the agent before the timetable, that works too."
     },
     "c2-2": {
-      "enunciado": "Fictional case. An agent presents the plan for translating a museum’s leaflet. You went backwards through it: each condition and each source has its step, and there is a check before printing that says what is compared. A colleague says: “Add two more reviews and an analysis step, so it’s more complete”. What do you do?",
+      "enunciado": "Fictional case. An agent presents the plan for translating a museum’s leaflet. You reviewed it: each step leaves something that can be looked at, each condition and each source has its step, and there is a check before printing that says what is compared. A colleague says: “Add two more reviews and an analysis step, so it’s more complete”. What do you do?",
       "opciones": [
         "I ask the agent to improve the plan and use the new version: something we missed can always turn up",
         "I add the two reviews: at worst they find nothing, and reviewing more than needed does no harm",

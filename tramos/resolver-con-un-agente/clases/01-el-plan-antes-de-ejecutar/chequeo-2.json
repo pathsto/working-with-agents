@@ -15,7 +15,7 @@
     {
       "id": "c2-2",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Un agente presenta el plan para traducir el folleto de un museo. Hiciste el recorrido: cada condición y cada fuente tiene su paso, y hay un control antes de imprimir que dice qué se compara. Una compañera dice: «Sumale dos revisiones más y un paso de análisis, así queda más completo». ¿Qué hacés?",
+      "enunciado": "Caso propio y ficticio. Un agente presenta el plan para traducir el folleto de un museo. Lo revisaste: cada paso deja algo que se puede mirar, cada condición y cada fuente tiene su paso, y hay un control antes de imprimir que dice qué se compara. Una compañera dice: «Sumale dos revisiones más y un paso de análisis, así queda más completo». ¿Qué hacés?",
       "opciones": [
         "Le pido al agente que mejore el plan y uso la versión nueva: siempre puede aparecer algo que se nos pasó",
         "Agrego las dos revisiones: en el peor de los casos no encuentran nada, y revisar de más no hace daño",

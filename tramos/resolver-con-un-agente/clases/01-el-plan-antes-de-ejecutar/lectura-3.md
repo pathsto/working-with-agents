@@ -9,7 +9,7 @@ No va en todos los pasos: revisar también cuesta. Va en dos lugares:
 - **Antes de lo que no se deshace.** La imprenta cobra y no devuelve. Lo que se revise después ya no la cambia.
 - **Antes de que un error se copie.** Una hora mal puesta en la grilla pasa al programa, a los 300 impresos y a la página. En la grilla se arregla en un renglón.
 
-Y se escribe entero: **qué se compara, con qué, y quién lo hace**. «Revisar la grilla» no alcanza. «Comparo la grilla con la planilla: 8 coros, cada uno en una hora en la que puede» sí.
+Y se escribe entero: **qué se compara, con qué, y quién lo hace**. «Revisar la grilla» no alcanza. «Comparo la grilla con la planilla: 8 coros, una vez cada uno, en una hora en la que puede. Y con la condición (c): 5 minutos entre coro y coro, y todo entre las 16 y las 20» sí.
 
 ## El plan de los coros, corregido
 
@@ -18,7 +18,7 @@ Y se escribe entero: **qué se compara, con qué, y quién lo hace**. «Revisar 
 | 1 | Pasar a la planilla los cambios del cuaderno | Vos | La planilla al día | 10 |
 | 2 | Leer la planilla y hacer la lista | Agente | Una lista de 8 coros | |
 | 3 | Poner orden y hora, con pausas de 5 minutos, y terminar antes de las 20 | Agente | La grilla | |
-| **A** | **Control:** comparar la grilla con la planilla al día | Vos | La grilla corregida | 15 |
+| **A** | **Control:** comparar la grilla con la planilla al día y con la condición (c), pausas y horario | Vos | La grilla corregida | 15 |
 | 4 | Escribir el programa, con los nombres copiados de la planilla | Agente | El borrador | |
 | **B** | **Control:** comparar el borrador con la grilla, hora por hora, y con la planilla, nombre por nombre | Vos | El archivo final | 15 |
 | 5 | Pedir los 300 a la imprenta. **No se deshace** | El agente lo prepara y vos lo confirmás | El pedido | 5 |
@@ -35,11 +35,11 @@ El paso que no se deshace queda marcado en el plan. OpenAI, en su guía para arm
 
 La última columna suma 50. Es una estimación, y sirve para dos cosas: saber si tenés ese tiempo y darte cuenta, mientras trabajás, de que algo está llevando mucho más. Por eso cuenta también lo que tardás vos en revisar, y no solo lo que tarda el agente.
 
-Si no te alcanza el tiempo, cortá el trabajo en un control. Lo que quedó comprobado te espera.
+Si no te alcanza el tiempo, cortá el trabajo en un control. Al retomar, fijate primero si cambió alguna fuente.
 
-## Un plan aprobado es una promesa
+## Un plan aprobado todavía no es un resultado
 
-Aprobar el plan dice que los pasos están bien elegidos. No dice que vayan a salir bien. En el estudio de los bloques anteriores hubo 717 casos con un plan de la mejor calidad, y 235 terminaron igual con un resultado equivocado. Son números de una simulación con un modelo anterior a los de hoy: no los uses para calcular cuánto falla el tuyo. Muestran que revisar el plan y revisar lo hecho son dos trabajos distintos.
+Aprobar el plan dice que los pasos están bien elegidos. No dice que vayan a salir bien. En el estudio de los bloques anteriores hubo 717 casos con un plan de la mejor calidad, y 235 terminaron igual con un resultado equivocado. Son números de una simulación con un modelo anterior a los de hoy: no los uses para calcular cuánto falla el tuyo. Muestran que un plan bueno puede terminar mal: por eso también se revisa lo hecho.
 
 > **Fuente:** los números están adaptados de [Plan-Then-Execute](https://arxiv.org/abs/2502.01390), de Gaole He, Gianluca Demartini y Ujwal Gadiraju (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: traducción y resumen.
 

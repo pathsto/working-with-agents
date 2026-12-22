@@ -21,7 +21,7 @@
     "Revisar cada paso de un plan con tres preguntas, y partir o precisar los que no se pueden revisar",
     "Encontrar lo que le falta a un plan recorriendo las condiciones de terminado y las fuentes",
     "Ubicar puntos de control antes de lo que no se deshace y antes de que un error se copie, y escribir qué se compara con qué",
-    "Corregir un plan solo con cambios que una condición o una fuente pide, y estimar cuántos minutos tuyos lleva"
+    "Corregir un plan solo con cambios que tengan un motivo que puedas nombrar, y estimar cuántos minutos tuyos lleva"
   ],
   "requiere": [
     "herramientas-y-permisos/02"

@@ -22,7 +22,7 @@
         "Que lo hago, y que además volvamos a revisar el plan completo antes de pasar al paso siguiente"
       ],
       "correcta": 1,
-      "explicacion": "Cuando se aprobó el plan, la grilla no existía. Lo que se revisó fue que hubiera un paso para las horas, no las horas. El error más probable es la primera opción: toma lo que el plan promete como si ya estuviera cumplido. La tercera agrega trabajo sin una razón: nada muestra que el plan esté mal. Alcanza con comparar la grilla con la planilla."
+      "explicacion": "Cuando se aprobó el plan, la grilla no existía. Lo que se revisó fue que hubiera un paso para las horas, no las horas. El error más probable es la primera opción: toma lo que el plan promete como si ya estuviera cumplido. La tercera agrega trabajo sin una razón: nada muestra que el plan esté mal. Alcanza con comparar la grilla con la planilla, y mirar las pausas y la hora en que termina."
     },
     {
       "id": "c3-3",

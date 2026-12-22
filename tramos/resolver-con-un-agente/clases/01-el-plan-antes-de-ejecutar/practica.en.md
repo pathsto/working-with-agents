@@ -1,5 +1,5 @@
 ---
-original: 872767512974
+original: ae3c30c4c08a
 ---
 # Review the plan before it starts
 
@@ -38,7 +38,7 @@ Then:
 1. For each step, write where it gets what it uses and what it leaves. Mark the ones that have to be split or made more precise.
 2. Go backwards: the five conditions and the three rows of the table. Which step takes care of each one?
 3. Mark what cannot be undone and say what has to be checked beforehand.
-4. Write the corrected plan, with who does each step, the checks in full (what is compared, with what, who) and your minutes. Next to each change, note the condition or the source that asks for it.
+4. Write the corrected plan, with who does each step, the checks in full (what is compared, with what, who) and your minutes. Next to each change, note what asks for it: a condition, a source, a step that cannot be reviewed or something that cannot be undone.
 5. Predict what would have happened with the original plan: how many shirts were ordered, for how much money and at which step someone noticed.
 
 When you open the solution you will find a sheet that tells what happened depending on what each plan said. Look for yours there.
@@ -88,7 +88,7 @@ Use this saved plan. It is our own fictional text, written for this class as if 
 1. Which step takes care of each condition and of each thing there is to look at.
 2. What cannot be undone and what is checked beforehand.
 3. Try the plan with this case: there are two identical animal puzzles, both on the premises. One is marked “good” and the other, “to be repaired”. Follow the steps with your finger. Is one donated? Which one is left?
-4. What you would change. Next to each change, the condition or the source that asks for it. If a change does not name any, take it out.
+4. What you would change. Next to each change, what asks for it, as in section 1. If nothing asks for it, take it out.
 5. What you expected to see and was not there, or the other way round.
 
 **To pick up again:** keep the plan you reviewed and your changes. If you stop here, next time go on from section 3.

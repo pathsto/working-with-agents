@@ -1,5 +1,5 @@
 {
-  "original": "67bf4483b323",
+  "original": "e073fb12f518",
   "preguntas": {
     "c3-1": {
       "enunciado": "The choirs’ case, the shortcut. The agent suggests joining checks B and C into one, after printing and publishing. What did you decide?",
@@ -17,7 +17,7 @@
         "That I am doing it: we reviewed the steps, and nobody has looked yet at whether the times in this timetable are right",
         "That I am doing it, and that we should also review the whole plan again before going on to the next step"
       ],
-      "explicacion": "When the plan was approved, the timetable did not exist. What was reviewed was that there was a step for the times, not the times. The most likely mistake is the first option: it takes what the plan promises as if it had already been done. The third adds work without a reason: nothing shows that the plan is wrong. It is enough to compare the timetable with the spreadsheet."
+      "explicacion": "When the plan was approved, the timetable did not exist. What was reviewed was that there was a step for the times, not the times. The most likely mistake is the first option: it takes what the plan promises as if it had already been done. The third adds work without a reason: nothing shows that the plan is wrong. It is enough to compare the timetable with the spreadsheet, and to look at the breaks and the time it ends."
     },
     "c3-3": {
       "enunciado": "The choirs’ case, the 35 minutes. Today you have 35 minutes and tomorrow another 35. The print shop has to receive the order tomorrow night. Your steps are: the notebook, 10; check A, 15; check B, 15; confirming the print shop, 5; check C, 5. How do you share them out and what would you not take out?",

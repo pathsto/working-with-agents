@@ -1,5 +1,5 @@
 ---
-original: 2cb82f8d78a5
+original: 1aeb6262b92a
 ---
 # Where you check
 
@@ -12,7 +12,7 @@ It does not go on every step: reviewing has a cost too. It goes in two places:
 - **Before what cannot be undone.** The print shop charges and gives no refunds. Whatever is reviewed later no longer changes it.
 - **Before a mistake is copied.** A wrong time in the timetable goes on to the programme, to the 300 printed copies and to the page. In the timetable it is fixed on one line.
 
-And it is written in full: **what is compared, with what, and who does it**. “Review the timetable” is not enough. “I compare the timetable with the spreadsheet: 8 choirs, each at a time when it can sing” is.
+And it is written in full: **what is compared, with what, and who does it**. “Review the timetable” is not enough. “I compare the timetable with the spreadsheet: 8 choirs, once each, at a time when it can sing. And with condition (c): 5 minutes between choirs, and everything between 16:00 and 20:00” is.
 
 ## The choirs’ plan, corrected
 
@@ -21,7 +21,7 @@ And it is written in full: **what is compared, with what, and who does it**. “
 | 1 | Copy the changes from the notebook into the spreadsheet | You | The spreadsheet up to date | 10 |
 | 2 | Read the spreadsheet and make the list | Agent | A list of 8 choirs | |
 | 3 | Set order and time, with 5-minute breaks, and end before 20:00 | Agent | The timetable | |
-| **A** | **Check:** compare the timetable with the up-to-date spreadsheet | You | The corrected timetable | 15 |
+| **A** | **Check:** compare the timetable with the up-to-date spreadsheet and with condition (c), breaks and hours | You | The corrected timetable | 15 |
 | 4 | Write the programme, with the names copied from the spreadsheet | Agent | The draft | |
 | **B** | **Check:** compare the draft with the timetable, time by time, and with the spreadsheet, name by name | You | The final file | 15 |
 | 5 | Order the 300 from the print shop. **Cannot be undone** | The agent prepares it and you confirm it | The order | 5 |
@@ -38,11 +38,11 @@ The step that cannot be undone is marked in the plan. OpenAI, in its guide to bu
 
 The last column adds up to 50. It is an estimate, and it is useful for two things: knowing whether you have that time and noticing, as you work, that something is taking much longer. That is why it also counts how long you take to review, and not only how long the agent takes.
 
-If you do not have enough time, stop the work at a check. What has been checked will be waiting for you.
+If you do not have enough time, stop the work at a check. When you pick it up again, first see whether any source has changed.
 
-## An approved plan is a promise
+## An approved plan is not a result yet
 
-Approving the plan says that the steps are well chosen. It does not say that they will turn out well. In the study from the previous blocks there were 717 cases with a plan of the best quality, and 235 still ended with a wrong result. They are numbers from a simulation with a model older than today’s: do not use them to work out how often yours fails. They show that reviewing the plan and reviewing what was done are two different jobs.
+Approving the plan says that the steps are well chosen. It does not say that they will turn out well. In the study from the previous blocks there were 717 cases with a plan of the best quality, and 235 still ended with a wrong result. They are numbers from a simulation with a model older than today’s: do not use them to work out how often yours fails. They show that a good plan can end badly: that is why what was done is reviewed too.
 
 > **Source:** the numbers are adapted from [Plan-Then-Execute](https://arxiv.org/abs/2502.01390), by Gaole He, Gianluca Demartini and Ujwal Gadiraju (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). Changes: translation and summary.
 

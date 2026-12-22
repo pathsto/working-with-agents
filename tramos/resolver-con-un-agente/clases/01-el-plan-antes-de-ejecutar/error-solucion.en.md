@@ -1,5 +1,5 @@
 ---
-original: 6c7687d88ed8
+original: 6c6be5b2d5ea
 ---
 # Someone else’s notes: solution
 
@@ -25,7 +25,7 @@ How I would write it: “The approved plan says where to check. The checks are d
 - **2. What is compared with what.** Without that, “I check” leaves nothing to look at.
 - **5. A step that is not the agent’s.** The plan belongs to the task. If the notebook is not listed, nobody remembers to copy it.
 - **6. The timetable, before the programme.** It resembles 4 because it also talks about when to check. Here the check comes in time: a wrong time has not been copied yet.
-- **7. Leaving the plan as it is.** It resembles 8 because both accept something without touching it. In 7 there was a review, going backwards, that found nothing. In 8, the review of the draft was not done.
+- **7. Leaving the plan as it is.** It resembles 8 because both accept something without touching it. In 7 the whole plan was reviewed: the steps, the checks, and the conditions and sources. In 8, the review of the draft was not done.
 
 ## What you had to look at
 

@@ -1,11 +1,11 @@
 {
-  "original": "5956cae9edd4",
+  "original": "66379cd6a1c0",
   "titulo": "The plan before running",
   "objetivos": [
     "Review each step of a plan with three questions, and split or make more precise the ones that cannot be reviewed",
     "Find what a plan is missing by going through the conditions for being finished and the sources",
     "Place checkpoints before what cannot be undone and before a mistake is copied, and write what is compared with what",
-    "Correct a plan only with changes that a condition or a source asks for, and estimate how many minutes of yours it takes"
+    "Correct a plan only with changes that have a reason you can name, and estimate how many minutes of yours it takes"
   ],
   "saber_antes": [
     "From the Tools and permissions stage: telling apart what can be undone from what cannot, and putting the pause where a mistake has no way back.",
