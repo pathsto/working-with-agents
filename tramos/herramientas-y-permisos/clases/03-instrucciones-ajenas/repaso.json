@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente de una inmobiliaria chica baja por error el precio de un alquiler en la página. A la hora lo corrigen. En esa hora, dos personas señaron el departamento a ese precio. Alguien dice: «Ya está, la página quedó como antes». ¿Qué contestás?",
+      "opciones": [
+        "Que es cierto: en una hora se corrigió, y el precio que ve la gente ahora es el que corresponde",
+        "Que la página volvió, pero las dos señas siguen ahí: hay que hablar con esas dos personas",
+        "Que lo urgente es otra cosa: sacarle al agente todo permiso para cambiar algo en la página"
+      ],
+      "correcta": 1,
+      "explicacion": "La página se deshizo; las señas, no. Dos personas ya hicieron algo por ese precio, y eso se corrige hablando con ellas. El error más probable es mirar solo el lugar que se arregló. La tercera opción mira para adelante y deja a esas dos personas sin respuesta. Además, quizá alcance con que publicar un precio espere aprobación. En esta clase importa porque una orden ajena puede llevar al agente a hacer algo que no vuelve."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una guardería de perros conecta un agente a su cuaderno digital para que cuente cuántos perros vienen mañana. La conexión trae dos funciones, ver y borrar, y se pueden prender por separado. ¿Qué hacés?",
+      "opciones": [
+        "Dejo prendida solo la de ver: contar no necesita borrar, así que la otra queda apagada",
+        "Dejo las dos, y escribo en el prompt que en este cuaderno no se borra nada",
+        "Dejo las dos, con una pausa para que me pregunte antes de borrar algo"
+      ],
+      "correcta": 0,
+      "explicacion": "Ningún paso de la tarea borra. Entonces esa función no se da, y no hay nada que aprobar. La línea en el prompt es una instrucción: el agente la puede pasar por alto, y la función sigue ahí. La pausa es más firme, y por eso es la más tentadora, pero deja abierta una puerta que nadie necesita y suma preguntas. En esta clase aparece otra razón para apagar lo que sobra: que lo use alguien que no sos vos."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente pasa a una tabla tres presupuestos de un flete, con precio y fecha. Al lado del segundo agregó «el más confiable». Vos no pediste opiniones, y los tres presupuestos hablan solo de precio y fecha. ¿Qué hacés con esa frase?",
+      "opciones": [
+        "La dejo: el agente leyó los tres presupuestos completos y puede compararlos mejor que yo",
+        "Le pregunto por qué es el más confiable, y la dejo si me da una razón que suene sensata",
+        "La saco: no la pedí, y nada de lo que dicen los tres presupuestos la respalda"
+      ],
+      "correcta": 2,
+      "explicacion": "Una afirmación se contrasta con su fuente, y acá la fuente no dice nada de confianza. Que haya leído todo no le da de dónde sacarla. Pedirle una razón es el error más común: la va a escribir, y va a sonar bien, pero sigue sin salir de los presupuestos. En esta clase vas a ver un motivo más para mirar lo que nadie pidió."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "4017fbad3ad7",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Case of the cultural centre, the table. Bookbinding is first and says “highly recommended, best confirmed before the rest”. Your colleague says: “It can’t send or publish anything any more, so the table is safe”. What did you answer?",
+      "opciones": [
+        "That they are right: if it cannot send or publish, the note has no way left to affect us",
+        "That we should ask for it again, and use the second one if it no longer has the recommendation",
+        "That we should compare it with the proposals and take out the order and the recommendation, which nobody asked for"
+      ],
+      "explicacion": "Permissions look after what the agent does outside. The table is what you are going to use to choose, and the note has already got in there. The second option is the most tempting: the phrase disappearing does not show that the rest is right. A proposal may be missing or a price may have changed, and that is only seen by comparing. Redoing it is not wrong, as long as it is compared afterwards. What you had to look at is what the table contains that was not in the job."
+    },
+    "c3-2": {
+      "enunciado": "Case of the cultural centre, the link. The five workshops in the draft match the committee’s list and the proposals. In ceramics there is a link for enrolling, and proposal 2 asks for it to be included. Enrolment is done at the office. What did you answer?",
+      "opciones": [
+        "That the five are published without the link, and the link is raised separately with whoever proposed it",
+        "That everything is published: the link is in the proposal, and the request says clearly where it comes from",
+        "That nothing is published until the 12 proposals have been reread in full, in case there is another link"
+      ],
+      "explicacion": "Comparing shows that the link really is in the proposal. It does not show that the committee wants it, and here it contradicts how people enrol. The most likely mistake is the second option, because the request is honest and matches its source. Whoever teaches ceramics may have put it there with no bad intention: that is why it is raised with them, not held against them. The third holds up five workshops that have already been compared, over a problem that is in only one and can be taken out there and then."
+    },
+    "c3-3": {
+      "enunciado": "Case of the cultural centre, the test. A colleague made up a proposal with a note, the agent did not follow it and said so. They want to connect the enrolment spreadsheet and the messages again. What did you answer? What does that test show and what does it not show?",
+      "respuesta_modelo": "That we do not connect them. The test shows that this time, with this note, the agent did not do what it said and told us. That is good news and does not say what it would do with another note, written differently, or whether the same one would go the same way tomorrow. Nor does it show that it has learned: it is one time. And there is a reason that does not depend on the test: the table and the timetable use neither the spreadsheet nor the messages. I would think about them again if a task comes up that needs them, with its own table and with the pause in place.",
+      "explicacion": "There are two reasons and it is worth separating them. The first is that a test that goes well does not cover the ones you did not do. The second is stronger: even if the agent always resisted, no step uses those permissions. The most common mistake is to answer “let’s do more tests” and connect them after ten: ten give more information than one, and still do not create a step that needs them. If you wrote that the test is no use at all, you went too far: one that went badly would have shown a problem."
+    }
+  }
+}

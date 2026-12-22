@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro cultural, la fila de la grilla. El viernes, el agente tiene que cargar los talleres que eligió la comisión, con los datos de cada propuesta. ¿Qué escribiste?",
+      "opciones": [
+        "Que publique solo: ya tiene escrito en el prompt que no siga órdenes de las propuestas",
+        "Que deje un borrador, y que alguien de la comisión lo mire y apriete el botón de publicar",
+        "Que deje un borrador, y que lo publique él apenas la comisión le diga qué talleres eligió"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo peor que podría pasar es que se publique algo que nadie eligió, o un dato falso, y que la gente se organice por eso. El encargo usa la grilla, así que no se saca: se pone la pausa. La primera opción se apoya en una línea que le llega al agente por el mismo lado que la nota. La tercera es la más engañosa, porque nombra a la comisión: elegir los talleres no es mirar el borrador. Lo que hay que ver antes de publicar es lo que escribió el agente."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente lee todas las semanas los comentarios que cualquiera deja en la página de una huerta comunitaria, y escribe un resumen para la comisión. También tiene conectados la planilla de socios, con direcciones, y el grupo de mensajes, con 200 personas. El resumen no usa ninguna de las dos. ¿Qué cambio achica más el daño que podría hacer una orden ajena?",
+      "opciones": [
+        "Desconectar la planilla y el grupo, y dejarle los comentarios y el documento del resumen",
+        "Armar una lista de frases sospechosas, borrar los comentarios que las traigan y agregar las nuevas",
+        "Pasar a un modelo más nuevo, que según quien lo hace resiste mejor este tipo de órdenes"
+      ],
+      "correcta": 0,
+      "explicacion": "Sin la planilla y sin el grupo, aunque el agente haga caso, no tiene direcciones ni a quién mandarlas. Las otras dos pueden bajar la probabilidad de que haga caso y dejan intacto lo que pasaría ese día. El error más probable es la lista, porque se ve trabajar: cada frase nueva parece un agujero tapado. Pero la misma orden se puede escribir de otra manera, y de paso la lista borra comentarios normales. Queda algo por cuidar: el resumen puede venir torcido, y alguien lo tiene que comparar con los comentarios."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un refugio de animales recibe pedidos de adopción por un formulario público. Un agente lee cada pedido y le propone a esa persona un horario de visita. Tiene conectado: los pedidos (leer); la agenda de visitas (leer y modificar), donde figuran el nombre y el teléfono de los otros adoptantes; las donaciones (leer), con el nombre y el importe de cada donante; y mensajes (escribirle a cualquiera). Para cada herramienta, escribí qué es lo peor que podría pasar si el agente le hiciera caso a algo escrito en un pedido, y qué hacés. ¿Qué queda sin cubrir?",
+      "respuesta_modelo": "Pedidos: de ahí puede venir la orden. Se queda, porque sin leerlos no hay tarea. Donaciones: podría mandarle a un desconocido quién dona y cuánto. La saco: ningún paso la usa. Agenda: podría pasarle a alguien los teléfonos de los otros adoptantes, o borrar visitas. Le doy una copia que solo dice qué horarios están libres, y la visita la anota una persona. Mensajes: podría escribirle cualquier cosa a cualquiera en nombre del refugio. La tarea la usa, así que va con pausa: el agente deja el mensaje escrito y una persona lo mira y lo manda, después de ver a quién va y qué horario propone. Queda sin cubrir que el resultado venga torcido: por ejemplo, que proponga un horario especial porque el pedido lo exigía. Eso lo ve quien aprueba, si compara con los horarios libres.",
+      "explicacion": "Al principio están las tres cosas: texto de afuera, datos que no tienen que salir y una forma de enviar. Enviar es la tarea, así que lo primero que se recorta es lo que lee. El error más común es dejar la agenda completa con «solo ver»: alcanza para que un teléfono termine en un mensaje. El otro es poner la pausa y no recortar nada, y dejarle todo el trabajo a quien aprueba. Si dejaste que el agente anote la visita y alguien la revisa el mismo día, también vale, siempre que no pueda ver los datos de los demás. Si escribiste que no queda nada sin cubrir, volvé a mirar qué dice el mensaje."
+    }
+  ]
+}
