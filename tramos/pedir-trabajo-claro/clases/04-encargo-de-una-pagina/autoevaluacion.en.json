@@ -1,0 +1,46 @@
+{
+  "original": "ea916b03e262",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A community kitchen asks an agent for the week’s menu. The request says, in part 1, that two people cannot eat gluten and that each day there has to be a dish for them; it attaches the storeroom list, which marks which products have no gluten. The conditions are: “all five days are there”, “each day has a main dish and a dessert” and “all the ingredients are in the storeroom”. What is missing?",
+      "opciones": [
+        "A condition: each day there is a dish made only with products the list marks as gluten-free",
+        "Nothing: the gluten part is already asked for in part 1, with its reason and the list to meet it",
+        "Emphasis: it is best to repeat the gluten part in capitals at the end, because it is the riskiest"
+      ],
+      "explicacion": "It is the second cross-reading: if one day the gluten-free dish is missing, which condition gives no? None: the menu has five days, a main dish and a dessert, and everything comes from the storeroom. You add the condition, which is checked ingredient by ingredient with the list. Asking for it helps it come back right, but it does not make anyone look at it: it is the most likely mistake, because the request reads as complete. Repeating it in capitals insists and leaves it in two places, and there is still no yes-or-no answer."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A cycling group is going to ask for the notice for its next outing. Rereading the request you see that part 2 says “we set off at 9” and that the attached route says “meeting point: 8:30, square”. What do you do before sending it?",
+      "opciones": [
+        "You add a condition, “the time in the notice is the right one”, to remember to look at it when the notice comes back",
+        "You leave the one in part 2 and remove the attachment’s: what is written on the page is the last thing decided",
+        "You ask the organiser what each time is, and leave each one written in only one place, with what it means"
+      ],
+      "explicacion": "There are two times in two places and you do not know whether one is wrong or whether they say different things: meeting at 8:30 and setting off at 9 is possible. That is not solved by reading: the organiser knows. Then each piece of data stays in one place and with its name, so that the notice does not give only one time. Removing the attachment’s is the most tempting mistake: you may be deleting the time people have to arrive. And “the time is the right one” cannot be answered: it does not say what it is compared with, which is exactly what you still need to know."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. An agent put a community library’s 200 books into a spreadsheet. The conditions all give yes: all 200 are there, with the title and author on the cover, and no others. The spreadsheet is sorted by title. A volunteer says they would prefer to see it by author. On the shelves, the books are by author’s surname, and the spreadsheet is used to go and find them. What is it?",
+      "opciones": [
+        "A preference: all the conditions give yes, so it is done, and each person would sort it in their own way",
+        "A condition is missing: sorted by author’s surname, like the shelves; you sort it and add the condition",
+        "The work failed: whoever put it together should have known that a library is sorted by author’s surname"
+      ],
+      "explicacion": "It is said as a preference, but something breaks: with the spreadsheet by title, it is no use for finding the book on the shelf. They all give yes and something is wrong: a condition is missing. The spreadsheet is sorted and the condition is added to the request, with its why. Treating it as a preference is the most likely mistake, because the volunteer said “would prefer”: what decides is not how they say it, but what breaks. And the work did not fail: the request did not say how the shelves are arranged, and the receiver could not know."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Go back to the shelter, with the original six-part request. This week nobody puts the rota together: an empty one is stuck to the door, with the 10 shifts, and each volunteer signs up where they want when they come by. Which parts of the request are still useful, which are not and what would the sheet have to say? Which conditions can each volunteer check when signing up and which not? What do you predict will happen and what evidence would make you change your mind?",
+      "respuesta_modelo": "Now the receivers are 8 people, and each one decides only their own part. The availability list is hardly needed: each one knows when they can come. Neither is the example, because the form is already drawn. The limits stay with their why, written above the rota: two per shift, at least one with a key, up to 3 per person, and whoever has a key writes (key). Each one can check when signing up that they can make that day, that they do not go over 3 and that there are not already two people in the cell. They cannot check that all 10 shifts end up covered: that depends on whoever comes later. They half see the key: if they are the second person, they know whether the first has one; if they are the first, they do not know who is going to come. I add a rule for that: the second place on a shift without a key is kept for someone with a key. And part 6 changes: on Thursday I look at the following week’s rota myself and solve what is missing. I predict that the most convenient shifts fill up first and that Wednesday evening is left without a key. It would make me change my mind if on Thursday all 10 were complete and only that key were missing.",
+      "explicacion": "What changed is who decides each cell: before, one person saw the whole rota; now, each one sees what is there when they come by. The conditions that depend on one person can be checked by that person; the ones that depend on the whole need someone to look at the end. The most common mistake is to stick up the request as it is: it speaks to whoever puts the whole rota together. Another mistake is to think that, since each one signs up alone, the limits are no longer needed: what happened in February can come back, and nobody would have decided it. Your rule for the key may be different; what matters is that you saw that nobody can check it alone."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A club has 10 grants for its football school and 25 applications from families. Someone on the committee wrote a one-page request, with clear limits and conditions, for an agent to choose the 10 and write the notices. What would you change first?",
+      "opciones": [
+        "What is asked for: choosing is up to the committee; sorting the applications by the rules, without names, can be delegated",
+        "The conditions for done: each choice should come with its explanation, so that the committee can read and approve them",
+        "Part 6: it should mark the doubtful cases and choose only the clear ones, so the committee decides the hardest ones"
+      ],
+      "explicacion": "Before looking at whether the request is well written, you have to look at whether that is something to ask for. Who gets a grant is a decision about particular people, and it belongs to the committee: it is the second question on the sheet from the previous stage. What can be delegated is preparing the material: a table with what the rules ask to look at, without the names, which someone checks. The other two improve the page and leave the decision on the wrong side: with a well-written explanation alongside, approving turns into accepting. A clear page does not make something delegable when it is not."
+    }
+  }
+}

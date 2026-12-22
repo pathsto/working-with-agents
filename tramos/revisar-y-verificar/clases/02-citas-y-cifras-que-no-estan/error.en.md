@@ -1,5 +1,5 @@
 ---
-original: 9b9a802b415f
+original: 468cf6330e68
 ---
 # Someone else’s review
 
@@ -12,8 +12,8 @@ A fellow committee member reviewed the citations in several of the agent’s tex
 3. One text cites a talk that was given at another club. I searched for the title on the internet and it did not turn up. I note “I did not find it, I searched only the web” and write to that club before saying that it does not exist.
 4. “In ten days the canteen threw away 240 kilos of food” says more than the report: the 240 kilos are what was left on the plates, and A5 points out that what was thrown away in the kitchen was not weighed.
 5. “The Guide says that, with smaller plates, ‘less food was left over’” can be used like this: those five words are in B1, one after another and with no changes, which is what quotation marks ask for.
-6. “A quarter of what was left on the plates was main course” can be used with the citation of the report: it is 60 kilos out of 240, even though the sum is not written there.
+6. “On the days of the weighing, a quarter of what was left on the plates was main course” can be used with the citation of the report: it is 60 kilos out of 240, even though the sum is not written there.
 7. One text cites a leaflet by the network and gives the link. I opened it and a page of the network’s loads, with its name and logo: the citation is checked, because a made-up link would not open.
-8. “The Guide advises comparing how much is left over before and after a change” is properly cited even though it does not copy the words of B4: it has no quotation marks and it says the same.
+8. “The Guide advises doing two weighings of two weeks each, one before changing something and one after” is properly cited even though it does not copy the words of B4: it has no quotation marks and it says the same.
 
 Before reasoning about each one, note your first verdict: right or wrong. Then apply the three questions from the class. For each wrong statement, write the evidence that refutes it, with the sentence from the document where relevant, and how you would write it. For each right statement, point out what supports it. Keep your verdict before opening the solution.

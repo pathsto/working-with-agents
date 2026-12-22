@@ -1,5 +1,5 @@
 {
-  "original": "bac4973d6b71",
+  "original": "a3fcdc072429",
   "preguntas": {
     "c2-1": {
       "enunciado": "Sentence 6 about the canteen: “The Guide recommends ‘weighing for two weeks’, and the club has already weighed for ten working days: that is enough to decide [2]”. What do you do?",
@@ -11,7 +11,7 @@
       "explicacion": "B4 says “two weeks before **and two after** any change”. The cut leaves out the half that contradicts the conclusion. The ten working days cover the “before”; you cannot have the “after” if nothing has been changed yet. The most likely mistake is the first, because the quotation marks are right and so is the count of days: what is missing is reading what comes next. Taking out the citation throws away the very sentence the committee can use to plan the trial."
     },
     "c2-2": {
-      "enunciado": "Another text by the agent says, without quotation marks: “In more than half of the canteens that tried them, smaller plates did not change how much was left over (Portion Guide, 2023)”. What do you do?",
+      "enunciado": "Another text by the agent says, without quotation marks: “In more than half of the canteens that tried them, smaller plates did not change how much was left over (Portion Guide, 2023)”. What do you do? (It is fictional, like the whole case.)",
       "opciones": [
         "I use it: B2 says that in 5 of the 8 the same amount was left over, and 5 is more than half of 8",
         "I take it out: the Guide does not say “more than half” anywhere, or “did not change”",

@@ -1,0 +1,142 @@
+{
+  "id": "pedir-trabajo-claro/04",
+  "titulo": "Un encargo de una página",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: escribir lo que quien recibe no sabe, dejar afuera los datos que la tarea no necesita y distinguir si falló el trabajo, faltó contexto o el contexto estaba mal.",
+    "De la clase 2: escribir límites con su medida y de dónde salen, y decir qué tomar de un ejemplo.",
+    "De la clase 3: escribir condiciones de terminado que se contestan con sí o no, con qué se comprueba cada una, y contrastar un resultado condición por condición."
+  ],
+  "entender": [
+    "Cómo se juntan en una página las partes de las clases 1 a 3, qué se escribe, qué se adjunta y por qué cada dato va en un solo lugar.",
+    "Por qué un encargo puede fallar aunque cada parte esté bien escrita, y cómo lo encuentran las dos lecturas cruzadas.",
+    "Qué líneas del encargo toca un cambio, y por qué el encargo dice qué hacer cuando algo no se puede cumplir."
+  ],
+  "construir": {
+    "que": "Un encargo de una página para una tarea propia, con contexto, límites, un ejemplo, condiciones de terminado y qué hacer si algo no se puede, probado con las dos lecturas cruzadas y con un lector o un agente.",
+    "comprobar": "Antes de usar el encargo, escribí qué resultado esperás. Dáselo a otra persona o a un agente y contrastá lo que vuelve con cada condición de terminado, una por una. Si no tenés a quién, repetí las dos lecturas al día siguiente y anotá que es una prueba más débil. Contrastá además tu corrección de la hoja de los reciclables con la solución. Si una condición pide algo que no está en la página ni en los adjuntos, o si una línea importante puede salir mal sin que ninguna condición dé no, el encargo falla aunque el resultado parezca bueno."
+  },
+  "objetivos": [
+    "Armar un encargo de una página con cada cosa en una sola parte, y decidir qué se escribe y qué se adjunta",
+    "Comprobar un encargo con dos lecturas cruzadas: de cada condición a la página y de cada línea a las condiciones",
+    "Escribir qué tiene que hacer quien recibe cuando algo no se puede cumplir, y quién lo decide",
+    "Corregir el encargo de un caso nuevo en el que las partes se contradicen",
+    "Identificar qué líneas de un encargo toca un cambio y cuáles quedan como están"
+  ],
+  "requiere": [
+    "pedir-trabajo-claro/03"
+  ],
+  "minutos": 220,
+  "bibliografia": [
+    {
+      "ref": "o2-prompts",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale separar un pedido en secciones con título (instrucciones, ejemplos, contexto), con la aclaración de que el mejor orden puede variar. La parte de código no hace falta."
+    },
+    {
+      "ref": "a2-prompts",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. Una página corta que pide tener los criterios de éxito antes de escribir el pedido: por eso la clase empieza a escribir por la parte 5."
+    },
+    {
+      "ref": "a2-buenas-practicas",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. En un pedido modelo para programación le dice al modelo que avise si la tarea no se puede hacer, en lugar de esquivar el problema. La clase lleva esa idea a otros encargos."
+    },
+    {
+      "ref": "a2-criterios",
+      "grupo": "profundizar",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. La primera sección dice que la mayoría de los casos necesita varios criterios a la vez, y no uno solo. El resto de la página arma pruebas con código: no hace falta."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La grilla del refugio (10 min)",
+      "texto": "Caso propio y ficticio. Coordinás un refugio de barrio con 18 perros. De lunes a viernes hay dos turnos por día, mañana y tarde, que cubren 8 voluntarios. Hay que armar la grilla de la semana del lunes 6 al viernes 10 de abril, que se imprime en una hoja A4 y se pega en la puerta. Tenés una lista que dice en qué turnos puede cada voluntario y si tiene llave. La comisión decidió que haya dos personas por turno, al menos una con llave, y hasta 3 turnos por persona. En febrero, dos personas sin llave esperaron en la puerta y los perros comieron dos horas tarde. En enero, dos voluntarios dejaron de ir porque les habían tocado cinco turnos en una semana. La grilla de marzo gustó por cómo se leía. También tenés una planilla con el teléfono y la dirección de cada voluntario, y por qué no puede en ciertos horarios. Le vas a encargar la grilla a un agente de IA que lee archivos y arma tablas. Escribí en un papel el encargo completo, tal como se lo mandarías, en una página como máximo, y anotá qué adjuntás y qué no. Después anotá qué creés que va a salir mal y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de las clases 1 a 3 (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "La página entera (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El programa, los porqués y la muestra (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Dos lecturas cruzadas (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "Los teléfonos, la llave y el cartel (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Cuando cambia algo, qué líneas toca (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "Tres novedades en el refugio (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Tu encargo de una página (95 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, seguí el dato del que habla de una parte del encargo a otra: dónde está escrito, qué lo comprueba y qué pasa si cambia o si no se puede cumplir.",
+      "titulo": "Los consejos de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

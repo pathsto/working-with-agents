@@ -1,5 +1,5 @@
 {
-  "original": "02feaf14f5a9",
+  "original": "e5821dadb124",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case. A vegetable garden’s record says: “In March the soil in the beds was changed. In February 12 kilos were harvested; in April, 20”. A summary says: “The new soil improved the harvest”. What do you do with that sentence before passing the summary on to the garden group? Write how it would read and why.",
@@ -11,7 +11,7 @@
       "opciones": [
         "“If a leaflet does not give the warranty, put the one that brand usually gives and say so below the table”",
         "“If a leaflet does not give the warranty, leave that fridge out, so that the table is even and complete”",
-        "“If a leaflet does not give the warranty, write [the leaflet does not say] in that cell and do not fill it in”"
+        "“If a leaflet does not give the warranty, write [the leaflet does not say], do not fill it in and tell me which one it is”"
       ],
       "explicacion": "With the mark you see what is missing and you decide whether to ask at the shop. The warranty “that brand usually gives” is the most likely mistake, because it looks cautious: it brings in something no leaflet says, and the note below does not let you check it. Taking out the two fridges hides the gap and leaves you without the comparison you needed. Asking for what is missing to be visible is what makes a quick review possible later."
     },

@@ -15,7 +15,7 @@
     {
       "id": "c2-2",
       "tipo": "opcion",
-      "enunciado": "Otro texto del agente dice, sin comillas: «En más de la mitad de los comedores que los probaron, los platos más chicos no cambiaron lo que sobra (Guía de porciones, 2023)». ¿Qué hacés?",
+      "enunciado": "Otro texto del agente dice, sin comillas: «En más de la mitad de los comedores que los probaron, los platos más chicos no cambiaron lo que sobra (Guía de porciones, 2023)». ¿Qué hacés? (Es ficticio, como todo el caso.)",
       "opciones": [
         "La uso: B2 dice que en 5 de los 8 sobró lo mismo, y 5 es más de la mitad de 8",
         "La saco: la Guía no dice «más de la mitad» en ninguna parte, ni «no cambiaron»",

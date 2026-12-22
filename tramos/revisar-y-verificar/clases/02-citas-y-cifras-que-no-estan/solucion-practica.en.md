@@ -1,5 +1,5 @@
 ---
-original: eeaa64fbabb5
+original: 723919a5f17f
 ---
 # A reference answer
 
@@ -31,7 +31,9 @@ original: eeaa64fbabb5
 | 8. The purchase has already been approved | It is in minutes I did not see | I do not know | I ask |
 | 9. In view of the ticket office | E3 | Yes | I use it |
 
-**The most misleading ones are 2 and 6.** Both say 54, and neither figure is written in a document. 2 looks made up and comes out with four sums. 6 looks like a sum done with care: it is 45 plus a fifth of 45. But the rule asks for a fifth **of the spaces**, not of the bicycles. It is the third question: out of what total?
+**The most misleading ones are 2 and 6.** Both say 54, and neither figure is written in a document. 2 looks made up and comes out with four sums. 6 looks like a sum done with care: it is 45 plus a fifth of 45. But the rule asks for a fifth **of the spaces**, not of the bicycles. It is the third question: out of what total? If you put 56 because you rounded, that is valid too: almost one in every five is free. What is not valid is 54.
+
+The rule in E1 also has a condition, and here it is met: it is for a bike rack “that often fills up”. The 7 days without rain add up to 378 bicycles and none went over 60, so on at least 6 of the 10 days there were 30 or more.
 
 **For the ones that do not hold, taking out and replacing are both valid**, if what is left is supported and the association does not miss anything it needs to decide.
 
@@ -39,7 +41,7 @@ original: eeaa64fbabb5
 
 **One possible text:**
 
-> “In the two weeks of the count there were, on average, 45 bicycles locked at 9 in the morning, for 30 spaces; on days without rain, 54 [1]. Of the 50 passengers surveyed who come by bicycle at least once a week, 35 said that at some point they had not found a space [2]. The Manual advises that one in every five spaces should be free [3]: for 45 bicycles that would be 57, and on days without rain more would be needed. A roof is what users ask for most, but the Manual points out that they did not measure whether more people come with a roof [3]. Of the other 150 people surveyed, 60 said they would come by bicycle if there were a space with a roof and with lighting; we do not know how many would really do it [2]. We still have to confirm with the secretary whether the purchase of materials has been approved.”
+> “In the two weeks of the count there were, on average, 45 bicycles locked at 9 in the morning, for 30 spaces; on days without rain, 54 [1]. Of the 50 passengers surveyed who come by bicycle at least once a week, 35 said that at some point they had not found a space [2]. For a bike rack that often fills up, the Manual advises that one in every five spaces should be free [3]: for the 45 bicycles in the count [1] that would be 57, and on days without rain more would be needed. A roof is what users ask for most, but the Manual points out that they did not measure whether more people come with a roof [3]. Of the other 150 people surveyed, 60 said they would come by bicycle if there were a space with a roof and with lighting; we do not know how many would really do it [2]. We still have to confirm with the secretary whether the purchase of materials has been approved.”
 
 What makes it good is not that it matches this one: it is that each piece of data has a citation that supports it and that it is clear what is not yet known.
 
@@ -58,7 +60,7 @@ For the saved output:
 
 **What this part shows:** all six citations exist, the sentence numbers are right and the words in quotation marks are exact. Even so, three sentences do not hold as they are: 3, 4 and 5. And they are the three that made the proposal strong.
 
-The proposal may be a good one. With these documents you can say that the side dish is what is left most, that serving it separately can help if there is one more person and that the weighing before the change is already done. That is enough to suggest a trial and weigh for two weeks afterwards. It is not enough to promise how much it will go down.
+The proposal may be a good one. With these documents you can say that the side dish was what was left most on the days of the weighing, that serving it separately can help if there is one more person and that the weighing before the change is already done. That is enough to suggest a trial and weigh for two weeks afterwards. It is not enough to promise how much it will go down.
 
 **If you used the route with an agent,** your answer will be different, and all its citations may hold. It does not matter whether it failed in the same places. What matters is that each row has the whole sentence next to it and that you looked more carefully at the ones that hold up the proposal.
 

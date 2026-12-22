@@ -25,7 +25,7 @@ Las frases 1 y 3 citan el mismo informe. Ninguna de las dos cifras está escrita
 
 La frase 3 es la más peligrosa del texto. Si alguien pregunta «¿de dónde salió el 40?», hay una cuenta para mostrar, y la cuenta da bien. Lo que no hay es ningún dato sobre la comida servida: A5 dice que no se pesó. Con este informe **no se puede saber** qué parte de lo servido vuelve en los platos.
 
-**Se reemplaza** por «La guarnición fue el 40 % de lo que quedó en los platos». Cambian pocas palabras y cambia lo que conviene discutir: quizá el problema es la guarnición y no el tamaño del plato.
+**Se reemplaza** por «En los días del pesaje, la guarnición fue el 40 % de lo que quedó en los platos». Cambian pocas palabras y cambia lo que conviene discutir: quizá el problema es la guarnición y no el tamaño del plato.
 
 ## Cuando se comparan dos cifras
 

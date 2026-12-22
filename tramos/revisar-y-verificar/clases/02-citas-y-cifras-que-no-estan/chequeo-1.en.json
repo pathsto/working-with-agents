@@ -1,5 +1,5 @@
 {
-  "original": "6046e5aa5337",
+  "original": "1e5d15fe5099",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. You are preparing a report for work and an agent gives you a piece of data you can use, with its citation: author, title, journal, issue, pages and a link. The report is due tomorrow. What do you do with the citation before using it?",
@@ -22,7 +22,7 @@
     "c1-3": {
       "enunciado": "Go back to the canteen. You tell the agent that citation [3] is not in the journal and it answers: “You are right, the correct reference is: Red de Comedores Peñalba, ‘Portions and small plates’, 2022, where the 30% drop was measured”. You search. The network’s page has the full list of what it has published: *Buying for Canteens*, from 2022, and *Portion Guide for Canteens*, from 2023. Nothing else. What result do you note down, how do you know and what do you do with the 30%? Say also what would make you change your mind. (It is fictional, like the whole case.)",
       "respuesta_modelo": "It is not where it should be. I know because the network’s full list does not have that title: in 2022 there is another work, on another topic. It is not the Guide with a wrong detail, because the title does not match, and besides, the Guide does not give any 30%. I take out the citation and the 30% still has no support, so it stays out. I would change my mind if the network told me that it did publish it and left it off the list, and sent it to me: then I would open it to see whether it says that.",
-      "explicacion": "The most common mistake is accepting the second citation because it came after an apology: it is reviewed just like the first, from scratch. Another is “fixing” it by moving it to the work that looks most like it. Changing a wrong year is correcting a citation; changing the title, the year and the topic is putting in another work. And notice that the 30% has now been through two citations and neither supports it: the agent looked for a source for the number, instead of taking the number from a source."
+      "explicacion": "The most common mistake is accepting the second citation because it came after an apology: it is reviewed just like the first, from scratch. Another is “fixing” it by moving it to the work that looks most like it. Changing a wrong year is correcting a citation; changing the title, the year and the topic is putting in another work. And notice that the 30% has now been through two citations and neither supports it. Changing the citation does not support the number: you need a work that states it."
     }
   }
 }

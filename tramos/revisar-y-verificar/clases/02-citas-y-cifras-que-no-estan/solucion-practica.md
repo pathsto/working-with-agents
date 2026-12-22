@@ -28,7 +28,9 @@ La [4] y la [5] dieron lo mismo en el buscador: nada. La diferencia está en el 
 | 8. Ya se aprobó la compra | Está en un acta que no vi | No lo sé | La pregunto |
 | 9. A la vista de la boletería | E3 | Sí | La uso |
 
-**Las que más engañan son la 2 y la 6.** Las dos dicen 54, y ninguna de las dos cifras está escrita en un documento. La 2 parece inventada y sale con cuatro cuentas. La 6 parece una cuenta hecha con cuidado: es 45 más un quinto de 45. Pero la regla pide un quinto **de los lugares**, no de las bicicletas. Es la tercera pregunta: ¿sobre qué total?
+**Las que más engañan son la 2 y la 6.** Las dos dicen 54, y ninguna de las dos cifras está escrita en un documento. La 2 parece inventada y sale con cuatro cuentas. La 6 parece una cuenta hecha con cuidado: es 45 más un quinto de 45. Pero la regla pide un quinto **de los lugares**, no de las bicicletas. Es la tercera pregunta: ¿sobre qué total? Si pusiste 56 porque redondeaste, también vale: queda libre casi uno de cada cinco. Lo que no vale es 54.
+
+La regla de E1 trae además una condición, y acá se cumple: es para un bicicletero «que se llena a menudo». Los 7 días sin lluvia suman 378 bicicletas y ninguno pasó de 60, así que en al menos 6 de los 10 días hubo 30 o más.
 
 **En las que no se sostienen, sacar o reemplazar valen las dos**, si lo que queda está apoyado y la cooperadora no se pierde nada que necesite para decidir.
 
@@ -36,7 +38,7 @@ La [4] y la [5] dieron lo mismo en el buscador: nada. La diferencia está en el 
 
 **Un texto posible:**
 
-> «En las dos semanas del conteo hubo, en promedio, 45 bicicletas atadas a las 9 de la mañana, para 30 lugares; los días sin lluvia, 54 [1]. De los 50 pasajeros encuestados que llegan en bicicleta al menos una vez por semana, 35 dijeron que alguna vez no encontraron lugar [2]. El Manual aconseja que quede libre uno de cada cinco lugares [3]: para 45 bicicletas serían 57, y los días sin lluvia harían falta más. El techo es lo que más piden los usuarios, pero el Manual aclara que no midieron si con techo viene más gente [3]. De los otros 150 encuestados, 60 dijeron que vendrían en bicicleta si hubiera un lugar con techo y con luz; no sabemos cuántos lo harían de verdad [2]. Falta confirmar con la secretaria si ya se aprobó la compra de materiales.»
+> «En las dos semanas del conteo hubo, en promedio, 45 bicicletas atadas a las 9 de la mañana, para 30 lugares; los días sin lluvia, 54 [1]. De los 50 pasajeros encuestados que llegan en bicicleta al menos una vez por semana, 35 dijeron que alguna vez no encontraron lugar [2]. Para un bicicletero que se llena a menudo, el Manual aconseja que quede libre uno de cada cinco lugares [3]: para las 45 bicicletas del conteo [1] serían 57, y los días sin lluvia harían falta más. El techo es lo que más piden los usuarios, pero el Manual aclara que no midieron si con techo viene más gente [3]. De los otros 150 encuestados, 60 dijeron que vendrían en bicicleta si hubiera un lugar con techo y con luz; no sabemos cuántos lo harían de verdad [2]. Falta confirmar con la secretaria si ya se aprobó la compra de materiales.»
 
 Lo que lo hace bueno no es que coincida con este: es que cada dato lleve una cita que lo sostiene y que se note qué falta saber.
 
@@ -55,7 +57,7 @@ Para la salida guardada:
 
 **Lo que muestra este tramo:** las seis citas existen, los números de oración son correctos y las palabras entre comillas son exactas. Igual, tres frases no se sostienen como están: la 3, la 4 y la 5. Y son las tres que hacían fuerte la propuesta.
 
-La propuesta puede ser buena. Con estos documentos se puede decir que la guarnición es lo que más queda, que servirla aparte puede ayudar si hay una persona más y que ya está hecho el pesaje de antes. Alcanza para proponer una prueba y pesar dos semanas después. No alcanza para prometer cuánto va a bajar.
+La propuesta puede ser buena. Con estos documentos se puede decir que la guarnición fue lo que más quedó en los días del pesaje, que servirla aparte puede ayudar si hay una persona más y que ya está hecho el pesaje de antes. Alcanza para proponer una prueba y pesar dos semanas después. No alcanza para prometer cuánto va a bajar.
 
 **Si usaste la vía con agente,** tu respuesta va a ser distinta, y puede que todas sus citas se sostengan. No importa si falló en lo mismo. Importa que cada fila tenga la oración entera al lado y que hayas mirado con más cuidado las que sostienen la propuesta.
 

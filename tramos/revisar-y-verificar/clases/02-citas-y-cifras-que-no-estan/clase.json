@@ -14,7 +14,7 @@
   ],
   "construir": {
     "que": "El registro de tres citas reales: para cada una, si existe y con qué lo sabés, la oración entera de la obra y, si trae una cifra, de qué es y sobre qué total.",
-    "comprobar": "Dale a otra persona una de las tres citas y tu registro, y pedile que llegue a la misma oración sin preguntarte nada. Contrastá además tus tablas del caso de la estación con la solución. Si diste por inexistente el acta que no está en internet, o por buenos los 54 lugares porque la cuenta parecía hecha, tu manera de comprobar todavía falla ahí."
+    "comprobar": "Dale a otra persona una de las tres citas y tu registro, y pedile que llegue a la misma oración sin preguntarte nada. Contrastá además tus tablas del caso de la estación con la solución. Si diste por inexistente una obra solo porque no está en internet, o por buena una cifra porque la cuenta parecía hecha, tu manera de comprobar todavía falla ahí."
   },
   "objetivos": [
     "Comprobar si una cita existe y decir con qué lo sabés, distinguiendo «no existe» de «no la encontré»",

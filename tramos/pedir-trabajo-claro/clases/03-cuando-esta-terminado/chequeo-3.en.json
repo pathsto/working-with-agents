@@ -1,0 +1,28 @@
+{
+  "original": "ebe861816796",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The school case, the sheet. The 5th grade list takes up one and a quarter sheets with a 12-point font; the teacher asked for 22 items, and the other conditions for 5th give yes. What did you write?",
+      "opciones": [
+        "That the condition is changed to “up to one and a half sheets” for 5th: that teacher’s list is long, and no item can be taken out",
+        "That it is done: only one condition fails, by a quarter of a sheet, and the rest is printed on the other side of the same sheet",
+        "That it is not done: it is rearranged on the sheet, for example in two columns, and the conditions for 5th are compared again"
+      ],
+      "explicacion": "One condition gives no: the list is not done, even if the others give yes. No item can be taken out, because that breaks the second condition; what changes is how it is arranged: two columns or less space between lines. Then all the conditions for 5th are compared again, because a line can get lost in the rearranging. Changing the condition for 5th is the most tempting mistake: there is still only one sheet at the meeting, and the condition comes from there, not from the length of the list. Failing by a little does not turn it into a yes."
+    },
+    "c3-2": {
+      "enunciado": "The school case, your fellow committee member’s condition. They say the 2nd grade list is “easy for families to read”; you think it is not. What did you write?",
+      "opciones": [
+        "That the committee member who has put together the most lists in other years decides, because they know best what families understand",
+        "That the condition is badly written: it is rewritten with what breaks if it is not met, and compared again",
+        "That the condition is taken out: if two people on the committee do not agree, it did not matter"
+      ],
+      "explicacion": "Two people look at the same list and answer differently: the condition cannot be decided, so it is badly written. It is rewritten by asking what breaks if the list is not easy to read. If what bothers you is, for example, that in 2nd grade there are several items on the same line, the condition becomes “each item on its own line, with the quantity as a number”, and that is answered with yes or no. Letting whoever has the most experience decide does not fix the condition: next time someone else answers differently. Taking it out without asking what breaks can throw away something that matters: the disagreement says it is badly written, not that it is unnecessary."
+    },
+    "c3-3": {
+      "enunciado": "The school case, the 3rd grade note. All the conditions for 3rd give yes, but the list came back without Daniel’s note: “The reading books are bought at the school in April: do not buy them now.” Which of the three cases is it, what do you do and how does the condition end up?",
+      "respuesta_modelo": "They all give yes and something is wrong: a condition is missing. The second one talks about items, and a note is not an item, so it gives yes even if the note is not there. If families do not read it, some will buy the reading books now, and in April the school sells them. I correct the 3rd grade list and add to the request: “Each teacher’s notes go at the bottom of their list, exactly as they are: they say things families have to know before buying”. It is checked by comparing with the teacher’s list. Then I compare the 7 lists again with the new condition, because other teachers also had notes, like Graciela’s in 1st grade.",
+      "explicacion": "The sign is that the problem is real and no condition looks at it: it is not a mistake that slipped past a condition, but a condition nobody wrote. That is why correcting that list is not enough: next time it happens again, in 3rd or in another grade. The most common mistake is to stretch a condition that was already there (“the second one includes the notes”) without writing it: the receiver has no way of knowing, and neither does the next person who compares. The new condition carries its why, like every condition, and is applied to all the lists, not only to the one that failed."
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "original": "65ff71005b93",
+  "titulo": "When it is done",
+  "objetivos": [
+    "Turn vague criteria such as “clear”, “complete” or “neat” into conditions for done that are answered with yes or no, each with what it is checked with and where it comes from",
+    "Check whether a condition is well written with the two-people test, and tell conditions apart from preferences",
+    "Write the conditions and the expected result before seeing the result, and put them in the request",
+    "Compare a result condition by condition and decide whether it is not done, whether a condition is badly written or whether one is missing"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: writing a request with what the receiver does not know (what it is for, who it is for, what has already been decided and what “everyone knows” where you are), and telling whether a bad result came from the work, from missing context or from wrong context.",
+    "From class 2 of this stage: writing constraints with their measure and where they come from, telling a constraint apart from a preference and saying what to take from an example.",
+    "From the Choosing what to delegate stage: asking for a result in a form that can be checked quickly, with its source alongside, and knowing that asking the same source twice is not checking."
+  ],
+  "entender": [
+    "What a condition for done is (something answered with yes or no by looking at the result and, if needed, its source) and why “clear”, “complete” or “neat” are not conditions until they say what is looked at and with what.",
+    "Why the conditions and the expected result are written before seeing the result, why they go in the request and why the receiver saying it meets them does not replace your check.",
+    "What to do when, comparing condition by condition, one gives no, one cannot be decided or they all give yes and something is still wrong."
+  ],
+  "construir": {
+    "que": "Your request from class 2, with its conditions for done (each with what it is checked with and where it comes from) and the result you expect, tested to see whether another person answers the conditions the same as you.",
+    "comprobar": "Before using the request, write what result you expect. Then put it through the route you choose: with your agent, comparing what comes back condition by condition; or giving the result and the conditions to another person so that they answer yes or no to each one without asking you, and comparing with what you answered. Also compare your conditions for the hall summary with the solution. If a condition cannot be decided with yes or no by looking at the result, for example “clear and complete”, or if two people answer it differently, it is badly written even if the result looks good."
+  },
+  "bibliografia": {
+    "a2-criterios": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. What the class uses about success criteria comes from the first section: that they should be specific and measurable, and the contrast between a vague criterion and one that says what is going to be measured. The rest of the page builds tests with code: it is not needed."
+    },
+    "a2-prompts": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. A short page that gives the class its order: before writing the request, a definition of what counts as success and a way to test it."
+    },
+    "a2-buenas-practicas": {
+      "para_que": "In English, with an edition in Spanish in the same documentation. The suggestion to ask the model to compare its answer with the criteria before finishing comes from here, with the caveat that with some models it is no longer needed. The class adds why that does not replace your check."
+    },
+    "o2-prompts": {
+      "para_que": "In English, only available in that language. It proposes building tests that measure how a request behaves, to run them again when the request or the model changes. It is what comes in the Measuring and improving stage. The code part is not needed."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The supplies list (10 min)",
+      "texto": "Fictional case. You are on the committee of the parents’ association of a neighbourhood primary school, from 1st to 7th grade, with about 210 children. Next year’s school supplies list has to be copied out clean, one per grade, from the 7 lists the teachers handed in: each one wrote theirs in their own way, some by hand and others on the computer, and what each one asks for is already decided. The school’s management decided that no brands go in, and that shared materials (poster paper, large white glue, packing tape and reams of paper) do not go on any list, because the parents’ association buys them. Each list is printed on one A4 sheet, with a font size of at least 12 points, to hand out at the families’ meeting on 20 February, and goes to each grade’s messaging group. Last time, the 6th grade list was missing from the file that was sent, the 4th grade one named brands, the 2nd grade one was missing the scissors the teacher had asked for, and many families bought large white glue because it was on the 1st grade list by mistake. You are going to ask an AI agent for the 7 lists, with the teachers’ lists attached. On paper, write how you will know, when they come back, whether the lists are done and can be printed: what you will look at in each one and what you tell the agent about that in the request. Then note what you think will go wrong and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of classes 1 and 2 (6 min)"
+    },
+    "lectura": {
+      "titulo": "From “make it look good” to yes or no (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The minutes, the supplies and the fixture list (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Before seeing the result, and in the request (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The pencil case, the notice and the leaflet (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Condition by condition (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The sheet, the condition and the note (7 min)"
+    },
+    "practica": {
+      "titulo": "When your request is done (75 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s advice (20 min)",
+      "pista": "For each statement, ask yourself whether someone can answer yes or no with what they have at hand, and who ends up deciding. When a statement proposes writing, changing or taking out a condition, look at what that decision comes from: your situation or what came back."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}

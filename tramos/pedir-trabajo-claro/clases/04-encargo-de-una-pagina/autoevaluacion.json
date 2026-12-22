@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un comedor le encarga a un agente el menú de la semana. El encargo dice, en la parte 1, que dos personas no pueden comer gluten y que cada día tiene que haber un plato para ellas; adjunta la lista de la despensa, que marca qué productos no tienen gluten. Las condiciones son: «están los cinco días», «cada día tiene plato y postre» y «todos los ingredientes están en la despensa». ¿Qué le falta?",
+      "opciones": [
+        "Una condición: cada día hay un plato hecho solo con productos que la lista marca sin gluten",
+        "Nada: lo del gluten ya está pedido en la parte 1, con su razón y con la lista para cumplirlo",
+        "Énfasis: conviene repetir lo del gluten en mayúsculas al final, porque es lo más delicado"
+      ],
+      "correcta": 0,
+      "explicacion": "Es la segunda lectura cruzada: si un día falta el plato sin gluten, ¿qué condición da no? Ninguna: el menú tiene cinco días, plato y postre, y todo sale de la despensa. Se agrega la condición, que se comprueba ingrediente por ingrediente con la lista. Que esté pedido ayuda a que vuelva bien, pero no hace que alguien lo mire: es el error más probable, porque el encargo se lee completo. Repetirlo en mayúsculas insiste y lo deja en dos lugares, y sigue sin haber una respuesta de sí o no."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una agrupación de ciclistas va a encargar el aviso de su próxima salida. Al releer el encargo ves que la parte 2 dice «salimos a las 9» y que el recorrido adjunto dice «punto de encuentro: 8:30, plaza». ¿Qué hacés antes de mandarlo?",
+      "opciones": [
+        "Agregás una condición, «el horario del aviso es el correcto», para acordarte de mirarlo cuando el aviso vuelva",
+        "Dejás el de la parte 2 y sacás el del adjunto: lo que está escrito en la página es lo último que se decidió",
+        "Preguntás a quien organiza qué es cada hora, y dejás cada una escrita en un solo lugar, con lo que significa"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay dos horas en dos lugares y no sabés si una está mal o si dicen cosas distintas: encontrarse a las 8:30 y salir a las 9 es posible. Eso no se resuelve leyendo: lo sabe quien organiza. Después, cada dato queda en un lugar y con su nombre, para que el aviso no diga una sola hora. Sacar la del adjunto es el error más tentador: puede que borres la hora a la que la gente tiene que llegar. Y «el horario es el correcto» no se puede contestar: no dice contra qué se compara, que es justo lo que falta saber."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente pasó a una planilla los 200 libros de una biblioteca popular. Las condiciones dan todas sí: están los 200, con el título y el autor de la tapa, y ninguno de más. La planilla está ordenada por título. Una voluntaria dice que preferiría verla por autor. En los estantes, los libros están por apellido del autor, y la planilla se usa para ir a buscarlos. ¿Qué es?",
+      "opciones": [
+        "Un gusto: todas las condiciones dan sí, así que está terminada, y cada persona la ordenaría a su manera",
+        "Falta una condición: que esté ordenada por apellido del autor, como los estantes; se ordena y se agrega",
+        "Falló el trabajo: quien la armó tendría que haber sabido que en una biblioteca se ordena por apellido"
+      ],
+      "correcta": 1,
+      "explicacion": "Está dicho como una preferencia, pero se rompe algo: con la planilla por título, no sirve para encontrar el libro en el estante. Todas dan sí y algo está mal: falta una condición. Se ordena la planilla y se agrega al encargo, con su porqué. Tratarlo como un gusto es el error más probable, porque ella dijo «preferiría»: lo que decide no es cómo lo dice, sino qué se rompe. Y el trabajo no falló: el encargo no decía cómo están los estantes, y quien recibe no podía saberlo."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé al refugio, con el encargo original de seis partes. Esta semana no la arma nadie: se pega en la puerta una grilla vacía, con los 10 turnos, y cada voluntario se anota donde quiere cuando pasa. ¿Qué partes del encargo siguen sirviendo, cuáles no y qué tendría que decir la hoja? ¿Qué condiciones puede comprobar cada voluntario al anotarse y cuáles no? ¿Qué predecís que va a pasar y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Ahora quien recibe son 8 personas, y cada una decide solo lo suyo. La lista de disponibilidad casi no hace falta: cada uno sabe cuándo puede. El ejemplo tampoco, porque la forma ya está dibujada. Siguen los límites con su porqué, escritos arriba de la grilla: dos por turno, al menos una con llave, hasta 3 por persona, y que quien tiene llave ponga (llave). Cada uno puede comprobar al anotarse que puede ese día, que no pasa de 3 y que en el casillero no hay ya dos personas. No puede comprobar que los 10 turnos queden cubiertos: eso depende de los que vengan después. La llave la ve a medias: si es la segunda persona, sabe si la primera tiene; si es la primera, no sabe quién va a venir. Agrego una regla para eso: el segundo lugar de un turno sin llave queda para alguien con llave. Y la parte 6 cambia: el jueves miro yo la grilla de la semana siguiente y resuelvo lo que falte. Predigo que se llenan primero los turnos más cómodos y que el miércoles a la tarde queda sin llave. Me haría cambiar de idea que el jueves estén los 10 completos y solo falte esa llave.",
+      "explicacion": "Lo que cambió es quién decide cada casillero: antes, uno veía toda la grilla; ahora, cada uno ve lo que hay cuando pasa. Las condiciones que dependen de una persona las puede comprobar ella; las que dependen del conjunto necesitan a alguien que mire al final. El error más común es pegar el encargo tal cual: le habla a quien arma toda la grilla. Otro error es pensar que, como cada uno se anota solo, ya no hacen falta los límites: lo que pasó en febrero puede volver, y nadie lo habría decidido. Tu regla para la llave puede ser otra; lo que importa es que hayas visto que nadie la puede comprobar solo."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club tiene 10 becas para la escuela de fútbol y 25 pedidos de familias. Una persona de la comisión escribió un encargo de una página, con límites y condiciones claras, para que un agente elija las 10 y redacte los avisos. ¿Qué cambiarías primero?",
+      "opciones": [
+        "Lo que se encarga: elegir le toca a la comisión; se puede delegar ordenar los pedidos, sin nombres, según el reglamento",
+        "Las condiciones de terminado: que cada elección venga con su explicación, así la comisión puede leerlas y aprobarlas",
+        "La parte 6: que marque los casos dudosos y elija solo los que estén claros, así la comisión decide los más difíciles"
+      ],
+      "correcta": 0,
+      "explicacion": "Antes de mirar si el encargo está bien escrito, hay que mirar si eso se encarga. Quién recibe una beca es una decisión sobre personas concretas, y es de la comisión: es la segunda pregunta de la ficha del tramo anterior. Lo que se puede delegar es preparar el material: una tabla con lo que el reglamento pide mirar, sin los nombres, que alguien comprueba. Las otras dos mejoran la página y dejan la decisión del lado equivocado: con una explicación bien escrita al lado, aprobar se vuelve aceptar. Una página clara no convierte en delegable lo que no lo es."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-original: 86d7d184db17
+original: eb85856db89e
 ---
 # Does the figure come from there?
 
@@ -28,7 +28,7 @@ Sentences 1 and 3 cite the same report. Neither of the two figures is written in
 
 Sentence 3 is the most dangerous in the text. If someone asks “where did the 40 come from?”, there is a sum to show, and the sum is right. What there is not is any data on the food served: A5 says it was not weighed. With this report **you cannot know** what share of what is served comes back on the plates.
 
-**It is replaced** by “The side dish was 40% of what was left on the plates”. Few words change, and so does what is worth discussing: perhaps the problem is the side dish and not the size of the plate.
+**It is replaced** by “On the days of the weighing, the side dish was 40% of what was left on the plates”. Few words change, and so does what is worth discussing: perhaps the problem is the side dish and not the size of the plate.
 
 ## When two figures are compared
 

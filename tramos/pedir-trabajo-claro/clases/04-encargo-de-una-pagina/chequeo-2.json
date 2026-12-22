@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una comisión de vecinos le va a encargar a un agente una hoja con los servicios del barrio. El encargo dice: «está terminada si cada servicio tiene su teléfono y su horario de atención». Adjunta una lista con los servicios y sus teléfonos, sin horarios. ¿Qué conviene hacer antes de mandarlo?",
+      "opciones": [
+        "Mandarlo así: al ver que faltan los horarios, el agente los va a preguntar o los va a buscar por su cuenta",
+        "Agregar «no inventes ningún horario» y mandarlo: con esa línea ya no puede volver con un dato equivocado",
+        "Conseguir los horarios y sumarlos a la lista, o sacarlos de lo que se pide, y recién después mandarlo"
+      ],
+      "correcta": 2,
+      "explicacion": "La condición pide algo que nadie dio: no se puede cumplir ni comprobar con lo que hay. Se arregla antes de mandar: se consigue el dato o se deja de pedir. Agregar «no inventes» es el error más tentador, y no es una mala línea, pero no trae los horarios: la hoja vuelve sin ellos y sigue sin estar terminada. Mandarlo así cuenta con que pregunte; puede hacerlo, o puede completar con un horario habitual que se ve igual que uno verdadero. Lo que había que mirar es con qué iba a cumplir la condición quien recibe."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del refugio, la parte 6. ¿Qué escribiste para un turno que no se puede cubrir cumpliendo los límites?",
+      "opciones": [
+        "Que lo marque en la grilla, con lo que falta, sin poner a nadie que no pueda, y avise cuál es: lo resuelvo yo",
+        "Que busque la mejor solución posible con los voluntarios que hay, para que la grilla salga con todo cubierto",
+        "Que en ese turno no hace falta la llave: si nadie de los que pueden tiene, el límite no se le puede exigir"
+      ],
+      "correcta": 0,
+      "explicacion": "Tres cosas: qué queda a la vista (la marca [falta llave] en el casillero), qué no se puede hacer para taparlo (poner a alguien en un turno en el que no puede) y quién decide (vos, que podés prestar una llave). La condición 3 se completa para que se siga contestando con sí o no: cada turno cumple los límites o tiene su marca. «La mejor solución posible» es el error más probable: suena útil y le deja la decisión a quien no tiene cómo resolverla, así que puede volver una grilla completa y falsa. Sacar la exigencia en ese turno repite lo de febrero: dos personas en la puerta, sin llave y sin aviso."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una biblioteca encarga el cartel de su horario de enero. El encargo dice: «Es para la vidriera; se lee desde la vereda. Adjunto la planilla con el horario de cada día de la semana. En enero no se prestan películas: que se avise. Hasta 6 renglones, porque se lee de pasada. Lo doy por terminado si: 1. cada horario coincide con la planilla; 2. dice qué días cierra por feriado; 3. tiene hasta 6 renglones». Hacé las dos lecturas cruzadas. ¿Qué encontrás en cada una y cómo lo arreglás?",
+      "respuesta_modelo": "De cada condición a la página: la 1 se cumple y se comprueba con la planilla; la 3, contando. La 2 no tiene con qué: la planilla trae el horario de cada día de la semana, no los feriados. Averiguo qué días cierra y lo escribo en lo decidido, o saco la condición. De cada línea a las condiciones: si un horario sale mal, da no la 1; si se pasa de largo, la 3. Pero si el cartel no dice que en enero no se prestan películas, ninguna da no, y alguien va hasta la biblioteca para nada. Agrego: «Avisa lo de las películas». «Es para la vidriera; se lee desde la vereda» está cubierto a medias por los 6 renglones: si importa el tamaño de la letra, falta un límite con su medida.",
+      "explicacion": "Cada lectura encuentra un problema distinto. La primera, una condición que pide lo que nadie dio (los feriados). La segunda, una línea que importa y que nadie va a mirar (las películas). El error más común es hacer una sola: quien lee solo las condiciones no ve que faltan las películas, porque no están ahí. Otro error es pensar que, como el encargo lo pide, ya está: que lo pida ayuda a que vuelva bien, pero si no hay una condición, el día que falte nadie lo nota. También vale si marcaste que los 6 renglones están escritos dos veces o que falta la parte 6."
+    }
+  ]
+}

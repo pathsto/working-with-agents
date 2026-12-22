@@ -1,0 +1,32 @@
+{
+  "original": "e5149b328d56",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A committee asks an agent for the report on its fundraising, with “up to 2 pages, because it is printed on a single sheet, on both sides”. Back comes a report of two and a half pages, with all the data right. What do you do?",
+      "opciones": [
+        "You do not consider it done: it is cut or rearranged until it fits on the sheet, and the limit stays as it was",
+        "You consider it done: the data is right, which is what matters, and half a page more makes no difference to anyone",
+        "You change the limit to “up to 3 pages”: if it did not fit on two with all the data, the measure was badly worked out"
+      ],
+      "explicacion": "One condition gives no, so it is not done, even if everything else is right. The limit comes from the sheet, and the sheet has not changed: the report is cut or rearranged and compared again. Changing it to 3 pages because the result did not fit is the trap from class 3: the condition stops checking anything. It would change if what it comes from changed, for example if they decided to print two sheets, and you would note why. Considering it done because the data is right leaves half a page unprinted."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A cultural centre asks an agent for the month’s programme, from the spreadsheet of activities, and adds: “it should be complete and free of mistakes”. What is a better way to write that last line?",
+      "opciones": [
+        "“No important activity should be missing, and everything should be reviewed very carefully before it is handed over”",
+        "“It should have between 10 and 15 activities and no spelling mistakes, so that it can be published just as it is”",
+        "“The spreadsheet’s 14 activities are there, with the day, time and room it gives, and none that is not on it”"
+      ],
+      "explicacion": "It is answered with yes or no with the spreadsheet alongside, and two people answer the same: all 14 are there, each with its data, and nothing extra. The first swaps some adjectives for others: “important” and “very carefully” cannot be checked. The second is the most tempting, because it can be counted, but it does not look at what matters: a programme with 12 activities and the wrong room meets it. What you had to look at is whether the condition compares the result with its source."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A library asks an agent for the notice for a bookbinding workshop: “up to 60 words, because it goes on a small sign”. As an example it attaches the notice for a watercolour workshop, 50 words long, which says “materials are included”. The notice comes back with 55 words and says that materials are included. For bookbinding, each person brings their own, and the request did not say so. What do you change in the request?",
+      "opciones": [
+        "The limit: with up to 80 words, the receiver would have had room to explain properly how the materials work",
+        "You add that each person brings their materials, and that the order and tone, not the data, come from the example",
+        "Nothing: you correct that sentence in the notice, because whoever wrote it made the mistake, and the request is fine"
+      ],
+      "explicacion": "A piece of data the receiver could not know was missing, and the example had one that seemed to fit: it was copied. It is fixed in the request, with the data and with what to take from the example. The limit was met and has nothing to do with it: with 80 words it would say the same, at greater length. Correcting only the sentence fixes this notice, but the mistake was not the writer’s: with that request, someone else could have done the same, and the next workshop comes back the same."
+    }
+  }
+}

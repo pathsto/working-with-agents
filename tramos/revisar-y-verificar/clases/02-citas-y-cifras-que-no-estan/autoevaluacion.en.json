@@ -1,5 +1,5 @@
 {
-  "original": "388739496cec",
+  "original": "c111f5cdad8d",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A school noted: “In March, 20% of the children borrowed books from the library. In October, 30%”. An agent writes: “Between March and October, the percentage of children who borrow books increased by 10% (school record)”. What do you do?",
@@ -15,7 +15,7 @@
       "opciones": [
         "It is made up: page 40 cannot exist in a 24-page booklet. I take the citation and the sentence out of the text",
         "It exists and is from 2020: I correct the year, take out the page and leave the sentence, because the topic matches the title",
-        "It exists, with two wrong details: I correct them, and look through the 24 pages for the part about groups of up to 12"
+        "It exists, with two wrong details: I correct the year, and look in the 24 pages for whether it says up to 12, and on which one"
       ],
       "explicacion": "Title and author match: it is the same work, with the year and the page wrong. That answers the first question. The second is still open: you have to see whether it says “up to 12” and under what conditions. The most likely mistake is the second option, because correcting the details feels like having finished. The first throws away a work that exists because of an impossible detail: the page proves that the citation is badly written, not that the work does not exist. If you read the 24 pages and it is not there, then the sentence does come out."
     },
@@ -30,7 +30,7 @@
     },
     "final-4": {
       "enunciado": "Version without help. In June the canteen used smaller plates and weighed again for another 10 working days. The new report says: “1,500 lunches were served. 195 kilos were left on the plates”. The agent writes: “With smaller plates, what is left on the plates dropped by almost 19%”. The May weighing gave 2,000 lunches and 240 kilos. Before doing any sums, note whether you think the sentence can be used. Then check the figure, write what you would tell the committee and say what evidence would make you change your mind. (It is fictional.)",
-      "respuesta_modelo": "I thought it could be used, because the subtraction works: 240 minus 195 is 45 kilos, and 45 out of 240 is 18.75%. But in June fewer lunches were served. Per lunch, in May 120 grams were left (240,000 divided by 2,000) and in June, 130 (195,000 divided by 1,500): more was left over per person. I would say: “In June 45 kilos less were left in total, but 500 fewer lunches were served. Per lunch it went from 120 to 130 grams. These two weighings do not show that smaller plates have reduced what is left over”. What would make me change my mind is the June lunches having been counted wrong: with more than 1,625, what was left per lunch would have gone down.",
+      "respuesta_modelo": "I thought it could be used, because the subtraction works: 240 minus 195 is 45 kilos, and 45 out of 240 is 18.75%. But in June fewer lunches were served. Per lunch, in May 120 grams were left (240,000 divided by 2,000) and in June, 130 (195,000 divided by 1,500): more was left over per lunch. I would say: “In June 45 kilos less were left in total, but 500 fewer lunches were served. Per lunch it went from 120 to 130 grams. These two weighings do not show that smaller plates have reduced what is left over”. What would make me change my mind is the June lunches having been counted wrong: with more than 1,625, what was left per lunch would have gone down.",
       "explicacion": "The figure is worked out correctly and answers another question. Comparing total kilos is useful if the same number of lunches was served; if not, you compare per lunch. The most common mistake is reviewing the division, seeing that it works and moving on. Another is turning it round and saying that small plates increase what is left over: the menu or who came to eat may also have changed, and two weighings do not separate one thing from the other. If your first impression was to use it, note what changed it: looking at the total."
     },
     "final-5": {

@@ -1,5 +1,5 @@
 ---
-original: 6b99b7f63dfe
+original: a55a2da0f56d
 ---
 # Citation by citation
 
@@ -27,7 +27,7 @@ Fictional case. The organisations and the works cited do not exist. At a town’
 
 | No. | Mesa de la Bici de Arroyo Tinto (a cycling group), *Bike Rack Manual*, 2022 |
 | --- | --- |
-| E1 | A bike rack that fills up every day has become too small. It is a good idea to add spaces until one in every five is free. |
+| E1 | A bike rack that often fills up has become too small. It is a good idea to enlarge it until one in every five spaces is free. |
 | E2 | A roof is what users ask for most, but we did not measure whether more people come with a roof. |
 | E3 | We recommend putting it in view of the ticket office. |
 
@@ -109,11 +109,11 @@ Use this saved output. It is a fictional text, written for this class as if it w
 Now with real works. You need a text with sources on a topic that involves no personal data:
 
 - **If you have an agent**, ask it for a short text on a topic that interests you, with the author, title and year of each source.
-- **If not**, use a Wikipedia article that has references, or a news article that cites a report.
+- **If not**, use a Wikipedia article that has references, or a news article that cites at least three documents.
 
 1. Choose three citations: the ones that weigh most in what the text says. At least one has to come with a figure.
 2. Before searching, note which one you think will fail, if any, and on which question.
-3. Ask each one the three questions. Give it up to six minutes. If you do not get there, the result is “I could not find out” or “I could not open it”, and it is noted like that.
+3. Ask each one the three questions. Give it up to five minutes. If you do not get there, the result is “I could not find out” or “I could not open it”, and it is noted like that.
 4. Write a record that someone else can repeat: what you searched for, where, what opened and what the sentence says. Copy the sentence in its own language.
 5. Give one of the three to someone else, with your record, and ask them to reach the same sentence. If you have nobody to ask, repeat it yourself another day following only what you wrote, and note that it is a weaker test.
 

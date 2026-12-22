@@ -19,7 +19,7 @@
       "opciones": [
         "Es inventada: la página 40 no puede existir en un cuaderno de 24. Saco la cita y la frase del texto",
         "Existe y es de 2020: corrijo el año, saco la página y dejo la frase, porque el tema coincide con el título",
-        "Existe, con dos datos mal: los corrijo, y busco en las 24 páginas si dice lo de los grupos de hasta 12"
+        "Existe, con dos datos mal: corrijo el año, y busco en las 24 páginas si dice lo de hasta 12 y en cuál"
       ],
       "correcta": 2,
       "explicacion": "Coinciden título y autor: es la misma obra, con el año y la página mal. Eso contesta la primera pregunta. La segunda sigue abierta: hay que ver si dice «hasta 12» y con qué condiciones. El error más probable es la segunda opción, porque corregir los datos da la sensación de haber terminado. La primera tira una obra que existe por un dato imposible: la página prueba que la cita está mal escrita, no que la obra no exista. Si leés las 24 páginas y no está, ahí sí sale la frase."
@@ -40,7 +40,7 @@
       "id": "final-4",
       "tipo": "abierta",
       "enunciado": "Variante sin ayuda. En junio el comedor usó platos más chicos y volvió a pesar otros 10 días hábiles. El nuevo informe dice: «Se sirvieron 1.500 almuerzos. Quedaron 195 kilos en los platos». El agente escribe: «Con los platos más chicos, lo que queda en los platos bajó casi un 19 %». El pesaje de mayo daba 2.000 almuerzos y 240 kilos. Antes de hacer cuentas, anotá si creés que la frase se puede usar. Después comprobá la cifra, escribí lo que dirías a la comisión y decí qué evidencia te haría cambiar de idea. (Es ficticio.)",
-      "respuesta_modelo": "Creía que se podía usar, porque la resta da: 240 menos 195 son 45 kilos, y 45 de 240 es un 18,75 %. Pero en junio se sirvieron menos almuerzos. Por almuerzo, en mayo quedaron 120 gramos (240.000 entre 2.000) y en junio, 130 (195.000 entre 1.500): por persona sobró más. Diría: «En junio quedaron 45 kilos menos en total, pero se sirvieron 500 almuerzos menos. Por almuerzo pasó de 120 a 130 gramos. Estos dos pesajes no muestran que los platos más chicos hayan reducido lo que sobra». Me haría cambiar de idea que los almuerzos de junio estuvieran mal contados: con más de 1.625, lo que quedó por almuerzo habría bajado.",
+      "respuesta_modelo": "Creía que se podía usar, porque la resta da: 240 menos 195 son 45 kilos, y 45 de 240 es un 18,75 %. Pero en junio se sirvieron menos almuerzos. Por almuerzo, en mayo quedaron 120 gramos (240.000 entre 2.000) y en junio, 130 (195.000 entre 1.500): por almuerzo sobró más. Diría: «En junio quedaron 45 kilos menos en total, pero se sirvieron 500 almuerzos menos. Por almuerzo pasó de 120 a 130 gramos. Estos dos pesajes no muestran que los platos más chicos hayan reducido lo que sobra». Me haría cambiar de idea que los almuerzos de junio estuvieran mal contados: con más de 1.625, lo que quedó por almuerzo habría bajado.",
       "explicacion": "La cifra está bien calculada y contesta otra pregunta. Comparar kilos totales sirve si se sirvió la misma cantidad de almuerzos; si no, se compara por almuerzo. El error más común es revisar la división, ver que da y seguir. Otro es darla vuelta y decir que los platos chicos aumentan lo que sobra: también pudo cambiar el menú o quién vino a comer, y dos pesajes no separan una cosa de la otra. Si tu primera impresión fue usarla, anotá qué te la hizo cambiar: mirar el total."
     },
     {

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club le encarga a un agente el folleto de las actividades de invierno. Los horarios y los profesores están en el programa anual, de 12 páginas; las de invierno son la 7 y la 8. La comisión decidió ayer que este invierno no hay natación, y el programa todavía la incluye. ¿Cómo lo armás?",
+      "opciones": [
+        "Adjuntás el programa y escribís «todos los datos están ahí», así la página queda corta y no repetís nada",
+        "Adjuntás el programa, decís que mire las páginas 7 y 8, y escribís en la página que este invierno no hay natación",
+        "Copiás en el encargo los horarios y los profesores de invierno, sin natación, así quien recibe no abre otro archivo"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que ya está escrito en otro lado se adjunta, con qué mirar en él; lo que el adjunto no dice, o dice viejo, se escribe en la página. «Todos los datos están ahí» es el error más probable: suena ordenado, pero el folleto sale con natación, y quien recibe tiene que adivinar qué parte de 12 páginas importa. Copiar los horarios funciona hoy, pero llena la página y deja los datos en dos lugares: si cambia un horario en el programa, el encargo queda viejo. Lo que había que mirar es qué sabe el adjunto y qué no."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del refugio. Un compañero dice que el encargo es largo y propone sacar los porqués de los límites, como «en febrero, dos personas sin llave esperaron afuera». ¿Qué hacés?",
+      "opciones": [
+        "Los dejás, cortos: con ellos, quien recibe sabe qué proteger cuando aparece algo que el límite no previó",
+        "Los sacás: los límites ya tienen su medida, y una medida se cumple igual con la razón escrita o sin ella",
+        "Los pasás a un archivo adjunto con la historia de cada límite, así la página queda corta y no se pierden"
+      ],
+      "correcta": 0,
+      "explicacion": "El porqué es lo que quien recibe usa cuando la regla no alcanza. Si un turno no tiene a nadie con llave, saber que en febrero alguien quedó afuera le dice que eso no se tapa. Sacarlos es el error más tentador, porque el límite se puede contar igual, pero la medida no dice qué importa cuando no se puede cumplir. Mandarlos a un adjunto los aleja de la línea que explican. Si hay que acortar, primero sale lo que no rompe nada, como «que quede prolija», y lo que se puede adjuntar."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un club de fotografía le va a encargar a un agente los carteles de su muestra. Estas son las notas sueltas de quien la organiza: (a) «cada cartel mide 10 por 7 centímetros: entran unas 30 palabras»; (b) «el título, el autor y el año están en la planilla de inscripción»; (c) «los de la muestra pasada quedaron lindos»; (d) «la gente que viene no sabe de fotografía»; (e) «en la planilla también está el teléfono de cada autor»; (f) «la otra vez un cartel salió con el nombre de otro autor». Decí en qué parte del encargo va cada nota y cómo la escribirías, o si queda afuera.",
+      "respuesta_modelo": "(a) Límites: «hasta 30 palabras, porque el cartel mide 10 por 7 centímetros». (b) Lo decidido: «adjunto la planilla: el título, el autor y el año salen de ahí, tal cual». (c) Ejemplo: adjunto un cartel de la muestra pasada y digo qué tomar, el orden de los datos y el largo; el título, el autor y el año son de aquella foto. (d) Qué necesito y para qué: «los lee gente que no sabe de fotografía»; de ahí sale además un límite, «si hace falta una palabra técnica, se explica en la misma frase». (e) Afuera: saco la columna de los teléfonos antes de adjuntar la planilla. (f) Cuándo está terminado: «el título, el autor y el año de cada cartel coinciden con la fila de esa foto en la planilla». Se comprueba cartel por cartel. Agrego que haya un cartel por foto de la planilla y ninguno más.",
+      "explicacion": "Cada nota contesta la pregunta de una parte: quién lee va en la 1, lo que no se inventa en la 2, la medida en la 3, lo que gustó en la 4 y lo que salió mal en la 5. El error más común está en (f): contarlo como historia en la parte 1. Lo que salió mal sirve si se vuelve una condición que lo habría encontrado. Otro error es dejar (c) como está: «quedaron lindos» no dice qué tomar. Y en (e) no alcanza con no nombrar los teléfonos: si la planilla va entera, van igual."
+    }
+  ]
+}

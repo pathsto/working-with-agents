@@ -24,7 +24,7 @@ Caso propio y ficticio. Las organizaciones y las obras citadas no existen. En la
 
 | N.º | Mesa de la Bici de Arroyo Tinto, *Manual de bicicleteros*, 2022 |
 | --- | --- |
-| E1 | Un bicicletero que se llena todos los días quedó chico. Conviene sumar lugares hasta que quede libre uno de cada cinco. |
+| E1 | Un bicicletero que se llena a menudo quedó chico. Conviene agrandarlo hasta que quede libre uno de cada cinco lugares. |
 | E2 | El techo es lo que más piden los usuarios, pero no medimos si con techo viene más gente. |
 | E3 | Recomendamos ponerlo a la vista de la boletería. |
 
@@ -106,11 +106,11 @@ Usá esta salida guardada. Es un texto propio y ficticio, escrito para esta clas
 Ahora con obras reales. Hace falta un texto con fuentes sobre un tema que no tenga datos personales:
 
 - **Si tenés un agente**, pedile un texto corto sobre un tema que te interese, con autor, título y año de cada fuente.
-- **Si no**, usá un artículo de Wikipedia que tenga referencias, o una nota que cite un informe.
+- **Si no**, usá un artículo de Wikipedia que tenga referencias, o una nota que cite al menos tres documentos.
 
 1. Elegí tres citas: las que más pesan en lo que dice el texto. Que al menos una traiga una cifra.
 2. Antes de buscar, anotá cuál creés que va a fallar, si alguna, y en qué pregunta.
-3. Hacele a cada una las tres preguntas. Dedicale hasta seis minutos. Si no llegás, el resultado es «no lo pude saber» o «no la pude abrir», y se anota así.
+3. Hacele a cada una las tres preguntas. Dedicale hasta cinco minutos. Si no llegás, el resultado es «no lo pude saber» o «no la pude abrir», y se anota así.
 4. Escribí un registro que otra persona pueda repetir: qué buscaste, dónde, qué se abrió y qué dice la oración. Copiá la oración en su idioma.
 5. Dale una de las tres a otra persona, con tu registro, y pedile que llegue a la misma oración. Si no tenés a quién, repetilo vos otro día siguiendo solo lo que escribiste, y anotá que es una prueba más débil.
 

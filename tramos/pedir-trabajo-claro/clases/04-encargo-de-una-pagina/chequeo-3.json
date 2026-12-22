@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del refugio, la tercera persona. Los martes y los viernes a la mañana tiene que haber tres personas, porque va a venir el veterinario. ¿Qué líneas toca?",
+      "opciones": [
+        "Solo el límite de personas por turno, con su porqué: las otras partes no hablan de cuántas van en cada turno",
+        "El límite con su porqué, y el ejemplo, que muestra dos por casillero; y se mira si la lista alcanza",
+        "El límite, y la condición 3, que ahora tiene que decir cuántas personas van en cada uno de los 10 turnos"
+      ],
+      "correcta": 1,
+      "explicacion": "El límite queda: «dos personas por turno; tres el martes y el viernes a la mañana, porque viene el veterinario y una se queda con él». El ejemplo muestra siempre dos nombres por casillero, y en esos dos turnos contradice el límite: se agrega «en cada casillero van tantos nombres como pide el límite». La condición 3 no se toca, porque nombra los límites sin repetirlos. Y falta mirar si se puede: el martes a la mañana pueden justo tres, Ana, Fede e Iván, y el viernes a la mañana, los mismos tres. Hay que poner a los tres los dos días. Alcanza: hacen falta 22 lugares, y Ana llega a sus 3 turnos con el jueves a la mañana, donde es la única con llave. El error más probable es quedarse en el límite, que es la línea que nombra el cambio."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del refugio, la llave de Caro. Caro devolvió su llave y sigue pudiendo los mismos días. ¿Qué cambiás?",
+      "opciones": [
+        "El límite de la llave: «al menos una con llave, sin contar a Caro», para que quien recibe no se confunda",
+        "La grilla de marzo, donde figura con la marca (llave) el miércoles: el ejemplo ya no dice la verdad",
+        "La columna de la llave en la lista, y nada en la página; después mirás si los turnos todavía se cubren"
+      ],
+      "correcta": 2,
+      "explicacion": "Es un dato de la fuente, y vive en un solo lugar: la lista. La página dice que se mire ahí quién tiene llave, así que no se toca. Después hay que ver si se puede cumplir: el miércoles a la mañana y el viernes a la tarde la única llave que queda es la de Dani, y el jueves a la tarde, la de Beto. Con el lunes a la mañana, Dani llega a 3 turnos: alcanza. Agregar «sin contar a Caro» deja el dato en dos lugares, y cuando le den otra llave hay que acordarse de sacarlo. La grilla de marzo tampoco se toca: el encargo ya dice que de ahí se toma la forma, y que los nombres son de aquella semana."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del refugio, «que sea justa». Un compañero pide agregar a las condiciones «Que la grilla sea justa para todos». ¿La agregás? Contestá con las tres preguntas del bloque y escribí qué le decís.",
+      "respuesta_modelo": "Así como está, no: «justa» no se contesta con sí o no, y dos voluntarios pueden contestar distinto. Primero le pregunto qué se rompe si no es justa. Si lo que le preocupa es que alguien cargue con demasiados turnos, como en enero, ya está: es el límite de 3 por persona, y agregarlo otra vez no suma nada. Si le preocupa otra cosa, por ejemplo que alguien que se ofreció quede sin ningún turno y se desanime, eso no lo mira nadie. Entonces sí falta algo, y entra escrito como límite: «cada voluntario tiene al menos un turno, porque quien se ofrece y no aparece en la grilla deja de ofrecerse». La condición 3 ya comprueba todos los límites, así que no la toco. Antes de agregarlo miro si se puede: son 20 lugares para 8 personas, y alcanza.",
+      "explicacion": "La palabra no entra, pero puede tapar algo que importa. Por eso no se contesta «no» de entrada ni se agrega por las dudas: se pregunta qué se rompe. El error más común es agregarla porque nadie está en contra de que sea justa; la próxima vez que alguien contraste la grilla, no va a poder contestarla. El otro error es descartarla porque «ya está el tope de 3»: el tope cubre que nadie tenga de más, no que alguien quede afuera. Si después de preguntar no se rompe nada nuevo, no se agrega, y se lo decís con la línea que ya lo cubre."
+    }
+  ]
+}
