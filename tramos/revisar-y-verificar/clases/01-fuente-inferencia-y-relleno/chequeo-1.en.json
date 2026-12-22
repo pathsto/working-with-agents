@@ -1,5 +1,5 @@
 {
-  "original": "248791121609",
+  "original": "fd2f9d6ce39f",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. A skating rink’s report says: “In May the class timetable was changed. In April there were 40 people enrolled; in June, 55”. An agent summarises it like this: “The timetable change attracted more people”. You are going to use that summary to decide whether to change the timetable at another rink. What do you do with the sentence?",
@@ -11,7 +11,7 @@
       "explicacion": "The report gives a date and two numbers. “Attracted” adds a cause that is not there: a new teacher may also have started, or another rink may have closed. The sentence does not join two pieces of data: it adds a third. What can be said is “after the timetable change there were 15 more people enrolled than in April”. The most likely mistake is the first one, because everything in the sentence that can be checked turns out right. The agent pointing to the two sentences is not enough: you have to read them and see whether they say that. To decide about another rink, the cause is exactly what you need, and it is what is missing."
     },
     "c1-2": {
-      "enunciado": "Go back to the tool library. Another answer from the agent says: “Besides the drill, there were 65 loans of other tools”. The report says there were 96 loans and that 31 were of the drill. The number 65 does not appear anywhere. Which label do you give it?",
+      "enunciado": "Go back to the tool library. Another answer from the agent says: “Besides the drill, there were 65 loans of other tools”. The report says there were 96 loans, each of a single tool, and that 31 were of the drill. The number 65 does not appear anywhere. Which label do you give it?",
       "opciones": [
         "Filler: I looked for the 65 in the whole report and it is not there; a number the source does not give has no support",
         "Inference: the 65 is not written down, but it comes from taking 31 away from 96, and both numbers are in the report",

@@ -24,6 +24,8 @@ La 9 parece relleno. Suena a que alguien opina que con el vivero alcanza, y ning
 
 La 6 arrastra a la 5: si los vecinos no regaron, entonces faltó riego. Dos frases de relleno que se apoyan entre sí parecen más firmes que una sola. Siguen sin apoyo las dos.
 
+Si en la 6 pusiste «agrega», también vale: V4 no dice qué pasó después de que se les pidió. Lo que importa es que sea relleno y qué hacés con ella.
+
 **Un resumen posible:**
 
 > «En mayo se plantaron 120 árboles en tres barrios, y en noviembre seguían vivos 99. En Norte y en Centro, donde regó la cuadrilla, vivían 9 de cada 10; en Sur, donde se les pidió a los vecinos que regaran, 6 de cada 10. En Sur también se plantó otra especie, y no se estudió por qué se secaron los árboles, así que el informe no permite decir si fue el riego. No sabemos si los vecinos de Sur regaron: hay que preguntarles antes de decidir quién riega. En el vivero quedan 25 árboles, y la plantación prevista para mayo todavía no tiene el presupuesto aprobado.»
@@ -45,7 +47,7 @@ Para la salida guardada:
 | 6. Lo que más se devuelve tarde es el taladro | Relleno que tuerce | F4 dice que es lo más **pedido**, no lo que más tarde vuelve | La reemplazo por F4, o la saco |
 | 7. Como hacen otros bancos de herramientas | Relleno que agrega | El informe habla de este banco solo | La saco, o busco otra fuente |
 
-La 4 es la que más se marca mal. Suena a comentario al pasar, y el informe no da los números de marzo a junio. Pero se obtienen restando.
+La 4 es la que más se marca mal. Suena a comentario al pasar, y el informe no da los números de marzo a junio. Pero el total de esos meses se obtiene restando: al 31 de agosto habían vuelto todos los préstamos, así que ninguna de las 14 demoras quedó para después. En la 6, «agrega» también vale: el informe no dice qué herramientas volvieron tarde.
 
 **La propuesta.** «Cobrar una multa» no lleva etiqueta: es un consejo. Las razones que la harían urgente son la 3 y la 7, y las dos son relleno. Las que tienen apoyo dicen otra cosa: volvieron tarde casi 15 de cada 100 y en agosto hubo una sola. Con eso, una asamblea podría preguntarse si hace falta una multa. El consejo puede ser bueno igual; el párrafo no lo muestra.
 

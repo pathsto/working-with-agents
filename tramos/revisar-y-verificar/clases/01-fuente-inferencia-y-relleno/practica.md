@@ -32,7 +32,7 @@ Después armá una tabla con una fila por afirmación:
 
 Si una frase tiene dos afirmaciones, son dos filas. En las inferencias, hacé la cuenta.
 
-Cuando termines, escribí el resumen que le darías a la comisión, en cinco oraciones como máximo. Tiene que servirle para decidir quién riega, así que también tiene que decir lo que no se sabe.
+Cuando termines, escribí el resumen que le darías a la comisión, en unas cinco oraciones. Tiene que servirle para decidir quién riega, así que también tiene que decir lo que no se sabe.
 
 Antes de abrir la solución, anotá de qué etiqueta estás menos seguro y por qué.
 
@@ -89,6 +89,6 @@ Cerrá con una línea: ¿qué frase cambió de etiqueta y qué la hizo cambiar?
 
 ## Qué entregás
 
-- Tu tabla del informe de los árboles, con las cuentas, y el resumen de cinco oraciones.
+- Tu tabla del informe de los árboles, con las cuentas, y el resumen para la comisión.
 - Tu tabla del párrafo para la asamblea, con la vía que usaste y las razones de la propuesta.
 - Tu tabla del documento propio, con las frases en las que hubo desacuerdo y cómo se resolvió cada una.

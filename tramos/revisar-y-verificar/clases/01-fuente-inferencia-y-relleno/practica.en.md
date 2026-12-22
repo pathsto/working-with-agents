@@ -1,5 +1,5 @@
 ---
-original: b21f37f01624
+original: 276208036a3f
 ---
 # Sentence by sentence
 
@@ -35,7 +35,7 @@ Then make a table with one row per claim:
 
 If a sentence has two claims, that is two rows. For the inferences, do the sum.
 
-When you finish, write the summary you would give the committee, in five sentences at most. It has to help them decide who does the watering, so it also has to say what is not known.
+When you finish, write the summary you would give the committee, in about five sentences. It has to help them decide who does the watering, so it also has to say what is not known.
 
 Before opening the solution, note which label you are least sure about and why.
 
@@ -92,6 +92,6 @@ Close with one line: which sentence changed label and what made it change?
 
 ## What you hand in
 
-- Your table for the tree report, with the sums, and the five-sentence summary.
+- Your table for the tree report, with the sums, and the summary for the committee.
 - Your table for the paragraph for the meeting, with the route you used and the reasons for the proposal.
 - Your table for your own document, with the sentences you disagreed on and how each one was settled.

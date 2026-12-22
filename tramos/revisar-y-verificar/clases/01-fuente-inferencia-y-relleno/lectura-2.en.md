@@ -1,5 +1,5 @@
 ---
-original: ceed8b08be7e
+original: be7778b32b22
 ---
 # Writing the step
 
@@ -28,6 +28,8 @@ If something turns up in the third point, the sentence does not come from the so
 Both sentences start from sentences that exist. Both sound like a conclusion. The difference only shows when you write the step.
 
 Sometimes what is missing is so well known that you do not even notice it. The researchers behind the “according to the source” test give an example: adding up the running times of three films to say how long the trilogy is. The sum is easy, but you have to know that the trilogy is those three. They themselves point out that this knowledge varies from one person to another. That is why the outside data is written down even if it seems obvious: someone else may not have it, or may see that it is wrong.
+
+Knowing how to add, or that March to August is six months, does not count as outside data: it is not information about the case.
 
 > **Source:** the example of the films and the observation that background knowledge varies from one person to another come from [Measuring Attribution in Natural Language Generation Models](https://aclanthology.org/2023.cl-4.2/), by Hannah Rashkin, Vitaly Nikolaev and others, licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en): we link to it and summarise it in our own words. The three points and the worked sentences are this class’s own.
 

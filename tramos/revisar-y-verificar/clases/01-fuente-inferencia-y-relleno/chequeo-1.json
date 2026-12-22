@@ -15,7 +15,7 @@
     {
       "id": "c1-2",
       "tipo": "opcion",
-      "enunciado": "Volvé al banco de herramientas. Otra respuesta del agente dice: «Además del taladro, hubo 65 préstamos de otras herramientas». El informe dice que hubo 96 préstamos y que 31 fueron del taladro. El número 65 no aparece en ningún lado. ¿Qué etiqueta le ponés?",
+      "enunciado": "Volvé al banco de herramientas. Otra respuesta del agente dice: «Además del taladro, hubo 65 préstamos de otras herramientas». El informe dice que hubo 96 préstamos, cada uno de una sola herramienta, y que 31 fueron del taladro. El número 65 no aparece en ningún lado. ¿Qué etiqueta le ponés?",
       "opciones": [
         "Relleno: busqué el 65 en todo el informe y no está; un número que la fuente no trae es un número sin apoyo",
         "Inferencia: el 65 no está escrito, pero sale de restar 31 a 96, y los dos números están en el informe",

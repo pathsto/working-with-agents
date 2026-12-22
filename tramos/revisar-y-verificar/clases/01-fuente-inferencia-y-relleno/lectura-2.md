@@ -26,6 +26,8 @@ Las dos frases parten de oraciones que existen. Las dos suenan a conclusión. La
 
 A veces lo que falta es tan conocido que ni lo notás. Los investigadores de la prueba de «según la fuente» dan un ejemplo: sumar lo que duran tres películas para decir cuánto dura la trilogía. La cuenta es fácil, pero hay que saber que la trilogía son esas tres. Ellos mismos avisan que ese conocimiento cambia de una persona a otra. Por eso el dato de afuera se escribe aunque parezca obvio: otra persona puede no tenerlo, o puede ver que está mal.
 
+Saber sumar, o que de marzo a agosto hay seis meses, no cuenta como dato de afuera: no es información sobre el caso.
+
 > **Fuente:** el ejemplo de las películas y la observación de que el conocimiento previo cambia de una persona a otra salen de [Measuring Attribution in Natural Language Generation Models](https://aclanthology.org/2023.cl-4.2/), de Hannah Rashkin, Vitaly Nikolaev y otros, con licencia [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es): se enlaza y se resume con palabras propias. Los tres puntos y las resoluciones son propios de esta clase.
 
 ## Dos formas de relleno

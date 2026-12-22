@@ -21,8 +21,8 @@ Estás en la comisión de un banco de herramientas de barrio: los vecinos retira
 | F1 | El banco abre los martes y los jueves, de 17 a 20. |
 | F2 | De marzo a agosto hubo 96 préstamos. |
 | F3 | De esos 96, 60 se hicieron un martes y 36, un jueves. |
-| F4 | La herramienta más pedida fue el taladro, con 31 préstamos. Hay 2 taladros. |
-| F5 | De los 96 préstamos, 14 volvieron después del plazo de 7 días; los demás volvieron a tiempo. |
+| F4 | Cada préstamo es de una sola herramienta. La más pedida fue el taladro, con 31 préstamos. Hay 2 taladros. |
+| F5 | Al 31 de agosto habían vuelto los 96 préstamos: 14, después del plazo de 7 días; los demás, a tiempo. |
 | F6 | Se rompieron 3 herramientas: una amoladora, una lijadora y una escalera. Las 3 se repararon. |
 | F7 | Las reparaciones costaron 45.000 pesos en total y se pagaron con la cuota de los socios. |
 | F8 | El 1 de agosto se puso en la puerta un cartel que recuerda el plazo. |
@@ -45,6 +45,8 @@ Ellos aceptan también lo que se obtiene razonando con el documento, por ejemplo
 | **Fuente** | El documento lo dice, con esas palabras o con otras | La oración |
 | **Inferencia** | El documento no lo dice, pero sale de lo que dice | Las oraciones de las que parte y el paso |
 | **Relleno** | No lo dice ni sale de lo que dice | Nada: buscaste y no hay |
+
+Entre fuente e inferencia puede haber dudas cuando la frase dice lo mismo dado vuelta, sin ninguna cuenta: «ninguna herramienta se pidió más que el taladro» por «la más pedida fue el taladro». Si señalaste la oración, cualquiera de las dos etiquetas sirve. La frontera que no se negocia es la del relleno.
 
 > **Fuente:** la prueba de anteponer «según» y la aclaración de que también cuenta como apoyo lo que se obtiene razonando con el documento salen de [Measuring Attribution in Natural Language Generation Models](https://aclanthology.org/2023.cl-4.2/), de Hannah Rashkin, Vitaly Nikolaev y otros, *Computational Linguistics*, con licencia [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es): se enlaza y se resume con palabras propias. Las tres etiquetas y la tabla son propias de esta clase.
 

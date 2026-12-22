@@ -1,5 +1,5 @@
 ---
-original: b04f33993556
+original: bf1c0117ca46
 ---
 # Someone else’s labels: solution
 
@@ -21,9 +21,9 @@ How I would write it: “Seven people asked whether tools could be picked up on 
 
 ## The five right ones, and what supports them
 
-- **1. 16 loans a month.** It starts from F2; the step is 96 divided by 6, and from March to August there are six months. It says “on average”, which is what the sum calculates: it does not claim that every month was the same.
+- **1. 16 loans a month.** It starts from F2; the step is 96 divided by 6, and that March to August is six months comes from the calendar: it is not a piece of data about the case. It says “on average”, which is what the sum calculates: it does not claim that every month was the same.
 - **2. Advice does not get a label.** Advice does not describe what the report says. You label its reasons, and if the ones that hold it up are filler, it is left without support.
-- **5. None was left unrepaired.** F6 says that all three were repaired. Saying the same in other words is still source.
+- **5. None was left unrepaired.** F6 says that all three were repaired. Saying the same in other words is still source. If you marked it as an inference and pointed to F6, that works too: what it could not be is filler.
 - **6. It is not known who asked.** It looks like 3 because both talk about something that is missing. But here the gap is written down: F11 says nobody noted it. In 3, the silence was filled in by the reader.
 - **8. It stays as filler until someone brings the data.** It is the rule of the third point: the outside data has to be “none”. Its being small changes nothing, because someone else may not have it or may see that it is wrong. It looks like 4 because both say when something stops being filler; the difference is that 8 asks for the missing support to be brought, and 4 attributes to the report something that was learned elsewhere.
 

@@ -1,5 +1,5 @@
 ---
-original: d2d03bc3c4c4
+original: 42a0f8da5875
 ---
 # A reference answer
 
@@ -27,6 +27,8 @@ original: d2d03bc3c4c4
 
 6 pulls 5 along: if the neighbours did not water, then watering was lacking. Two filler sentences that lean on each other look firmer than one alone. Neither has any support still.
 
+If you put “adds” for 6, that works too: V4 does not say what happened after they were asked. What matters is that it is filler and what you do with it.
+
 **A possible summary:**
 
 > “In May 120 trees were planted in three neighbourhoods, and in November 99 were still alive. In Norte and Centro, where the crew watered, 9 out of every 10 were alive; in Sur, where the neighbours were asked to water, 6 out of every 10. In Sur a different species was also planted, and no study was made of why the trees dried up, so the report does not allow us to say whether it was the watering. We do not know whether the neighbours in Sur watered: they have to be asked before deciding who does the watering. There are 25 trees left in the nursery, and the planting planned for May does not have its budget approved yet.”
@@ -48,7 +50,7 @@ For the saved output:
 | 6. What comes back late most often is the drill | Filler that twists | F4 says it is the most **requested**, not the one that comes back late most often | I replace it with F4, or take it out |
 | 7. As other tool libraries do | Filler that adds | The report is about this library only | I take it out, or look for another source |
 
-4 is the one most often marked wrongly. It sounds like a passing remark, and the report does not give the numbers for March to June. But they are obtained by subtracting.
+4 is the one most often marked wrongly. It sounds like a passing remark, and the report does not give the numbers for March to June. But the total is obtained by subtracting: by 31 August all the loans had come back, so none of the 14 delays was left for later. For 6, “adds” works too: the report does not say which tools came back late.
 
 **The proposal.** “Charging a fine” does not get a label: it is advice. The reasons that would make it urgent are 3 and 7, and both are filler. The ones that have support say something else: almost 15 out of every 100 came back late and in August there was only one. With that, a meeting could ask itself whether a fine is needed at all. The advice may still be good; the paragraph does not show it.
 

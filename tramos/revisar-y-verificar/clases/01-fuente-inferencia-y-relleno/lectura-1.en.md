@@ -1,5 +1,5 @@
 ---
-original: b08825dd0b0d
+original: b1f930c0e28a
 ---
 # Three labels
 
@@ -24,8 +24,8 @@ You are on the committee of a neighbourhood tool library: neighbours take out a 
 | F1 | The library opens on Tuesdays and Thursdays, from 17:00 to 20:00. |
 | F2 | From March to August there were 96 loans. |
 | F3 | Of those 96, 60 were made on a Tuesday and 36 on a Thursday. |
-| F4 | The most requested tool was the drill, with 31 loans. There are 2 drills. |
-| F5 | Of the 96 loans, 14 came back after the 7-day time limit; the rest came back on time. |
+| F4 | Each loan is of a single tool. The most requested was the drill, with 31 loans. There are 2 drills. |
+| F5 | By 31 August all 96 loans had come back: 14 after the 7-day time limit and the rest on time. |
 | F6 | 3 tools broke: an angle grinder, a sander and a ladder. All 3 were repaired. |
 | F7 | The repairs cost 45,000 pesos in total and were paid for with the members’ fees. |
 | F8 | On 1 August a sign reminding people of the time limit was put up on the door. |
@@ -48,6 +48,8 @@ They also accept what is obtained by reasoning with the document, for example wi
 | **Source** | The document says it, in those words or in others | The sentence |
 | **Inference** | The document does not say it, but it follows from what it says | The sentences it starts from and the step |
 | **Filler** | It does not say it and it does not follow from what it says | Nothing: you looked and there is none |
+
+You may hesitate between source and inference when the sentence says the same thing turned around, with no sum involved: “no tool was requested more than the drill” for “the most requested was the drill”. If you pointed to the sentence, either label works. The border that is not negotiable is the one with filler.
 
 > **Source:** the test of putting “according to” in front and the point that what is obtained by reasoning with the document also counts as support come from [Measuring Attribution in Natural Language Generation Models](https://aclanthology.org/2023.cl-4.2/), by Hannah Rashkin, Vitaly Nikolaev and others, *Computational Linguistics*, licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en): we link to it and summarise it in our own words. The three labels and the table are this class’s own.
 

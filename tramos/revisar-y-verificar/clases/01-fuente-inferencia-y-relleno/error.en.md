@@ -1,9 +1,9 @@
 ---
-original: 5f9c562a4859
+original: 1a6ea81bfcd4
 ---
 # Someone else’s labels
 
-Fictional case, with the tool library report used throughout the class: (F1) it opens on Tuesdays and Thursdays, from 17:00 to 20:00; (F2) from March to August there were 96 loans; (F3) 60 on a Tuesday and 36 on a Thursday; (F4) the most requested tool was the drill, with 31 loans, and there are 2 drills; (F5) 14 loans came back after the 7-day time limit and the rest, on time; (F6) 3 tools broke, an angle grinder, a sander and a ladder, and all 3 were repaired; (F7) the repairs cost 45,000 pesos in total and were paid for with the members’ fees; (F8) on 1 August a sign reminding people of the time limit was put up on the door; (F9) in July there were 4 late returns and in August, 1; (F10) 4 volunteers staff the library, 2 for each opening day; (F11) over the half-year, 7 people asked whether tools could be picked up on Saturdays, and nobody noted down who they were or whether they asked for anything afterwards.
+Fictional case, with the tool library report used throughout the class: (F1) it opens on Tuesdays and Thursdays, from 17:00 to 20:00; (F2) from March to August there were 96 loans; (F3) 60 on a Tuesday and 36 on a Thursday; (F4) each loan is of a single tool, the most requested was the drill, with 31 loans, and there are 2 drills; (F5) by 31 August all 96 loans had come back, 14 after the 7-day time limit and the rest on time; (F6) 3 tools broke, an angle grinder, a sander and a ladder, and all 3 were repaired; (F7) the repairs cost 45,000 pesos in total and were paid for with the members’ fees; (F8) on 1 August a sign reminding people of the time limit was put up on the door; (F9) in July there were 4 late returns and in August, 1; (F10) 4 volunteers staff the library, 2 for each opening day; (F11) over the half-year, 7 people asked whether tools could be picked up on Saturdays, and nobody noted down who they were or whether they asked for anything afterwards.
 
 A fellow committee member reviewed several of the agent’s answers about that report and left these notes, written with confidence. **It has three wrong statements.**
 
