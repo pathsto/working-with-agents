@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Cada semana un agente te resume la convocatoria a la reunión de tu grupo. La semana pasada el resumen decía que era el martes, y era el jueves. Querés anotar un paso para que no vuelva a pasar, y que lo pueda usar otra persona. ¿Cuál anotás?",
+      "opciones": [
+        "«Leer el resumen con atención y confirmar que el día de la reunión sea el correcto»",
+        "«Comprobar en el resumen que la reunión figure el jueves, y corregirlo si dice martes»",
+        "«Copiar de la convocatoria el día de la reunión y ponerlo al lado del que da el resumen»"
+      ],
+      "correcta": 2,
+      "explicacion": "El tercero dice qué mirar, qué hacer y qué queda anotado, y sirve cualquier semana. El primero es el error más probable: suena responsable, pero no dice contra qué se confirma, y quien revisa puede leer «martes» con mucha atención. El segundo arregla la semana pasada: si la próxima reunión es un martes, el paso hace corregir algo que estaba bien."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Volvé al refugio. Tres personas revisaron la hoja de abril y dejaron una anotación sobre los 90.000 pesos en alimento. El registro dice: «Alimento: 90.000 pesos en marzo, 130.000 en abril». ¿Cuál le permite a otra persona ver el error sin volver a hacer todo el trabajo?",
+      "opciones": [
+        "«La cifra está en el registro, en el renglón de alimento. La miré dos veces y coincide»",
+        "«Dice 90.000. Registro: “90.000 pesos en marzo”. La hoja es la de abril»",
+        "«Me parece poca plata para un mes de alimento. Convendría que alguien la mire otra vez»"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda copia lo que se vio, y el mes equivocado queda a la vista aunque quien anotó no lo haya notado. La primera es una tilde con más palabras: asegura que miró, y no muestra qué. Es el error más probable, porque «dos veces» tranquiliza. La tercera acierta al sospechar, pero no dice qué hay en el registro: otra persona tiene que empezar de cero."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Escribí un paso que hubiera atrapado E5: la hoja decía «El municipio nos da las chapas para el techo» y el registro, «Le pedimos al municipio las chapas para el techo. Todavía no contestó». Tiene que servir para la hoja de cualquier mes. Marcá sus tres partes y escribí qué habría quedado anotado en mayo.",
+      "respuesta_modelo": "«Por cada frase que cuenta lo que alguien dijo, hizo o va a hacer (dónde), buscá en el registro la oración entera y copiala (qué hacer). Anotá qué cambia o qué falta en la hoja (qué anotar)». En mayo: «Registro: “Le pedimos al municipio las chapas para el techo. Todavía no contestó”. La hoja dice “nos da”. No coincide: pedimos, y no hay respuesta».",
+      "explicacion": "Hay muchas redacciones buenas. Fijate en tres cosas. Que no nombre las chapas ni el municipio: así serviría una sola vez. Que pida copiar la oración, porque con «ver si es cierto» alguien encuentra la palabra «chapas» en el registro y sigue. Y que la anotación muestre las dos versiones. El error más común es escribir «confirmar con el municipio»: puede hacer falta para otra cosa, pero acá el registro ya decía que no había respuesta."
+    }
+  ]
+}

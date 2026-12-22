@@ -109,6 +109,39 @@
       "por_que": "En inglés, con edición en castellano en la misma documentación. Qué se le puede pedir a un modelo para que haya menos afirmaciones sin apoyo: que pueda decir «no sé», que trabaje con citas del documento y que retire lo que no pueda respaldar. Aclara que nada de eso las elimina.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "degani-listas",
+      "titulo": "Human Factors of Flight-Deck Checklists: The Normal Checklist",
+      "autor": "Asaf Degani y Earl L. Wiener, informe para la NASA (1990)",
+      "url": "https://ntrs.nasa.gov/citations/19910017830",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio de cómo se usan las listas de chequeo en las cabinas de avión y por qué a veces se contestan sin mirar. Trata de pilotos, no de textos: tomá la idea de contestar con lo que se ve. El informe completo se descarga gratis desde esa página.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "oms-lista-cirugia",
+      "titulo": "Implementation Manual: WHO Surgical Safety Checklist",
+      "autor": "Organización Mundial de la Salud (2009)",
+      "url": "https://www.who.int/publications/i/item/9789241598590",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición oficial en español en https://iris.who.int/handle/10665/44233. El manual de la lista de chequeo para cirugías. Las páginas sobre cómo modificarla explican por qué tiene que ser breve y probarse en chico. Está pensado para equipos de quirófano: sus cantidades no son una regla para otras listas.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "goncalves-listas-codigo",
+      "titulo": "Do explicit review strategies improve code review performance? Towards understanding the role of cognitive load",
+      "autor": "Pavlína Wurzel Gonçalves, Enrico Fregnan, Tobias Baum, Kurt Schneider y Alberto Bacchelli, Empirical Software Engineering (2022)",
+      "url": "https://doi.org/10.1007/s10664-022-10123-8",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un experimento con 70 programadores que revisaron código con una lista, con una lista guiada o sin nada. Cada tipo de lista ayudó en una sola de las tres tareas, y los autores aclaran que no pudieron sacar conclusiones fuertes. Es sobre código y personas con poca experiencia en revisar: no se traslada sin más a otros textos.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

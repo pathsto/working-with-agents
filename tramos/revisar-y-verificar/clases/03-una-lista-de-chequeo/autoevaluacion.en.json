@@ -1,0 +1,46 @@
+{
+  "original": "049964b9e398",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. You are going on a trip and someone is looking after your plants. You give an agent your list, with the watering for each one, and it puts together the instructions to leave on the fridge. Last time they did not mention the fern, and it dried up. What step do you write to review the next ones?",
+      "opciones": [
+        "“For each plant on my list, copy the line in the instructions that names it”",
+        "“For each plant in the instructions, copy the line on my list that names it”",
+        "“For each line in the instructions, note whether anything is missing that needs explaining”"
+      ],
+      "explicacion": "What is missing is found by starting from where it is complete: your list. When you get to the fern you will have no line to copy. The second is the most likely mistake, because it compares the same two papers. But it starts from the instructions: it finds watering that is wrong or a plant that was made up, and it ends without having gone past the fern. The third also starts from what is already written, and leaves what is missing to memory."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A library uses a checklist to review the book reviews an agent puts together. It started with 5 steps and now has 19, one for each error that turned up. Reviewing takes 40 minutes. Last week a wrong author got past, with the “Author” step marked with a tick. What do you do with the list?",
+      "opciones": [
+        "I keep the 19 steps, because each one came from an error that really happened, and ask that nobody mark one without having done it",
+        "I keep the 5 original steps, which were the ones that worked, and review the other 14 only when there is time to spare",
+        "I merge the ones that look at the same thing, take out the ones that prevent no harm, and in those left I ask for what was seen to be copied"
+      ],
+      "explicacion": "There are two problems. The list is so long that it gets ticked straight through, and the tick does not show what was looked at. The third tackles both. The first is the most tempting, because every step has a good reason. But an error having happened is not enough for it to have its own step, and asking for more care does not change what the list allows. Going back to the first 5 chooses by age: the most serious one may be among the 14."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A cooperative reviews the water cut notices an agent writes. One step says: “Times: the notice has to give the same ones as the crew’s report”. The report says: “Cut from 9. Lasts 4 hours”. The notice says: “The water will be cut off from 9 to 1”, and the person reviewing flagged it: “1 o’clock is not in the report”. What do you do?",
+      "opciones": [
+        "I change the notice to “from 9, lasts 4 hours”, so it gives the same times as the report and passes the check",
+        "I leave the notice and correct the step: “copy the time from the report, or write the sum that leads to the one in the notice”",
+        "I leave the notice and take the step out: it flagged a correct time as an error, and that is no help to the person who has to review"
+      ],
+      "explicacion": "Four hours from 9 is 1 o’clock: the notice is right and the step flagged wrongly, because it only accepts what is written the same way. The step is corrected. Changing the notice is the most likely mistake, because it also ends up correct. But it fixes nothing: the next notice with a sum done well will be flagged again, and “from 9 to 1” saves the neighbours working it out. Taking the step out leaves the times unreviewed, and in a water cut they are what matters most."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Go back to the shelter. This month someone suggests that the list be run by the same agent that wrote the sheet: it is given the five steps and returns the sheet together with the notes. The ones for steps 2 to 5 have sentences from the log in quotation marks. The one for step 1 says: “Nothing is missing”. Everything matches. Before reasoning, note whether you would publish the sheet. Then say what those notes are useful to you for, what you do yourself with each step and what evidence would make you change your mind. (It is fictional.)",
+      "respuesta_modelo": "I do not publish it yet. The notes help me go fast: each sentence in quotation marks tells me what to look for in the log. In steps 2, 3 and 4 I open the log, look for each sentence, see that it is whole and compare it with the sheet myself. I also go through the sheet to see that no sentence, figure, cause or piece of personal data was left without a note. In step 5 I look for where the permission is. I do step 1 again, going through the log: “Nothing is missing” brings nothing to check. If I have little time, I start with that one. It would make me trust more if, for several months, my review and the agent’s found the same things. It would make me trust less if a single sentence were not in the log or were cut.",
+      "explicacion": "Who runs the list has changed: now it is the one that wrote the text. The copied sentences help, because they are checked in seconds, but the agent wrote those too. The most common mistake is to publish because there are sentences and not ticks. Another is to discard everything and lose the time they save. Step 1 is different from the others: when something is missing, there is no sentence to show, and “nothing is missing” is a tick. If your first impression was to publish it, note what made you change."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A text says: “Most of the families asked to change the timetable because of transport (Support association, *Survey Report*, 2022)”. You find the report: it is from 2023 and there is a single edition. It says: “30 of the 200 families answered. Of those 30, 18 asked to change the timetable. We did not ask the reason”. How does the sentence end up?",
+      "opciones": [
+        "“Most of the families asked to change the timetable (Support association, *Survey Report*, 2023)”",
+        "“18 of the 30 families that answered asked to change the timetable (Support association, *Survey Report*, 2023)”",
+        "I take it out with its citation: the year is wrong and the reason is not there, so the report supports nothing of what it says"
+      ],
+      "explicacion": "There are three problems of different types. The year is a wrong detail of a work that exists: it is corrected. The reason is a cause the report says it did not ask about: it comes out. And “most of the families” changes the total: 18 is more than half of the 30 that answered, not of the 200. The first option is the most likely mistake: it fixes two, and the sentence already looks reviewed. Taking everything out throws away data that has support. Finding one problem does not finish the review of that sentence."
+    }
+  }
+}

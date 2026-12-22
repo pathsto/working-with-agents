@@ -1,0 +1,136 @@
+{
+  "id": "revisar-y-verificar/03",
+  "titulo": "Una lista de chequeo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: señalar la oración que apoya una afirmación o escribir la cuenta, y reconocer el relleno que agrega y el que tuerce.",
+    "De la clase 2 de este tramo: leer la oración entera antes de aceptar una cita, y preguntar de qué es una cifra, sobre qué total y de cuándo.",
+    "Del tramo Pedir trabajo claro: escribir condiciones que dos personas contestan igual, y agregar una cuando algo se escapó."
+  ],
+  "entender": [
+    "Por qué un paso sirve cuando se contesta con lo que se vio en la fuente, y no con una tilde.",
+    "Por qué una lista corta deja afuera errores reales, y con qué criterio se elige cuáles.",
+    "Por qué una lista se prueba con un texto que no se usó para armarla, y qué no demuestra que no marque nada."
+  ],
+  "construir": {
+    "que": "Tu propia lista de chequeo, de siete pasos como máximo, armada con errores que encontraste, con el registro de la prueba en un texto y lo que cambiaste después.",
+    "comprobar": "Dale a otra persona la lista, un texto y su fuente, sin explicarle nada, y compará sus anotaciones con las tuyas. Contrastá además tu lista del grupo de caminatas con la solución. Si después de corregirla todavía pasa por alto algo que la fuente dice y el texto calla, o hace sacar una frase que la fuente apoya, hay que ajustarla otra vez."
+  },
+  "objetivos": [
+    "Convertir un error encontrado en un paso que dice qué frases mirar, qué hacer con la fuente y qué anotar",
+    "Decidir qué pasos entran en una lista corta, cuáles se juntan y cuáles quedan afuera, y justificarlo",
+    "Probar la lista en un texto nuevo y distinguir lo que se le escapa de lo que marca de más",
+    "Corregir el paso que falló y volver a pasar la lista entera"
+  ],
+  "requiere": [
+    "revisar-y-verificar/02"
+  ],
+  "minutos": 226,
+  "bibliografia": [
+    {
+      "ref": "degani-listas",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la idea de contestar cada paso con lo que se ve y no con «revisado», y la de poner primero lo más grave. Alcanza con las secciones 6.1 y 6.2 y el apéndice A."
+    },
+    {
+      "ref": "oms-lista-cirugia",
+      "grupo": "base",
+      "para_que": "La clase usa la edición en inglés; hay edición oficial en español, donde la sección se llama «Modificación de la lista». En la sección «Modifying the Checklist», de dos páginas, están los criterios para que una lista sea corta, tenga acciones claras y se pruebe en chico antes de usarla."
+    },
+    {
+      "ref": "goncalves-listas-codigo",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. Un experimento donde cada tipo de lista ayudó en una sola de las tres tareas. Sirve para no esperar de más. Alcanza con el resumen y la sección 6.1."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La hoja del refugio (10 min)",
+      "texto": "Caso propio y ficticio. Ayudás en un refugio de animales. Todos los meses un agente arma, a partir del registro del refugio, una hoja con las novedades para los vecinos. En las últimas hojas se escaparon tres errores. Una decía que en alimento se habían gastado 90.000 pesos, y ese era el gasto del mes anterior. Otra decía que el municipio daba las chapas para el techo, y el registro decía que se las habían pedido y que todavía no había contestado. La tercera no avisaba que un sábado el refugio cerraba, y tres familias fueron hasta ahí. El mes que viene la hoja la va a revisar Norma, que no sabe nada de esto. Escribile en un papel una lista de chequeo de tres a cinco pasos. Después marcá el paso que otra persona podría contestar distinto que vos, y anotá qué error se podría escapar aunque Norma haga todo lo que dice tu lista. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso: los llamados, la charla y el taller (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Del error al paso (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El jueves, la anotación y las chapas (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Qué pasos entran (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "Los perros, el teléfono y el apuro (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Probar la lista (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "Lo que pasó en julio (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Tu lista (100 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "titulo": "Las notas de Rubén (20 min)",
+      "pista": "Para cada nota, buscá en el historial del refugio un caso que la contradiga. En los pasos, fijate de dónde parten: del registro o de la hoja."
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu lista, versión 2 (25 min)"
+    }
+  ]
+}

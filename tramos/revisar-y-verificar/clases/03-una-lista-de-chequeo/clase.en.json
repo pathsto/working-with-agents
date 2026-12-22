@@ -1,0 +1,75 @@
+{
+  "original": "ff0c5a33991f",
+  "titulo": "A checklist",
+  "objetivos": [
+    "Turn an error you found into a step that says which sentences to look at, what to do with the source and what to note",
+    "Decide which steps go into a short list, which are merged and which are left out, and justify it",
+    "Try the list on a new text and tell what gets past it from what it flags wrongly",
+    "Correct the step that failed and go through the whole list again"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: pointing to the sentence that supports a claim or writing the sum, and recognising filler that adds and filler that twists.",
+    "From class 2 of this stage: reading the whole sentence before accepting a citation, and asking what a figure is of, out of what total and from when.",
+    "From the Asking for clear work stage: writing conditions that two people answer in the same way, and adding one when something got past."
+  ],
+  "entender": [
+    "Why a step works when it is answered with what was seen in the source, and not with a tick.",
+    "Why a short list leaves out real errors, and by what criterion you choose which.",
+    "Why a list is tried on a text that was not used to build it, and what is not shown when it flags nothing."
+  ],
+  "construir": {
+    "que": "Your own checklist, of seven steps at most, built from errors you found, with the record of trying it on a text and what you changed afterwards.",
+    "comprobar": "Give someone else the list, a text and its source, without explaining anything, and compare their notes with yours. Also compare your list for the walking group with the solution. If, after correcting it, it still misses something the source says and the text keeps quiet about, or makes you take out a sentence the source supports, it needs adjusting again."
+  },
+  "bibliografia": {
+    "degani-listas": {
+      "para_que": "In English, only available in that language. The idea of answering each step with what you see and not with “checked” comes from here, and so does putting the most serious things first. Sections 6.1 and 6.2 and appendix A are enough."
+    },
+    "oms-lista-cirugia": {
+      "para_que": "The class uses the English edition; there is an official Spanish one. The section “Modifying the Checklist”, two pages long, has the criteria for a list to be short, have clear actions and be tried on a small scale before it is used."
+    },
+    "goncalves-listas-codigo": {
+      "para_que": "In English, only available in that language. An experiment where each type of list helped in only one of the three tasks. It helps you not to expect too much. The abstract and section 6.1 are enough."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The shelter’s news sheet (10 min)",
+      "texto": "Fictional case. You help out at an animal shelter. Every month an agent uses the shelter’s log to put together a sheet with the news for the neighbours. Three errors got past in the latest sheets. One said that 90,000 pesos had been spent on food, and that was the previous month’s spending. Another said that the council was giving the metal sheets for the roof, and the log said that they had been asked for and that the council had not answered yet. The third did not mention that the shelter was closed one Saturday, and three families went there. Next month the sheet will be reviewed by Norma, who knows nothing about this. On paper, write her a checklist of three to five steps. Then mark the step that someone else could answer differently from you, and note which error could get past even if Norma does everything your list says. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review: the calls, the talk and the workshop (6 min)"
+    },
+    "lectura": {
+      "titulo": "From the error to the step (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Thursday, the note and the metal sheets (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Which steps go in (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The dogs, the phone number and the rush (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Trying the list (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "What happened in July (7 min)"
+    },
+    "practica": {
+      "titulo": "Your list (100 min)"
+    },
+    "error": {
+      "titulo": "Rubén’s notes (20 min)",
+      "pista": "For each note, look in the shelter’s history for a case that contradicts it. For the steps, notice where they start from: the log or the sheet."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your list, version 2 (25 min)"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "cba8b6e74b99",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the shelter, with version 1 of the list. Another error turns up in an old sheet: it said “Today 14 dogs live at the shelter”, and the log said “Today 14 animals live at the shelter: 9 dogs and 5 cats”. Step 3 asks you, for each figure, to copy the sentence from the log and note what it is of, out of what total and from which month. What do you do with the list?",
+      "opciones": [
+        "I add a step 5, “Dogs and cats: check that each number is of the animal the sheet says”",
+        "I leave it as it is: step 3 already makes you copy the sentence and note what the figure is of",
+        "I add to step 3 “if the figure is of dogs, check that it is not of dogs and cats together”"
+      ],
+      "explicacion": "When you copy “14 animals: 9 dogs and 5 cats” and note what it is of, the error is in plain sight. Another step already catches it, so the list does not grow. Adding a step is the most tempting: there was an error and it seems you have to respond with something. Putting it inside step 3 is the same thing, better hidden: the step gets long and talks about a single case. A new error is first tried against the list you already have."
+    },
+    "c2-2": {
+      "enunciado": "The sheet that told who adopted Luna, with name and phone number, matches the log. Do any of the four steps flag it? Does a new step go in, is it merged with another or is it left out? If it goes in, write it.",
+      "respuesta_modelo": "None of them flags it. The sentence is in the log, so step 2 says it matches. The phone number is a number and step 3 finds it too. Nothing is missing and there is no cause. A separate step goes in, because it is not answered by comparing with the same sentence: you have to look at whether there is permission. “People. For each name, phone number or address of a person, not of a business, note where it says that they agreed to have it published. If it is not there, take it out”.",
+      "explicacion": "The four steps ask whether the sheet respects the log, and this one does. The problem is another: the data is true and should not have gone out. The most common mistake is to leave it out because “it is not the agent’s error”. The list is not looking for someone to blame: it is looking for what you do not want published. And it weighs more than others, because it cannot be undone. Notice also what is noted: where the permission is, not “has permission”."
+    },
+    "c2-3": {
+      "enunciado": "The sheet goes to print in ten minutes. You have time to do two of the steps, not all of them. What do you do?",
+      "opciones": [
+        "I skim through all of them, without noting anything: that way every part of the sheet at least got a look",
+        "I do the two shortest ones, which I am sure to finish, and send the sheet out as reviewed",
+        "I do in full the ones that prevent the most serious harm, and say which were not done"
+      ],
+      "explicacion": "Two steps really done find more than all of them done from memory, and they had better be the ones for the most serious errors: that is why they go first. Saying which are missing lets someone else decide whether to print anyway. Skimming through them all is the most likely mistake, because it seems to spread the risk. It is what happened in April: a look, a tick and a number from the previous month. Sending it out as reviewed tells the committee something that did not happen."
+    }
+  }
+}
