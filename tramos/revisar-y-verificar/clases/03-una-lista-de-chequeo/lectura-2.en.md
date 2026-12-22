@@ -1,5 +1,5 @@
 ---
-original: 66e4e06b230c
+original: a14913364ab3
 ---
 # Which steps go in
 
@@ -13,7 +13,7 @@ The World Health Organization (WHO) manual for its surgical checklist deals with
 
 ## Three questions for each error
 
-1. **What happens if it gets past?** If nobody decides or does anything differently because of that error, it does not go in.
+1. **What happens if it gets past?** If it harms nobody and does not make anyone decide or do anything differently, it does not go in.
 2. **Does something else already catch it?** It can be another step, or a tool you use anyway.
 3. **Is it answered by looking at the same thing as another step?** If you answer both with the same sentence in front of you, they are merged. If you have to look somewhere else, they stay separate.
 
@@ -25,9 +25,9 @@ This is how the shelter’s errors end up:
 | E3, the cut quote, and E5, the metal sheets | Merged | Both show up when you copy the whole sentence and compare |
 | E2, the cause | Its own step | Both numbers were right. What is missing is a sentence that says why |
 | E6, the closing | Its own step | There is no sentence in the sheet to look at |
-| E7, the swapped letters | Left out | Nobody did anything differently, and the spellchecker flags it |
+| E7, the swapped letters | Left out | It harmed nobody and did not change what anyone did, and the spellchecker flags it |
 
-E6 deserves a second look. The other steps start from a sentence in the sheet and go to the log. That way you never find **what is missing**: there is no sentence to start from. That step goes the other way round, from the log to the sheet.
+E6 deserves a second look. The other steps start from a sentence in the sheet and go to the log. That way you never find **what the sheet does not mention at all**: there is no sentence to start from. That step goes the other way round, from the log to the sheet.
 
 ## What goes first
 
@@ -44,7 +44,7 @@ A review gets interrupted: the phone rings, it gets late. The report on cockpit 
 > 3. **Figures.** For each one, copy the sentence from the log or write the sum. Note what it is of, out of what total and from which month.
 > 4. **Causes.** Look for “because” and “thanks to”. If a sentence has either, take it out.
 
-Step 4 was written by someone else on the committee, after the radio business. It stays like that for now: in the next block, the list is tried.
+Step 4 was written by someone else on the committee, after the radio business. It is provisional and it has problems: do not take it as a model. Compare it with the three parts of a step and note what it lacks. In the next block it is tried and corrected.
 
 ## An error to complete
 

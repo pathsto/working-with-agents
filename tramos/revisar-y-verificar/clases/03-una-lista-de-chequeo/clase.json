@@ -36,12 +36,12 @@
     {
       "ref": "oms-lista-cirugia",
       "grupo": "base",
-      "para_que": "La clase usa la edición en inglés. En la sección «Modifying the Checklist», de dos páginas, están los criterios para que una lista sea corta, tenga acciones claras y se pruebe en chico antes de usarla."
+      "para_que": "La clase usa la edición en inglés; hay edición oficial en español, donde la sección se llama «Modificación de la lista». En la sección «Modifying the Checklist», de dos páginas, están los criterios para que una lista sea corta, tenga acciones claras y se pruebe en chico antes de usarla."
     },
     {
       "ref": "goncalves-listas-codigo",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. Un experimento donde usar una lista ayudó en una tarea y no en las otras. Sirve para no esperar de más. Alcanza con el resumen y la sección 6.1."
+      "para_que": "En inglés, solo en ese idioma. Un experimento donde cada tipo de lista ayudó en una sola de las tres tareas. Sirve para no esperar de más. Alcanza con el resumen y la sección 6.1."
     }
   ],
   "decision": {

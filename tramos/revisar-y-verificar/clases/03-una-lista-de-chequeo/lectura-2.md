@@ -10,7 +10,7 @@ El manual de la Organización Mundial de la Salud (OMS) para su lista de cirugí
 
 ## Tres preguntas por cada error
 
-1. **¿Qué pasa si se escapa?** Si nadie decide ni hace nada distinto por ese error, no entra.
+1. **¿Qué pasa si se escapa?** Si no perjudica a nadie ni hace que alguien decida o haga algo distinto, no entra.
 2. **¿Ya lo atrapa otra cosa?** Puede ser otro paso, o una herramienta que igual usás.
 3. **¿Se contesta mirando lo mismo que otro paso?** Si con la misma oración a la vista contestás los dos, se juntan. Si hay que mirar en otro lado, van separados.
 
@@ -22,9 +22,9 @@ Así quedan los errores del refugio:
 | E3, la frase cortada, y E5, las chapas | Se juntan | Los dos se ven copiando la oración entera y comparando |
 | E2, la causa | Paso propio | Los dos números estaban bien. Lo que falta es una oración que diga por qué |
 | E6, el cierre | Paso propio | No hay ninguna frase de la hoja para mirar |
-| E7, las letras cambiadas | Queda afuera | Nadie hizo nada distinto, y lo marca el corrector ortográfico |
+| E7, las letras cambiadas | Queda afuera | No perjudicó a nadie ni cambió lo que hizo, y lo marca el corrector ortográfico |
 
-E6 merece una vuelta más. Los otros pasos arrancan en una frase de la hoja y van al registro. Así nunca se encuentra **lo que falta**: no hay frase de donde arrancar. Ese paso va al revés, del registro a la hoja.
+E6 merece una vuelta más. Los otros pasos arrancan en una frase de la hoja y van al registro. Así nunca se encuentra **lo que la hoja ni menciona**: no hay frase de donde arrancar. Ese paso va al revés, del registro a la hoja.
 
 ## Qué va primero
 
@@ -41,7 +41,7 @@ Una revisión se interrumpe: suena el teléfono, se hace tarde. El informe sobre
 > 3. **Cifras.** Por cada una, copiá la oración del registro o escribí la cuenta. Anotá de qué es, sobre qué total y de qué mes.
 > 4. **Causas.** Buscá «porque» y «gracias a». Si una frase tiene alguna, sacala.
 
-El paso 4 lo escribió otra persona de la comisión, después de lo de la radio. Queda así por ahora: en el bloque que viene, la lista se prueba.
+El paso 4 lo escribió otra persona de la comisión, después de lo de la radio. Es provisorio y tiene problemas: no lo tomes de modelo. Comparalo con las tres partes de un paso y anotá qué le falta. En el bloque que viene se prueba y se corrige.
 
 ## Un error para completar
 

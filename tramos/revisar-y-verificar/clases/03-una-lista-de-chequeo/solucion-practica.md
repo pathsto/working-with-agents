@@ -8,7 +8,7 @@
 | R2, apta para chicos, y R5, el micro | Se juntan | Los dos se ven copiando la oración entera: falta «si no llovió» y falta «falta confirmar» |
 | R3, el agua | Paso propio | No hay ninguna frase del aviso para mirar. Va de la ficha al aviso |
 | R7, los incendios | Paso propio | Hay que buscar una oración que diga la causa |
-| R6, «cendero» | Queda afuera | Nadie hizo nada distinto, y lo marca el corrector |
+| R6, «cendero» | Queda afuera | No perjudicó a nadie ni cambió lo que hizo, y lo marca el corrector |
 
 > **Lista para los avisos de salidas, versión 1**
 >
@@ -19,11 +19,18 @@
 
 Lo que falta va primero porque quedarse sin agua en el recorrido es lo más grave de la tabla. Poner primero lo de los chicos y la lluvia también se defiende. Lo que no se defiende es un orden sin razón.
 
+Otras listas también valen. Podés tener R1 y R4 en pasos separados, o juntar R7 con R2 y R5, si ese paso pide anotar también lo que el aviso **agrega**. Fijate en cuatro cosas:
+
+- Cada error de R1 a R5 tiene un paso que lo encuentra.
+- R7 tiene un paso, o una razón para quedar afuera.
+- Un paso va de la ficha al aviso.
+- Cada paso dice dónde mirar, qué hacer y qué anotar.
+
 Si dejaste R7 afuera porque el daño fue chico, es una decisión válida: escribí que lo decidiste así. En este caso el aviso inventó una causa y varias personas actuaron por eso.
 
 ## Tramo 2. La prueba
 
-El aviso tiene tres problemas: la frase **4**, la frase **8** y **lo que falta**, que después del arroyo no hay señal. Las demás están bien.
+El aviso tiene tres problemas seguros: la frase **4**, la frase **8** y **lo que falta**, que después del arroyo no hay señal. Las demás frases están bien.
 
 Lo que hizo la versión 1:
 
@@ -49,11 +56,11 @@ Lo que hizo la versión 1:
 >
 > 4. **Causas.** Por cada frase **que dé a entender que una cosa pasa por otra, con la palabra que sea**, copiá la oración que dice la causa. Si no hay, sacá la causa.
 
-Se vuelve a pasar entera: marca la 4, la 8 y la falta de K7, y no marca nada más.
+Se vuelve a pasar entera: marca la 4, la 8 y la falta de K7. También puede marcar que el aviso no dice que el arroyo se cruza pisando piedras (K4), y conviene saberlo antes de salir. Contarlo aparte o como parte de la frase 8 vale igual: las dos cosas se arreglan con «El arroyo se cruza pisando piedras: lleven calzado de repuesto». Ninguna otra frase del aviso está mal.
 
 **Si tu lista marcó de más,** los lugares más probables son la frase 3, la 6 y la 7. La 3 y la 6 caen si el paso pide que el número esté escrito. La 7 cae si el paso hace sacar todo «porque». Que el aviso no diga «circular» ni cuántas paradas hay es discutible: con «9 km en total» y las 5 horas, quien va sabe lo que necesita. Si lo anotaste como faltante, escribí qué haría distinto alguien al saberlo.
 
-**Si tu lista encontró las tres a la primera,** también está bien. Fijate si fue por lo que dice el paso o porque ya sabías qué buscar: otra persona va a tener solo lo escrito. Y si tu paso 2 marcó la 8 al copiar K4 entera, vale igual: lo que importa es que quede marcada, no con cuál.
+**Si tu lista encontró los tres a la primera,** también está bien. Fijate si fue por lo que dice el paso o porque ya sabías qué buscar: otra persona va a tener solo lo escrito. Y si tu paso 2 marcó la 8 al copiar K4 entera, vale igual: lo que importa es que quede marcada, no con cuál.
 
 ## Tramo 3. Tu lista
 
@@ -62,7 +69,7 @@ No tiene una solución única. Lo que la hace buena:
 - Cada paso sale de un error que podés mostrar, y sirve para un texto que todavía no viste. Si nombra un dato de un solo caso, es demasiado particular.
 - Cada paso dice dónde mirar, qué hacer con la fuente y qué anotar. Si se contesta con «sí» sin abrir nada, le falta la segunda parte.
 - Al menos uno va de la fuente al texto.
-- Está el error que se te había escapado a vos.
+- Está el error que se te había escapado, o el que más te costó.
 - Lo que quedó afuera tiene su razón.
 
 Este es un ejemplo, armado con errores de las dos clases anteriores. No es la lista correcta, es una:
@@ -84,7 +91,7 @@ Para la hoja de agosto hay cuatro problemas:
 | Frase 3, se enferman menos | El registro dice que el techo se terminó. No dice nada de enfermedades | No hay oración que lo apoye |
 | Frase 4, desparasitación gratis | Se perdió «si los traen antes del 15 de septiembre» | G4 entera |
 | Frase 5, dos casas de tránsito más | Se ofrecieron, y falta visitarlas | G5 entera |
-| El horario nuevo de visitas | La hoja no lo dice | G6, recorriendo el registro |
+| El cambio en las donaciones de alimento | La hoja no lo dice | G6, recorriendo el registro |
 
 Las otras tres frases están bien. La 6 está en G3. La 1 y la 2 son las que una lista puede marcar de más, porque no están escritas así: «más perros que gatos» sale de comparar 14 y 10, y «una cuarta parte», de una cuenta: 16 − 12 = 4, y 4 de 16.
 

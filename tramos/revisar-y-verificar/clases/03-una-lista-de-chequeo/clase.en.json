@@ -1,5 +1,5 @@
 {
-  "original": "dbe50f8dd3ec",
+  "original": "ff0c5a33991f",
   "titulo": "A checklist",
   "objetivos": [
     "Turn an error you found into a step that says which sentences to look at, what to do with the source and what to note",
@@ -26,10 +26,10 @@
       "para_que": "In English, only available in that language. The idea of answering each step with what you see and not with “checked” comes from here, and so does putting the most serious things first. Sections 6.1 and 6.2 and appendix A are enough."
     },
     "oms-lista-cirugia": {
-      "para_que": "The class uses the English edition. The section “Modifying the Checklist”, two pages long, has the criteria for a list to be short, have clear actions and be tried on a small scale before it is used."
+      "para_que": "The class uses the English edition; there is an official Spanish one. The section “Modifying the Checklist”, two pages long, has the criteria for a list to be short, have clear actions and be tried on a small scale before it is used."
     },
     "goncalves-listas-codigo": {
-      "para_que": "In English, only available in that language. An experiment where using a list helped in one task and not in the others. It helps you not to expect too much. The abstract and section 6.1 are enough."
+      "para_que": "In English, only available in that language. An experiment where each type of list helped in only one of the three tasks. It helps you not to expect too much. The abstract and section 6.1 are enough."
     }
   },
   "pasos": {

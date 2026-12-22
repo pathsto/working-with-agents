@@ -1,5 +1,5 @@
 ---
-original: cb7f9c6767a3
+original: 3bb5ea13ff88
 ---
 # Rubén’s notes
 
@@ -17,7 +17,7 @@ Fictional case, with the shelter’s data from the whole class.
 2. **What someone said, did or is going to do.** For each sentence, copy the whole sentence from the log. Note what changes or what is missing in the sheet.
 3. **Figures.** For each one, copy the sentence from the log or write the sum. Note what it is of, out of what total and from which month.
 4. **Causes.** For each sentence that suggests that one thing happened because of another, copy the sentence that gives the cause. If there is none, take the cause out.
-5. **People.** For each name, phone number or address, note where it says that they agreed to have it published. If it is not there, take it out.
+5. **People.** For each name, phone number or address of a person, not of a business, note where it says that they agreed to have it published. If it is not there, take it out.
 
 Rubén, from the committee, left these notes about the list, written with confidence. **There are three wrong statements.**
 

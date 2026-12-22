@@ -60,7 +60,7 @@ Antes de abrir la solución, anotá de qué resultado estás menos seguro y por 
 Ahora una lista que vayas a usar: para textos que un agente arma a partir de uno o más documentos.
 
 1. Juntá entre cinco y ocho errores **que encontraste vos**. Buscá en tus tablas de las clases 1 y 2 de este tramo y en textos que hayas recibido, de un agente o de una persona. Para cada uno: qué decía el texto, qué decía la fuente y qué podría haber pasado.
-2. Anotá también uno que se te haya escapado a vos en esas clases: el que viste recién en la solución. Es el que más necesita un paso.
+2. Anotá también uno que se te haya escapado a vos en esas clases: el que viste recién en la solución. Es el que más necesita un paso. Si no se te escapó ninguno, anotá el que más te costó encontrar.
 3. Escribí la lista, de **siete pasos como máximo**. Arriba, una línea que diga para qué textos es.
 4. Escribí debajo qué errores dejaste afuera y por qué.
 
@@ -89,7 +89,7 @@ Usá la hoja de agosto del refugio. El registro y la hoja son ficticios y se esc
 | G3 | El 9 de agosto se terminó el techo del patio. Se pagó con la rifa. |
 | G4 | Nota de la veterinaria: «La desparasitación es gratis para los animales adoptados en agosto, si los traen antes del 15 de septiembre». |
 | G5 | Dos familias ofrecieron su casa como tránsito. Falta visitarlas. |
-| G6 | Varios: desde septiembre las visitas son de 15 a 18. Hasta agosto eran de 14 a 17. |
+| G6 | Varios: desde septiembre las donaciones de alimento se reciben solo los sábados. Hasta agosto se recibían todos los días. |
 
 > «(1) En agosto entraron 24 animales, más perros que gatos. (2) Hubo 12 adopciones, una cuarta parte menos que en julio. (3) Con el techo del patio terminado, los animales se enferman menos. (4) La desparasitación es gratis para los animales adoptados en agosto. (5) Ya tenemos dos casas de tránsito más. (6) El techo se pagó con la rifa.»
 

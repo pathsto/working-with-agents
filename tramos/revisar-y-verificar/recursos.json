@@ -128,7 +128,7 @@
       "url": "https://www.who.int/publications/i/item/9789241598590",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. El manual de la lista de chequeo para cirugías. Las páginas sobre cómo modificarla explican por qué tiene que ser breve y probarse en chico. Está pensado para equipos de quirófano: sus cantidades no son una regla para otras listas.",
+      "por_que": "En inglés, con edición oficial en español en https://iris.who.int/handle/10665/44233. El manual de la lista de chequeo para cirugías. Las páginas sobre cómo modificarla explican por qué tiene que ser breve y probarse en chico. Está pensado para equipos de quirófano: sus cantidades no son una regla para otras listas.",
       "tipo": "documento",
       "revisado": null
     },
@@ -139,7 +139,7 @@
       "url": "https://doi.org/10.1007/s10664-022-10123-8",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "En inglés. Un experimento con 70 programadores que revisaron código con una lista, con una lista guiada o sin nada. Los resultados fueron mixtos, y los autores lo dicen. Es sobre código y personas con poca experiencia en revisar: no se traslada sin más a otros textos.",
+      "por_que": "En inglés. Un experimento con 70 programadores que revisaron código con una lista, con una lista guiada o sin nada. Cada tipo de lista ayudó en una sola de las tres tareas, y los autores aclaran que no pudieron sacar conclusiones fuertes. Es sobre código y personas con poca experiencia en revisar: no se traslada sin más a otros textos.",
       "tipo": "articulo",
       "revisado": null
     }

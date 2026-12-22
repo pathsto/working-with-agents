@@ -1,5 +1,5 @@
 ---
-original: c9602f8dbfae
+original: e15d5fb265d0
 ---
 # Trying the list
 
@@ -9,7 +9,7 @@ Version 1 finds the errors it came from. That is the least it can do: it was wri
 
 Nor can you take it for granted that a list helps. In an experiment published in 2022, 70 programmers took part, most of them with little experience in reviewing. They reviewed three code changes: some with a checklist, others with a guided checklist that took them item by item and others with nothing. The ordinary list helped only in one of the two large changes, the more complex one; the guided one, only in the small one. In general they found few errors, with or without a list, and the authors could not draw strong conclusions. It is about code, with lists those people had not written. It does not say that lists are useless. It says that you should try yours.
 
-> **Source:** summarised from [Do explicit review strategies improve code review performance? Towards understanding the role of cognitive load](https://doi.org/10.1007/s10664-022-10123-8), by Pavlína Wurzel Gonçalves, Enrico Fregnan, Tobias Baum, Kurt Schneider and Alberto Bacchelli, *Empirical Software Engineering*, 2022, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). Changes: translation, summary and the note on what it does not say.
+> **Source:** summarised from [Do explicit review strategies improve code review performance? Towards understanding the role of cognitive load](https://doi.org/10.1007/s10664-022-10123-8), by Pavlína Wurzel Gonçalves, Enrico Fregnan, Tobias Baum, Kurt Schneider and Alberto Bacchelli, *Empirical Software Engineering*, 2022, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). Changes: summary and the note on what it does not say.
 
 ## Two ways of failing
 
@@ -51,7 +51,7 @@ Version 1 was run and then everything was reviewed without it:
 
 Sentence 1 is the best news. There is no 80% and it is not March, and step 3 found it all the same: it is about the type of error, not the case.
 
-Step 4 failed in both ways, and for the same reason. It looks for **words** instead of looking for what the sentence claims. The cause with the sign does not use “because”. And it takes things out without looking at the log, which in sentence 2 had the answer. Two of its parts are corrected, where to look and what to do:
+Step 4 failed in both ways, and for the same reason. It looks for **words** instead of looking for what the sentence claims. The cause with the sign does not use “because”. And it takes things out without looking at the log, which in sentence 2 had the answer. Two of its parts are corrected, where to look and what to do, and the copied sentence becomes what is noted:
 
 > **Causes.** For each sentence that suggests that one thing happened because of another, even if it does not say “because”, copy the sentence in the log that gives the cause. If there is none, take the cause out.
 
@@ -70,8 +70,8 @@ Nor is a step going months without flagging anything enough to take it out. Look
 ## To take away
 
 - A step comes from a type of error and says three things: where to look, what to do with the source and what to note. You note what you saw, not a tick.
-- The list has to be short enough to use the whole of it. What goes in is what would make someone do something wrong and nothing else catches. The most serious goes first.
-- At least one step goes from the source to the text: it is the only one that finds what is missing.
+- The list has to be short enough to use the whole of it. What goes in is what could harm someone or make them do something wrong, if nothing else catches it. The most serious goes first.
+- At least one step goes from the source to the text: it is the one that finds what the text does not mention at all.
 - It is tried on a new text, looking at what gets past and what it flags wrongly. You correct the step and go through the whole list again.
 
 ## Decide it on your own

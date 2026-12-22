@@ -14,7 +14,7 @@ Caso propio y ficticio, con los datos del refugio de toda la clase.
 2. **Lo que alguien dijo, hizo o va a hacer.** Por cada frase, copiá la oración entera del registro. Anotá qué cambia o qué falta en la hoja.
 3. **Cifras.** Por cada una, copiá la oración del registro o escribí la cuenta. Anotá de qué es, sobre qué total y de qué mes.
 4. **Causas.** Por cada frase que dé a entender que una cosa pasó por otra, copiá la oración que dice la causa. Si no hay, sacá la causa.
-5. **Personas.** Por cada nombre, teléfono o dirección, anotá dónde dice que aceptó que se publique. Si no está, sacalo.
+5. **Personas.** Por cada nombre, teléfono o dirección de una persona, no de un comercio, anotá dónde dice que aceptó que se publique. Si no está, sacalo.
 
 Rubén, de la comisión, dejó estas notas sobre la lista, escritas con seguridad. **Tiene tres afirmaciones equivocadas.**
 

@@ -1,5 +1,5 @@
 ---
-original: 4f14052f2bdc
+original: 0851a0655eda
 ---
 # Your list
 
@@ -63,7 +63,7 @@ Before opening the solution, note which result you are least sure about and why.
 Now a list you are going to use: for texts an agent puts together from one or more documents.
 
 1. Gather between five and eight errors **that you found yourself**. Look in your tables from classes 1 and 2 of this stage and in texts you have received, from an agent or from a person. For each one: what the text said, what the source said and what could have happened.
-2. Also note one that got past you in those classes: the one you only saw in the solution. It is the one that most needs a step.
+2. Also note one that got past you in those classes: the one you only saw in the solution. It is the one that most needs a step. If none got past you, note the one that was hardest to find.
 3. Write the list, of **seven steps at most**. At the top, one line that says which texts it is for.
 4. Below it, write which errors you left out and why.
 
@@ -92,7 +92,7 @@ Use the shelter’s August sheet. The log and the sheet are fictional and were w
 | G3 | On 9 August the patio roof was finished. It was paid for with the raffle. |
 | G4 | Note from the vet: “Deworming is free for animals adopted in August, if you bring them in before 15 September”. |
 | G5 | Two families offered their home for fostering. They still have to be visited. |
-| G6 | Other: from September visiting hours are from 3 to 6. Until August they were from 2 to 5. |
+| G6 | Other: from September food donations are accepted only on Saturdays. Until August they were accepted every day. |
 
 > “(1) In August 24 animals came in, more dogs than cats. (2) There were 12 adoptions, a quarter fewer than in July. (3) With the patio roof finished, the animals fall ill less. (4) Deworming is free for animals adopted in August. (5) We now have two more foster homes. (6) The roof was paid for with the raffle.”
 

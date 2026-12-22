@@ -16,7 +16,7 @@
       "id": "c2-2",
       "tipo": "abierta",
       "enunciado": "La hoja que contaba quién adoptó a Luna, con nombre y teléfono, coincide con el registro. ¿Alguno de los cuatro pasos la marca? ¿Entra un paso nuevo, se junta con otro o queda afuera? Si entra, escribilo.",
-      "respuesta_modelo": "Ninguno la marca. La frase está en el registro, así que el paso 2 da que coincide. El teléfono es un número y el paso 3 también lo encuentra. No falta nada y no hay ninguna causa. Entra un paso aparte, porque no se contesta comparando con la misma oración: hay que mirar si hay permiso. «Personas. Por cada nombre, teléfono o dirección de alguien, anotá dónde dice que aceptó que se publique. Si no está, sacalo».",
+      "respuesta_modelo": "Ninguno la marca. La frase está en el registro, así que el paso 2 da que coincide. El teléfono es un número y el paso 3 también lo encuentra. No falta nada y no hay ninguna causa. Entra un paso aparte, porque no se contesta comparando con la misma oración: hay que mirar si hay permiso. «Personas. Por cada nombre, teléfono o dirección de una persona, no de un comercio, anotá dónde dice que aceptó que se publique. Si no está, sacalo».",
       "explicacion": "Los cuatro pasos preguntan si la hoja respeta el registro, y esta lo respeta. El problema es otro: el dato es verdadero y no tenía que salir. El error más común es dejarlo afuera porque «no es un error del agente». La lista no busca culpables: busca lo que no querés que se publique. Y pesa más que otros, porque no se puede deshacer. Fijate también en qué se anota: dónde está el permiso, no «tiene permiso»."
     },
     {
@@ -26,7 +26,7 @@
       "opciones": [
         "Paso todos por arriba, sin anotar: así por lo menos cada parte de la hoja tuvo una mirada",
         "Hago los dos más cortos, que son los que seguro termino, y mando la hoja como revisada",
-        "Hago enteros los que evitan que alguien haga algo equivocado, y aviso cuáles no se hicieron"
+        "Hago enteros los que evitan el daño más grave para alguien, y aviso cuáles no se hicieron"
       ],
       "correcta": 2,
       "explicacion": "Dos pasos hechos de verdad encuentran más que todos hechos de memoria, y conviene que sean los de los errores más graves: por eso van primero. Avisar cuáles faltan deja que otra persona decida si se imprime igual. Pasarlos todos por arriba es el error más probable, porque parece repartir el riesgo. Es lo que pasó en abril: una mirada, una tilde y un número del mes anterior. Mandarla como revisada le dice a la comisión algo que no pasó."

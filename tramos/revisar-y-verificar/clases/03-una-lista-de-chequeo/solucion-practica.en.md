@@ -1,5 +1,5 @@
 ---
-original: 3e1cfd35422b
+original: 65a9767ebe6a
 ---
 # A reference solution
 
@@ -11,7 +11,7 @@ original: 3e1cfd35422b
 | R2, suitable for children, and R5, the minibus | Merged | Both show up when you copy the whole sentence: “if it did not rain” is missing and “still to be confirmed” is missing |
 | R3, the water | Its own step | There is no sentence in the notice to look at. It goes from the fact sheet to the notice |
 | R7, the fires | Its own step | You have to look for a sentence that gives the cause |
-| R6, “trali” | Left out | Nobody did anything differently, and the spellchecker flags it |
+| R6, “trali” | Left out | It harmed nobody and did not change what anyone did, and the spellchecker flags it |
 
 > **Checklist for outing notices, version 1**
 >
@@ -22,11 +22,18 @@ original: 3e1cfd35422b
 
 What is missing goes first because running out of water on the route is the most serious thing in the table. Putting the children and the rain first can also be defended. What cannot be defended is an order with no reason.
 
+Other lists work too. You can keep R1 and R4 in separate steps, or merge R7 with R2 and R5, if that step also asks you to note what the notice **adds**. Look at four things:
+
+- Each error from R1 to R5 has a step that finds it.
+- R7 has a step, or a reason to be left out.
+- One step goes from the fact sheet to the notice.
+- Each step says where to look, what to do and what to note.
+
 If you left R7 out because the harm was small, that is a valid decision: write down that you decided it that way. In this case the notice made up a cause and several people acted on it.
 
 ## Part 2. The trial
 
-The notice has three problems: sentence **4**, sentence **8** and **what is missing**, that after the stream there is no signal. The others are right.
+The notice has three definite problems: sentence **4**, sentence **8** and **what is missing**, that after the stream there is no signal. The other sentences are right.
 
 What version 1 did:
 
@@ -52,7 +59,7 @@ What version 1 did:
 >
 > 4. **Causes.** For each sentence **that suggests that one thing happens because of another, whatever word it uses**, copy the sentence that gives the cause. If there is none, take the cause out.
 
-The whole of it is run again: it flags 4, 8 and K7 missing, and flags nothing else.
+The whole of it is run again: it flags 4, 8 and K7 missing. It may also flag that the notice does not say you cross the stream by stepping on stones (K4), and that is worth knowing before leaving. Counting it separately or as part of sentence 8 is equally valid: both are fixed with “You cross the stream by stepping on stones: bring spare footwear”. No other sentence in the notice is wrong.
 
 **If your list flagged wrongly,** the most likely places are sentences 3, 6 and 7. 3 and 6 fall if the step asks for the number to be written. 7 falls if the step makes you take out every “because”. The notice not saying “circular” or how many stops there are is debatable: with “9 km in total” and the 5 hours, whoever is going knows what they need. If you noted it as missing, write what someone would do differently on knowing it.
 
@@ -65,7 +72,7 @@ It has no single solution. What makes it good:
 - Each step comes from an error you can show, and works for a text you have not seen yet. If it names data from a single case, it is too particular.
 - Each step says where to look, what to do with the source and what to note. If it is answered with “yes” without opening anything, the second part is missing.
 - At least one goes from the source to the text.
-- The error that had got past you is there.
+- The error that had got past you, or the one that was hardest to find, is there.
 - What was left out has its reason.
 
 This is an example, built with errors from the two previous classes. It is not the correct list, it is one:
@@ -87,7 +94,7 @@ For the August sheet there are four problems:
 | Sentence 3, they fall ill less | The log says that the roof was finished. It says nothing about illness | There is no sentence that supports it |
 | Sentence 4, free deworming | “if you bring them in before 15 September” was lost | The whole of G4 |
 | Sentence 5, two more foster homes | They were offered, and still have to be visited | The whole of G5 |
-| The new visiting hours | The sheet does not say them | G6, going through the log |
+| The change in food donations | The sheet does not say it | G6, going through the log |
 
 The other three sentences are right. 6 is in G3. 1 and 2 are the ones a list may flag wrongly, because they are not written that way: “more dogs than cats” comes from comparing 14 and 10, and “a quarter”, from a sum: 16 − 12 = 4, and 4 out of 16.
 

@@ -48,7 +48,7 @@ Se pasó la versión 1 y después se revisó todo sin ella:
 
 La frase 1 es la mejor noticia. No hay ningún 80 % ni es marzo, y el paso 3 la encontró igual: habla del tipo de error, no del caso.
 
-El paso 4 falló de las dos maneras, y por la misma razón. Busca **palabras** en lugar de buscar lo que la frase afirma. La causa del cartel no usa «porque». Y saca sin mirar el registro, que en la frase 2 traía la respuesta. Se corrigen dos de sus partes, dónde mirar y qué hacer:
+El paso 4 falló de las dos maneras, y por la misma razón. Busca **palabras** en lugar de buscar lo que la frase afirma. La causa del cartel no usa «porque». Y saca sin mirar el registro, que en la frase 2 traía la respuesta. Se corrigen dos de sus partes, dónde mirar y qué hacer, y la oración copiada pasa a ser lo que se anota:
 
 > **Causas.** Por cada frase que dé a entender que una cosa pasó por otra, aunque no diga «porque», copiá la oración del registro que dice la causa. Si no hay, sacá la causa.
 
@@ -67,8 +67,8 @@ Que un paso pase meses sin marcar nada tampoco alcanza para sacarlo. Mirá qué 
 ## Para llevarte
 
 - Un paso sale de un tipo de error y dice tres cosas: dónde mirar, qué hacer con la fuente y qué anotar. Se anota lo que viste, no una tilde.
-- La lista tiene que ser tan corta como para usarla entera. Entra lo que haría que alguien haga algo equivocado y nada más lo atrapa. Lo más grave va primero.
-- Al menos un paso va de la fuente al texto: es el único que encuentra lo que falta.
+- La lista tiene que ser tan corta como para usarla entera. Entra lo que puede perjudicar a alguien o hacer que haga algo equivocado, si nada más lo atrapa. Lo más grave va primero.
+- Al menos un paso va de la fuente al texto: es el que encuentra lo que el texto ni menciona.
 - Se prueba con un texto nuevo, mirando lo que se escapa y lo que marca de más. Se corrige el paso y se vuelve a pasar entera.
 
 ## Decidilo solo

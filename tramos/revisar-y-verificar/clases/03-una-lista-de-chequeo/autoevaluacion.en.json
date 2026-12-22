@@ -1,5 +1,5 @@
 {
-  "original": "116d694f88b4",
+  "original": "049964b9e398",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. You are going on a trip and someone is looking after your plants. You give an agent your list, with the watering for each one, and it puts together the instructions to leave on the fridge. Last time they did not mention the fern, and it dried up. What step do you write to review the next ones?",
@@ -30,7 +30,7 @@
     },
     "final-4": {
       "enunciado": "Variant without help. Go back to the shelter. This month someone suggests that the list be run by the same agent that wrote the sheet: it is given the five steps and returns the sheet together with the notes. The ones for steps 2 to 5 have sentences from the log in quotation marks. The one for step 1 says: “Nothing is missing”. Everything matches. Before reasoning, note whether you would publish the sheet. Then say what those notes are useful to you for, what you do yourself with each step and what evidence would make you change your mind. (It is fictional.)",
-      "respuesta_modelo": "I do not publish it yet. The notes help me go fast: each sentence in quotation marks tells me what to look for in the log. In steps 2, 3 and 4 I open the log, look for each sentence, see that it is whole and compare it with the sheet myself. In step 5 I look for where the permission is. I do step 1 again, going through the log: “Nothing is missing” brings nothing to check. If I have little time, I start with that one. It would make me trust more if, for several months, my review and the agent’s found the same things. It would make me trust less if a single sentence were not in the log or were cut.",
+      "respuesta_modelo": "I do not publish it yet. The notes help me go fast: each sentence in quotation marks tells me what to look for in the log. In steps 2, 3 and 4 I open the log, look for each sentence, see that it is whole and compare it with the sheet myself. I also go through the sheet to see that no sentence, figure, cause or piece of personal data was left without a note. In step 5 I look for where the permission is. I do step 1 again, going through the log: “Nothing is missing” brings nothing to check. If I have little time, I start with that one. It would make me trust more if, for several months, my review and the agent’s found the same things. It would make me trust less if a single sentence were not in the log or were cut.",
       "explicacion": "Who runs the list has changed: now it is the one that wrote the text. The copied sentences help, because they are checked in seconds, but the agent wrote those too. The most common mistake is to publish because there are sentences and not ticks. Another is to discard everything and lose the time they save. Step 1 is different from the others: when something is missing, there is no sentence to show, and “nothing is missing” is a tick. If your first impression was to publish it, note what made you change."
     },
     "final-5": {
