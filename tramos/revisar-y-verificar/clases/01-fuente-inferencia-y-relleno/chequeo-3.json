@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "La frase B: «Con los cuatro voluntarios que hay alcanza para atender también el sábado». El sábado la asamblea vota si se abre ese día. ¿Qué hacés con la frase?",
+      "opciones": [
+        "La uso como inferencia: son cuatro, por día hacen falta dos, y entonces hay gente de sobra para sumar un tercer día",
+        "Les pregunto a los voluntarios antes de usarla: el informe dice cuántos son, no si alguno puede ir un día más",
+        "La saco sin decir nada: es relleno, y en la asamblea solo se leen las frases que tienen apoyo en el informe"
+      ],
+      "correcta": 1,
+      "explicacion": "El paso «cuatro personas, dos por día, alcanza para otro día» necesita un dato de afuera: que alguno pueda y quiera ir los sábados. Ya cubren dos días de a dos, y el informe no dice que les sobre tiempo. Es relleno, y es el que más pesa: sin voluntarios no hay sábado. Por eso no alcanza con sacarla, que sería esconder lo que la asamblea tiene que saber. Y es fácil de averiguar: son cuatro personas y las conocés. El error más probable es el primero, porque la cuenta parece cerrar; pero cuenta personas y la frase habla de disponibilidad."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "La frase C: «Las siete personas que preguntaron por el sábado no pueden venir entre semana». ¿Qué hacés con ella?",
+      "opciones": [
+        "La saco, y desde ahora se anota quién pregunta y qué días puede venir, para saberlo la próxima vez",
+        "La dejo como inferencia: si alguien pregunta por el sábado, es porque los otros días no puede venir",
+        "Le pido al agente que me diga de qué oración la sacó, y si me señala F11, la dejo como está escrita"
+      ],
+      "correcta": 0,
+      "explicacion": "F11 dice que siete personas preguntaron y que no se anotó quiénes eran. No dice por qué preguntaron: a alguien le puede quedar más cómodo el sábado y venir igual un martes. A diferencia de la frase B, acá no hay a quién preguntarle, porque no se sabe quiénes son. Se saca, y se empieza a anotar lo que faltó. Dejarla como inferencia es el error más probable: el motivo parece obvio, pero es un dato de afuera. Y que el agente señale F11 no arregla nada: la oración existe y no dice eso."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "¿Qué etiqueta lleva la frase A y qué queda en pie de la recomendación de abrir los sábados de 10 a 13? Escribí en dos o tres oraciones lo que llevarías a la asamblea en lugar de la recomendación.",
+      "respuesta_modelo": "La A es una inferencia: F1 dice martes y jueves de 17 a 20, y dos días de tres horas dan seis. Está bien, pero no sostiene la recomendación: abrir seis horas no es ni mucho ni poco. Las que la sostenían eran B y C, y las dos son relleno. La recomendación queda sin apoyo, y el horario de 10 a 13 tampoco sale de ningún lado. A la asamblea llevaría esto: «En el semestre, siete personas preguntaron si se podía retirar los sábados. No sabemos cuántas vendrían ni si hay voluntarios para ese día; ya les pregunté y el viernes me contestan. Si alguno puede, propongo probar un mes y contar los préstamos».",
+      "explicacion": "Que la recomendación quede sin apoyo no quiere decir que abrir los sábados sea mala idea: quiere decir que este informe no alcanza para saberlo. El error más común es salvarla porque la primera frase está bien: una razón bien etiquetada que no sostiene la decisión no suma. El otro error es darla vuelta y recomendar que no se abra, que tampoco tiene apoyo. Fijate que la propuesta de probar un mes es tuya y se presenta como propuesta, no como algo que dijo el informe."
+    }
+  ]
+}

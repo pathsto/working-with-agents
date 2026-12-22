@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El programa de un festival dice: «La última función termina a las 22». La página del transporte dice: «El último micro sale de la plaza a las 22:30. Del teatro a la plaza hay 10 minutos a pie». Un agente, con los dos textos, escribe: «Quien salga del teatro cuando termina la última función puede llegar caminando a la plaza antes de que salga el último micro». ¿Qué etiqueta lleva?",
+      "opciones": [
+        "Relleno: ninguno de los dos textos lo dice, y habla de algo que va a pasar, que no puede estar en ningún documento",
+        "Fuente: los horarios y la distancia figuran en los textos, y la frase repite esos datos sin agregarles nada propio",
+        "Inferencia: junta los dos textos, y el paso es sumar 10 minutos a las 22 y comparar el resultado con las 22:30"
+      ],
+      "correcta": 2,
+      "explicacion": "Parte de tres datos, repartidos en dos documentos: termina a las 22, hay 10 minutos a pie, el micro sale 22:30. El paso: a las 22:10 se está en la plaza, y falta para las 22:30. No necesita nada de afuera, porque la frase aclara «cuando termina» y «caminando», y no promete que la función termine en hora. El error más probable es marcarla como relleno porque suena a predicción. No predice: dice qué permiten los horarios. Marcarla como fuente saltea la cuenta, que es lo que hay que revisar. Si dijera «nadie va a perder el micro», ahí sí sería relleno."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El acta de un coro dice: «Se habló de comprar un piano. Se van a pedir tres presupuestos». Un agente la resume: «El coro resolvió comprar un piano y va a pedir tres presupuestos». Quien lleva la plata del coro va a leer solo el resumen. ¿Qué hacés?",
+      "opciones": [
+        "Cambio la primera parte por «se habló de comprar un piano»: el acta no dice que se haya resuelto nada",
+        "Dejo el resumen: si se van a pedir presupuestos es porque la compra ya se resolvió, y el paso es claro",
+        "Saco la frase completa: tiene una parte sin apoyo, y una frase mezclada no se puede usar en un resumen"
+      ],
+      "correcta": 0,
+      "explicacion": "Son dos afirmaciones. «Va a pedir tres presupuestos» es fuente. «Resolvió comprar» tuerce el acta: se habló, no se resolvió. Se reemplaza por lo que el acta sí dice, y la otra parte queda. Defenderlo como inferencia es el error más probable: pedir presupuestos también se hace para decidir si se compra. Sacar todo tira un dato correcto que a quien lleva la plata le importa. Y mirá quién lo lee: alguien que no va a ver el acta y puede empezar a separar plata para una compra que nadie aprobó."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le pediste a un agente los horarios de un museo a partir del folleto que tenías guardado. Contestó: «Abre de martes a domingo, de 10 a 18». El folleto dice eso mismo. Vas un domingo y está cerrado: desde este año los domingos no abre. ¿Qué falló?",
+      "opciones": [
+        "La etiqueta: si el museo estaba cerrado, la frase era relleno, y había que haberlo notado al revisarla",
+        "El folleto: la frase es fuente, porque el folleto lo dice, pero el folleto quedó viejo y nadie lo miró",
+        "El agente: tendría que haber avisado que los horarios de los museos cambian y que convenía confirmarlos"
+      ],
+      "correcta": 1,
+      "explicacion": "La frase respeta el folleto: es fuente, y es falsa. La etiqueta dice qué apoyo tiene en el documento, no si el documento está al día. Es el mismo caso que viste en el tramo anterior, cuando el contexto que se adjunta está mal: se arregla en la fuente. El error más probable es cambiar la etiqueta porque el resultado salió mal; así se confunden dos revisiones que se hacen por separado, la de la frase contra el folleto y la del folleto contra la realidad. Un aviso del agente habría ayudado, pero decidir si el folleto servía te tocaba a vos."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé al banco de herramientas. Aparece una segunda fuente: una nota de Omar, que hizo las reparaciones. Dice: «La amoladora vino con el disco equivocado puesto: así se quema. La escalera tenía un escalón vencido, de años de uso. De la lijadora no encontré la causa». Volvé a clasificar «Se rompieron tres herramientas, por mal uso», ahora con el informe y la nota. ¿Qué frase con apoyo escribirías? Antes de contestar, anotá qué etiqueta creés que va a quedar. Al final, decí qué evidencia te haría cambiar de idea.",
+      "respuesta_modelo": "Creía que con la nota pasaba a tener apoyo, y no. «Se rompieron tres herramientas» sigue siendo fuente, por F6. «Por mal uso», dicho de las tres, sigue siendo relleno, y ahora tuerce: Omar dice que la escalera se venció por los años y que de la lijadora no sabe. Solo la amoladora se acerca: la nota dice que tenía el disco equivocado y que así se quema. Escribiría: «Se rompieron tres herramientas. Según Omar, que las reparó, la amoladora tenía puesto un disco equivocado, la escalera se venció por los años de uso y de la lijadora no se sabe la causa». No escribo «por mal uso» ni para la amoladora, porque la nota no dice quién puso el disco: pudo salir así del banco. Me haría cambiar de idea un registro de que la amoladora se entregó con el disco correcto.",
+      "explicacion": "Lo que cambió es la fuente, y con ella hay que volver a etiquetar: una etiqueta vale para un documento, no para siempre. El error más común es dar la frase por confirmada porque la nota respalda una de las tres. Es la misma trampa de «los vecinos»: lo que vale para uno se estira a todos. Otro error es quedarse con la etiqueta vieja sin leer la nota, que sí trae causas para dos herramientas. Y fijate que cada causa ahora dice de quién viene: el informe no la traía, la trae Omar."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Vas a pedirle a un agente un resumen del informe anual de un club, y querés poder revisar rápido si trae relleno. En el prompt, entre las condiciones de terminado, ¿qué escribís?",
+      "opciones": [
+        "«No inventes nada, y antes de entregar el resumen revisá que todo lo que dice sea verdadero»",
+        "«Al final del resumen, poné la lista de las páginas del informe que usaste para escribirlo»",
+        "«Al lado de cada afirmación va la oración del informe que la apoya, o la cuenta que hiciste»"
+      ],
+      "correcta": 2,
+      "explicacion": "Con la oración o la cuenta al lado, cada afirmación se revisa en segundos, y la que no tiene nada al lado se ve enseguida. Es lo del primer tramo, pedir el resultado con su fuente al lado, escrito como una condición que se contesta con sí o no. Igual te toca leer cada oración: puede existir y decir otra cosa. «No inventes nada» no dice qué mirar, y deja la revisión en manos de quien escribió. La lista de páginas al final es el error más probable, porque parece una fuente: no dice qué afirmación sale de qué página, y tenés que buscar todo igual."
+    }
+  ]
+}
