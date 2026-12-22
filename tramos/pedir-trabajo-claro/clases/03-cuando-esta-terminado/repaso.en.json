@@ -1,0 +1,32 @@
+{
+  "original": "b2acfeceede2",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A cooperative asks an agent for the labels for the jars of jam it sells at the market, with one as an example: “Peach jam. Made on 3 March. No preservatives. 450 g.” Back come labels for strawberry, plum and orange, all “made on 3 March” and 450 g. What happened and how is it fixed?",
+      "opciones": [
+        "The work failed: you correct by hand the dates and weights on the labels that came back, and print them like that",
+        "The example’s date and weight were taken as form: the request says what to take from it and where each piece of data comes from",
+        "The example is confusing: it is best to take it out and describe in words what each of the cooperative’s labels should be like"
+      ],
+      "explicacion": "The date and the weight were data for the peach jar, and the receiver took them as part of the form: with a single example, everything looks like pattern. It is fixed in the request: from the example you take the order and the length, and the date, the weight and whether it has preservatives come from the production spreadsheet, which is attached. In the example, that data is marked as blanks to fill in, for example [date] and [weight]. Correcting by hand works for this batch, but the next one comes back the same. Taking the example out loses what did work: the form of the label."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A club asks an agent for the programme of its end-of-year party, “short and easy to read”, to print on a card of 10 by 15 centimetres handed out at the door. How is it best to write that in the request?",
+      "opciones": [
+        "“Up to 8 lines, one per activity with its time, because it goes on a 10 by 15 card that is read standing at the door”",
+        "“VERY SHORT AND VERY EASY TO READ”, in capital letters and at the start of the request, so the receiver does not miss it",
+        "Last year’s party programme as an example, with nothing else, so the receiver sees how long it has to be"
+      ],
+      "explicacion": "“Short and easy to read” cannot be met without guessing and does not say where it comes from. A measure with its reason does: up to 8 lines, one per activity with its time, because of the size of the card and because it is read standing up. It is also checked with yes or no by looking at the card: you count the lines. Capital letters insist, but they do not measure: they still do not say where the limit is. Last year’s programme shows a length, but it brings its own activities and times, and nobody said what to take from it."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. Before sending the request for the neighbourhood association’s newsletter, you give it to a neighbour so they can say what they understand. They answer everything right, and add: “I assumed it was to be printed and handed out in person”. That is so. What do you do with the request?",
+      "opciones": [
+        "Nothing: they assumed correctly, so the request already says what is needed and whoever receives it will assume the same as they did",
+        "You explain out loud how the newsletter is handed out, and ask them to keep it in mind if they end up writing it",
+        "You add that it is printed and handed out in person, with what that changes: the neighbour had to assume it"
+      ],
+      "explicacion": "Each thing the reader had to assume is something still to be written, even if they assumed correctly. Someone else, or an agent, may assume something different: that it goes by message, for example, and write something long to read on a phone. You add it to the request, with what it changes: the length, the font size, that it carries no links. Explaining it out loud fixes the test, not the request: whoever receives it later has only what is written. Their having guessed right does not mean the request is complete."
+    }
+  }
+}

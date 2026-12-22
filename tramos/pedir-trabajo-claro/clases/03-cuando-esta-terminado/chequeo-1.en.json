@@ -1,0 +1,28 @@
+{
+  "original": "b2ebadd5336f",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A neighbour asks an agent for the summary of the residents’ meeting of their building, from the minutes, to send to the owners. What is it best to write in the request about when the summary is done?",
+      "opciones": [
+        "“It should be clear, complete and faithful to what was discussed, so that whoever was not at the meeting understands it well”",
+        "Nothing for now: when it comes back I’ll read it calmly, and if it seems fine to me, I’ll send it to the owners",
+        "“The five decisions in the minutes are there, each with its date, and nothing the minutes do not say”"
+      ],
+      "explicacion": "Conditions that are answered with yes or no, comparing the summary with the minutes: you count the decisions, look at each date, look for anything extra. Two owners applying them answer the same. “Clear, complete and faithful” sounds demanding, but it cannot be decided: whoever wrote it finds it faithful, and whoever was not there has no way of knowing. The most likely mistake is the second: leaving the decision for later. When a neat summary comes back, “it seems fine to me” almost always says yes, and nobody compared anything with the minutes. What you had to look at is whether someone can answer yes or no without asking you."
+    },
+    "c1-2": {
+      "enunciado": "The school case. For the part that most decides whether families buy the right things, a fellow committee member proposes three conditions. Which one is it best to put in the request?",
+      "opciones": [
+        "“Each item is on its teacher’s list in the same quantity, and there is none that is not on it”",
+        "“No item is written in a way that a family could get confused by at the local stationery shop”",
+        "“Each list has between 8 and 12 items, which is usual in a primary school for any grade”"
+      ],
+      "explicacion": "It is answered with yes or no by comparing each list with its teacher’s, and it comes from something: what each teacher asks for is already decided, and last time the 2nd grade scissors were missing. The second sounds concrete, but it does not pass the two-people test: what confuses one family does not confuse another, and nobody can answer it by looking at the list. The third is the trap: it can be counted, so it is answered with yes or no, but it does not come from anything. What is usual knows nothing about what each teacher asked for: the 5th grade one can ask for 22 items, and a list with 12 well-chosen ones would give yes even if half were missing. A measurable condition is useful if it measures what matters."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A neighbourhood club asks an agent for the fixture list of the children’s football tournament, from the spreadsheet of registered teams and pitches: “It should be complete, free of mistakes and easy to follow”. Rewrite each of the three criteria as a condition that is answered with yes or no, with what it is checked with and where it comes from. Make up whatever data you need.",
+      "respuesta_modelo": "“Complete”: the 12 teams in the spreadsheet play, each against all the others in its group once, and no team appears that is not in the spreadsheet. It is checked with the spreadsheet alongside, team by team. It comes from last year, when one team was left without a match on the first match day. “Free of mistakes”: no team plays two matches on the same Saturday and no pitch has two matches at the same time. It is checked match day by match day. It comes from there being two pitches and the children playing one match a day. “Easy to follow”: each match day with one line per match, with the day, time, pitch and the two teams. It is checked by looking at the fixture list. It comes from its being pinned to the club’s noticeboard, where families look only for their child’s match.",
+      "explicacion": "Each condition is answered with yes or no, says what it is looked at with (the spreadsheet, the match days, the fixture list) and where it comes from. Look at “free of mistakes”: you cannot check “that there are no mistakes” in general, but you can check the mistakes that matter in this case, such as a team with two matches on the same day or a pitch used twice. The most common mistake is to replace one adjective with another (“correct”, “tidy”): it still cannot be answered with yes or no. Another mistake is to write conditions that can only be checked with something you do not have at hand, such as “the children should like it”."
+    }
+  }
+}

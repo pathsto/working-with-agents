@@ -1,0 +1,46 @@
+{
+  "original": "ffe7d2ff099e",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A teacher asks an agent to put the 40 books in the classroom library into a spreadsheet, from photos of the spines, with title and author. Their condition is “the spreadsheet should be complete”. Back comes a spreadsheet with 40 rows. Is it done?",
+      "opciones": [
+        "Yes: there were 40 books on the shelf, 40 rows came back, and that is exactly what it means for the spreadsheet to be complete",
+        "There is no way to know: “complete” does not say what to compare; for example, “one row per book, with the title and author on the spine”",
+        "Yes, if the agent confirms in its answer that it copied the 40 spines from the photos, one by one, and that it did not miss any"
+      ],
+      "explicacion": "With “complete” there is no way to answer: 40 rows can have one book repeated and another missing, or the titles right and the authors mixed up. The condition has to say what is compared with what: one row per book, with the title and author the spine gives, and no row for a book that is not there; it is checked with the photos alongside. Counting the rows is checking something, but only the number, not what matters. And the agent confirming that it copied everything is the same source reviewing itself: it is useful as a clue, not as a yes."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A residents’ committee asks an agent for the market leaflet with each stall’s prices, with the condition “each price matches the price spreadsheet I’m attaching”. The condition gives yes for all 30 stalls. Then they find out that the spreadsheet they attached was last year’s. What was it?",
+      "opciones": [
+        "A condition is missing: “the prices are this year’s” is added, and the agent is asked for the leaflet again",
+        "The work failed: the agent should have noticed that the spreadsheet was old, and it is asked again",
+        "The context was wrong: the spreadsheet is corrected, the leaflet is asked for again or corrected and everything is compared again"
+      ],
+      "explicacion": "The condition was right and it was met: each price matches the spreadsheet. What was wrong was the spreadsheet: it is the case from class 1 where the context was wrong. It is fixed at the source: this year’s spreadsheet is attached, the leaflet is corrected or asked for again and compared once more. Adding “the prices are this year’s” looks like a condition, but it cannot be checked by looking at the leaflet: you need the right spreadsheet, which is exactly what was missing. And expecting the agent to notice that the spreadsheet is old is counting on something it does not have: it does not know which spreadsheet is this year’s."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A tenants’ association asks an agent for the answers to its frequently asked questions, with the condition “each answer has up to 60 words, because they are read on a phone”, and a sample answer that has 110 words. Twice in a row, answers of between 90 and 120 words come back. What do you change?",
+      "opciones": [
+        "The example: it is cut to under 60 words, because it contradicts the condition, and you ask again",
+        "The condition: if they come back twice at about 100 words, the 60 limit was not realistic for these answers",
+        "Nothing in the request: you ask again, this time with “respect the 60-word limit” at the end and in capitals"
+      ],
+      "explicacion": "The condition gives no, and the request has two signals that say different things: the 60-word limit and a 110-word example. It is the check from the previous class: the example has to meet what the request asks for, and if it does not, you fix the example. Changing the condition because the result does not meet it is the trap: the limit comes from the phone, and the phone did not change. Insisting in capitals does not remove the contradiction: the example still shows 110 words."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Go back to the school. This time you do not compare the lists yourself: the parents’ association sends each of the 7 teachers their grade’s list as it came back, together with the request’s conditions, and asks them to answer yes or no to each one. Each teacher knows their own list well, but does not see the other grades’ lists or the parents’ association’s list of shared materials. Which conditions can each teacher answer well and which not, and why? What would you change? What do you predict will happen and what evidence would make you change your mind?",
+      "respuesta_modelo": "Each teacher can answer well the ones that are checked with their own list: that all their items are there with their quantity and no others, that what they did not specify is marked and that their notes are at the bottom. In fact, they answer them better than I do: they know what they meant by “complete pencil case”. The brands, in general, too. But they cannot answer the one about shared materials without the parents’ association’s list: if they asked for large white glue by mistake, as happened in 1st grade, they will answer yes. Nor can they answer that all 7 grades are there, because they see only one. I would change two things: I also send them the parents’ association’s list, and I compare the one about the 7 grades myself. Each of them can look at the one about the sheet if I send them the file for printing, not a message. I predict that the items and quantities will be better reviewed than if I do it, and that the shared materials one will fail in some grade. It would make me change my mind if a teacher answered “no” on shared materials and was right, or if one answered “yes” to everything without having looked: then I have to compare that list again myself.",
+      "explicacion": "What changed is who compares, and each one sees only a part. A well-written condition is answered the same by anyone, but only if that person has something to check it with: the source has to be at hand. That is why each condition says what it is checked with. The most common mistake is to think that the conditions no longer matter because the teachers know: they know their list, not what the management decided or what the parents’ association buys. Another mistake is to assume that seven people review better than one in everything: they review their own part better, and nobody reviews what lies between the lists, such as whether all 7 are there."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A club asks an agent for the answers to enquiries about the swimming pool rules, and among the conditions for done it puts “the agent should use the newest version of the rules”. What do you do with that condition?",
+      "opciones": [
+        "You leave it as it is: it is the most important of all, because the rules changed last year and the old version has different times",
+        "You change it for one that can be seen in the result: each answer gives the article of the rules it comes from, to compare it",
+        "You take it out: what happens inside the agent cannot be checked, so there is no point writing anything about the rules"
+      ],
+      "explicacion": "The condition is about something that matters, but it is not answered by looking at the result: you do not see which version it used. It is changed for something you do see: each answer with the article it comes from, to compare it with the current rules you have at hand; and only that version is attached. It is what the previous stage covered: asking for the result with its source alongside so that checking it is quick. Leaving it as it is leaves it unchecked. Taking it out throws away what mattered: the problem was not the subject of the condition, but that it could not be answered with yes or no."
+    }
+  }
+}
