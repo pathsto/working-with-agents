@@ -71,7 +71,7 @@
     },
     "error": {
       "titulo": "Someone else’s review (20 min)",
-      "pista": "For each note, separate what the person checked from what they concluded. For figures, read the sentence slowly and name the total it speaks about. For quotes, go back to the whole sentence."
+      "pista": "For each note, separate what the person checked from what they concluded. For figures, read the sentence slowly and name the total it speaks about. For citations, go back to the whole sentence."
     },
     "final": {
       "titulo": "New cases (20 min)"

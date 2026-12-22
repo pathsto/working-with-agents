@@ -13,7 +13,8 @@ Evidencia que la refuta: B1 entera, y B2, que da 3 comedores de 8.
 Cómo la escribiría: «La Guía dice que, con platos más chicos, “sobró menos comida en algunos y lo mismo en otros”».
 
 **7. El link que abre.** Que cargue una página de la Red muestra que la Red tiene una página. No muestra que esa página sea el folleto citado, ni que el folleto diga lo que se le atribuye. Un link equivocado puede abrir la portada o cualquier otra página.
-Evidencia que la refuta: la nota no nombra lo único que servía mirar, el título y la autora de lo que se abrió, y tampoco la oración. Y un link puede venir mal aunque la obra exista: en el estudio de 2023 de la primera lectura, cerca de un tercio de los links de las citas reales eran incorrectos. Que haya un link, o que abra algo, no comprueba la cita.
+Evidencia que la refuta: la nota no nombra lo único que servía mirar, el título y la autora de lo que se abrió, y tampoco la oración. Que haya un link, o que abra algo, no comprueba la cita.
+Un dato de contexto: en el estudio de 2023 de la primera lectura, pocas citas de obras reales traían link, y cerca de un tercio de esos links no llevaba a la obra citada.
 Cómo la escribiría: «El link abre una página de la Red. Falta ver si es ese folleto y buscar la oración».
 
 ## Las cinco correctas, y qué las respalda

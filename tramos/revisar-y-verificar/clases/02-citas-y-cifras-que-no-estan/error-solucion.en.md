@@ -1,5 +1,5 @@
 ---
-original: d383535a0d6a
+original: 5e8a9ae8ab2c
 ---
 # Someone else’s review: solution
 
@@ -16,7 +16,8 @@ Evidence that refutes it: the whole of B1, and B2, which gives 3 canteens out of
 How I would write it: “The Guide says that, with smaller plates, ‘less food was left over in some and the same in others’”.
 
 **7. The link that opens.** A page of the network’s loading shows that the network has a page. It does not show that this page is the leaflet cited, or that the leaflet says what is attributed to it. A wrong link can open the home page or any other page.
-Evidence that refutes it: the note does not mention the only thing worth looking at, the title and the author of what opened, and it does not mention the sentence either. And a link can be wrong even if the work exists: in the 2023 study from the first reading, about a third of the links in the citations to real works were wrong. Having a link, or having it open something, does not check the citation.
+Evidence that refutes it: the note does not mention the only thing worth looking at, the title and the author of what opened, and it does not mention the sentence either. Having a link, or having it open something, does not check the citation.
+Some context: in the 2023 study from the first reading, few citations to real works came with a link, and about a third of those links did not lead to the cited work.
 How I would write it: “The link opens a page of the network’s. I still have to see whether it is that leaflet and look for the sentence”.
 
 ## The five right ones, and what supports them

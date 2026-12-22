@@ -1,5 +1,5 @@
 ---
-original: 723919a5f17f
+original: 2b51566443c1
 ---
 # A reference answer
 
@@ -33,7 +33,7 @@ original: 723919a5f17f
 
 **The most misleading ones are 2 and 6.** Both say 54, and neither figure is written in a document. 2 looks made up and comes out with four sums. 6 looks like a sum done with care: it is 45 plus a fifth of 45. But the rule asks for a fifth **of the spaces**, not of the bicycles. It is the third question: out of what total? If you put 56 because you rounded, that is valid too: almost one in every five is free. What is not valid is 54.
 
-The rule in E1 also has a condition, and here it is met: it is for a bike rack “that often fills up”. The 7 days without rain add up to 378 bicycles and none went over 60, so on at least 6 of the 10 days there were 30 or more.
+The rule in E1 also has a condition, and here it is met: it is for a bike rack “that often fills up”. The 7 days without rain add up to 378 bicycles and none went over 60. If only 5 of those days had reached 30, the total would be at most 5 × 60 + 2 × 29 = 358, which is not enough. So on at least 6 of the 10 days there were 30 or more.
 
 **For the ones that do not hold, taking out and replacing are both valid**, if what is left is supported and the association does not miss anything it needs to decide.
 

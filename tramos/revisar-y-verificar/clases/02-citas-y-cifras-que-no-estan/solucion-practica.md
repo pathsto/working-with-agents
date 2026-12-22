@@ -30,7 +30,7 @@ La [4] y la [5] dieron lo mismo en el buscador: nada. La diferencia está en el 
 
 **Las que más engañan son la 2 y la 6.** Las dos dicen 54, y ninguna de las dos cifras está escrita en un documento. La 2 parece inventada y sale con cuatro cuentas. La 6 parece una cuenta hecha con cuidado: es 45 más un quinto de 45. Pero la regla pide un quinto **de los lugares**, no de las bicicletas. Es la tercera pregunta: ¿sobre qué total? Si pusiste 56 porque redondeaste, también vale: queda libre casi uno de cada cinco. Lo que no vale es 54.
 
-La regla de E1 trae además una condición, y acá se cumple: es para un bicicletero «que se llena a menudo». Los 7 días sin lluvia suman 378 bicicletas y ninguno pasó de 60, así que en al menos 6 de los 10 días hubo 30 o más.
+La regla de E1 trae además una condición, y acá se cumple: es para un bicicletero «que se llena a menudo». Los 7 días sin lluvia suman 378 bicicletas y ninguno pasó de 60. Si solo 5 de esos días hubieran llegado a 30, el total sería como mucho 5 × 60 + 2 × 29 = 358, y no alcanza. Así que en al menos 6 de los 10 días hubo 30 o más.
 
 **En las que no se sostienen, sacar o reemplazar valen las dos**, si lo que queda está apoyado y la cooperadora no se pierde nada que necesite para decidir.
 
