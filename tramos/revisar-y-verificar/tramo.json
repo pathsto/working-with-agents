@@ -30,7 +30,8 @@
     },
     {
       "numero": 3,
-      "titulo": "Una lista de chequeo"
+      "titulo": "Una lista de chequeo",
+      "carpeta": "03-una-lista-de-chequeo"
     },
     {
       "numero": 4,

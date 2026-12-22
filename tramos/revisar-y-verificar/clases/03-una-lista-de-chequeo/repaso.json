@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. El registro de un servicio de ayuda por teléfono dice: «De los 40 llamados que se atendieron tarde, 30 fueron un lunes». Un resumen dice: «El 75 % de los llamados de los lunes se atiende tarde». ¿Qué hacés con la frase? Escribí cómo quedaría y qué dato falta para poder decir la otra.",
+      "respuesta_modelo": "La reemplazo. 30 de 40 da 75 %, pero es la parte de los llamados tardíos que cayó en lunes. Quedaría: «El 75 % de los llamados que se atendieron tarde fue un lunes». Para decir cuántos de los lunes se atienden tarde falta saber cuántos llamados hubo los lunes.",
+      "explicacion": "La cuenta está bien y contesta otra pregunta: el total son los llamados tardíos, no los llamados de los lunes. El error más común es rehacer la división, ver que da 75 y seguir. Lo que hay que mirar es el total que nombra la oración del registro y el que nombra la frase. En esta clase vas a escribir ese control para que lo pueda hacer otra persona."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una sociedad de fomento encarga el volante de una charla. En el encargo cuenta que entran 30 personas y que hay que inscribirse antes. Las condiciones de terminado son dos: «dice el día, la hora y el lugar del acta» y «entra en media hoja». Vuelve un volante que cumple las dos y no nombra la inscripción. ¿Qué hacés?",
+      "opciones": [
+        "Lo doy por terminado: las dos condiciones dan sí, y cambiar las reglas después de ver el resultado es hacer trampa",
+        "Lo corrijo y agrego una condición: «dice que hay que inscribirse antes, y cómo», porque el lugar es limitado",
+        "Lo corrijo y dejo las condiciones como están: la inscripción ya estaba en el encargo y fue un descuido de esta vez"
+      ],
+      "correcta": 1,
+      "explicacion": "Todas dan sí y algo importante está mal: falta una condición. Se arregla el volante y se escribe la condición que lo habría atrapado. La trampa es otra: cambiar una condición para que el resultado pase. Corregir y no anotar nada es el error más probable, porque el volante queda bien; pero el próximo se va a revisar con las mismas dos condiciones, y ninguna mira la inscripción."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El cuaderno de un taller dice: «Marzo: 12 bicicletas arregladas. Abril: 15. En abril se sumó Teo». Un resumen dice: «En abril se arreglaron 3 bicicletas más que en marzo». Buscás el número 3 en el cuaderno y no está. ¿Qué hacés con la frase?",
+      "opciones": [
+        "La uso y anoto la cuenta: 15 menos 12 da 3, y los dos números están en el cuaderno",
+        "La saco: el cuaderno no trae ese número, y una cifra que no está escrita no tiene apoyo",
+        "La completo con «porque se sumó Teo», así se entiende de dónde salen las 3 que se agregaron"
+      ],
+      "correcta": 0,
+      "explicacion": "Es una inferencia: sale de dos datos del cuaderno sin traer nada de afuera. Sacarla es el error más probable cuando alguien busca números sueltos: el 3 no aparece, y sin embargo la frase tiene apoyo. Agregar a Teo empeora el texto: el cuaderno dice que se sumó, no que las 3 bicicletas sean por eso. Tenelo a mano: una revisión también falla cuando tira lo que estaba bien."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "f592fe3d2b50",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. The log of a telephone helpline says: “Of the 40 calls that were answered late, 30 were on a Monday”. A summary says: “75% of Monday calls are answered late”. What do you do with the sentence? Write how it would read and what data is missing to be able to say the other one.",
+      "respuesta_modelo": "I replace it. 30 out of 40 is 75%, but it is the share of late calls that fell on a Monday. It would read: “75% of the calls that were answered late were on a Monday”. To say how many of the Monday calls are answered late, you need to know how many calls there were on Mondays.",
+      "explicacion": "The sum is right and answers another question: the total is the late calls, not the Monday calls. The most common mistake is to redo the division, see that it gives 75 and carry on. What you have to look at is the total named in the log’s sentence and the one named in the summary’s. In this class you are going to write that check so that someone else can do it."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A residents’ association asks for a leaflet for a talk. The request mentions that there is room for 30 people and that you have to sign up beforehand. There are two conditions for done: “it gives the day, time and place from the minutes” and “it fits on half a sheet”. A leaflet comes back that meets both and does not mention signing up. What do you do?",
+      "opciones": [
+        "I take it as done: both conditions are yes, and changing the rules after seeing the result is cheating",
+        "I correct it and add a condition: “it says that you have to sign up beforehand, and how”, because places are limited",
+        "I correct it and leave the conditions as they are: signing up was already in the request and this was a one-off slip"
+      ],
+      "explicacion": "They are all yes and something important is wrong: a condition is missing. You fix the leaflet and write the condition that would have caught it. The cheating is something else: changing a condition so that the result passes. Correcting it and noting nothing is the most likely mistake, because the leaflet ends up fine; but the next one will be reviewed with the same two conditions, and neither looks at signing up."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A workshop’s notebook says: “March: 12 bicycles repaired. April: 15. Teo joined in April”. A summary says: “In April 3 more bicycles were repaired than in March”. You look for the number 3 in the notebook and it is not there. What do you do with the sentence?",
+      "opciones": [
+        "I use it and note the sum: 15 minus 12 is 3, and both numbers are in the notebook",
+        "I take it out: the notebook does not give that number, and a figure that is not written has no support",
+        "I complete it with “because Teo joined”, so that it is clear where the 3 extra ones come from"
+      ],
+      "explicacion": "It is an inference: it comes from two pieces of data in the notebook without bringing in anything from outside. Taking it out is the most likely mistake when someone looks for loose numbers: the 3 does not appear, and yet the sentence has support. Adding Teo makes the text worse: the notebook says that Teo joined, not that the 3 bicycles are down to that. Keep it in mind: a review also fails when it throws out what was right."
+    }
+  }
+}

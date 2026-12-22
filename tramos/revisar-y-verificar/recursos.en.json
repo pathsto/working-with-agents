@@ -1,5 +1,5 @@
 {
-  "original": "0f1c6aba82e8",
+  "original": "eb450f6b50c1",
   "recursos": {
     "nist-genai": {
       "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
@@ -40,6 +40,18 @@
     "a3-alucinaciones": {
       "titulo": "Reduce hallucinations",
       "por_que": "What you can ask a model for so that there are fewer unsupported claims: that it may say “I don’t know”, that it works with quotes from the document and that it withdraws what it cannot back up. It makes clear that none of this eliminates them."
+    },
+    "degani-listas": {
+      "titulo": "Human Factors of Flight-Deck Checklists: The Normal Checklist",
+      "por_que": "A study of how checklists are used in aircraft cockpits and why they are sometimes answered without looking. It is about pilots, not texts: take the idea of answering with what you see. The full report can be downloaded for free from that page."
+    },
+    "oms-lista-cirugia": {
+      "titulo": "Implementation Manual: WHO Surgical Safety Checklist",
+      "por_que": "The manual for the surgical checklist. The pages on how to modify it explain why it has to be brief and be tried out on a small scale. It is meant for operating room teams: its numbers are not a rule for other checklists."
+    },
+    "goncalves-listas-codigo": {
+      "titulo": "Do explicit review strategies improve code review performance? Towards understanding the role of cognitive load",
+      "por_que": "An experiment with 70 programmers who reviewed code with a checklist, with a guided checklist or with nothing. The results were mixed, and the authors say so. It is about code and people with little experience in reviewing: it does not carry over just like that to other texts."
     }
   }
 }

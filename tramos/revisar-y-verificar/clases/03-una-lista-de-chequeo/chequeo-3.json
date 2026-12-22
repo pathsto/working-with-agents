@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso A. El paso 1 dice: «Recorré el registro. Por cada aviso, fecha o pedido, copiá la frase de la hoja que lo cuenta». Norma miró solo la parte «Avisos», y el cambio de horario estaba en «Varios». ¿Qué cambiás?",
+      "opciones": [
+        "El paso 1: «Recorré el registro entero, con todas sus partes. Por cada cosa que cambie lo que alguien hace, copiá la frase…»",
+        "La cantidad de pasos: sumo un sexto, «Horario: comprobá que la hoja diga el horario del mes que viene y que sea el del registro»",
+        "Nada en la lista: el paso ya decía «recorré el registro». Le explico a Norma que tenía que mirar también la parte «Varios»"
+      ],
+      "correcta": 0,
+      "explicacion": "Se escapó, y hay un paso que tendría que haberlo atrapado: se corrige ese. Norma leyó «aviso» como el nombre de una parte, y es una lectura razonable. Explicárselo es el error más probable, porque funciona con ella: la próxima persona va a leer lo mismo. Un paso para el horario arregla este caso y deja sin mirar lo próximo que alguien anote en «Varios»."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso B. Norma marcó una frase que dice lo mismo que la nota de la veterinaria con otras palabras. El paso 2 dice: «Copiá la oración entera del registro. Anotá qué cambia o qué falta en la hoja». ¿Qué hacés?",
+      "opciones": [
+        "Dejo el paso como está: marcar de más no le hace mal a nadie, y mirar dos veces una frase siempre suma",
+        "Saco el paso 2: si marca frases que están bien, no se puede confiar en lo que marca cuando están mal",
+        "Aclaro en el paso qué cuenta: «Anotá si cambia quién, cuántos, qué pasó o con qué condición. Otras palabras no importan»"
+      ],
+      "correcta": 2,
+      "explicacion": "Marcó de más, y la causa está en el paso: «qué cambia» incluye las palabras. Decir qué cambios cuentan lo arregla. Dejarlo igual es el error más probable, porque una marca de más parece gratis. Una sola casi lo es. Si pasa en cada hoja, quien revisa empieza a saltearse las marcas del paso 2, y entre ellas van a estar las que importan. Sacarlo tira el único paso que encontraba la frase cortada de la veterinaria y las chapas."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso C. El agradecimiento a la ferretería coincide con el registro, y el registro estaba mal. ¿Qué le cambiás a la lista? ¿Qué arreglás? ¿Qué puede decir la comisión, y qué no, cuando la hoja pasa los cinco pasos?",
+      "respuesta_modelo": "A la lista no le cambio nada: compara la hoja con el registro, y eso lo hizo bien. Corrijo el registro y la hoja, y le aviso al corralón. Cuando la hoja pasa los cinco pasos, la comisión puede decir que la lista no encontró diferencias con el registro ni datos de personas sin permiso. No puede decir que todo sea verdad ni que no haya errores de otro tipo.",
+      "explicacion": "No se escapó un error que la lista buscara: el problema está en la fuente. Es lo que viste con las etiquetas: una frase puede tener apoyo y ser falsa. El error más común es agregar «confirmar cada dato con la persona que lo dio»: suena bien, y nadie va a llamar a todos cada mes. Si los errores del registro se repitieran, convendría mirar cómo se anota ahí. Otra respuesta válida es llamar a quien donó algo antes de nombrarlo, si esos agradecimientos importan mucho y son pocos."
+    }
+  ]
+}

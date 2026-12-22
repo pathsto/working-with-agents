@@ -1,0 +1,28 @@
+{
+  "original": "5e7d6a1774c4",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Every week an agent summarises for you the notice of your group’s meeting. Last week the summary said it was on Tuesday, and it was on Thursday. You want to note a step so that it does not happen again, and that someone else can use. Which one do you note?",
+      "opciones": [
+        "“Read the summary carefully and confirm that the day of the meeting is the right one”",
+        "“Check that the summary has the meeting on Thursday, and correct it if it says Tuesday”",
+        "“Copy the day of the meeting from the notice and put it next to the one the summary gives”"
+      ],
+      "explicacion": "The third says what to look at, what to do and what is left noted, and it works any week. The first is the most likely mistake: it sounds responsible, but it does not say what to confirm it against, and the person reviewing can read “Tuesday” very carefully. The second fixes last week: if the next meeting is on a Tuesday, the step makes you correct something that was right."
+    },
+    "c1-2": {
+      "enunciado": "Go back to the shelter. Three people reviewed the April sheet and left a note about the 90,000 pesos on food. The log says: “Food: 90,000 pesos in March, 130,000 in April”. Which one lets someone else see the error without doing all the work again?",
+      "opciones": [
+        "“The figure is in the log, on the food line. I looked at it twice and it matches”",
+        "“It says 90,000. Log: ‘90,000 pesos in March’. The sheet is the April one”",
+        "“It seems little money for a month of food. Someone should look at it again”"
+      ],
+      "explicacion": "The second copies what was seen, and the wrong month is in plain sight even if the person who noted it did not notice. The first is a tick with more words: it assures you that they looked, and does not show what. It is the most likely mistake, because “twice” is reassuring. The third is right to be suspicious, but does not say what is in the log: someone else has to start from scratch."
+    },
+    "c1-3": {
+      "enunciado": "Write a step that would have caught E5: the sheet said “The council is giving us the metal sheets for the roof” and the log, “We asked the council for the metal sheets for the roof. It has not answered yet”. It has to work for any month’s sheet. Mark its three parts and write what would have been noted in May.",
+      "respuesta_modelo": "“For each sentence that tells what someone said, did or is going to do (where), look for the whole sentence in the log and copy it (what to do). Note what changes or what is missing in the sheet (what to note)”. In May: “Log: ‘We asked the council for the metal sheets for the roof. It has not answered yet’. The sheet says ‘is giving us’. It does not match: we asked, and there is no answer”.",
+      "explicacion": "There are many good wordings. Look at three things. That it does not name the metal sheets or the council: that way it would work only once. That it asks you to copy the sentence, because with “see if it is true” someone finds the words “metal sheets” in the log and carries on. And that the note shows both versions. The most common mistake is to write “confirm with the council”: it may be needed for something else, but here the log already said that there was no answer."
+    }
+  }
+}

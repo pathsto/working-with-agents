@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Volvé al refugio, con la versión 1 de la lista. Aparece otro error en una hoja vieja: decía «Hoy viven en el refugio 14 perros», y el registro decía «Hoy viven en el refugio 14 animales: 9 perros y 5 gatos». El paso 3 pide copiar, por cada cifra, la oración del registro, y anotar de qué es, sobre qué total y de qué mes. ¿Qué hacés con la lista?",
+      "opciones": [
+        "Agrego un paso 5, «Perros y gatos: comprobá que cada número sea del animal que dice la hoja»",
+        "La dejo igual: el paso 3 ya obliga a copiar la oración y a anotar de qué es la cifra",
+        "Agrego en el paso 3 «si la cifra es de perros, comprobá que no sea de perros y gatos juntos»"
+      ],
+      "correcta": 1,
+      "explicacion": "Al copiar «14 animales: 9 perros y 5 gatos» y anotar de qué es, el error queda a la vista. Ya lo atrapa otro paso, así que la lista no crece. Agregar un paso es lo más tentador: hubo un error y parece que hay que responder con algo. Meterlo adentro del paso 3 es lo mismo, más escondido: el paso se hace largo y habla de un solo caso. Un error nuevo primero se prueba con la lista que ya tenés."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "La hoja que contaba quién adoptó a Luna, con nombre y teléfono, coincide con el registro. ¿Alguno de los cuatro pasos la marca? ¿Entra un paso nuevo, se junta con otro o queda afuera? Si entra, escribilo.",
+      "respuesta_modelo": "Ninguno la marca. La frase está en el registro, así que el paso 2 da que coincide. El teléfono es un número y el paso 3 también lo encuentra. No falta nada y no hay ninguna causa. Entra un paso aparte, porque no se contesta comparando con la misma oración: hay que mirar si hay permiso. «Personas. Por cada nombre, teléfono o dirección de alguien, anotá dónde dice que aceptó que se publique. Si no está, sacalo».",
+      "explicacion": "Los cuatro pasos preguntan si la hoja respeta el registro, y esta lo respeta. El problema es otro: el dato es verdadero y no tenía que salir. El error más común es dejarlo afuera porque «no es un error del agente». La lista no busca culpables: busca lo que no querés que se publique. Y pesa más que otros, porque no se puede deshacer. Fijate también en qué se anota: dónde está el permiso, no «tiene permiso»."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "La hoja se imprime en diez minutos. Llegás a hacer dos de los pasos, no todos. ¿Qué hacés?",
+      "opciones": [
+        "Paso todos por arriba, sin anotar: así por lo menos cada parte de la hoja tuvo una mirada",
+        "Hago los dos más cortos, que son los que seguro termino, y mando la hoja como revisada",
+        "Hago enteros los que evitan que alguien haga algo equivocado, y aviso cuáles no se hicieron"
+      ],
+      "correcta": 2,
+      "explicacion": "Dos pasos hechos de verdad encuentran más que todos hechos de memoria, y conviene que sean los de los errores más graves: por eso van primero. Avisar cuáles faltan deja que otra persona decida si se imprime igual. Pasarlos todos por arriba es el error más probable, porque parece repartir el riesgo. Es lo que pasó en abril: una mirada, una tilde y un número del mes anterior. Mandarla como revisada le dice a la comisión algo que no pasó."
+    }
+  ]
+}

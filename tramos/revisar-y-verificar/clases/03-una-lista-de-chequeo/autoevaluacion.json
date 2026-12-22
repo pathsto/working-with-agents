@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Te vas de viaje y alguien te cuida las plantas. Le das a un agente tu lista, con el riego de cada una, y te arma las indicaciones para dejar en la heladera. La última vez no nombraban el helecho, y se secó. ¿Qué paso escribís para revisar las próximas?",
+      "opciones": [
+        "«Por cada planta de mi lista, copiar la línea de las indicaciones que la nombra»",
+        "«Por cada planta de las indicaciones, copiar la línea de mi lista que la nombra»",
+        "«Por cada línea de las indicaciones, anotar si falta algo que haya que aclarar»"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo que falta se encuentra saliendo de donde está completo: tu lista. Al llegar al helecho no vas a tener línea para copiar. El segundo es el error más probable, porque compara los mismos dos papeles. Pero sale de las indicaciones: encuentra un riego mal puesto o una planta inventada, y termina sin haber pasado por el helecho. El tercero también arranca en lo que ya está escrito, y deja librado a la memoria lo que falta."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una biblioteca revisa con una lista las reseñas que arma un agente. Empezó con 5 pasos y ya tiene 19, uno por cada error que apareció. Revisar lleva 40 minutos. La semana pasada se escapó un autor equivocado, con el paso «Autor» marcado con una tilde. ¿Qué hacés con la lista?",
+      "opciones": [
+        "Dejo los 19 pasos, porque cada uno salió de un error que pasó de verdad, y pido que nadie marque uno sin haberlo hecho",
+        "Dejo los 5 pasos originales, que son los que funcionaban, y reviso los otros 14 solo cuando sobre el tiempo",
+        "Junto los que miran lo mismo, saco los que no evitan ningún daño, y en los que quedan pido copiar lo que se vio"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay dos problemas. La lista es tan larga que se marca de corrido, y la tilde no muestra qué se miró. La tercera ataca los dos. La primera es la más tentadora, porque todos los pasos tienen una buena razón. Pero que un error haya pasado no alcanza para que tenga su propio paso, y pedir más cuidado no cambia lo que la lista permite. Volver a los 5 primeros elige por antigüedad: entre los 14 puede estar el más grave."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una cooperativa revisa los avisos de cortes de agua que redacta un agente. Un paso dice: «Horas: el aviso tiene que decir las mismas que el parte de la cuadrilla». El parte dice: «Corte desde las 9. Dura 4 horas». El aviso dice: «Habrá corte de 9 a 13», y quien revisó lo marcó: «las 13 no figuran en el parte». ¿Qué hacés?",
+      "opciones": [
+        "Cambio el aviso a «desde las 9, dura 4 horas», así dice las mismas horas que el parte y pasa el control",
+        "Dejo el aviso y corrijo el paso: «copiá la hora del parte, o escribí la cuenta que lleva a la del aviso»",
+        "Dejo el aviso y saco el paso: marcó como error una hora correcta, y así no ayuda a quien tiene que revisar"
+      ],
+      "correcta": 1,
+      "explicacion": "9 más 4 da 13: el aviso está bien y el paso marcó de más, porque solo acepta lo que está escrito igual. Se corrige el paso. Cambiar el aviso es el error más probable, porque también queda correcto. Pero no arregla nada: el próximo aviso con una cuenta bien hecha se va a volver a marcar, y a los vecinos «de 9 a 13» les ahorra calcular. Sacar el paso deja las horas sin revisar, y en un corte de agua son lo que más importa."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé al refugio. Este mes alguien propone que la lista la pase el mismo agente que escribió la hoja: le dan los cinco pasos y devuelve la hoja junto con las anotaciones. Las de los pasos 2 a 5 traen oraciones del registro entre comillas. La del paso 1 dice: «No falta nada». Todo coincide. Antes de razonar, anotá si publicarías la hoja. Después decí para qué te sirven esas anotaciones, qué hacés vos con cada paso y qué evidencia te haría cambiar de idea. (Es ficticio.)",
+      "respuesta_modelo": "No la publico todavía. Las anotaciones me sirven para ir rápido: cada oración entre comillas me dice qué buscar en el registro. En los pasos 2, 3 y 4 abro el registro, busco cada oración, veo que esté entera y la comparo yo con la hoja. En el paso 5 busco dónde está el permiso. El paso 1 lo hago de nuevo, recorriendo el registro: «No falta nada» no trae nada para comprobar. Si tengo poco tiempo, empiezo por ese. Me haría confiar más que, durante varios meses, mi revisión y la del agente encontraran lo mismo. Me haría confiar menos una sola oración que no esté en el registro o que esté cortada.",
+      "explicacion": "Cambió quién pasa la lista: ahora es quien escribió el texto. Las oraciones copiadas ayudan, porque se comprueban en segundos, pero también las escribió el agente. El error más común es publicar porque hay oraciones y no tildes. Otro es descartar todo y perder el tiempo que ahorran. El paso 1 es distinto de los demás: cuando algo falta, no hay ninguna oración para mostrar, y «no falta nada» es una tilde. Si tu primera impresión fue publicarla, anotá qué te hizo cambiar."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un texto dice: «La mayoría de las familias pidió cambiar el horario por el transporte (Cooperadora, *Informe de la encuesta*, 2022)». Encontrás el informe: es de 2023 y hay una sola edición. Dice: «Contestaron 30 de las 200 familias. De esas 30, 18 pidieron cambiar el horario. No preguntamos el motivo». ¿Cómo queda la frase?",
+      "opciones": [
+        "«La mayoría de las familias pidió cambiar el horario (Cooperadora, *Informe de la encuesta*, 2023)»",
+        "«18 de las 30 familias que contestaron pidieron cambiar el horario (Cooperadora, *Informe de la encuesta*, 2023)»",
+        "La saco con su cita: el año está mal y el motivo no figura, así que el informe no apoya nada de lo que dice"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay tres problemas de distinto tipo. El año es un dato mal de una obra que existe: se corrige. El motivo es una causa que el informe dice que no preguntó: se saca. Y «la mayoría de las familias» cambia el total: 18 es más de la mitad de las 30 que contestaron, no de las 200. La primera opción es el error más probable: arregla dos, y la frase ya parece revisada. Sacar todo tira un dato con apoyo. Encontrar un problema no termina la revisión de esa frase."
+    }
+  ]
+}

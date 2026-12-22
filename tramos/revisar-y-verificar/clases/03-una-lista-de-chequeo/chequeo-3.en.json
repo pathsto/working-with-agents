@@ -1,0 +1,28 @@
+{
+  "original": "7ffe569247c2",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Case A. Step 1 says: “Go through the log. For each notice, date or request, copy the sentence in the sheet that tells it”. Norma looked only at the “Notices” part, and the change of hours was in “Other”. What do you change?",
+      "opciones": [
+        "Step 1: “Go through the whole log, with all its parts. For each thing that changes what someone does, copy the sentence…”",
+        "The number of steps: I add a sixth, “Hours: check that the sheet gives next month’s hours and that they are the ones in the log”",
+        "Nothing in the list: the step already said “go through the log”. I explain to Norma that the “Other” part had to be looked at too"
+      ],
+      "explicacion": "It got past, and there is a step that should have caught it: that one is corrected. Norma read “notice” as the name of a part, and it is a reasonable reading. Explaining it to Norma is the most likely mistake, because it works with Norma: the next person will read the same thing. A step for the hours fixes this case and leaves unchecked the next thing someone writes down under “Other”."
+    },
+    "c3-2": {
+      "enunciado": "Case B. Norma flagged a sentence that says the same as the vet’s note in other words. Step 2 says: “Copy the whole sentence from the log. Note what changes or what is missing in the sheet”. What do you do?",
+      "opciones": [
+        "I leave the step as it is: flagging wrongly does nobody any harm, and looking at a sentence twice always helps",
+        "I take out step 2: if it flags sentences that are right, you cannot trust what it flags when they are wrong",
+        "I make clear in the step what counts: “Note whether who, how many, what happened or under what condition changes. Other words do not matter”"
+      ],
+      "explicacion": "It flagged wrongly, and the cause is in the step: “what changes” includes the words. Saying which changes count fixes it. Leaving it as it is is the most likely mistake, because one flag too many seems free. A single one almost is. If it happens on every sheet, the person reviewing starts to skip step 2’s flags, and the ones that matter will be among them. Taking it out throws away the only step that found the vet’s cut quote and the metal sheets."
+    },
+    "c3-3": {
+      "enunciado": "Case C. The thank-you to the hardware shop matches the log, and the log was wrong. What do you change in the list? What do you fix? What can the committee say, and what can it not say, when the sheet passes all five steps?",
+      "respuesta_modelo": "I change nothing in the list: it compares the sheet with the log, and it did that well. I correct the log and the sheet, and I let the builders’ yard know. When the sheet passes all five steps, the committee can say that the list found no differences from the log and no data about people without permission. It cannot say that everything is true or that there are no errors of another type.",
+      "explicacion": "No error that the list was looking for got past: the problem is in the source. It is what you saw with the labels: a sentence can have support and be false. The most common mistake is to add “confirm each piece of data with the person who gave it”: it sounds good, and nobody is going to call everyone every month. If errors in the log were repeated, it would be worth looking at how things are written down there. Another valid answer is to call whoever donated something before naming them, if those thank-yous matter a lot and are few."
+    }
+  }
+}
