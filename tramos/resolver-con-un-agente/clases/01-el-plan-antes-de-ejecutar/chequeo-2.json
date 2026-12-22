@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de los coros, la fila del cuaderno de avisos. ¿Qué paso se ocupa y qué cambiaste?",
+      "opciones": [
+        "Ninguno. Agrego uno al principio, a mi nombre: paso los cambios del cuaderno a la planilla antes de que la lea",
+        "Ninguno, y no hace falta: si al agente le falta un dato para poner las horas, me lo va a preguntar",
+        "Ninguno. Agrego uno al final: con el programa impreso y publicado, lo comparo con el cuaderno"
+      ],
+      "correcta": 0,
+      "explicacion": "El agente no sabe que el cuaderno existe. La planilla tiene una hora para cada coro, así que no nota que falte nada y no tiene qué preguntar. Ese es el error más probable: confiar en que lo que falta se va a notar. El paso del final encuentra el problema, pero con los 300 programas pagados. Si anotaste que se lo pasás a Elsa para que lo haga, o que le dictás los cambios al agente antes de la grilla, también vale."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente presenta el plan para traducir el folleto de un museo. Hiciste el recorrido: cada condición y cada fuente tiene su paso, y hay un control antes de imprimir que dice qué se compara. Una compañera dice: «Sumale dos revisiones más y un paso de análisis, así queda más completo». ¿Qué hacés?",
+      "opciones": [
+        "Le pido al agente que mejore el plan y uso la versión nueva: siempre puede aparecer algo que se nos pasó",
+        "Agrego las dos revisiones: en el peor de los casos no encuentran nada, y revisar de más no hace daño",
+        "Lo dejo como está, y le pregunto a ella qué condición o qué fuente quedó sin cubrir"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada cambio nombra lo que lo pide. Si ella encuentra una condición sin paso, se agrega; si no, el plan ya está. Revisar de más sí cuesta: son minutos tuyos, y sin decir qué se compara, esas revisiones no encuentran nada en particular. La primera opción suena abierta, pero cambia un plan que ya recorriste por uno que habría que recorrer de nuevo. El error más probable es creer que una revisión que no cambia nada no sirvió."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un taller de cerámica le encarga a un agente las publicaciones de sus piezas. Condiciones: (a) cada publicación tiene foto, precio y medidas en centímetros; (b) no aparece ninguna pieza ya vendida; (c) quedan en borrador. Fuentes: la planilla de piezas, con precio y medidas; la carpeta de fotos; y el cuaderno de ventas, de papel. El plan: 1. Leo la planilla y anoto el nombre y el precio de cada pieza. 2. Busco la foto de cada una en la carpeta. 3. Escribo las publicaciones. 4. Las dejo en borrador. ¿Qué falta y cómo lo agregarías?",
+      "respuesta_modelo": "Faltan dos cosas. Las medidas, de la condición (a): el paso 1 anota nombre y precio, y nada más. Se arregla ahí mismo: «nombre, precio y medidas en centímetros». Y las piezas vendidas, de la condición (b): ningún paso mira el cuaderno, y el agente no lo ve. Agrego un paso mío al principio: marco en la planilla las piezas vendidas según el cuaderno. Y en el paso 1 agrego que deje afuera las marcadas. La (c) está cubierta por el paso 4.",
+      "explicacion": "Lo de las medidas se ve al comparar el paso 1 con la condición. Lo de las vendidas se ve al preguntar quién mira el cuaderno. El error más común es encontrar uno solo y dar el recorrido por terminado. El otro es agregar «revisar que no haya vendidas» como paso del agente: no puede hacerlo sin el cuaderno. Si además pusiste un control de los borradores antes de publicarlos, está bien, aunque publicar no es parte de este encargo."
+    }
+  ]
+}

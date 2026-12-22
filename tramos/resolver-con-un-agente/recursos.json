@@ -1,6 +1,17 @@
 {
   "recursos": [
     {
+      "id": "he-plan",
+      "titulo": "Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant",
+      "autor": "Gaole He, Gianluca Demartini y Ujwal Gadiraju, CHI 2025",
+      "url": "https://arxiv.org/abs/2502.01390",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio con 248 personas y un agente que primero muestra un plan y después lo ejecuta. Ayuda a ver qué se gana al revisar el plan y qué no. Fue una simulación con un modelo anterior a los de hoy: tomá las fallas que describe, no los porcentajes.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "a1-agentes",
       "titulo": "Building effective agents (2024)",
       "autor": "Erik S. y Barry Zhang, Anthropic",
@@ -20,6 +31,17 @@
       "idioma": "en",
       "por_que": "En inglés. La unidad 1 explica el ciclo de un agente: pensar, actuar y observar. Parte del curso supone programar; para este tramo alcanza con la explicación del ciclo.",
       "tipo": "curso",
+      "revisado": null
+    },
+    {
+      "id": "o1-guia",
+      "titulo": "A Practical Guide to Building AI Agents (2026)",
+      "autor": "OpenAI",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Una guía de proveedor para armar agentes. Para este tramo, la parte sobre cuándo tiene que intervenir una persona: al pasar un límite de intentos y antes de acciones delicadas o irreversibles. No hace falta programar.",
+      "tipo": "documento",
       "revisado": null
     }
   ]

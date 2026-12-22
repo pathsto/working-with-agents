@@ -1,6 +1,10 @@
 {
-  "original": "0b48a4e1af14",
+  "original": "f29f2272e300",
   "recursos": {
+    "he-plan": {
+      "titulo": "Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant",
+      "por_que": "A study with 248 people and an agent that first shows a plan and then carries it out. It helps you see what is gained by reviewing the plan and what is not. It was a simulation with a model older than today’s: take the failures it describes, not the percentages."
+    },
     "a1-agentes": {
       "titulo": "Building effective agents (2024)",
       "por_que": "It distinguishes workflows, which follow predefined paths, from agents, which decide their own steps, and recommends starting with the simplest option. Written for people who build systems: take the distinction and the costs."
@@ -8,6 +12,10 @@
     "hf-agentes": {
       "titulo": "Hugging Face Agents Course, Unit 1: Introduction to Agents",
       "por_que": "Unit 1 explains an agent’s cycle: think, act and observe. Part of the course assumes programming; for this stage the explanation of the cycle is enough."
+    },
+    "o1-guia": {
+      "titulo": "A Practical Guide to Building AI Agents (2026)",
+      "por_que": "A provider’s guide to building agents. For this stage, the part on when a person has to step in: when a limit on attempts is exceeded and before sensitive or irreversible actions. You do not need to program."
     }
   }
 }

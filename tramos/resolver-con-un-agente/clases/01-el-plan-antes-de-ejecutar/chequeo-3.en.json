@@ -1,0 +1,28 @@
+{
+  "original": "67bf4483b323",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The choirs’ case, the shortcut. The agent suggests joining checks B and C into one, after printing and publishing. What did you decide?",
+      "opciones": [
+        "No: the check of the draft goes before the print shop, because afterwards it no longer changes it",
+        "Yes: it is the same comparison, done only once and with both versions in front of you",
+        "Yes, if it first publishes on the page and only then sends the order to the print shop"
+      ],
+      "explicacion": "The two checks look at similar things at different times. B is there so that a mistake does not reach the paper. The second option is right that it saves a round and overlooks what happens in between. The third changes the order of the two actions, and the check still comes after both. You had to ask what could still be fixed by the time the check arrives."
+    },
+    "c3-2": {
+      "enunciado": "The choirs’ case, the approved plan. The timetable is ready, and a colleague says that check A is unnecessary because everyone went over the plan together. What did you answer?",
+      "opciones": [
+        "That they are right: the plan already says that each choir goes at a time when it can sing, and the agent followed it",
+        "That I am doing it: we reviewed the steps, and nobody has looked yet at whether the times in this timetable are right",
+        "That I am doing it, and that we should also review the whole plan again before going on to the next step"
+      ],
+      "explicacion": "When the plan was approved, the timetable did not exist. What was reviewed was that there was a step for the times, not the times. The most likely mistake is the first option: it takes what the plan promises as if it had already been done. The third adds work without a reason: nothing shows that the plan is wrong. It is enough to compare the timetable with the spreadsheet."
+    },
+    "c3-3": {
+      "enunciado": "The choirs’ case, the 35 minutes. Today you have 35 minutes and tomorrow another 35. The print shop has to receive the order tomorrow night. Your steps are: the notebook, 10; check A, 15; check B, 15; confirming the print shop, 5; check C, 5. How do you share them out and what would you not take out?",
+      "respuesta_modelo": "Today, the notebook and check A: 25 minutes. The work stops at a check, with the timetable compared. Tomorrow, check B, the print shop and check C: another 25. Before going on tomorrow, I ask Elsa whether she has written down anything new. I would not take out B, because after the print shop there is no fixing it. Nor the notebook, because nobody else takes care of that.",
+      "explicacion": "The 50 minutes fit in two days, if the break falls after comparing and not halfway through. The most common mistake is taking out a check so that everything fits today. Another way out that works is handing B to Elsa, if she can see the timetable and the spreadsheet. If you thought of leaving C for another time, it is the one that costs least to delay, because the page can be corrected; but in the meantime people are reading it."
+    }
+  }
+}

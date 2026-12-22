@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente de una inmobiliaria va a hacer dos cosas: cambiar el orden de las fotos en una planilla que guarda versiones, y aceptar por mail la oferta de un comprador. Querés una sola pausa. ¿Dónde?",
+      "opciones": [
+        "Antes de aceptar la oferta: el comprador la lee y actúa, y otro mail después no lo vuelve atrás",
+        "Antes de cambiar las fotos: son muchas, y un error de orden es más fácil de cometer que uno en un mail",
+        "Después de las dos: con todo hecho se ve mejor si algo salió mal, y las dos cosas quedan registradas"
+      ],
+      "correcta": 0,
+      "explicacion": "La planilla vuelve a su versión anterior. El mail aceptado ya lo leyó alguien que puede señar, viajar o rechazar otra casa. El error más probable es elegir por lo fácil que es equivocarse: también cuenta si se puede volver. Que quede registrado permite saber qué pasó, no deshacerlo. En esta clase vas a buscar esa acción en un plan, antes de que nada empiece."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un vivero le encarga a un agente los carteles de 40 plantas, a partir de una lista con nombre y riego. ¿Cuál de estas condiciones de terminado se contesta con sí o no?",
+      "opciones": [
+        "Los carteles son claros y le sirven a cualquier persona que visite el vivero",
+        "Los carteles tienen toda la información importante sobre el riego de cada planta",
+        "Hay un cartel por cada planta de la lista, y el riego es el que figura en ella"
+      ],
+      "correcta": 2,
+      "explicacion": "La última se comprueba con los carteles en una mano y la lista en la otra. Las otras dos dependen de quién mire: «claros» para quién, «importante» según qué. La segunda es la más tentadora, porque habla del riego, pero no dice cuál es el correcto. En esta clase vas a usar las condiciones para descubrir qué paso le falta a un plan."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente pasó a una tabla los turnos de un consultorio y escribió al final: «Comparé los 25 turnos con la agenda y coinciden». Vas a usar la tabla mañana. ¿Qué hacés?",
+      "opciones": [
+        "La uso: dice cuántos comparó y con qué, y eso es lo que tiene que decir una revisión",
+        "Abro la agenda y comparo la tabla con ella, turno por turno, antes de usarla",
+        "Le pido que haga la comparación otra vez y que me cuente qué encontró en cada turno"
+      ],
+      "correcta": 1,
+      "explicacion": "La frase es una afirmación más, escrita por quien hizo la tabla. Se contrasta con la agenda. El error más probable es la primera opción: la frase está bien armada, y por eso convence, pero no muestra la comparación. Pedirla de nuevo suma detalle, no una mirada distinta. En esta clase vas a decidir en qué momento del trabajo hacés esa comparación."
+    }
+  ]
+}

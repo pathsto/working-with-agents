@@ -1,0 +1,136 @@
+{
+  "id": "resolver-con-un-agente/01",
+  "titulo": "El plan antes de ejecutar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo Herramientas y permisos: distinguir lo que se deshace de lo que no, y poner la pausa donde un error no tiene vuelta atrás.",
+    "Del tramo Pedir trabajo claro: escribir condiciones de terminado que se contestan con sí o no.",
+    "Del tramo Revisar y verificar: comparar una afirmación con su fuente antes de darla por buena."
+  ],
+  "entender": [
+    "Qué tiene que decir cada paso de un plan para que se pueda revisar: qué hace, de dónde saca lo que usa y qué deja.",
+    "Por qué un plan prolijo puede estar incompleto, y por qué lo que falta se busca desde las condiciones y las fuentes y no releyendo.",
+    "Dónde va un punto de control, cuántos minutos tuyos pide el plan y por qué aprobarlo no reemplaza revisar lo hecho."
+  ],
+  "construir": {
+    "que": "El plan de una tarea tuya, escrito antes de empezar: los pasos con quién los hace, de dónde sacan lo que usan y qué dejan; los controles; lo que no se deshace, y tus minutos.",
+    "comprobar": "Sacá un paso a propósito y dale el plan a otra persona con las condiciones de terminado y las fuentes, para ver si encuentra lo que falta. Contrastá además tu plan de las remeras con la solución. Si una condición o una fuente no tiene ningún paso, si un control no dice qué se compara con qué, o si el control de algo que no se deshace llega después, el plan está mal hecho aunque la tarea salga bien."
+  },
+  "objetivos": [
+    "Revisar cada paso de un plan con tres preguntas, y partir o precisar los que no se pueden revisar",
+    "Encontrar lo que le falta a un plan recorriendo las condiciones de terminado y las fuentes",
+    "Ubicar puntos de control antes de lo que no se deshace y antes de que un error se copie, y escribir qué se compara con qué",
+    "Corregir un plan solo con cambios que una condición o una fuente pide, y estimar cuántos minutos tuyos lleva"
+  ],
+  "requiere": [
+    "herramientas-y-permisos/02"
+  ],
+  "minutos": 210,
+  "bibliografia": [
+    {
+      "ref": "he-plan",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen el paso que juntaba dos operaciones, la confianza en planes que se veían bien y los números sobre planes buenos con resultados equivocados. Alcanza con el resumen y las secciones 5.2.2, 5.3.3 y 6.1."
+    },
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale cómo trabaja un agente: planifica, actúa y puede detenerse en puntos de control para que una persona opine. Leé la parte titulada «Agents»."
+    },
+    {
+      "ref": "o1-guia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale el consejo de que una persona intervenga en las acciones delicadas, irreversibles o de mucho impacto. Leé la parte sobre intervención humana."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El plan de los coros (10 min)",
+      "texto": "Caso propio y ficticio. Organizás un encuentro de 8 coros, un sábado de 16 a 20. Le encargás el programa a un agente: que lo arme, mande a imprimir 300 y lo publique en la página. Cada coro tiene que figurar una vez, con su nombre bien escrito y en una hora en la que puede. Los coros se anotaron en una planilla, que el agente puede leer. Los cambios que avisan por teléfono los anota Elsa en un cuaderno de papel, que el agente no ve. La imprenta empieza apenas recibe el pedido, cobra y no devuelve. Le pediste los pasos antes de que empezara, y contestó: 1. Leo la planilla y hago la lista de los coros, con su duración y su horario posible. 2. Ordeno los coros y le pongo una hora a cada uno, con 5 minutos entre medio. 3. Escribo el programa, con un diseño atractivo. 4. Mando 300 ejemplares a la imprenta y lo publico en la página. 5. Reviso que no haya errores. Escribí en un papel qué le contestás: si puede empezar así o qué cambiarías, y por qué. Anotá también qué paso te da más confianza y cuál menos. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de lo anterior (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Un plan que se pueda revisar (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El almuerzo, el menú y las invitaciones (7 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Lo que el plan no dice (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El cuaderno, el folleto y las piezas (7 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Dónde se comprueba (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El atajo, el plan aprobado y los 35 minutos (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Revisá el plan antes de que empiece (85 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate qué quedaría sin mirar si alguien la siguiera tal cual, y si todavía se podría arreglar.",
+      "titulo": "Las notas de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (22 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (20 min)"
+    }
+  ]
+}

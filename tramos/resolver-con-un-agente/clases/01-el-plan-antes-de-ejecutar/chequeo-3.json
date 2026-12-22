@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de los coros, el atajo. El agente propone juntar los controles B y C en uno solo, después de imprimir y publicar. ¿Qué decidiste?",
+      "opciones": [
+        "Que no: el control del borrador va antes de la imprenta, porque después ya no la cambia",
+        "Que sí: es la misma comparación, hecha una sola vez y con las dos versiones a la vista",
+        "Que sí, si primero publica en la página y recién después manda el pedido a la imprenta"
+      ],
+      "correcta": 0,
+      "explicacion": "Los dos controles miran cosas parecidas en momentos distintos. El B está para que un error no llegue al papel. La segunda opción acierta en que se ahorra una vuelta y pasa por alto lo que ocurre en el medio. La tercera cambia el orden de las dos acciones, y el control sigue quedando después de las dos. Había que preguntar qué se podría arreglar todavía cuando llegue el control."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de los coros, el plan aprobado. La grilla ya está hecha, y un compañero dice que el control A está de más porque el plan se revisó entre todos. ¿Qué contestaste?",
+      "opciones": [
+        "Que tiene razón: el plan ya dice que cada coro va en una hora en la que puede, y el agente lo siguió",
+        "Que lo hago: revisamos los pasos, y nadie miró todavía si las horas de esta grilla son las correctas",
+        "Que lo hago, y que además volvamos a revisar el plan completo antes de pasar al paso siguiente"
+      ],
+      "correcta": 1,
+      "explicacion": "Cuando se aprobó el plan, la grilla no existía. Lo que se revisó fue que hubiera un paso para las horas, no las horas. El error más probable es la primera opción: toma lo que el plan promete como si ya estuviera cumplido. La tercera agrega trabajo sin una razón: nada muestra que el plan esté mal. Alcanza con comparar la grilla con la planilla."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de los coros, los 35 minutos. Hoy tenés 35 minutos y mañana otros 35. La imprenta tiene que recibir el pedido mañana a la noche. Tus pasos son: el cuaderno, 10; control A, 15; control B, 15; confirmar la imprenta, 5; control C, 5. ¿Cómo lo repartís y qué no sacarías?",
+      "respuesta_modelo": "Hoy, el cuaderno y el control A: 25 minutos. El trabajo queda cortado en un control, con la grilla comprobada. Mañana, el control B, la imprenta y el control C: otros 25. Antes de seguir mañana, le pregunto a Elsa si anotó algo nuevo. No sacaría el B, porque después de la imprenta ya no hay arreglo. Tampoco el cuaderno, porque nadie más se ocupa de eso.",
+      "explicacion": "Los 50 minutos entran en dos días, si el corte cae después de comparar y no por la mitad. El error más común es sacar un control para que todo entre hoy. Otra salida que vale es pasarle el B a Elsa, si puede ver la grilla y la planilla. Si pensaste en dejar el C para otro momento, es el que menos cuesta demorar, porque la página se corrige; pero mientras tanto la gente la lee."
+    }
+  ]
+}
