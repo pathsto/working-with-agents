@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. El registro de una huerta dice: «En marzo se cambió la tierra de los canteros. En febrero se cosecharon 12 kilos; en abril, 20». Un resumen dice: «La tierra nueva mejoró la cosecha». ¿Qué hacés con esa frase antes de pasarle el resumen al grupo de la huerta? Escribí cómo quedaría y por qué.",
+      "respuesta_modelo": "La cambio. El registro da una fecha y dos cantidades; no dice por qué subió la cosecha. Quedaría: «Después del cambio de tierra, en abril se cosecharon 8 kilos más que en febrero». Si al grupo le importa la causa, lo dejo como pregunta: también pudieron cambiar el clima, el riego o lo que había para cosechar.",
+      "explicacion": "«Mejoró» agrega una causa que el registro no trae: es relleno. Que algo pase después no dice que pase por eso. La resta, en cambio, es una inferencia: 20 menos 12 da 8, sin datos de afuera. El error más común es dejar la frase porque las dos cantidades y la fecha son ciertas. En esta clase vas a hacer la misma comparación con textos que además citan de dónde sacaron cada cosa."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Vas a pedirle a un agente una tabla con el precio y la garantía de cinco heladeras, a partir de cinco folletos. Dos folletos no dicen la garantía. Necesitás comparar las cinco. ¿Qué ponés en el encargo?",
+      "opciones": [
+        "«Si un folleto no dice la garantía, poné la que suele dar esa marca y aclaralo al pie de la tabla»",
+        "«Si un folleto no dice la garantía, dejá afuera esa heladera, así la tabla queda pareja y completa»",
+        "«Si un folleto no dice la garantía, escribí [no lo dice el folleto], no lo completes y avisame cuál es»"
+      ],
+      "correcta": 2,
+      "explicacion": "Con la marca ves qué falta y decidís vos si preguntás en el local. La garantía «que suele dar la marca» es el error más probable, porque parece prudente: trae un dato que ningún folleto dice, y la aclaración al pie no te deja comprobarlo. Sacar las dos heladeras esconde el hueco y te deja sin la comparación que necesitabas. Pedir que se note lo que falta es lo que después permite revisar rápido."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un vivero le pide a un agente las fichas de sus plantas, a partir de una planilla con los datos de cada una. Le da una ficha de ejemplo: «Lavanda. Sol pleno. Riego: una vez por semana». Vuelven 20 fichas prolijas, y todas dicen «Riego: una vez por semana». En la planilla, el riego cambia de una planta a otra. ¿Qué pasó y qué cambiás?",
+      "opciones": [
+        "El riego de la lavanda se tomó como parte de la forma. El pedido tiene que decir que cada riego sale de la planilla",
+        "El agente no pudo leer la planilla. Hay que pasarle las 20 plantas escritas en el pedido, una debajo de la otra",
+        "El ejemplo sobraba. Hay que sacarlo del pedido, así el agente arma cada ficha solo con lo que lee en la planilla"
+      ],
+      "correcta": 0,
+      "explicacion": "Del ejemplo se toma la forma: el orden, el largo, el tono. Los datos de cada caso salen de su fuente, y el pedido lo dice. Sacar el ejemplo es el error más probable: puede evitar que se copie el riego, pero perdés la forma que querías. Que no haya podido leer la planilla no se sostiene, porque los nombres de las 20 plantas salieron de ahí. Y fijate en cómo se descubre: comparando cada ficha con la planilla. Un dato repetido y prolijo no se nota si solo mirás las fichas."
+    }
+  ]
+}

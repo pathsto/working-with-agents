@@ -1,0 +1,28 @@
+{
+  "original": "e17f928b1a70",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Sentence B: “That amounts to more than 5,000 kilos a year [1]”. The report weighed 10 days in May, with 24 kilos a day on average. What do you do with the figure?",
+      "opciones": [
+        "I use it with the citation: it is a sum done with the report’s data, just like the grams per lunch",
+        "I take it out and never use it again: nothing can be said about what was not weighed, not even roughly",
+        "I do not attribute it to the report: it needs the days the canteen opens and assuming they are all like those"
+      ],
+      "explicacion": "To reach 5,000 you have to multiply 24 by more than 208 days. The report does not say how many days the canteen opens or whether the same amount is left over in winter or in December. With those two additions in view, the committee can make an estimate, and it is the committee’s own. The most likely mistake is the first: the grams per lunch come from two pieces of data in the report, and this figure needs two from outside. The second option goes too far: estimating is fine if you say what you assumed."
+    },
+    "c3-2": {
+      "enunciado": "Sentence C: “With smaller plates, three out of every eight canteens in the network throw away less food [2]”. The Guide says that the trial was done in 8 canteens in the network and that in 3 less was left over. How do you leave it?",
+      "opciones": [
+        "“Of the 8 canteens in the network that did the trial with smaller plates, in 3 less food was left over”",
+        "“With smaller plates, 37.5% of the canteens in the network reduce the food that is thrown away”",
+        "“Smaller plates work in three out of every eight cases, according to the trial done by the network”"
+      ],
+      "explicacion": "“3 of the 8 that tried it” speaks about those eight. “Three out of every eight canteens in the network” speaks about all of those in the network, and we do not know how many there are or whether the same would happen to the others. The total changes, even though both numbers are the Guide’s. The 37.5% is the most likely mistake, because it looks more precise: it is the same sum with the same wrong total. The third turns eight canteens into a rule for anyone."
+    },
+    "c3-3": {
+      "enunciado": "What do you do with sentence A, “24 kilos a day were left on the plates, on average”? And what is left standing of “it is a good idea to buy smaller plates this month”? Write in two or three sentences what you would take to the committee, with its citations.",
+      "respuesta_modelo": "A comes from the report: 240 kilos divided by 10 days is 24, it is about what was left on the plates and it says “on the days of the weighing”. I use it with the sum. The recommendation leaned on C, and C properly written says that in 3 of 8 canteens less was left over and in 5, the same: it is not enough to buy. I would take this: “In the ten days of the weighing, 24 kilos a day were left on the plates on average, and what was left most was the side dish [1]. In the network’s trial, smaller plates helped in 3 of 8 canteens [2]. Before buying, I suggest a trial with borrowed plates and weighing for another two weeks, as the Guide recommends [2]”.",
+      "explicacion": "The most common mistake is feeling that with A and B, which speak of a lot of kilos, the purchase is already justified. The kilos show that there is a problem; they do not say that the plates solve it. Only C said that. Another mistake is going to the other extreme and saying that small plates are no use: in 3 canteens less was left over. Notice that the trial with borrowed plates is your own suggestion. The Guide recommends weighing before and after, and that is all that can be attributed to it."
+    }
+  }
+}

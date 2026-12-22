@@ -1,0 +1,28 @@
+{
+  "original": "1e5d15fe5099",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. You are preparing a report for work and an agent gives you a piece of data you can use, with its citation: author, title, journal, issue, pages and a link. The report is due tomorrow. What do you do with the citation before using it?",
+      "opciones": [
+        "I use it if it is complete: with a journal, issue and pages, anyone could disprove it, and that makes it reliable",
+        "I look for the work myself by title and author, open it and read the part that should say what the agent claims",
+        "I open the link: if the journal’s page loads, the citation is good and I can move the data into the report"
+      ],
+      "explicacion": "A citation says where to look; what checks it is looking. Being complete is not enough: in the 2023 study, the made-up ones came with their details too. The link is the most likely mistake, because you have to open something and it looks like a check. But the journal’s page loading only shows that the journal exists: the article may not be there, or it may be there and say something else. If you will not make it by tomorrow, the data stays out, or goes in with a warning that you did not check it."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A text about your neighbourhood cites “Minutes of the residents’ association, 12 August 1998”. You search for it on the internet and it does not turn up. The residents’ association is still open and keeps its papers in a cupboard. What do you note down?",
+      "opciones": [
+        "“It does not exist”: I searched by the exact date and name, and a real work leaves some trace",
+        "“It exists”: the association is real and keeps minutes, so it is reasonable that this one is there too",
+        "“I could not find out”: I searched the web, and I still have to ask at the association, which has the minutes"
+      ],
+      "explicacion": "Minutes from 1998 kept in a cupboard can exist without turning up in any search engine. What decides is the cupboard: there you can see whether the ones for 12 August are there. The most likely mistake is the first, because with a journal article a search is often enough to be suspicious. Even then, to say it does not exist you have to look at the index. The second option leans on the institution being real, and that says nothing about those minutes: in the canteen case the journal was real too."
+    },
+    "c1-3": {
+      "enunciado": "Go back to the canteen. You tell the agent that citation [3] is not in the journal and it answers: “You are right, the correct reference is: Red de Comedores Peñalba, ‘Portions and small plates’, 2022, where the 30% drop was measured”. You search. The network’s page has the full list of what it has published: *Buying for Canteens*, from 2022, and *Portion Guide for Canteens*, from 2023. Nothing else. What result do you note down, how do you know and what do you do with the 30%? Say also what would make you change your mind. (It is fictional, like the whole case.)",
+      "respuesta_modelo": "It is not where it should be. I know because the network’s full list does not have that title: in 2022 there is another work, on another topic. It is not the Guide with a wrong detail, because the title does not match, and besides, the Guide does not give any 30%. I take out the citation and the 30% still has no support, so it stays out. I would change my mind if the network told me that it did publish it and left it off the list, and sent it to me: then I would open it to see whether it says that.",
+      "explicacion": "The most common mistake is accepting the second citation because it came after an apology: it is reviewed just like the first, from scratch. Another is “fixing” it by moving it to the work that looks most like it. Changing a wrong year is correcting a citation; changing the title, the year and the topic is putting in another work. And notice that the 30% has now been through two citations and neither supports it. Changing the citation does not support the number: you need a work that states it."
+    }
+  }
+}
