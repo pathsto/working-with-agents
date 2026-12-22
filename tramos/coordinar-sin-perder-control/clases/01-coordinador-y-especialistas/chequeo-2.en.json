@@ -1,0 +1,28 @@
+{
+  "original": "df19eb0212f0",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The school fair, 16:30. The bingo and the dance are at the same time in the covered yard. What does the coordinating agent have to do?",
+      "opciones": [
+        "Show you the two lines with the folder each comes from, and wait for you to decide which one moves",
+        "Move the dance to 17:00, because the yard is free, and tell you once the sheet has been sent",
+        "Leave both as they are, because each one matches its folder and the folders are not to be touched"
+      ],
+      "explicacion": "No folder says which of the two moves: someone has to choose, and you are in charge of the fair. Moving the dance seems to solve it, but the coordinator does not know whether the group can make it at 17:00 or whether Teo would rather move the bingo. With the sheet already sent, your decision comes too late. If it suggests 17:00 as an idea and waits, that is very good. The third option confuses two things: each part being faithful to its folder does not make both fit in the same yard."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A club is hosting a tournament and asks for a guide for visitors: how to get there, where to eat, the rules and where to leave bicycles. The coordinator splits the first three topics among three agents. The three parts come back well done. Which of these reviews finds what is missing?",
+      "opciones": [
+        "Asking each agent to reread its part and confirm whether it is complete",
+        "Reading the guide from start to finish, as if you were a visitor, and seeing whether it makes sense",
+        "Taking the club’s request and pointing to where each thing is in the guide"
+      ],
+      "explicacion": "The request has four things and the guide has three. You see it when you put them side by side. Each agent is going to answer that its part is complete, and it will be true: the bicycles were given to nobody. Reading from start to finish is useful for something else, knowing whether it makes sense. You may miss the bicycles, if you happen to be going by bike, but a text with a topic missing can be read without stumbling."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A parents’ association is going to paint a classroom and asked for a plan with the materials, the shifts and who opens the school. Two parts come back. Materials: “Two tins of paint. The label says you have to wait 4 hours between one coat and the next”. Shifts: “Saturday: at 9:00, first coat, Lidia and Hugo; at 11:00, second coat, Marta and Raúl”. You coordinate, and the people on the shifts have already said what time they can come. Ask the four questions. What do you find and what do you do with each thing?",
+      "respuesta_modelo": "Is anything missing? Yes: who opens the school. I ask the association, because neither of the two parts was in charge of it. Is anything there twice? No. Do they speak the same language? Yes. Do they contradict each other? Yes: between 9:00 and 11:00 there are two hours, and the paint needs four. The first coat does not finish before 9:00, so the second cannot start before 13:00. The label says so and it is not a matter of choice. What has to be resolved is who comes at that time: Marta and Raúl had said 11:00. I do not change them on my own. I ask them whether they can come at 13:00 or later and, if not, I take the options to the association: finding other people or giving the second coat on another day.",
+      "explicacion": "The clash of times is not in either part on its own: whoever made the shifts did not have the label. The most common mistake is seeing it and writing “13:00, Marta and Raúl” without asking them. The earliest time comes from a source; their availability does not. The other is not noticing what is missing, because the two parts are well written. If you worked out a later time because painting takes time too, that is even better."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "d2cd9f80b4b6",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. You tell an agent that you are organising an afternoon tea for 20 children and that three have coeliac disease. That agent coordinates others. To one it writes: “Put together the menu for an afternoon tea for 20 children”, and that is all the other one receives. The menu comes back with wheat-flour cake for everyone. What has to change so that it does not happen again?",
+      "opciones": [
+        "The one who made the menu: with that message it should have realised that some had coeliac disease",
+        "The message: what you told the first agent has to reach the one putting the menu together",
+        "The number of agents: one more is needed, to take care of nothing but allergies"
+      ],
+      "explicacion": "The piece of data existed and got as far as the coordinator. The one putting the menu together received a line that did not say it. The most likely mistake is blaming whoever did the wrong part: it could have asked, and that would help, but nothing in its message told it that something was missing. Adding an agent is not enough: if it is not told about the coeliac disease either, it will know the same as the other one. You had to follow the data and see where it was cut off."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A campsite renews its leaflet every season. One agent writes “the facilities” and another “the activities”, and neither sees what the other does. Both covered the swimming pool: one with the opening times, the other with the swimming lessons. What do you change in the briefs for next season?",
+      "opciones": [
+        "I add to both: “Do not repeat anything that is already in the other part of the leaflet”",
+        "I ask both to write less, so that there is less room for repeating each other",
+        "I tell both that the pool, with its times and its lessons, belongs to “activities”"
+      ],
+      "explicacion": "The pool could go in either part, and nobody had said which. Now it has a single place and both know it. Giving it to “facilities” would also have worked: what matters is that it is decided. The first option is the most tempting because it names the problem, but it asks for something they cannot do: neither sees the other part. Writing less changes the length, not the split."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A pensioners’ club is going to the hot springs for a day: 34 people, leaving at 7:00 and back at 20:00. You coordinate. Ana takes care of the bus and the stops on the road, breakfast included. Beto takes care of the food once there. You know that there is a barbecue, that five people eat without salt and that there are 4,000 pesos per person for lunch and afternoon tea. Write the brief for Beto with the four parts.",
+      "respuesta_modelo": "What it has to achieve: that the 34 people have lunch and afternoon tea at the hot springs. With what: there is a barbecue at the site; there are 4,000 pesos per person for the two meals, 136,000 in total; five eat without salt. We leave at 7:00 and are back at 20:00. How far: lunch and afternoon tea. Breakfast and the stops belong to Ana. If the money is not enough, you tell me before cutting anything. What it returns: a list with what is eaten at each meal, what has to be bought, how much it costs in total and what the five people without salt eat. At the end, what you could not find out.",
+      "explicacion": "Two things are often forgotten. One is the limit: without “breakfast belongs to Ana”, both may buy it or nobody may. The other is what you know and Beto does not, such as the salt or the barbecue. If you put another form for the answer, that is fine as long as you can join it with Ana’s part. “Take care of the food” leaves Beto to guess everything else."
+    }
+  }
+}

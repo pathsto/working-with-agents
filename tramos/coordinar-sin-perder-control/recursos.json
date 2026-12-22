@@ -21,6 +21,39 @@
       "por_que": "En inglés. Una guía para pasar de un marco de agentes a otro del mismo proveedor. Sirve para ver que las herramientas cambian: lo que se aprende en este tramo es el criterio, no un marco.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "a2-multiagente",
+      "titulo": "How we built our multi-agent research system (2025)",
+      "autor": "Jeremy Hadfield y otros, Anthropic",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Cuenta cómo un agente reparte una búsqueda entre otros, qué salió mal al principio y qué necesita cada uno para no repetir el trabajo del de al lado. La empresa habla de su propio producto: tomá lo que cuenta sobre repartir, no sus cifras de rendimiento.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "o1-guia",
+      "titulo": "A Practical Guide to Building AI Agents (2026)",
+      "autor": "OpenAI",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. La parte sobre cuándo sumar agentes: recomienda aprovechar primero uno solo, y describe a quien coordina a varios especialistas. Tomá los criterios; no hace falta programar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "openrn-delegar",
+      "titulo": "Nursing Management and Professional Concepts, 3.4: Delegation",
+      "autor": "Ernstmeyer y Christman (eds.), Open RN",
+      "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_%28OpenRN%29/03%3A_Delegation_and_Supervision/3.04%3A_Delegation",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un manual abierto de enfermería de Estados Unidos que separa hacer una tarea delegada de responder por el resultado. Habla de personas y de una profesión con leyes propias: sirve por esa idea, no como regla para agentes.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

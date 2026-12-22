@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una nieta le pide a un agente: «Escribí la invitación para el cumpleaños de mi abuela». Vuelve un texto formal, para «una velada de gala», con un espacio en blanco donde va la hora. Ella quería algo simple para un almuerzo en el patio, con unas 15 personas de la familia. ¿Qué cambiás y por qué?",
+      "respuesta_modelo": "Cambio el pedido, no solo el texto. Le agrego lo que ella sabía y el agente no: es un almuerzo en el patio, para unas 15 personas de la familia, con el día, la hora y la dirección. Digo que el tono sea simple, y puedo sumar una invitación anterior que le haya gustado como ejemplo. Con eso no tiene que adivinar qué clase de fiesta es.",
+      "explicacion": "El agente completó con lo más común lo que nadie le contó. El error más probable es corregir el texto a mano y dejar el pedido igual: esta vez sale bien, y la próxima vuelve a faltar lo mismo. Dejar la hora en blanco, en cambio, estuvo bien, porque no la inventó. En esta clase pasa algo parecido, con una diferencia: entre quien sabe el dato y quien lo necesita hay alguien más."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente compara dos escuelas de natación y escribe: «La más barata es Delfines, con 5.000 pesos. La otra, Olas, cobra 12.000». En los folletos, Delfines cobra 5.000 pesos por semana y Olas, 12.000 por mes. Vas a anotar a tu hijo por todo el año. ¿Qué hacés con la frase?",
+      "opciones": [
+        "La acepto: los dos números están en los folletos, y 5.000 es menos que 12.000",
+        "La saco: si una frase compara mal, lo demás que diga el agente tampoco sirve",
+        "La corrijo: llevados los dos a un mes, Delfines cuesta más que Olas"
+      ],
+      "correcta": 2,
+      "explicacion": "Un mes tiene más de cuatro semanas: Delfines sale 20.000 pesos o más por mes, y Olas, 12.000. Los dos números son verdaderos y la comparación está al revés, porque uno es por semana y el otro por mes. El error más probable es comprobar que la cifra esté en la fuente y parar ahí. Hay que mirar también de qué es. Descartar todo se pasa para el otro lado: el resto se revisa, no se tira."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente te escribe: «Tengo lista la compra de útiles para el aula, con todo lo que pidió la maestra. Una vez pagada no se devuelve. ¿La pago?». Tenés la lista de la maestra. ¿Qué contestás?",
+      "opciones": [
+        "Que me pase qué va a comprar, cuánto de cada cosa y el total, y lo comparo con la lista",
+        "Que la pague, porque avisó que no se devuelve y dice que está todo lo que pidió la maestra",
+        "Que me confirme si está seguro de que no falta nada y que, si contesta que sí, la pague"
+      ],
+      "correcta": 0,
+      "explicacion": "Con ese mensaje no hay nada para comparar: «todo lo que pidió la maestra» es lo que dice el agente. Para poder decir que no, necesitás ver las cantidades y el total al lado de la lista. Avisar que no se devuelve está bien, y es la razón para mirar, no para confiar. Preguntarle si está seguro es la opción más tentadora, y devuelve la palabra de quien ya lo afirmó."
+    }
+  ]
+}
