@@ -33,9 +33,13 @@ Alguien le pidió a un agente un texto con fuentes. Es un texto propio y fictici
 > «(1) En las dos semanas del conteo hubo, en promedio, 45 bicicletas atadas a las 9 de la mañana, y el bicicletero tiene 30 lugares [1]. (2) Los días sin lluvia el promedio fue de 54 [1]. (3) El 70 % de los pasajeros no encuentra lugar para atar la bicicleta [2]. (4) Con un techo vendrían en bicicleta 60 pasajeros más [2]. (5) “El techo es lo que más piden los usuarios”: por eso, ponerlo atrae a más gente [3]. (6) Para que quede libre uno de cada cinco lugares, con 45 bicicletas hacen falta 54 lugares [3]. (7) “Un bicicletero techado duplica los viajes en bicicleta” [4]. (8) La cooperadora ya aprobó la compra de los materiales [5]. (9) Conviene ponerlo a la vista de la boletería [3].
 >
 > [1] Cooperadora de la estación, *Conteo de bicicletas*, 2025.
+>
 > [2] Cooperadora de la estación, *Encuesta a pasajeros*, 2025.
+>
 > [3] Mesa de la Bici de Arroyo Tinto, *Manual de bicicleteros*, 2019.
+>
 > [4] Observatorio Tren y Pedal, *Pedalear y combinar*, 2020.
+>
 > [5] Cooperadora de la estación, Acta 14, marzo de 2025.»
 
 **Antes de seguir,** leé el texto una sola vez y anotá cuántas de las cinco citas creés que existen y cuál de las nueve frases te parece más segura.

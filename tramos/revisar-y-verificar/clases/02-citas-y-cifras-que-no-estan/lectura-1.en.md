@@ -1,5 +1,5 @@
 ---
-original: 38e4997d41c7
+original: e6dff59f776e
 ---
 # Does it exist?
 
@@ -39,7 +39,9 @@ You asked an agent for a text with sources for the committee. This is it, writte
 > “(1) On the days of the weighing, 120 grams per lunch were left on the plates, on average [1]. (2) ‘Smaller plates reduce what is left over’, states the Guide [2]. (3) 40% of the food that is served ends up in the bin [1]. (4) A study measured a 30% drop with smaller plates [3]. (5) Eight canteens in the network tried smaller plates [2]. (6) The Guide recommends ‘weighing for two weeks’, and the club has already weighed for ten working days: that is enough to decide [2].
 >
 > [1] Club canteen, *Weighing Report*, 2025.
+>
 > [2] Red de Comedores Peñalba, *Portion Guide for Canteens*, 2023.
+>
 > [3] R. Quilmar, ‘Small plate, few leftovers’, *Canteen Notebooks*, no. 8, 2021, pp. 14-19.”
 
 You ask three questions of each citation, in this order: **does it exist?, does it say what is attributed to it? and, if it has a figure, does the figure come from there?** This part is about the first. Citations [1] and [2] are in the folder. That leaves [3].

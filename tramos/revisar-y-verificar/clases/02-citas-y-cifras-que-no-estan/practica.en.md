@@ -1,5 +1,5 @@
 ---
-original: 8006d16d16d6
+original: fde5ed4d3275
 ---
 # Citation by citation
 
@@ -36,9 +36,13 @@ Someone asked an agent for a text with sources. It is a fictional text written f
 > “(1) In the two weeks of the count there were, on average, 45 bicycles locked at 9 in the morning, and the bike rack has 30 spaces [1]. (2) On days without rain the average was 54 [1]. (3) 70% of passengers do not find a space to lock their bicycle [2]. (4) With a roof, 60 more passengers would come by bicycle [2]. (5) ‘A roof is what users ask for most’: that is why adding one attracts more people [3]. (6) For one in every five spaces to be free, with 45 bicycles 54 spaces are needed [3]. (7) ‘A bike rack with a roof doubles bicycle trips’ [4]. (8) The association has already approved the purchase of the materials [5]. (9) It is a good idea to put it in view of the ticket office [3].
 >
 > [1] Station support association, *Bicycle Count*, 2025.
+>
 > [2] Station support association, *Passenger Survey*, 2025.
+>
 > [3] Mesa de la Bici de Arroyo Tinto, *Bike Rack Manual*, 2019.
+>
 > [4] Observatorio Tren y Pedal, *Pedal and Connect*, 2020.
+>
 > [5] Station support association, Minutes 14, March 2025.”
 
 **Before going on,** read the text once only and note how many of the five citations you think exist and which of the nine sentences seems safest to you.

@@ -36,7 +36,9 @@ Le pediste a un agente un texto con fuentes para la comisión. Este es, escrito 
 > «(1) En los días del pesaje quedaron en los platos, en promedio, 120 gramos por almuerzo [1]. (2) “Los platos más chicos reducen lo que sobra”, afirma la Guía [2]. (3) El 40 % de la comida que se sirve termina en la basura [1]. (4) Un estudio midió una baja del 30 % con platos más chicos [3]. (5) Ocho comedores de la Red probaron platos más chicos [2]. (6) La Guía recomienda “pesar dos semanas”, y el club ya pesó diez días hábiles: con eso alcanza para decidir [2].
 >
 > [1] Comedor del club, *Informe de pesaje*, 2025.
+>
 > [2] Red de Comedores Peñalba, *Guía de porciones para comedores*, 2023.
+>
 > [3] R. Quilmar, “Plato chico, poca sobra”, *Cuadernos del Comedor*, n.º 8, 2021, pp. 14-19.»
 
 A cada cita le hacés tres preguntas, en este orden: **¿existe?, ¿dice lo que se le atribuye? y, si trae una cifra, ¿la cifra sale de ahí?** Este bloque es sobre la primera. Las citas [1] y [2] están en la carpeta. Falta la [3].
