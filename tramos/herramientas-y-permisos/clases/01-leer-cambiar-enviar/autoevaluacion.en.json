@@ -1,0 +1,46 @@
+{
+  "original": "8e14ec64e013",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A small estate agency asks an agent to find out whether a future tenant had problems with other rentals. The agent only has the internet search engine. It types into it that person’s full name, ID number and salary, and reads the results. What did it do?",
+      "opciones": [
+        "It read: a search engine only shows pages, and after the search nothing was left different anywhere",
+        "It read and sent: it brought back results, and to do so it passed a person’s data to an outside service",
+        "It changed: by searching for the name together with the salary, it modified the information there is about that person"
+      ],
+      "explicacion": "What is different afterwards: the agent has results, and the search engine received a name, an ID number and a salary that it did not have before. What is typed in order to search also goes out. The most likely mistake is classifying by the name of the tool: “search engine” sounds like reading. It did not change anything in a place of yours or modify what others published. To limit it you would have to decide what it may type in the search; and before that, whether that data could be given to the agent."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A chess club wants an agent to enter the results of 30 games in the tournament spreadsheet, based on photos of the signed score sheets. The spreadsheet has two sheets, Results and Entrants, and permission can be given per sheet. A member suggests giving it read only, “which is the safest”. What do you do?",
+      "opciones": [
+        "I give it permission to edit Results and none on Entrants, and compare what it entered with the signed score sheets",
+        "I give it read only on both sheets, as the member says, because an agent that cannot change anything does no damage",
+        "I give it permission to edit both sheets, because it may need to correct some misspelt name in Entrants"
+      ],
+      "explicacion": "The task is to enter data: without permission to change Results there is no task. The minimum is what the task uses, not the least possible. The cut is in the place: only that sheet. With read only on both, the agent cannot do the job and it also receives the entrants’ data, which nobody needed to give it. Editing Entrants “in case something has to be corrected” does not come from any step: if it finds an odd name, let it say so. And since it enters data, you compare with a source it did not make: the signed score sheets."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A plant nursery has an agent that every week reads the suppliers’ spreadsheet, with what is owed to each one, and prepares a report that only the owner reads. It works well. Now they want the same agent to publish offers on the plant nursery’s page. For that they add a single permission: publish. What do you look at first?",
+      "opciones": [
+        "Whether it publishes well: you ask it for two or three trial offers and, if they come out without mistakes, the new permission stays on",
+        "Nothing in particular: only one permission is added, on a page that is already public, and what was there before works well",
+        "What that agent reads: with the new permission, what is owed to each supplier has a way out to the public"
+      ],
+      "explicacion": "The new permission looks small because it is looked at on its own. Together with the previous one, the agent reads debts and can publish: what before, in the worst case, reached the owner can now reach anyone. They are two tasks and they had better not share permissions: for the offers, the list of plants and prices is enough. Some trial offers that come out well show that it can publish, not that it will never include something from the other spreadsheet. That the page is public is not reassuring: it is the reason to look at what can reach it."
+    },
+    "final-4": {
+      "enunciado": "Version without help. Go back to the theatre, but turned around. This time the agent does not prepare the listings: it answers by itself, at any time, the questions people write in the web page’s chat (“what time is it?”, “can I go with a 6-year-old?”, “I booked two tickets, am I on the list?”). Nobody looks at the answers before they go out. Which permissions do you give it and which not, and why? What do you predict will happen, and what evidence would make you change your mind?",
+      "respuesta_modelo": "Here sending is the task: I cannot take it away. So I cut what it reads, because everything it reads can end up in an answer nobody looks at first. I let it read the listings already published, which anyone can see, and answer in that chat. I do not give it the calendar, because it has the rehearsals and may not match what is published, or the whole of Programmes, or Bookings. The length and the age are already in the listings. It does not answer the question “am I on the list?”: for that it would have to read the spreadsheet with everyone’s data, and it has no way of knowing who is asking. It should say that this is asked at the box office. I do not let it change anything either. I predict that it will answer times and ages well, and that at some point it will answer something that is not in the listings, such as whether there is parking. What would make me change my mind is going over the first week’s answers and finding a time different from the published one: then I would only let it prepare answers. It is not enough that nobody complains.",
+      "explicacion": "The relationship was turned around. For the listings, the agent read internal things and did not send; now it sends without anyone looking, so what it reads has to be something that can be public. The most common mistake is bringing over the table from the class as it was and adding “answer”: the calendar with the rehearsals is then one step away from the public. The second is giving it Bookings because people ask about it: that it is useful does not turn it into a step the agent can do well, because it does not know who it is talking to. If you decided that it should not answer by itself, that is valid too, as long as you say which consequence led you to that."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. You ask an agent what it can do with your workshop’s folder. It answers: “I only have read permission, so your files are safe”. On the screen where you connected it, the permission says “view, edit and delete”. Which do you go with?",
+      "opciones": [
+        "The screen: it is where what it can do is decided; what the agent answers is a statement without support",
+        "The agent: it is the one that uses the folder every day, so it knows better than a screen what it can do in it",
+        "Neither: you ask it to delete a file from the workshop, and depending on what happens you see which of the two was telling the truth"
+      ],
+      "explicacion": "It is what the previous stage covered, applied to permissions: a confident statement is checked against its source, and here the source is the connection screen. The agent may be describing what it usually does, or what you asked it for, and not what it has enabled. Besides, “safe” is a conclusion: even with read only, you would still have to look at what it reads. Testing with a real file can cost you the file; if you want to test, let it be with an invented one in a separate folder. With the screen in view, the next thing is to remove edit and delete if the task does not use them."
+    }
+  }
+}

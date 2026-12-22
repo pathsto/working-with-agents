@@ -1,0 +1,136 @@
+{
+  "id": "herramientas-y-permisos/01",
+  "titulo": "Leer, cambiar, enviar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo Elegir qué delegar: partir una tarea en lo que decidís vos y lo que delegás, y preguntarte qué datos tendrías que darle al agente para cada parte.",
+    "Del tramo Pedir trabajo claro: escribir un pedido con sus restricciones y sus condiciones de terminado.",
+    "Del tramo Revisar y verificar: contrastar una afirmación con su fuente antes de darla por buena."
+  ],
+  "entender": [
+    "Qué consecuencia distinta tiene que un agente lea, cambie o envíe algo, y por qué el nombre del botón no alcanza para saber cuál de las tres cosas hace.",
+    "Qué diferencia hay entre que un agente pueda usar una función de una herramienta y que tenga permiso para usarla en esta tarea, y por qué una instrucción escrita no reemplaza un permiso.",
+    "Por qué los permisos se miran juntos (lo que puede leer puede salir por donde puede enviar) y por qué se vuelve a la tabla cuando la tarea termina o cambia."
+  ],
+  "construir": {
+    "que": "Una tabla de permisos para una tarea tuya con al menos dos herramientas: qué puede cada una, qué paso de la tarea la usa, qué le das (qué acción y sobre qué), qué hacés con lo que sobra y cuándo se quita.",
+    "comprobar": "Pasale a tu tabla cinco acciones que un agente podría intentar, entre ellas dos que «ayuden» sin que nadie las pida y una que envíe algo: para cada una, la tabla tiene que contestar pasa o no pasa sin que tengas que decir «depende». Contrastá además tu tabla del jardín con la solución. Si la tabla deja leer un lugar que ningún paso usa, o anota como «cambiar» algo que también le llega a alguien de afuera, está mal hecha aunque ninguna de las cinco acciones lo haya aprovechado."
+  },
+  "objetivos": [
+    "Clasificar una acción de un agente en leer, cambiar o enviar (o dos a la vez) según qué es distinto después y dónde, y decir qué consecuencia tiene",
+    "Separar lo que una herramienta permite de lo que la tarea necesita, y escribir cada permiso con su acción y sobre qué",
+    "Elegir qué hacer cuando una herramienta trae más de lo necesario: apagar la función, achicar el lugar, dar una copia o hacer vos ese paso",
+    "Revisar los permisos juntos y volver a decidirlos cuando la tarea termina o cambia"
+  ],
+  "requiere": [
+    "revisar-y-verificar/04"
+  ],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "owasp-agencia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen las tres causas por las que un agente puede hacer más daño del esperado (funciones, permisos y autonomía de más), el ejemplo de la herramienta elegida para leer que también modifica y borra, y el consejo de que lo permitido lo controle el sistema y no el modelo. Uno de sus casos trata sobre correos e instrucciones ajenas: es tema de las clases que vienen."
+    },
+    {
+      "ref": "google-acceso",
+      "grupo": "base",
+      "para_que": "En castellano y en inglés. De acá sale la diferencia entre una app que ve y copia tus datos y una que además los edita, crea y borra, y que al quitar el acceso no se borra lo que la app ya copió. Habla de apps en general, y sirve para reconocer esos permisos en una pantalla real."
+    },
+    {
+      "ref": "o1-guia",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. En la parte de guardrails (los límites y controles que se le ponen a un agente) propone calificar el riesgo de cada herramienta según si solo lee o también escribe, si lo que hace se puede deshacer, qué permisos pide y cuánta plata mueve. La clase usa lo primero; lo de deshacer es el tema de la clase que viene."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La cartelera de la sala (10 min)",
+      "texto": "Caso propio y ficticio. Estás en el equipo de una sala de teatro de barrio, de 60 butacas. Cada lunes hay que preparar la cartelera de jueves a domingo: qué obra va, qué día, a qué hora, cuánto dura y desde qué edad. El día y la hora están en el calendario de la sala; la duración y la edad, en la ficha de cada obra. Vos comparás la cartelera con el calendario y la publicás en la página web. Ahora se la vas a pedir a un agente de IA que se puede conectar a cuatro herramientas. El calendario: ver, crear, modificar y borrar eventos; cada función tiene como invitado a su elenco. La carpeta de la sala, donde están las fichas de las obras, la planilla de reservas con nombre y teléfono del público, los contratos del elenco y las cuentas: abrir, editar y borrar archivos, y crear enlaces para que cualquiera los vea. La página web: guardar un borrador y publicar. El grupo de mensajería, con 240 personas: leer y mandar mensajes. Escribí en un papel, para cada herramienta, qué le permitirías hacer y qué no, y por qué. Después anotá qué creés que puede salir mal aunque nadie tenga mala intención, y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de los tramos anteriores (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Qué es distinto después (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Los turnos, el itinerario y la librería (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Lo que puede, lo que necesita y lo que le das (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La página, los gastos y la quinta (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Los permisos se suman y quedan (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El grupo, el permiso de marzo y las entradas (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Qué le das y qué no (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate quién tiene ahora algo que antes no tenía y qué paso de la tarea usa ese permiso. Cuando una regla dice que algo no va a pasar, fijate qué lo impide de verdad.",
+      "titulo": "Las reglas de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

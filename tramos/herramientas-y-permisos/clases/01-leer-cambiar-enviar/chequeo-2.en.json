@@ -1,0 +1,28 @@
+{
+  "original": "1dc59b625bdd",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The theatre case, the web page row. The agent has to leave the listings loaded so that you can compare them. What did you write under “what I give it”, and with what reason?",
+      "opciones": [
+        "Save a draft: its part is to prepare them, and publishing puts them in front of the public before you compare them",
+        "Save and publish: the task is the listings, and without publishing it would be half done and the public would not find out",
+        "Only see the page: saving a draft is already changing something, and the agent had better not change anything of ours"
+      ],
+      "explicacion": "The task you gave it is to prepare the listings; you publish them after comparing them with the calendar. Saving a draft changes something of yours that nobody outside sees. Publishing sends: from that moment someone may go to the theatre because of what they read. “It would be half done” sounds good because it mixes the end of the job with the part you delegated. Only seeing is cutting too much: without saving the draft, the agent cannot leave you what you asked for. The minimum is what the task uses, not zero."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. An agent puts together the monthly summary of expenses for a block of flats based on a spreadsheet. The connection to that spreadsheet always allows both reading and editing, and they cannot be separated. What do you do?",
+      "opciones": [
+        "I connect it and write in the prompt, clearly highlighted, that the spreadsheet is read only and that it must not edit any cell",
+        "I make a copy of the spreadsheet with the month’s expenses and connect that copy, and the original stays unconnected",
+        "I connect it as it is and review the summary carefully: if the totals are right, it means it did not touch the spreadsheet"
+      ],
+      "explicacion": "With the copy, the agent can read what it needs, and if it edits something the original stays the same. It does not depend on it understanding or obeying. Highlighting the instruction makes it more visible, but the function is still on: calling a spreadsheet that can be edited “read only” does not make it read only. Reviewing the summary checks the summary, not the spreadsheet: if the agent changed a cell and then added up, the total matches the already changed spreadsheet. You had to ask yourself what really stops the change."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A small farm sells vegetables in the neighbourhood. Every Thursday, an agent has to write the list of what is available, with its price, so that the owner can send it to the customers’ group. The farm’s spreadsheet has three sheets: Harvest (kilos of each vegetable), Prices and Orders (each customer’s name, address and what they ordered). The connection to the spreadsheet gives the three sheets together, with permission to view, edit and share. The group can also be connected, to read and send messages. Make the table: what it can do, what it needs and what you give it, with the reason for each cut.",
+      "respuesta_modelo": "Spreadsheet: it can view, edit and share the three sheets. The task needs to know what there is and at what price, so it needs to read Harvest and Prices. It does not need Orders, which has names and addresses; it does not need to edit, because it gives the list back as text; it does not need to share. Since the connection gives the three sheets together, I do not connect the spreadsheet: I make a copy with that week’s Harvest and Prices and give it that one. Group: it can read and send messages. The task does not use either of the two, because the owner sends the list. I do not connect it.",
+      "explicacion": "Three cuts, each with its reason: Orders, because no step uses it and it has the customers’ data; editing and sharing, because the result is a text; and the group, because sending stayed on the owner’s side. The most common mistake is writing “read the spreadsheet”: it sounds limited, but the addresses come in. The second is giving it the group “so it can send it already”, which changes the task without saying so. If instead of the copy you wrote “I tell it not to look at Orders”, you stayed with the weakest way out."
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "original": "37a22d50777e",
+  "titulo": "Read, change, send",
+  "objetivos": [
+    "Classify an agent’s action as read, change or send (or two at once) according to what is different afterwards and where, and say what consequence it has",
+    "Separate what a tool allows from what the task needs, and write each permission with its action and on what",
+    "Choose what to do when a tool comes with more than necessary: turn off the function, make the place smaller, give a copy or do that step yourself",
+    "Review the permissions together and decide them again when the task ends or changes"
+  ],
+  "saber_antes": [
+    "From the Choosing what to delegate stage: splitting a task into what you decide and what you delegate, and asking yourself what data you would have to give the agent for each part.",
+    "From the Asking for clear work stage: writing a request with its constraints and its conditions for done.",
+    "From the Reviewing and verifying stage: checking a statement against its source before accepting it."
+  ],
+  "entender": [
+    "What different consequence it has when an agent reads, changes or sends something, and why the name of the button is not enough to know which of the three it does.",
+    "What the difference is between an agent being able to use a tool’s function and having permission to use it in this task, and why a written instruction does not replace a permission.",
+    "Why permissions are looked at together (what it can read can go out where it can send) and why you go back to the table when the task ends or changes."
+  ],
+  "construir": {
+    "que": "A permission table for a task of yours with at least two tools: what each one can do, which step of the task uses it, what you give it (what action and on what), what you do with what is left over and when it is removed.",
+    "comprobar": "Put through your table five actions an agent might try, among them two that “help” without anyone asking for them and one that sends something: for each one, the table has to answer passes or does not pass without you having to say “it depends”. Also compare your table for the nursery with the solution. If the table lets it read a place no step uses, or notes as “change” something that also reaches someone outside, it is badly made even if none of the five actions took advantage of it."
+  },
+  "bibliografia": {
+    "owasp-agencia": {
+      "para_que": "In English, only available in that language. The three causes why an agent can do more damage than expected (too many functions, permissions and autonomy), the example of the tool chosen for reading that also modifies and deletes, and the advice that what is allowed should be controlled by the system and not by the model come from here. One of its cases is about emails and someone else’s instructions: that is a topic for the classes to come."
+    },
+    "google-acceso": {
+      "para_que": "In Spanish and in English. The difference between an app that sees and copies your data and one that also edits, creates and deletes it, and the fact that removing access does not delete what the app already copied, come from here. It is about apps in general, and it helps you recognise those permissions on a real screen."
+    },
+    "o1-guia": {
+      "para_que": "In English, only available in that language. In the part on guardrails (the limits and checks put on an agent) it proposes rating the risk of each tool according to whether it only reads or also writes, whether what it does can be undone, what permissions it asks for and how much money it moves. The class uses the first; undoing is the topic of the next class."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The theatre’s listings (10 min)",
+      "texto": "Fictional case. You are on the team of a neighbourhood theatre with 60 seats. Every Monday the listings from Thursday to Sunday have to be prepared: which play is on, which day, at what time, how long it lasts and from what age. The day and time are in the theatre’s calendar; the length and age, in each play’s information sheet. You compare the listings with the calendar and publish them on the web page. Now you are going to ask an AI agent for them, and it can be connected to four tools. The calendar: see, create, modify and delete events; each performance has its cast as guests. The theatre’s folder, which holds the plays’ information sheets, the bookings spreadsheet with the audience’s names and phone numbers, the cast’s contracts and the accounts: open, edit and delete files, and create links so that anyone can see them. The web page: save a draft and publish. The messaging group, with 240 people: read and send messages. On paper, write for each tool what you would allow it to do and what not, and why. Then note what you think can go wrong even if nobody has bad intentions, and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of the previous stages (6 min)"
+    },
+    "lectura": {
+      "titulo": "What is different afterwards (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The appointments, the itinerary and the bookshop (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "What it can do, what it needs and what you give it (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The page, the expenses and the farm (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Permissions add up and stay (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The group, the March permission and the tickets (7 min)"
+    },
+    "practica": {
+      "titulo": "What you give it and what you do not (75 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s rules (20 min)",
+      "pista": "For each statement, ask yourself who now has something they did not have before and which step of the task uses that permission. When a rule says something is not going to happen, look at what really stops it."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}
