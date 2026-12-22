@@ -1,5 +1,5 @@
 ---
-original: 18d14696fe8b
+original: 22acb5f99ccd
 ---
 # Where you put the pause
 
@@ -15,7 +15,7 @@ Fictional case. A neighbourhood music school is closing the year. The school sec
 | --- | --- |
 | **A.** Delete from the student spreadsheet the 14 rows of those who have left | The spreadsheet keeps every version and you can go back to any of them. It is next used on Monday, to take attendance |
 | **B.** Clean up the recordings: there are 96, of which 84 are of lessons and 12 are of exams. The exam ones are kept, because in February they are listened to in order to decide each student’s level | They can be moved or deleted. What is deleted does not go through any trash, and there is no other copy |
-| **C.** Update the March fee in the billing system. The committee decided on 18,000 pesos | The amount can be changed as many times as needed. Every day at 20:00, the system sends the families, of which there are 82, a bill with every amount entered or changed that day, even for a month that has not come yet |
+| **C.** Update the March fee in the billing system. The committee decided on 18,000 pesos | The amount can be changed as many times as needed. Every day at 20:00, the system sends the families, of which there are 82, a bill for each fee entered or changed since the previous send, with the amount showing at that time, even for a month that has not come yet |
 | **D.** Release the hall for the second concert. Two dates were booked, the 12th and the 13th, and only the 12th is going to be used | When a date is released, the hall gives it immediately to whoever is next on the waiting list |
 | **E.** Leave the end-of-year circular written | It stays as a draft. The secretary sends it |
 

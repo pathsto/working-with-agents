@@ -1,5 +1,5 @@
 ---
-original: 59b047fe2cef
+original: 7b2c5eace0cb
 ---
 # What you approve when you approve
 
@@ -16,11 +16,11 @@ With only that, you cannot say no: there is nothing to look at. An approval requ
 | **What it is going to do, exactly** | 2 brake pads and 1 size 26 tyre, for 31,000 pesos |
 | **Where it comes from** | The parts, from today’s bench sheet. The amount, from the supplier’s price list |
 | **What cannot be undone, and from when** | From 18:00 it cannot be cancelled |
-| **What was left in doubt** | The sheet says “size 26 tyre” and does not give the width |
+| **What was left in doubt** | The sheet says “size 26 tyre” and does not give the width. The amount is worked out with the 1.95 one on the list |
 
 The amount and the quantities are what was going to happen. “The order” is only its name.
 
-And your part is still missing. That the request says where it comes from **does not mean it matches**: it was written by the same agent that prepared it. Approving is opening the bench sheet and the price list, and comparing. If the person approving cannot see them, they are not the right person.
+And your part is still missing. That the request says where it comes from **does not mean it matches**: it was written by the same agent that prepared it. Approving is opening the bench sheet and the price list, and comparing. If the person approving cannot see them, they are not the right person. Whatever is in doubt is settled before saying yes: here, by asking Rita for the width. If it is a different one, the amount changes and the request is made again.
 
 ## How far a yes goes
 

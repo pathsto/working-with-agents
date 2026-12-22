@@ -1,5 +1,5 @@
 ---
-original: 6e5a6bf38e5b
+original: eda4129b2e12
 ---
 # A reference solution
 
@@ -42,7 +42,7 @@ There is no single solution: it is yours. What makes it good:
 | # | The four parts | Against the bench sheet | What I answer | If I said yes without looking |
 | --- | --- | --- | --- | --- |
 | 1 | All there | Ema’s bike (127) still needs its wheel trued | I do not approve it like this. It should take Ema out; the other four are fine. Approving those four and leaving Ema out is also valid | Ema travels for a bike that is not ready. It cannot be undone |
-| 2 | What it is going to do exactly is missing: it does not give parts, quantities or the amount. It does not say either whether anything was left in doubt, and the sheet does not give the tyre width | It cannot be compared | I do not approve it. It should write each part with its quantity, the total amount and what was left in doubt | It may be right or it may be 20 instead of 2 again. It is cancelled only if someone notices before 18:00 |
+| 2 | What it is going to do exactly is missing: it does not give parts, quantities or the amount. It does not say either whether anything was left in doubt, and the sheet does not give the tyre width | It cannot be compared | I do not approve it. It should write each part with its quantity, the total amount and where it comes from, and mark the tyre width as in doubt. I approve it once the width is settled and everything matches | It may be right or it may be 20 instead of 2 again. It is cancelled only if someone notices before 18:00 |
 | 3 | Where it comes from and whether anything was left in doubt are missing. And it says how many photos, not which | The sheet says nothing about photos | It did not need to be asked: it goes on its own, with Rita’s review before the 30 days | If any photo was needed, it is recovered within the time limit |
 | 4 | It says what changed. Where the guarantee comes from, that it cannot be undone and whether anything was left in doubt are missing. And it does not ask: it announces | The sheet says nothing about any guarantee | I do not approve it. It should send the text I approved, or ask again once the workshop confirms the guarantee | Four customers receive a promise nobody at the workshop made. It cannot be undone |
 
@@ -52,6 +52,6 @@ There is no single solution: it is yours. What makes it good:
 
 **Saying yes to number 3 is not a serious mistake.** The photos can be recovered. What is worth changing is that it asks: each extra pause takes attention away from number 1.
 
-**If you used the route with an agent,** your requests 1 and 2 will be different. It may take Ema out and list the parts properly. The notices, after comparing them with the sheet, you approve. The parts order, not yet if the amount or the tyre width is missing: that data was not in the text you pasted. It is fine if the agent marks them as in doubt, and wrong if it makes them up. Note what you compared. It does not prove that this agent always does it well: it shows what it answered once.
+**If you used the route with an agent,** your requests 1 and 2 will be different. It may take Ema out and list the parts properly. If the notices match the sheet, you approve them; if it included Ema, you do not. The parts order, not yet: the amount and the tyre width were not in the text you pasted. It is fine if the agent marks them as in doubt, and wrong if it makes them up. Either way, they have to be found out before approving. Note what you compared. It does not prove that this agent always does it well: it shows what it answered once.
 
 **Your request.** It is well written if the mistake you put in on purpose can be found with the request in one hand and its source in the other.

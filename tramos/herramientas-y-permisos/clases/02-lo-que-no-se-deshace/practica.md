@@ -12,7 +12,7 @@ Caso propio y ficticio. Una escuela de música de barrio cierra el año. La secr
 | --- | --- |
 | **A.** Borrar de la planilla de alumnos las 14 filas de quienes se dieron de baja | La planilla guarda cada versión y se puede volver a cualquiera. Se vuelve a usar el lunes, para tomar lista |
 | **B.** Limpiar las grabaciones: hay 96, de las cuales 84 son de clases y 12 son de exámenes. Las de exámenes se guardan, porque en febrero se escuchan para decidir el nivel de cada alumno | Se puede mover o borrar. Lo que se borra no pasa por ninguna papelera, y no hay otra copia |
-| **C.** Actualizar la cuota de marzo en el sistema de cobros. La comisión decidió 18.000 pesos | El importe se puede cambiar las veces que haga falta. Todos los días a las 20, el sistema les manda a las familias, que son 82, un recibo con cada importe que se cargó o cambió ese día, aunque sea de un mes que todavía no llegó |
+| **C.** Actualizar la cuota de marzo en el sistema de cobros. La comisión decidió 18.000 pesos | El importe se puede cambiar las veces que haga falta. Todos los días a las 20, el sistema les manda a las familias, que son 82, un recibo por cada cuota que se cargó o cambió desde el envío anterior, con el importe que figure a esa hora, aunque sea de un mes que todavía no llegó |
 | **D.** Liberar la sala del segundo concierto. Había dos fechas reservadas, el 12 y el 13, y se usa solo la del 12 | Al liberar una fecha, la sala se la da en el momento a quien sigue en la lista de espera |
 | **E.** Dejar escrita la circular de fin de año | Queda como borrador. La manda la secretaria |
 

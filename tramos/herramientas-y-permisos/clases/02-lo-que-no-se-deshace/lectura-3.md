@@ -13,11 +13,11 @@ Con eso solo, no podés decir que no: no hay nada para mirar. Un pedido de aprob
 | **Qué va a hacer, exactamente** | 2 pastillas de freno y 1 cubierta de rodado 26, por 31.000 pesos |
 | **De dónde sale** | Los repuestos, de la hoja del banco de hoy. El importe, de la lista de precios del proveedor |
 | **Qué no se deshace, y desde cuándo** | Desde las 18 no se puede anular |
-| **Qué quedó dudoso** | La hoja dice «cubierta 26» y no aclara el ancho |
+| **Qué quedó dudoso** | La hoja dice «cubierta 26» y no aclara el ancho. El importe está calculado con la de 1,95 de la lista |
 
 El importe y las cantidades son lo que iba a pasar. «El pedido» es solo su nombre.
 
-Y falta tu parte. Que el pedido diga de dónde sale **no quiere decir que coincida**: lo escribió el mismo agente que lo preparó. Aprobar es abrir la hoja del banco y la lista de precios, y comparar. Si quien aprueba no puede verlas, no es la persona indicada.
+Y falta tu parte. Que el pedido diga de dónde sale **no quiere decir que coincida**: lo escribió el mismo agente que lo preparó. Aprobar es abrir la hoja del banco y la lista de precios, y comparar. Si quien aprueba no puede verlas, no es la persona indicada. Lo dudoso se resuelve antes de decir que sí: acá, preguntándole el ancho a Rita. Si es otro, cambia el importe y el pedido se hace de nuevo.
 
 ## Hasta dónde llega un sí
 

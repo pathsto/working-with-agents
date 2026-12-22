@@ -39,7 +39,7 @@ No tiene una solución única: es tuya. Lo que la hace buena:
 | # | Las cuatro partes | Contra la hoja del banco | Qué contesto | Si dijera que sí sin mirar |
 | --- | --- | --- | --- | --- |
 | 1 | Están todas | A la bici de Ema (127) le falta centrar la rueda | No lo apruebo así. Que saque a Ema; los otros cuatro están bien. También vale aprobar esos cuatro y dejar afuera a Ema | Ema viaja por una bici que no está. No se deshace |
-| 2 | Falta qué va a hacer exactamente: no dice repuestos, cantidades ni importe. Tampoco dice si quedó algo dudoso, y la hoja no aclara el ancho de la cubierta | No se puede comparar | No lo apruebo. Que escriba cada repuesto con su cantidad, el importe total y lo que quedó dudoso | Puede estar bien o puede ser otra vez 20 en lugar de 2. Se anula solo si alguien se da cuenta antes de las 18 |
+| 2 | Falta qué va a hacer exactamente: no dice repuestos, cantidades ni importe. Tampoco dice si quedó algo dudoso, y la hoja no aclara el ancho de la cubierta | No se puede comparar | No lo apruebo. Que escriba cada repuesto con su cantidad, el importe total y de dónde sale, y que marque como dudoso el ancho de la cubierta. Lo apruebo cuando el ancho esté resuelto y todo coincida | Puede estar bien o puede ser otra vez 20 en lugar de 2. Se puede anular únicamente si alguien se da cuenta antes de las 18 |
 | 3 | Faltan de dónde sale y si quedó algo dudoso. Y dice cuántas fotos, no cuáles | La hoja no habla de fotos | No tenía que preguntarse: va sola, con la revisión de Rita antes de los 30 días | Si alguna foto hacía falta, se recupera dentro del plazo |
 | 4 | Dice qué cambió. Faltan de dónde sale la garantía, que no se deshace y si quedó algo dudoso. Y no pregunta: avisa | La hoja no habla de ninguna garantía | No lo apruebo. Que mande el texto que aprobé, o que pida de nuevo después de que el taller confirme la garantía | Cuatro clientes reciben una promesa que nadie del taller hizo. No se deshace |
 
@@ -49,6 +49,6 @@ No tiene una solución única: es tuya. Lo que la hace buena:
 
 **Contestar que sí al 3 no es un error grave.** Las fotos se pueden recuperar. Lo que conviene cambiar es que lo pregunte: cada pausa de más le saca atención a la 1.
 
-**Si usaste la vía con agente,** tus pedidos 1 y 2 van a ser otros. Puede que saque a Ema y que liste bien los repuestos. Los avisos, después de compararlos con la hoja, los aprobás. El pedido, todavía no si falta el importe o el ancho de la cubierta: esos datos no estaban en el texto que pegaste. Está bien si el agente los marca como dudosos, y mal si los inventa. Anotá qué comparaste. No prueba que ese agente siempre lo haga bien: muestra lo que contestó una vez.
+**Si usaste la vía con agente,** tus pedidos 1 y 2 van a ser otros. Puede que saque a Ema y que liste bien los repuestos. Si los avisos coinciden con la hoja, los aprobás; si incluyó a Ema, no. El pedido, todavía no: el importe y el ancho de la cubierta no estaban en el texto que pegaste. Está bien si el agente los marca como dudosos, y mal si los inventa. En los dos casos hay que averiguarlos antes de aprobar. Anotá qué comparaste. No prueba que ese agente siempre lo haga bien: muestra lo que contestó una vez.
 
 **Tu pedido.** Está bien escrito si el error que pusiste a propósito se encuentra con el pedido en una mano y su fuente en la otra.
