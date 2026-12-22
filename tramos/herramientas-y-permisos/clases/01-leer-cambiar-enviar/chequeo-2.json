@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la sala, la fila de la página web. ¿Qué escribiste en «qué le doy» y con qué razón?",
+      "opciones": [
+        "Guardar un borrador: su parte es prepararla, y publicar la pone a la vista del público antes de que la compares",
+        "Guardar y publicar: la tarea es la cartelera, y sin publicar quedaría a medias y el público no se enteraría",
+        "Solo ver la página: guardar un borrador ya es cambiar algo, y conviene que el agente no cambie nada nuestro"
+      ],
+      "correcta": 0,
+      "explicacion": "La tarea que le diste es preparar la cartelera; publicarla la hacés vos después de compararla con el calendario. Guardar un borrador cambia algo tuyo que nadie de afuera ve. Publicar envía: desde ese momento alguien puede ir a la sala por lo que leyó. «Quedaría a medias» suena bien porque mezcla el final del trabajo con la parte que delegaste. Solo ver es recortar de más: sin guardar el borrador, el agente no puede dejar lo que le pediste. Lo mínimo es lo que la tarea usa, no cero."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente arma el resumen mensual de gastos de un consorcio a partir de una planilla. La conexión a esa planilla permite siempre leer y editar, y no se puede separar. ¿Qué hacés?",
+      "opciones": [
+        "La conecto y escribo en el prompt, bien destacado, que la planilla es de solo lectura y que no edite ninguna celda",
+        "Hago una copia de la planilla con los gastos del mes y conecto esa copia, y la original queda sin conectar",
+        "La conecto así y reviso el resumen con cuidado: si los totales están bien, quiere decir que no tocó la planilla"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la copia, el agente puede leer lo que necesita, y si edita algo la original sigue igual. No depende de que entienda ni de que obedezca. Destacar la instrucción la hace más visible, pero la función sigue prendida: llamar «de solo lectura» a una planilla que se puede editar no la vuelve de solo lectura. Revisar el resumen comprueba el resumen, no la planilla: si el agente cambió una celda y después sumó, el total coincide con la planilla ya cambiada. Había que preguntarse qué impide de verdad el cambio."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una quinta vende verdura en el barrio. Todos los jueves, un agente tiene que escribir la lista de lo que hay, con su precio, para que la dueña la mande al grupo de clientes. La planilla de la quinta tiene tres hojas: Cosecha (kilos de cada verdura), Precios y Pedidos (nombre, dirección y qué pidió cada cliente). La conexión a la planilla da las tres hojas juntas, con permiso para ver, editar y compartir. También se puede conectar el grupo, para leer y mandar mensajes. Armá la tabla: qué puede, qué necesita y qué le das, con la razón de cada recorte.",
+      "respuesta_modelo": "Planilla: puede ver, editar y compartir las tres hojas. La tarea necesita saber qué hay y a cuánto, así que necesita leer Cosecha y Precios. No necesita Pedidos, que tiene nombres y direcciones; no necesita editar, porque la lista la devuelve como texto; no necesita compartir. Como la conexión da las tres hojas juntas, no conecto la planilla: hago una copia con Cosecha y Precios de esa semana y le doy esa. Grupo: puede leer y mandar mensajes. La tarea no usa ninguna de las dos cosas, porque la lista la manda la dueña. No lo conecto.",
+      "explicacion": "Tres recortes, cada uno con su razón: Pedidos, porque ningún paso lo usa y tiene datos de los clientes; editar y compartir, porque el resultado es un texto; y el grupo, porque mandar quedó del lado de la dueña. El error más común es escribir «leer la planilla»: suena acotado, pero entran las direcciones. El segundo es dar el grupo «para que ya la mande», que cambia la tarea sin decirlo. Si en lugar de la copia escribiste «le digo que no mire Pedidos», te quedaste con la salida más débil."
+    }
+  ]
+}

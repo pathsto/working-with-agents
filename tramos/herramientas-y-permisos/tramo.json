@@ -20,7 +20,8 @@
   "clases": [
     {
       "numero": 1,
-      "titulo": "Leer, cambiar, enviar"
+      "titulo": "Leer, cambiar, enviar",
+      "carpeta": "01-leer-cambiar-enviar"
     },
     {
       "numero": 2,
