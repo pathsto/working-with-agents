@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un grupo de teatro le pide a un agente el programa de mano de la obra, a partir de la planilla del elenco, y escribe: «Que quede completo y sin errores». ¿Cómo conviene escribir eso?",
+      "opciones": [
+        "«Que esté revisado dos veces antes de entregarlo, y que diga al final que no quedó ningún error en los nombres»",
+        "«Están las 11 personas de la planilla, cada una con el papel que figura ahí, y nadie que no esté en ella»",
+        "«Que sea fiel a la planilla del elenco y no deje a nadie afuera, porque cada actor va a buscar su nombre»"
+      ],
+      "correcta": 1,
+      "explicacion": "Se contesta con sí o no, con la planilla al lado, y dos personas contestan lo mismo: se cuentan las 11, se compara cada papel y se busca si sobra alguien. «Fiel a la planilla» dice lo que querés y hasta trae su porqué, pero no dice qué se mira: es el error más probable, porque suena preciso. Pedir que lo revise dos veces y que lo declare deja la comprobación en manos de quien hizo el trabajo."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente te pasó en limpio las medidas de seis ventanas, a partir de tus notas. Una medida te parece rara. Le preguntás si está seguro y contesta: «Sí, la verifiqué: es correcta». ¿Qué tenés ahora?",
+      "opciones": [
+        "Lo mismo que antes: para saber si está bien tenés que mirar esa medida en tus notas, o medir la ventana",
+        "Una comprobación: la primera vez pudo distraerse, pero la segunda miró justo esa medida y la confirmó",
+        "Media comprobación: si le preguntás una tercera vez y contesta lo mismo, ya podés dar la medida por buena"
+      ],
+      "correcta": 0,
+      "explicacion": "Preguntarle dos veces a la misma fuente no es comprobar. Que conteste «la verifiqué» es otra frase suya, no una mirada independiente: si leyó mal un 7, lo puede volver a leer mal. Lo que decide está afuera de la respuesta: tus notas o la ventana. En esta clase vas a usar lo mismo para cada frase: la comparás con la fuente, no con la seguridad de quien la escribió."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Pediste el resumen de una charla sobre compost, a partir del apunte de quien la dio. Tus condiciones eran: están los cinco pasos del apunte, en su orden, y ocupa menos de una página. Las dos dan sí. Pero el resumen agrega: «En tres semanas el compost está listo», y el apunte no habla de plazos. ¿Qué hacés?",
+      "opciones": [
+        "Lo das por terminado: cumple las dos condiciones que escribiste, y cambiarlas ahora sería acomodarlas al resultado",
+        "Lo pedís de nuevo con las mismas dos condiciones: el trabajo falló, y la próxima versión puede venir sin esa frase",
+        "Sacás la frase y agregás la condición que faltaba: que no diga nada que no esté en el apunte de la charla"
+      ],
+      "correcta": 2,
+      "explicacion": "Todas dan sí y algo está mal: faltaba una condición. Se corrige el resultado y se agrega la que lo hubiera atrapado. Eso no es acomodarla al resultado: la condición nueva lo hace fallar, no pasar. Pedirlo de nuevo igual puede traer otra frase agregada, y otra vez ninguna condición la miraría. Esta clase enseña a encontrar esas frases aunque suenen tan seguras como el resto."
+    }
+  ]
+}

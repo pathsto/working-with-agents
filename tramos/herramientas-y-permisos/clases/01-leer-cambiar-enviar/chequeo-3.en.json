@@ -1,0 +1,28 @@
+{
+  "original": "d260bd672efa",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The theatre case, the group. Your teammate suggests that the agent should also answer the audience’s questions, because “it already knows the times”. What did you write?",
+      "opciones": [
+        "That yes, without changing anything else: the times are public and the agent already reads them to prepare the listings",
+        "That it cannot be done in any way: an agent that sends messages to 240 people never has limits that are enough",
+        "That it is another task and has its own table: it adds reading the group and sending, and you have to see what else could go out there"
+      ],
+      "explicacion": "Answering in the group is not a detail of the listings: it adds reading messages from 240 people and sending them messages. The table is made again, and the question is what could go out: today, the rehearsals that appear in the calendar and everything there is in Programmes; if tomorrow someone adds Bookings, the phone numbers too. Perhaps the answer is to give it only the listings already published, or to have it prepare the answer and you send it. “The times are public” looks at a single piece of data, not at everything the agent can read. And refusing everything avoids doing the sums: there are ways to limit it."
+    },
+    "c3-2": {
+      "enunciado": "The theatre case, the March permission. The agent can still edit Programmes, and in all these months it did not touch any sheet. What did you write?",
+      "opciones": [
+        "That I remove it: the task that needed it ended in March, and the listings only need to read those sheets",
+        "That I leave it: it had months to make a mistake and nothing happened, so that permission has already proved to be safe",
+        "That I leave it, and add to the Monday prompt a line saying that the sheets are not to be modified"
+      ],
+      "explicacion": "The permission was for a task that ended. No step of the listings edits sheets, so it is left over. That nothing happened shows that so far it did not use it, not that it cannot use it: the Monday when the sheet and the calendar do not match is exactly when it will have it at hand. The line in the prompt is better than nothing, but here you can do something firmer without losing anything. If at some other time the sheets have to be formatted again, you give it back that day."
+    },
+    "c3-3": {
+      "enunciado": "The theatre case, the last tickets. The listings have to say “last tickets” when fewer than 10 seats are left, and a teammate suggests that the agent should read the Bookings spreadsheet because “it’s only reading”. What did you decide, and how do you get the data?",
+      "respuesta_modelo": "I do not give it Bookings. To write “last tickets” the agent needs one number per performance, or not even that: a yes or a no. The spreadsheet also has each person’s name, phone number and whether they paid, which the listings do not use. I count the bookings for each performance myself, or put a formula that counts them in a separate sheet, and pass it only that result: for example, Friday 53 of 60, 7 left, yes; Saturday 31, no. That it is only reading does not fix it: after reading it, the agent has the audience’s phone numbers, and everything it reads can turn up in the draft.",
+      "explicacion": "The question is not whether reading breaks something, but what the task needs: a number, not a list of people. Separating the piece of data from the spreadsheet that contains it solves most of these cases. Besides, counting rows is a fixed step: no agent is needed. The most common mistake is accepting because today the agent does not send anything: it is true that this makes the damage smaller, because you see the draft first, but you have already given it the data, and the day someone adds the group nobody will remember this spreadsheet."
+    }
+  }
+}

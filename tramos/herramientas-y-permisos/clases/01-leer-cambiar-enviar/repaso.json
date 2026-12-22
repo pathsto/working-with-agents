@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente resume el acta de una cooperadora: «Se aprobó comprar un proyector y las familias quedaron conformes». El acta dice que la compra se aprobó por 14 votos contra 9, y no dice nada más del tema. ¿Qué hacés con la frase sobre las familias?",
+      "opciones": [
+        "La dejás: si la compra se aprobó por mayoría, que las familias quedaron conformes se deduce del resultado",
+        "La sacás: el acta no lo dice ni permite deducirlo, y 9 votos en contra más bien hacen dudar",
+        "Le preguntás al agente si está seguro de esa frase, y la dejás si contesta que la sacó del acta"
+      ],
+      "correcta": 1,
+      "explicacion": "El acta respalda la aprobación, no la conformidad: es relleno que suena bien. Que haya ganado una votación dice cuántos votaron a favor, no cómo quedaron los demás, y 9 en contra apuntan para el otro lado. El error más probable es tratarla como una deducción razonable porque acompaña a un dato cierto. Preguntarle al agente es consultar otra vez a quien escribió la frase: lo que decide es abrir el acta y ver si está."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club le pide a un agente el listado de los partidos del mes a partir de la planilla de la liga, y escribe: «Doy el listado por terminado si queda completo y prolijo». ¿Qué conviene poner en su lugar?",
+      "opciones": [
+        "«Si están todos los partidos de la planilla, con su día, hora y cancha, y ninguno que la planilla no tenga»",
+        "«Si queda completo, prolijo y sin ningún error, porque el listado se pega en la cartelera y lo leen las familias»",
+        "«Si el agente lo compara dos veces con la planilla de la liga y confirma al final que no falta ningún partido»"
+      ],
+      "correcta": 0,
+      "explicacion": "Una condición de terminado se contesta con sí o no, mirando el resultado y su fuente. Con la planilla al lado, dos personas contestan lo mismo: cada partido está o no está, coincide o no coincide. La segunda agrega para qué se usa, que sirve como contexto, pero «completo» y «prolijo» siguen sin decir qué se mira. La tercera le deja la comprobación al mismo que hizo el trabajo: su confirmación es una pista, no un sí."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una profesora de guitarra quiere que un agente le redacte un mensaje para los alumnos que deben el mes. Tiene una planilla con nombre, teléfono y deuda de cada uno. ¿Cómo lo reparte?",
+      "opciones": [
+        "Le pasa la planilla entera, así el agente escribe a cada alumno un mensaje con su nombre y su deuda",
+        "Lo escribe ella sin ayuda: cualquier mensaje que hable de deudas tiene datos que no se comparten",
+        "Le pide un texto con espacios para el nombre y el monto, sin darle la planilla, y los completa ella"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo primero que se pregunta es qué habría que darle. Para redactar el texto no hace falta saber quién debe ni cuánto: alcanzan los espacios en blanco, y ella los completa con la planilla. Pasarla entera le da nombres, teléfonos y deudas de personas que no le dieron permiso, para una parte que no los usa. Y escribirlo sin ayuda confunde el texto con los datos: el texto se puede delegar. En esta clase esa misma pregunta vuelve de otra forma: qué puede leer el agente cuando ya no le pasás vos los datos, sino que los abre él."
+    }
+  ]
+}

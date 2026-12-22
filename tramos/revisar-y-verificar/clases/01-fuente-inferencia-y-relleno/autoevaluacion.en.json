@@ -1,0 +1,46 @@
+{
+  "original": "707f8fd96378",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A festival programme says: “The last performance ends at 22:00”. The transport website says: “The last bus leaves the square at 22:30. From the theatre to the square it is a 10-minute walk”. An agent, with both texts, writes: “Anyone who leaves the theatre when the last performance ends can walk to the square before the last bus leaves”. Which label does it get?",
+      "opciones": [
+        "Filler: neither text says it, and it speaks about something that is going to happen, which cannot be in any document",
+        "Source: the times and the distance are in the texts, and the sentence repeats that data without adding anything of its own",
+        "Inference: it puts the two texts together, and the step is adding 10 minutes to 22:00 and comparing the result with 22:30"
+      ],
+      "explicacion": "It starts from three pieces of data, spread over two documents: it ends at 22:00, it is a 10-minute walk, the bus leaves at 22:30. The step: at 22:10 you are in the square, and it is not yet 22:30. It needs nothing from outside, because the sentence specifies “when the last performance ends” and “walk”, and it does not promise that the performance will end on time. The most likely mistake is marking it as filler because it sounds like a prediction. It does not predict: it says what the times allow. Marking it as source skips the sum, which is what has to be reviewed. If it said “nobody will miss the bus”, then it would be filler."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A choir’s minutes say: “Buying a piano was discussed. Three quotes will be requested”. An agent summarises them: “The choir resolved to buy a piano and will request three quotes”. The person who handles the choir’s money is going to read only the summary. What do you do?",
+      "opciones": [
+        "I change the first part to “buying a piano was discussed”: the minutes do not say that anything was resolved",
+        "I leave the summary: if quotes are going to be requested it is because the purchase is already resolved, and the step is clear",
+        "I take out the whole sentence: one part has no support, and a mixed sentence cannot be used in a summary"
+      ],
+      "explicacion": "There are two claims. “Will request three quotes” is source. “Resolved to buy” twists the minutes: it was discussed, not resolved. You replace it with what the minutes do say, and the other part stays. Defending it as an inference is the most likely mistake: quotes are also requested in order to decide whether to buy. Taking everything out throws away a correct piece of data that matters to the person who handles the money. And look at who reads it: someone who is not going to see the minutes and may start setting money aside for a purchase nobody approved."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. You asked an agent for a museum’s opening hours, based on the leaflet you had kept. It answered: “It opens Tuesday to Sunday, from 10:00 to 18:00”. The leaflet says exactly that. You go on a Sunday and it is closed: since this year it has not opened on Sundays. What failed?",
+      "opciones": [
+        "The label: if the museum was closed, the sentence was filler, and that should have been noticed when reviewing it",
+        "The leaflet: the sentence is source, because the leaflet says it, but the leaflet was out of date and nobody looked at that",
+        "The agent: it should have warned that museum opening hours change and that it was a good idea to confirm them"
+      ],
+      "explicacion": "The sentence respects the leaflet: it is source, and it is false. The label says what support it has in the document, not whether the document is up to date. It is the same case you saw in the previous stage, when the context you attach is wrong: it is fixed at the source. The most likely mistake is changing the label because the result turned out badly; that mixes up two reviews that are done separately, the sentence against the leaflet and the leaflet against reality. A warning from the agent would have helped, but deciding whether the leaflet was any use was up to you."
+    },
+    "final-4": {
+      "enunciado": "Version without help. Go back to the tool library. A second source turns up: a note from Omar, who did the repairs. It says: “The angle grinder came with the wrong disc fitted: that is how it burns out. The ladder had a rung that had given way, from years of use. I did not find the cause for the sander”. Classify “Three tools broke, through misuse” again, now with the report and the note. What sentence with support would you write? Before answering, note which label you think it will end up with. At the end, say what evidence would make you change your mind.",
+      "respuesta_modelo": "I thought that with the note it would have support, and it does not. “Three tools broke” is still source, from F6. “Through misuse”, said of all three, is still filler, and now it twists: Omar says the ladder gave way over the years and that he does not know about the sander. Only the angle grinder comes close: the note says it had the wrong disc and that this is how it burns out. I would write: “Three tools broke. According to Omar, who repaired them, the angle grinder had the wrong disc fitted, the ladder gave way from years of use and the cause for the sander is not known”. I do not write “through misuse” even for the angle grinder, because the note does not say who fitted the disc: it may have left the library like that. What would make me change my mind is a record showing that the angle grinder was handed over with the right disc.",
+      "explicacion": "What changed is the source, and with it you have to label again: a label holds for a document, not for ever. The most common mistake is taking the sentence as confirmed because the note backs one of the three. It is the same trap as “the neighbours”: what holds for one is stretched to all. Another mistake is keeping the old label without reading the note, which does give causes for two tools. And notice that each cause now says who it comes from: the report did not give it, Omar does."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. You are going to ask an agent for a summary of a club’s annual report, and you want to be able to review quickly whether it has filler. In the prompt, among the conditions for done, what do you write?",
+      "opciones": [
+        "“Do not make anything up, and before handing in the summary check that everything it says is true”",
+        "“At the end of the summary, put the list of the pages of the report you used to write it”",
+        "“Next to each claim goes the sentence of the report that supports it, or the sum you did”"
+      ],
+      "explicacion": "With the sentence or the sum next to it, each claim is reviewed in seconds, and one with nothing next to it stands out straight away. It is what you saw in the first stage, asking for the result with its source next to it, written as a condition that is answered yes or no. You still have to read each sentence: it may exist and say something else. “Do not make anything up” does not say what to look at, and leaves the reviewing in the hands of whoever wrote it. The list of pages at the end is the most likely mistake, because it looks like a source: it does not say which claim comes from which page, and you have to look for everything anyway."
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una inmobiliaria chica le pide a un agente que averigüe si un futuro inquilino tuvo problemas con otros alquileres. El agente solo tiene el buscador de internet. Escribe en él el nombre completo, el documento y el sueldo de esa persona, y lee los resultados. ¿Qué hizo?",
+      "opciones": [
+        "Leyó: un buscador solo muestra páginas, y después de la búsqueda no quedó nada distinto en ningún lado",
+        "Leyó y envió: trajo resultados, y para eso le pasó a un servicio de afuera los datos de una persona",
+        "Cambió: al buscar el nombre junto con el sueldo, modificó la información que hay sobre esa persona"
+      ],
+      "correcta": 1,
+      "explicacion": "Qué es distinto después: el agente tiene resultados, y el buscador recibió un nombre, un documento y un sueldo que antes no tenía. Lo que se escribe para buscar también sale. El error más probable es clasificar por el nombre de la herramienta: «buscador» suena a leer. No cambió nada en un lugar tuyo ni modificó lo que otros publicaron. Para acotarlo habría que decidir qué puede escribir en la búsqueda; y antes de eso, si esos datos se le podían dar al agente."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club de ajedrez quiere que un agente cargue en la planilla del torneo los resultados de 30 partidas, a partir de las fotos de las hojas firmadas. La planilla tiene dos hojas, Resultados e Inscriptos, y se puede dar permiso por hoja. Una socia propone darle solo lectura, «que es lo más seguro». ¿Qué hacés?",
+      "opciones": [
+        "Le doy permiso para editar Resultados y ninguno sobre Inscriptos, y comparo lo que cargó con las hojas firmadas",
+        "Le doy solo lectura de las dos hojas, como dice la socia, porque un agente que no puede cambiar nada no causa daño",
+        "Le doy permiso para editar las dos hojas, porque puede necesitar corregir algún nombre mal escrito en Inscriptos"
+      ],
+      "correcta": 0,
+      "explicacion": "La tarea es cargar: sin permiso para cambiar Resultados no hay tarea. Lo mínimo es lo que la tarea usa, no lo menos posible. El recorte está en el lugar: solo esa hoja. Con solo lectura de las dos, el agente no puede cumplir y además recibe los datos de los inscriptos, que nadie necesitaba darle. Editar Inscriptos «por si hay que corregir» no sale de ningún paso: si encuentra un nombre raro, que lo diga. Y como carga datos, se compara con una fuente que no hizo él: las hojas firmadas."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un vivero tiene un agente que cada semana lee la planilla de proveedores, con lo que se le debe a cada uno, y prepara un informe que lee solo el dueño. Funciona bien. Ahora quieren que el mismo agente publique ofertas en la página del vivero. Para eso le agregan un solo permiso: publicar. ¿Qué mirás primero?",
+      "opciones": [
+        "Si publica bien: se le piden dos o tres ofertas de prueba y, si salen sin errores, el permiso nuevo queda activado",
+        "Nada en especial: se agrega un permiso solo, sobre una página que ya es pública, y lo anterior funciona bien",
+        "Qué lee ese agente: con el permiso nuevo, lo que se le debe a cada proveedor tiene por dónde salir al público"
+      ],
+      "correcta": 2,
+      "explicacion": "El permiso nuevo parece chico porque se mira solo. Junto con el anterior, el agente lee deudas y puede publicar: lo que antes, en el peor caso, llegaba al dueño ahora puede llegar a cualquiera. Son dos tareas y conviene que no compartan permisos: para las ofertas alcanza con la lista de plantas y precios. Unas ofertas de prueba que salen bien muestran que puede publicar, no que nunca vaya a incluir algo de la otra planilla. Que la página sea pública no tranquiliza: es la razón para mirar qué puede llegar a ella."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé a la sala de teatro, pero dada vuelta. Esta vez el agente no prepara la cartelera: contesta solo, a cualquier hora, las preguntas que la gente escribe en el chat de la página web («¿a qué hora es?», «¿puedo ir con un chico de 6?», «reservé dos entradas, ¿figuro?»). Nadie mira las respuestas antes de que salgan. ¿Qué permisos le das y cuáles no, y por qué? ¿Qué predecís que va a pasar y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Acá enviar es la tarea: no lo puedo sacar. Entonces recorto lo que lee, porque todo lo que lea puede terminar en una respuesta que nadie mira antes. Le doy leer la cartelera ya publicada, que cualquiera puede ver, y contestar en ese chat. No le doy el calendario, porque tiene los ensayos y puede no coincidir con lo publicado, ni Programas entera, ni Reservas. La duración y la edad ya están en la cartelera. La pregunta «¿figuro?» no la contesta: para eso tendría que leer la planilla con los datos de todos y no tiene cómo saber quién pregunta. Que diga que eso se consulta en la boletería. Tampoco le doy cambiar nada. Predigo que va a contestar bien horarios y edades, y que alguna vez va a responder algo que no está en la cartelera, como si hay estacionamiento. Me haría cambiar de idea revisar las respuestas de la primera semana y encontrar un horario distinto del publicado: entonces dejaría que solo prepare respuestas. No alcanza con que nadie se queje.",
+      "explicacion": "La relación se dio vuelta. Para la cartelera, el agente leía cosas internas y no enviaba; ahora envía sin que nadie mire, así que lo que lee tiene que poder ser público. El error más común es pasar la tabla de la clase tal como estaba y sumarle «contestar»: el calendario con los ensayos queda a un paso del público. El segundo es dar Reservas porque la gente lo pregunta: que sea útil no lo convierte en un paso que el agente pueda hacer bien, porque no sabe con quién habla. Si decidiste que no conteste solo, también vale, siempre que digas qué consecuencia te llevó a eso."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le preguntás a un agente qué puede hacer con la carpeta de tu taller. Contesta: «Solo tengo permiso de lectura, así que tus archivos están a salvo». En la pantalla donde lo conectaste, el permiso dice «ver, editar y borrar». ¿Con qué te quedás?",
+      "opciones": [
+        "Con la pantalla: es donde se decide qué puede hacer; lo que contesta el agente es una afirmación sin respaldo",
+        "Con el agente: es el que usa la carpeta todos los días, así que sabe mejor que una pantalla qué puede hacer en ella",
+        "Con ninguna: le pedís que borre un archivo del taller, y según lo que pase ves cuál de las dos decía la verdad"
+      ],
+      "correcta": 0,
+      "explicacion": "Es lo del tramo anterior aplicado a los permisos: una afirmación segura se contrasta con su fuente, y acá la fuente es la pantalla de conexión. El agente puede estar describiendo lo que suele hacer, o lo que le pediste, y no lo que tiene habilitado. «A salvo», además, es una conclusión: aun con solo lectura, faltaría mirar qué lee. Probar con un archivo de verdad puede costarte el archivo; si querés probar, que sea con uno inventado en una carpeta aparte. Con la pantalla a la vista, lo que sigue es quitar editar y borrar si la tarea no los usa."
+    }
+  ]
+}

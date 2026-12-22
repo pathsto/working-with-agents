@@ -20,7 +20,8 @@
   "clases": [
     {
       "numero": 1,
-      "titulo": "Fuente, inferencia y relleno"
+      "titulo": "Fuente, inferencia y relleno",
+      "carpeta": "01-fuente-inferencia-y-relleno"
     },
     {
       "numero": 2,

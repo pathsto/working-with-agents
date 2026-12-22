@@ -1,0 +1,28 @@
+{
+  "original": "e42fa1129fff",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Sentence 7: “The neighbours are asking for the library to open on Saturdays”. Which of these versions is supported by the report?",
+      "opciones": [
+        "“Over the half-year, seven people asked whether tools could be picked up on Saturdays”",
+        "“Some neighbours, seven over the half-year, are asking for the library to open on Saturdays”",
+        "“There is interest among the neighbours in the library opening on Saturdays as well”"
+      ],
+      "explicacion": "Sentence 7 twists F11 in two places. It changes how many: seven people become “the neighbours”. And it changes what they did: asking whether something is possible is not asking for it to be done. The second version is the most likely mistake: it fixes the number and leaves the “are asking for”, so it looks corrected. The third is softer, but “there is interest among the neighbours” still says what people want, and nobody noted that down. Softening a sentence does not give it support. The label for 7 is filler, the kind that twists: there is a sentence to point to, and it says something else."
+    },
+    "c2-2": {
+      "enunciado": "Another answer says: “Each volunteer handled 24 loans”. The report says there were 96 loans and that 4 volunteers staff the library, 2 for each opening day. Which label does it get?",
+      "opciones": [
+        "Inference: it starts from F2 and F10, and the step is dividing 96 by 4, which gives exactly 24, with no outside data",
+        "Source: the loans and the volunteers are both in the report, so the number for each of them is already given",
+        "Filler: the division is right, but the sentence needs all four to have handled the same number, and that is not there"
+      ],
+      "explicacion": "The sum gives 24 and the sentence still does not hold. 96 divided by 4 is an average; “each volunteer handled 24” says how much each one did, and for that they need to have shared the work equally. The report does not say so. There were 60 loans on Tuesdays and 36 on Thursdays: if each pair always worked the same day, it cannot have been 24 each. With support it would be “there were, on average, 24 loans per volunteer”: that one is an inference. The most likely mistake is accepting the sentence because the sum comes out right. You have to look at whether the sentence says what the sum calculates."
+    },
+    "c2-3": {
+      "enunciado": "From F8 (the sign was put up on 1 August) and F9 (4 late returns in July, 1 in August), write an inference that holds and a filler sentence that looks like it, but that is not sentence 6. For each one, write the step and the outside data it needs.",
+      "respuesta_modelo": "Inference: “In the month the sign was put up there were three fewer late returns than in the month before”. It starts from F8 and F9; the step is seeing that the sign was put up in August and taking 1 away from 4. Outside data: none. Filler: “With the sign, the neighbours remember the time limit better”. It starts from the same two sentences, but it needs to know that the people who returned things on time read the sign and that before they were late because they forgot. The report says neither of those things.",
+      "explicacion": "Both sentences use the same sentences from the report, and that is the point: support does not depend on how many sentences you can point to, but on whether the step reaches as far as the claim does. The first stays with the order of events and the subtraction. The second explains what happened to the neighbours. The most common mistake is writing an inference with a cause in disguise: “since the sign went up, returns have improved” does not say “because of the sign”, but whoever reads it understands it that way, and it also speaks about more time than the report covers. If your sentence has a “thanks to”, an “achieved” or a “helped to”, look at the step again."
+    }
+  }
+}

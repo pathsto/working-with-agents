@@ -1,5 +1,5 @@
 {
-  "original": "a9c9166d3e79",
+  "original": "d3196d5a1bbc",
   "recursos": {
     "google-papelera": {
       "titulo": "Delete files in Google Drive",
@@ -11,11 +11,19 @@
     },
     "o1-guia": {
       "titulo": "A Practical Guide to Building AI Agents (2026)",
-      "por_que": "The guide’s guardrails: rate tools by risk and ask for human intervention before high-risk actions. Take the criteria; no programming needed."
+      "por_que": "The guide’s guardrails (the limits and checks put on an agent): rate tools by risk and ask for human intervention before high-risk actions. Take the criteria; no programming needed."
     },
     "owasp-inyeccion": {
       "titulo": "LLM01:2026 Prompt Injection",
-      "por_que": "What prompt injection is, where it can come from and why it is defended in layers and with least privilege. It is studied with fictional documents of your own, never against someone else’s systems."
+      "por_que": "What prompt injection is (someone else’s instructions that an agent takes as its own), where it can come from and why it is defended in layers and with least privilege. It is studied with fictional documents of your own, never against someone else’s systems."
+    },
+    "owasp-agencia": {
+      "titulo": "LLM03:2026 Excessive Agency",
+      "por_que": "Why an agent with more functions, permissions or autonomy than it needs can do damage even if nobody attacks it, with examples and ways to cut them down. It is written for people who build systems: take the three causes and the measures, not the technical part."
+    },
+    "google-acceso": {
+      "titulo": "Share some access to your Google Account data with apps from other developers",
+      "por_que": "With an edition in Spanish in the same help centre. It explains what an app that connects to an account can ask for: to see and copy data, or also to edit, create and delete it, and what happens when its access is removed. It works as a real example of a permissions screen; you do not need to have an account."
     }
   }
 }

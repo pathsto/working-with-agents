@@ -1,0 +1,32 @@
+{
+  "original": "7efbcc4d6b98",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A theatre group asks an agent for the programme for the play, based on the cast spreadsheet, and writes: “It should be complete and free of mistakes”. How should that be written?",
+      "opciones": [
+        "“It has been checked twice before being handed in, and says at the end that no mistakes are left in the names”",
+        "“The 11 people in the spreadsheet are there, each with the role shown in it, and nobody who is not in it”",
+        "“It is faithful to the cast spreadsheet and leaves nobody out, because every actor will look for their name”"
+      ],
+      "explicacion": "It is answered yes or no, with the spreadsheet alongside, and two people give the same answer: you count the 11, compare each role and look for anyone extra. “Faithful to the spreadsheet” says what you want and even brings its why, but it does not say what to look at: it is the most likely mistake, because it sounds precise. Asking for it to be checked twice and declared correct leaves the checking in the hands of whoever did the work."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. An agent wrote out clean the measurements of six windows, from your notes. One measurement looks odd to you. You ask whether it is sure and it answers: “Yes, I verified it: it is correct”. What do you have now?",
+      "opciones": [
+        "The same as before: to know whether it is right you have to look at that measurement in your notes, or measure the window",
+        "A check: the first time it may have got distracted, but the second time it looked at just that measurement and confirmed it",
+        "Half a check: if you ask it a third time and it gives the same answer, you can take the measurement as correct"
+      ],
+      "explicacion": "Asking the same source twice is not checking. “I verified it” is another sentence of its own, not an independent look: if it misread a 7, it can misread it again. What decides is outside the answer: your notes or the window. In this class you will use the same idea for each sentence: you compare it with the source, not with the confidence of whoever wrote it."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. You asked for the summary of a talk on compost, based on the notes of the person who gave it. Your conditions were: the five steps in the notes are there, in their order, and it takes up less than a page. Both are yes. But the summary adds: “In three weeks the compost is ready”, and the notes say nothing about timing. What do you do?",
+      "opciones": [
+        "You take it as done: it meets the two conditions you wrote, and changing them now would be adjusting them to the result",
+        "You ask for it again with the same two conditions: the work failed, and the next version may come without that sentence",
+        "You take the sentence out and add the condition that was missing: that it says nothing that is not in the notes of the talk"
+      ],
+      "explicacion": "They are all yes and something is wrong: a condition was missing. You correct the result and add the one that would have caught it. That is not adjusting it to the result: the new condition makes the result fail, not pass. Asking for it again unchanged may bring another added sentence, and again no condition would look at it. This class teaches you to find those sentences even when they sound as confident as the rest."
+    }
+  }
+}

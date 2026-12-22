@@ -29,7 +29,7 @@
       "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Las salvaguardas de la guía: clasificar las herramientas por riesgo y pedir intervención humana antes de acciones de alto riesgo. Tomá los criterios; no hace falta programar.",
+      "por_que": "En inglés. Los guardrails de la guía (los límites y controles que se le ponen a un agente): clasificar las herramientas por riesgo y pedir intervención humana antes de acciones de alto riesgo. Tomá los criterios; no hace falta programar.",
       "tipo": "documento",
       "revisado": null
     },
@@ -40,7 +40,29 @@
       "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
-      "por_que": "En inglés. Qué es la inyección de instrucciones, de dónde puede venir y por qué se defiende en capas y con permisos mínimos. Se estudia con documentos ficticios propios, nunca contra sistemas ajenos.",
+      "por_que": "En inglés. Qué es prompt injection (instrucciones ajenas que un agente toma como propias), de dónde puede venir y por qué se defiende en capas y con permisos mínimos. Se estudia con documentos ficticios propios, nunca contra sistemas ajenos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "owasp-agencia",
+      "titulo": "LLM03:2026 Excessive Agency",
+      "autor": "OWASP GenAI Security Project",
+      "url": "https://genai.owasp.org/llm2026/llm032026-excessive-agency/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Por qué un agente con más funciones, permisos o autonomía de los que necesita puede causar daño aunque nadie lo ataque, con ejemplos y formas de recortarlos. Está escrito para quien construye sistemas: tomá las tres causas y las medidas, no la parte técnica.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "google-acceso",
+      "titulo": "Share some access to your Google Account data with apps from other developers",
+      "autor": "Google",
+      "url": "https://support.google.com/accounts/answer/14012355?hl=en",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en castellano en la misma ayuda. Explica qué puede pedir una app que se conecta a una cuenta: ver y copiar datos, o también editarlos, crearlos y borrarlos, y qué pasa al quitarle el acceso. Sirve de ejemplo real de una pantalla de permisos; no hace falta tener una cuenta.",
       "tipo": "documento",
       "revisado": null
     }

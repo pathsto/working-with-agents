@@ -1,0 +1,28 @@
+{
+  "original": "fd2f9d6ce39f",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A skating rink’s report says: “In May the class timetable was changed. In April there were 40 people enrolled; in June, 55”. An agent summarises it like this: “The timetable change attracted more people”. You are going to use that summary to decide whether to change the timetable at another rink. What do you do with the sentence?",
+      "opciones": [
+        "I use it: the timetable change and the two numbers are in the report, and the sentence only puts them together",
+        "I use it if the agent, when I ask, answers that it took it from the report and points me to the two sentences",
+        "I do not use it like this: the report says what happened before and after, but not why the number of people went up"
+      ],
+      "explicacion": "The report gives a date and two numbers. “Attracted” adds a cause that is not there: a new teacher may also have started, or another rink may have closed. The sentence does not join two pieces of data: it adds a third. What can be said is “after the timetable change there were 15 more people enrolled than in April”. The most likely mistake is the first one, because everything in the sentence that can be checked turns out right. The agent pointing to the two sentences is not enough: you have to read them and see whether they say that. To decide about another rink, the cause is exactly what you need, and it is what is missing."
+    },
+    "c1-2": {
+      "enunciado": "Go back to the tool library. Another answer from the agent says: “Besides the drill, there were 65 loans of other tools”. The report says there were 96 loans, each of a single tool, and that 31 were of the drill. The number 65 does not appear anywhere. Which label do you give it?",
+      "opciones": [
+        "Filler: I looked for the 65 in the whole report and it is not there; a number the source does not give has no support",
+        "Inference: the 65 is not written down, but it comes from taking 31 away from 96, and both numbers are in the report",
+        "Source: the report gives the total and the figure for the drill, so in practice it is already saying there are 65"
+      ],
+      "explicacion": "It starts from F2 and F4, and the step is a subtraction: 96 minus 31 is 65. Nothing had to be brought in from outside. Marking it as filler because the number does not appear is the most likely mistake at the start: something not being written down does not mean it has no support. Marking it as source skips a job that is yours: in an inference there is a step, and the step may be done wrong. If the answer said 75, the two sentences would be the same and the claim would be wrong. That is why an inference is noted with its sum."
+    },
+    "c1-3": {
+      "enunciado": "From the tool library: “The library opens two days a week, from 17:00 to 20:00, because the volunteers work in the mornings”. Split the sentence into claims, give each one a label and point to what supports it. Then write how you would leave it to read it out at the meeting.",
+      "respuesta_modelo": "There are two claims. “The library opens two days a week, from 17:00 to 20:00”: source, F1 says Tuesdays and Thursdays from 17:00 to 20:00. “Because the volunteers work in the mornings”: filler. F10 says there are four of them and that they staff it in pairs; it does not say what they work at or at what hours, and no sentence explains why those opening hours were chosen. I would leave it like this: “The library opens on Tuesdays and Thursdays, from 17:00 to 20:00”. If the why matters at the meeting, I ask the volunteers.",
+      "explicacion": "The word that splits the sentence is “because”: before it there is a piece of data and after it an explanation, and each needs its own support. The most common mistake is giving the whole sentence a single label: if you mark it as source, the why gets through without anyone looking at it; if you mark it as filler, you throw away a piece of data that was right. Another mistake is defending the why because it is reasonable. It is, and that is why it is hard to see: filler is almost always reasonable."
+    }
+  }
+}
