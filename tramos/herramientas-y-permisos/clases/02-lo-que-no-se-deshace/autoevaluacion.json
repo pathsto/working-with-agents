@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una sociedad de fomento sortea una canasta. Un agente va a hacer tres cosas: borrar de la planilla los 30 números que no se vendieron (la planilla guarda versiones), mandar 200 fotos viejas a la papelera (una vocal la revisa el lunes, y se vacía a los 30 días) y publicar en el grupo del barrio el número ganador. Querés una sola pausa. ¿Dónde?",
+      "opciones": [
+        "Antes de borrar los 30 números: es lo único de las tres cosas que borra datos del sorteo",
+        "Antes de mandar las 200 fotos: son muchas a la vez, y nadie las va a mirar de a una",
+        "Antes de publicar el número: si está mal, alguien ya festejó o ya tiró su papel"
+      ],
+      "correcta": 2,
+      "explicacion": "Las otras dos vuelven: la planilla, a su versión anterior, y las fotos, desde la papelera, con alguien que mira a tiempo. El número publicado lo lee gente que actúa enseguida, y una corrección no recupera un papel tirado. El error más probable es elegir por la palabra «borrar». El segundo es elegir por la cantidad: 200 cosas que se recuperan pesan menos que una que no."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club viaja a un torneo. El agente te pide aprobación: «Voy a contratar un micro de 48 asientos para el 14 de marzo, por 900.000 pesos. Sale de la planilla de inscriptos. Una vez contratado no se devuelve la plata. No quedó nada dudoso». Abrís la planilla: hay 52 personas confirmadas, y viajan todas en ese micro. ¿Qué contestás?",
+      "opciones": [
+        "No lo apruebo: 52 personas no entran en 48 asientos, y el contrato no tiene vuelta atrás",
+        "Lo apruebo: dice qué hace, de dónde sale y qué no se deshace, y no quedó nada dudoso",
+        "Lo apruebo para no perder la fecha, y le pido que después resuelva los lugares que faltan"
+      ],
+      "correcta": 0,
+      "explicacion": "El pedido está bien armado: por eso, con la planilla al lado, el error se encuentra en un minuto. Estar completo permite revisarlo, no reemplaza la revisión. El error más probable es la segunda opción, que toma la forma del pedido como prueba. La tercera gasta la plata que no se devuelve antes de saber si hay solución. Lo que sigue es que averigüe un micro más grande o cómo viajan las otras 4 personas, y que pida de nuevo."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un centro vecinal quiere ordenar su archivo de actas escaneadas. Un agente encontró 64 que le parecen repetidas y puede moverlas o borrarlas. Ese archivo no tiene papelera ni otra copia, y no hay apuro ni falta espacio. ¿Qué conviene?",
+      "opciones": [
+        "Que las borre: si están repetidas, la otra copia de cada acta sigue en el archivo y no se pierde nada",
+        "Que las mueva a una carpeta aparte, y que una persona las compare antes de borrarlas",
+        "Que pregunte «¿borro las 64 repetidas?», y que las borre en cuanto alguien conteste que sí"
+      ],
+      "correcta": 1,
+      "explicacion": "Mover se deshace, y deja la decisión que no vuelve para después de comparar. La primera opción depende de que el agente no se haya equivocado en ninguna: dos actas pueden parecerse mucho y ser de reuniones distintas. La tercera tiene una pausa, y por eso es la más tentadora, pero con esa pregunta no se puede ver cuáles son. Antes de agregar una pausa, conviene mirar si se puede cambiar la acción."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé al taller de bicicletas, pero un domingo a las 3 de la mañana, cerrado y sin nadie. Un sensor marca agua en el piso y el agente recibe el aviso. Puede hacer tres cosas: cortar el agua del taller (se vuelve a abrir con un botón, y no deja sin agua a nadie más), llamar a un plomero de urgencia (la visita se cobra aunque no haga falta) y escribirles a los 35 clientes que tienen la bici ahí. Te manda un mensaje y no contestás. ¿Qué dejarías que haga solo y qué no, y por qué? ¿Qué predecís que va a pasar y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Cortar el agua: que lo haga solo y en el momento, y que me avise. Se deshace con un botón y no le saca el agua a nadie. Lo que no se deshace acá es esperar: el agua sigue entrando. Si es una falsa alarma, perdí nada. El plomero: que espere. Cuesta plata y no se devuelve, y con el agua cortada la urgencia baja. Los mensajes: que esperen. No se deshacen, asustan a 35 personas a las 3 de la mañana y todavía no se sabe si alguna bici se mojó. Predigo que va a cortar el agua, que lo voy a leer a las 8 y que voy a decidir lo demás con el taller a la vista. Cambiaría de idea sobre el plomero si el sensor siguiera marcando que el agua sube después del corte: eso mostraría que viene de otro lado. Entonces dejaría escrito de antemano que en ese caso llame, con un tope de gasto.",
+      "explicacion": "Se dio vuelta una relación. En el viernes del taller, esperar era lo barato y actuar era lo que no se deshacía. Acá, para el agua, es al revés: la acción se deshace y la espera no. El error más común es aplicar «si nadie contesta, no se hace» a las tres por igual. Esa regla vale para lo que necesita aprobación, y cortar el agua no la necesita. El error contrario es dejar que haga todo porque es una emergencia: que haya apuro para una cosa no lo vuelve apuro para las otras. Si dejaste que llame al plomero, también vale, siempre que lo hayas decidido antes y digas qué gasto aceptás."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente arma el resumen mensual de gastos de un consorcio leyendo los movimientos del banco. La conexión también permite hacer transferencias, y esa función se puede apagar. Una vecina propone dejarla prendida, con aprobación de la administradora cada vez. ¿Qué hacés?",
+      "opciones": [
+        "La apago: ningún paso del resumen transfiere plata, así que no hay nada que aprobar",
+        "La dejo con aprobación: transferir no se deshace, y para eso están las pausas",
+        "La dejo prendida, y escribo en el prompt que este agente solo prepara resúmenes"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera pregunta es de la clase anterior: ¿qué paso la usa? Ninguno. Entonces no se da, y no hace falta decidir dónde va la pausa. La segunda opción usa un criterio correcto, que transferir no se deshace, en el momento equivocado: deja abierta una puerta que la tarea no necesita y confía en que quien aprueba nunca se distraiga. La línea en el prompt es la más débil de las tres, porque la función sigue ahí. Si algún día la tarea incluye pagar, se vuelve a la tabla."
+    }
+  ]
+}

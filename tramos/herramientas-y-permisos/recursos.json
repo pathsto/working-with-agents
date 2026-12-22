@@ -1,6 +1,28 @@
 {
   "recursos": [
     {
+      "id": "google-papelera",
+      "titulo": "Delete files in Google Drive",
+      "autor": "Google",
+      "url": "https://support.google.com/drive/answer/2375102?hl=en",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en castellano en la misma ayuda. Explica cuánto tiempo queda un archivo en la papelera, qué pasa al vaciarla y quién lo sigue viendo mientras tanto. Sirve de ejemplo real de un plazo para deshacer; no hace falta tener una cuenta.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "a3-aprobar",
+      "titulo": "How we built Claude Code auto mode: a safer way to skip permissions",
+      "autor": "Anthropic",
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Cuenta por qué pedir permiso a cada paso termina en approval fatigue (aprobar sin prestar atención), con un dato de su propia herramienta para programar. Tomá el problema que describe, no la solución técnica.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "o1-guia",
       "titulo": "A Practical Guide to Building AI Agents (2026)",
       "autor": "OpenAI",
