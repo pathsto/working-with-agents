@@ -7,7 +7,7 @@ Un compañero de la comisión escribió estos consejos sobre el encargo de la gr
 1. La lista de disponibilidad va adjunta, y la página dice qué mirar en ella: así, si alguien cambia un día, se corrige en un solo lugar.
 2. La parte 6 le pide a quien recibe que marque el turno que no se puede cubrir y que avise: así el problema se ve antes de imprimir la grilla, y no cuando alguien llega a la puerta.
 3. Si cada una de las seis partes se revisó cuando se escribió y el encargo entra en una página, ya se puede mandar: leerlo de nuevo entero no agrega nada.
-4. «En cada turno, al menos una con llave» se puede comprobar porque la lista dice quién tiene. Sin esa columna, ni quien recibe ni la comisión podrían contestarla.
+4. «En cada turno, al menos una con llave» se puede comprobar porque la lista dice quién tiene. Sin esa columna, habría que preguntarle a cada voluntario.
 5. El tope de 3 turnos por persona lleva su porqué, lo que pasó en enero, y se comprueba contando cuántas veces aparece cada nombre en la grilla.
 6. Conviene escribir en la parte 3 los nombres de quienes tienen llave, además de tenerlos en la lista: un dato importante, dicho dos veces, es más difícil de pasar por alto.
 7. Como el miércoles a la tarde nadie que pueda tiene llave, conviene sacar del encargo el límite de la llave: un límite que no se puede cumplir en todos los turnos no sirve.

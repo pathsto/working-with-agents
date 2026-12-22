@@ -39,9 +39,9 @@ La ortografía puede quedar: se contesta con sí o no. No es la que decide.
 >
 > **5. La doy por terminada si:**
 > 1. Cada material de la lista está en la columna que le toca, y no hay ninguno que la lista no nombre.
-> 2. Dice que todo va limpio y seco.
+> 2. Dice en qué estado tienen que ir los materiales, igual que la lista.
 > 3. Los días y la hora son los de la parte 2.
-> 4. Entra en una carilla A4 con letra de 14 puntos.
+> 4. Se cumple el límite de la hoja, con esa letra.
 > 5. No da consejos ni lugares que no estén en la lista o en este encargo.
 >
 > **6. Si algo no se puede.** Si no entra en una carilla, o si te falta un dato, no lo completes ni achiques la letra: decime qué quedó afuera y lo decido yo.
@@ -79,7 +79,7 @@ Es tuyo. Lo que lo hace bueno:
 
 **El miércoles a la tarde no es un error.** La parte 6 funcionó: el problema quedó a la vista antes de imprimir. Ahora decidís vos, por ejemplo prestarle una llave a Eli o a Fede para ese turno.
 
-**Lo que está mal y ninguna condición mira:** el título. Dice «del lunes 2 al viernes 6 de marzo», copiado del ejemplo, y tendría que decir «del lunes 6 al viernes 10 de abril». Pegada en la puerta, los voluntarios no saben si es la grilla de esta semana. La línea que quedó sin cubrir es la de la semana, en el título y en la parte 1. El encargo hasta avisaba que la fecha del ejemplo era de aquella semana, pero ninguna condición daba no si se copiaba. Se agrega: «El título dice la semana del lunes 6 al viernes 10 de abril».
+**Lo que está mal y ninguna condición mira:** el título. Dice «del lunes 2 al viernes 6 de marzo», copiado del ejemplo, y tendría que decir «del lunes 6 al viernes 10 de abril». Pegada en la puerta, los voluntarios no saben si es la grilla de esta semana. La línea que quedó sin cubrir es la de la semana, en el título y en la parte 1. El encargo hasta avisaba que la fecha del ejemplo era de aquella semana, pero ninguna condición daba no si se copiaba. Se agrega: «El título de la grilla dice la misma semana que el título de este encargo». Así la fecha sigue escrita en un solo lugar.
 
 **Una corrección posible:** el viernes a la tarde, Iván en lugar de Eli; el jueves a la mañana, Eli en lugar de Gabi. Queda así: Ana 3, Beto 2, Caro 3, Dani 1, Eli 3, Fede 2, Gabi 3, Iván 3, que suman los 20 lugares. Hay otras. Después de corregir se contrasta todo de nuevo, porque mover a una persona puede romper otra condición: si el viernes sacás a Eli y ponés a Gabi, vuelve a haber alguien en un turno en el que no puede.
 

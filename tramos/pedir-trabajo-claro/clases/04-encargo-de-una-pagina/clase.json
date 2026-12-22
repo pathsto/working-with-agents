@@ -27,7 +27,7 @@
   "requiere": [
     "pedir-trabajo-claro/03"
   ],
-  "minutos": 200,
+  "minutos": 220,
   "bibliografia": [
     {
       "ref": "o2-prompts",
@@ -114,7 +114,7 @@
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md",
-      "titulo": "Tu encargo de una página (75 min)"
+      "titulo": "Tu encargo de una página (95 min)"
     },
     {
       "id": "error",

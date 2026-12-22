@@ -1,5 +1,5 @@
 {
-  "original": "fa305c2fceac",
+  "original": "c21cd6c2e4ca",
   "preguntas": {
     "c3-1": {
       "enunciado": "The shelter case, the third person. On Tuesday and Friday mornings there have to be three people, because the vet is going to come. Which lines does it touch?",
@@ -8,7 +8,7 @@
         "The limit with its why, and the example, which shows two per cell; and you check whether the list is enough",
         "The limit, and condition 3, which now has to say how many people go on each of the week’s 10 shifts"
       ],
-      "explicacion": "The limit becomes: “two people per shift; three on Tuesday and Friday mornings, because the vet comes and one stays with them”. The example always shows two names per cell, and on those two shifts it contradicts the limit: you add “on those two shifts there are three names”. Condition 3 is not touched, because it names the limits without repeating them. And you still have to look at whether it can be done: on Tuesday morning exactly three can come, Ana, Fede and Iván, and on Friday morning, the same three. All three have to be put on both days. It is enough: 22 places are needed, and Ana reaches her 3 shifts with Thursday morning, where she is the only one with a key. The most likely mistake is to stop at the limit, which is the line that names the change."
+      "explicacion": "The limit becomes: “two people per shift; three on Tuesday and Friday mornings, because the vet comes and one stays with them”. The example always shows two names per cell, and on those two shifts it contradicts the limit: you add “each cell has as many names as the limit asks for”. Condition 3 is not touched, because it names the limits without repeating them. And you still have to look at whether it can be done: on Tuesday morning exactly three can come, Ana, Fede and Iván, and on Friday morning, the same three. All three have to be put on both days. It is enough: 22 places are needed, and Ana reaches her 3 shifts with Thursday morning, where she is the only one with a key. The most likely mistake is to stop at the limit, which is the line that names the change."
     },
     "c3-2": {
       "enunciado": "The shelter case, Caro’s key. Caro gave back their key and can still make the same days. What do you change?",

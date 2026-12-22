@@ -1,5 +1,5 @@
 ---
-original: dcb4f8648872
+original: 608a6d597f7b
 ---
 # When something changes, which lines it touches
 
@@ -47,4 +47,4 @@ Go back to the shelter. Before you send the request, with its six parts, three p
 - **Caro’s key.** Caro gave back their key. They can still make the same days.
 - **“It should be fair”.** A fellow committee member asks to add to the conditions: “The rota should be fair to everyone”.
 
-On paper, for each piece of news, write which lines of the request or the attachments it touches, how they end up and which are not touched. With the availability list, check too whether the 10 shifts can still be covered, leaving aside the key for Wednesday evening, which you already know is missing. With your paper ready, go on to the check: the feedback is there.
+On paper, for each piece of news, write which lines of the request or the attachments it touches, how they end up and which are not touched. With the availability list from the step “The whole page”, check too whether the 10 shifts can still be covered, leaving aside the key for Wednesday evening, which you already know is missing. With your paper ready, go on to the check: the feedback is there.

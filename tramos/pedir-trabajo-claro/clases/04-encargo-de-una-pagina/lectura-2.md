@@ -19,7 +19,7 @@ Para cada condición, preguntate: **¿con qué la cumple quien recibe, y con qu�
 | Una con llave por turno | La lista, en la columna de la llave | Con la lista al lado |
 | Una hoja A4 | El límite lo dice | Con la vista previa de impresión |
 
-La quinta fila tiene respuesta, pero hacé la cuenta: recorré los 10 turnos y buscá quién puede con llave. El miércoles a la tarde pueden Eli, Fede e Iván, y ninguno tiene. Esa condición **no se puede cumplir** con lo que diste.
+La quinta fila tiene respuesta, pero hacé la cuenta: recorré los 10 turnos en la lista de disponibilidad, que está en el paso «La página entera», y buscá quién puede con llave. El miércoles a la tarde pueden Eli, Fede e Iván, y ninguno tiene. Esa condición **no se puede cumplir** con lo que diste.
 
 No está mal escrita: sale de lo que pasó en febrero. Tampoco es culpa de quien recibe. Pero si la página no dice qué hacer, quien recibe tiene que elegir solo: pone a Ana un miércoles en que no puede, le escribe (llave) a Fede, o deja el casillero vacío sin avisar. En los dos primeros casos la grilla se ve completa, y te enterás el miércoles a las 17.
 

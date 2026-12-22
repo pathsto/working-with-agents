@@ -44,4 +44,4 @@ Volvé al refugio. Antes de mandar el encargo, con sus seis partes, llegan tres 
 - **La llave de Caro.** Caro devolvió su llave. Sigue pudiendo los mismos días.
 - **«Que sea justa».** Un compañero de la comisión pide agregar a las condiciones: «Que la grilla sea justa para todos».
 
-En un papel, para cada novedad, escribí qué líneas del encargo o de los adjuntos toca, cómo quedan y cuáles no se tocan. Con la lista de disponibilidad, fijate además si los 10 turnos se siguen pudiendo cubrir, sin contar la llave del miércoles a la tarde, que ya sabés que falta. Con tu papel listo, pasá al chequeo: ahí está la devolución.
+En un papel, para cada novedad, escribí qué líneas del encargo o de los adjuntos toca, cómo quedan y cuáles no se tocan. Con la lista de disponibilidad del paso «La página entera», fijate además si los 10 turnos se siguen pudiendo cubrir, sin contar la llave del miércoles a la tarde, que ya sabés que falta. Con tu papel listo, pasá al chequeo: ahí está la devolución.

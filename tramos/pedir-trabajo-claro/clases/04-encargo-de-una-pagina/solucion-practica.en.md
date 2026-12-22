@@ -1,5 +1,5 @@
 ---
-original: 8a85945dfe5a
+original: bd91c2f1974b
 ---
 # A reference solution
 
@@ -42,9 +42,9 @@ The spelling can stay: it is answered with yes or no. It is not the one that dec
 >
 > **5. I consider it done if:**
 > 1. Each material on the list is in the right column, and there is none the list does not name.
-> 2. It says that everything goes clean and dry.
+> 2. It says what state the materials have to be in, just as the list does.
 > 3. The days and the time are the ones in part 2.
-> 4. It fits on one side of A4 with a 14-point font.
+> 4. The limit on the sheet is met, with that font size.
 > 5. It gives no advice or places that are not on the list or in this request.
 >
 > **6. If something cannot be done.** If it does not fit on one side, or if you are missing a piece of data, do not fill it in or make the font smaller: tell me what was left out and I decide.
@@ -82,7 +82,7 @@ It is yours. What makes it good:
 
 **Wednesday evening is not a mistake.** Part 6 worked: the problem was visible before printing. Now you decide, for example by lending a key to Eli or Fede for that shift.
 
-**What is wrong and no condition looks at:** the title. It says “from Monday 2 to Friday 6 March”, copied from the example, and it should say “from Monday 6 to Friday 10 April”. Stuck to the door, the volunteers do not know whether it is this week’s rota. The line left uncovered is the one with the week, in the title and in part 1. The request even warned that the example’s date belonged to that week, but no condition gave no if it was copied. You add: “The title says the week from Monday 6 to Friday 10 April”.
+**What is wrong and no condition looks at:** the title. It says “from Monday 2 to Friday 6 March”, copied from the example, and it should say “from Monday 6 to Friday 10 April”. Stuck to the door, the volunteers do not know whether it is this week’s rota. The line left uncovered is the one with the week, in the title and in part 1. The request even warned that the example’s date belonged to that week, but no condition gave no if it was copied. You add: “The rota’s title says the same week as the title of this request”. That way the date is still written in only one place.
 
 **One possible correction:** on Friday evening, Iván instead of Eli; on Thursday morning, Eli instead of Gabi. It ends up like this: Ana 3, Beto 2, Caro 3, Dani 1, Eli 3, Fede 2, Gabi 3, Iván 3, which add up to the 20 places. There are others. After correcting, everything is compared again, because moving one person can break another condition: if on Friday you take out Eli and put in Gabi, there is again someone on a shift they cannot do.
 

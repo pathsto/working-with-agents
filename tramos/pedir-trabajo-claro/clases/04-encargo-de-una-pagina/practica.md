@@ -26,7 +26,7 @@ Con lo que marcaste, escribí tu **lista de control**: dos o tres preguntas que 
 
 **Para retomar:** dejá guardada tu lista de control. Si cortás acá, la próxima vez seguí por el tramo 2.
 
-## Tramo 2. El encargo de un caso nuevo (25 min)
+## Tramo 2. El encargo de un caso nuevo (35 min)
 
 Caso propio y ficticio. Una comisión de vecinos quiere darle a cada hogar una hoja sobre los reciclables. Esto es lo que sabe la comisión:
 
@@ -81,15 +81,15 @@ Partí del pedido que terminaste en la clase 3. Si no lo tenés, elegí una tare
 
 **Para retomar:** dejá guardado tu encargo, con lo que corregiste en cada lectura. Si cortás acá, la próxima vez seguí por el tramo 4.
 
-## Tramo 4. La prueba del encargo (20 min)
+## Tramo 4. La prueba del encargo (30 min)
 
 Primero vas a contrastar un resultado ajeno, y después vas a probar tu encargo.
 
-Este es el encargo del refugio, el de la primera lectura, con la parte 6 y sin las novedades del último bloque.
+Este es el encargo del refugio, con la parte 6 y sin las novedades del último bloque. Las partes 1 a 4 están en el paso «La página entera», el primer bloque de lectura.
 
 > **Encargo guardado (caso propio y ficticio).**
 >
-> Las partes 1 a 4, tal como están en la primera lectura.
+> Las partes 1 a 4, tal como están en «La página entera».
 >
 > **5. La doy por terminada si:**
 > 1. Están los 10 turnos.
@@ -97,6 +97,19 @@ Este es el encargo del refugio, el de la primera lectura, con la parte 6 y sin l
 > 3. Se cumple cada uno de los cuatro límites, turno por turno y persona por persona, o el casillero tiene la marca de la parte 6.
 >
 > **6. Si algo no se puede.** Si un turno no se puede cubrir cumpliendo los límites, poné en ese casillero a quienes sí pueden, con la marca [falta llave] o [falta gente], y avisame cuál es. No pongas a nadie en un turno en el que no puede. Cómo se resuelve lo decido yo.
+
+La lista de disponibilidad que va adjunta, la misma de toda la clase:
+
+| Voluntario | Tiene llave | Puede |
+| --- | --- | --- |
+| Ana | Sí | Lunes, martes, jueves y viernes a la mañana |
+| Beto | Sí | Lunes, martes y jueves a la tarde |
+| Caro | Sí | Miércoles a la mañana; jueves y viernes a la tarde |
+| Dani | Sí | Lunes y miércoles a la mañana; viernes a la tarde |
+| Eli | No | Lunes a la mañana y a la tarde; miércoles a la tarde; jueves a la mañana |
+| Fede | No | Martes a la mañana y a la tarde; miércoles a la tarde; viernes a la mañana |
+| Gabi | No | Lunes a la tarde; miércoles a la mañana; jueves a la mañana y a la tarde |
+| Iván | No | Martes a la mañana y a la tarde; miércoles a la tarde; viernes a la mañana y a la tarde |
 
 La grilla de marzo que va adjunta como ejemplo, también ficticia:
 
@@ -113,7 +126,7 @@ Elegí una vía.
 
 ### Vía con agente propio
 
-Pegale a tu agente el encargo completo (las partes 1 a 4 de la primera lectura y las partes 5 y 6 de acá), la lista de disponibilidad y la grilla de marzo. Son datos ficticios. Guardá su respuesta con la fecha.
+Pegale a tu agente el encargo completo (las partes 1 a 4 de «La página entera» y las partes 5 y 6 de acá), la lista de disponibilidad y la grilla de marzo. Son datos ficticios. Guardá su respuesta con la fecha.
 
 ### Vía sin agente
 

@@ -10,7 +10,7 @@
         "El límite, y la condición 3, que ahora tiene que decir cuántas personas van en cada uno de los 10 turnos"
       ],
       "correcta": 1,
-      "explicacion": "El límite queda: «dos personas por turno; tres el martes y el viernes a la mañana, porque viene el veterinario y una se queda con él». El ejemplo muestra siempre dos nombres por casillero, y en esos dos turnos contradice el límite: se agrega «en esos dos turnos van tres nombres». La condición 3 no se toca, porque nombra los límites sin repetirlos. Y falta mirar si se puede: el martes a la mañana pueden justo tres, Ana, Fede e Iván, y el viernes a la mañana, los mismos tres. Hay que poner a los tres los dos días. Alcanza: hacen falta 22 lugares, y Ana llega a sus 3 turnos con el jueves a la mañana, donde es la única con llave. El error más probable es quedarse en el límite, que es la línea que nombra el cambio."
+      "explicacion": "El límite queda: «dos personas por turno; tres el martes y el viernes a la mañana, porque viene el veterinario y una se queda con él». El ejemplo muestra siempre dos nombres por casillero, y en esos dos turnos contradice el límite: se agrega «en cada casillero van tantos nombres como pide el límite». La condición 3 no se toca, porque nombra los límites sin repetirlos. Y falta mirar si se puede: el martes a la mañana pueden justo tres, Ana, Fede e Iván, y el viernes a la mañana, los mismos tres. Hay que poner a los tres los dos días. Alcanza: hacen falta 22 lugares, y Ana llega a sus 3 turnos con el jueves a la mañana, donde es la única con llave. El error más probable es quedarse en el límite, que es la línea que nombra el cambio."
     },
     {
       "id": "c3-2",

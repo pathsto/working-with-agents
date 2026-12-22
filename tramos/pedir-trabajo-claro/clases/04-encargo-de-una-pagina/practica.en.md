@@ -1,5 +1,5 @@
 ---
-original: aedfbd24008b
+original: 42da99420797
 ---
 # Your one-page request
 
@@ -29,7 +29,7 @@ With what you marked, write your **checklist**: two or three questions you are g
 
 **To pick up again:** keep your checklist. If you stop here, next time carry on with section 2.
 
-## Section 2. The request for a new case (25 min)
+## Section 2. The request for a new case (35 min)
 
 Fictional case. A residents’ committee wants to give each household a sheet about recyclables. This is what the committee knows:
 
@@ -84,15 +84,15 @@ Start from the request you finished in class 3. If you do not have it, choose a 
 
 **To pick up again:** keep your request, with what you corrected in each reading. If you stop here, next time carry on with section 4.
 
-## Section 4. The request test (20 min)
+## Section 4. The request test (30 min)
 
 First you are going to compare someone else’s result, and then you are going to test your request.
 
-This is the shelter request, the one in the first reading, with part 6 and without the news from the last block.
+This is the shelter request, with part 6 and without the news from the last block. Parts 1 to 4 are in the step “The whole page”, the first reading block.
 
 > **Saved request (fictional case).**
 >
-> Parts 1 to 4, exactly as they are in the first reading.
+> Parts 1 to 4, exactly as they are in “The whole page”.
 >
 > **5. I consider it done if:**
 > 1. All 10 shifts are there.
@@ -100,6 +100,19 @@ This is the shelter request, the one in the first reading, with part 6 and witho
 > 3. Each of the four limits is met, shift by shift and person by person, or the cell has the mark from part 6.
 >
 > **6. If something cannot be done.** If a shift cannot be covered within the limits, put in that cell the people who can come, with the mark [key missing] or [people missing], and tell me which one it is. Do not put anyone on a shift they cannot do. I decide how it is solved.
+
+The availability list that is attached, the same one as in the whole class:
+
+| Volunteer | Has a key | Can come |
+| --- | --- | --- |
+| Ana | Yes | Monday, Tuesday, Thursday and Friday mornings |
+| Beto | Yes | Monday, Tuesday and Thursday evenings |
+| Caro | Yes | Wednesday morning; Thursday and Friday evenings |
+| Dani | Yes | Monday and Wednesday mornings; Friday evening |
+| Eli | No | Monday morning and evening; Wednesday evening; Thursday morning |
+| Fede | No | Tuesday morning and evening; Wednesday evening; Friday morning |
+| Gabi | No | Monday evening; Wednesday morning; Thursday morning and evening |
+| Iván | No | Tuesday morning and evening; Wednesday evening; Friday morning and evening |
 
 The March rota attached as an example, also fictional:
 
@@ -116,7 +129,7 @@ Choose a route.
 
 ### Route with your own agent
 
-Paste the complete request into your agent (parts 1 to 4 from the first reading and parts 5 and 6 from here), the availability list and the March rota. The data is fictional. Keep its answer with the date.
+Paste the complete request into your agent (parts 1 to 4 from “The whole page” and parts 5 and 6 from here), the availability list and the March rota. The data is fictional. Keep its answer with the date.
 
 ### Route without an agent
 

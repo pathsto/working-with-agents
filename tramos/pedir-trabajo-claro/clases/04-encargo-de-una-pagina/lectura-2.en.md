@@ -1,5 +1,5 @@
 ---
-original: 3ba67ad60d74
+original: 029995cefde0
 ---
 # Two cross-readings
 
@@ -22,7 +22,7 @@ For each condition, ask yourself: **what does the receiver meet it with, and wha
 | One with a key per shift | The list, in the key column | With the list alongside |
 | One A4 sheet | The limit says so | With the print preview |
 
-The fifth row has an answer, but do the sum: go through the 10 shifts and look for who can come with a key. On Wednesday evening Eli, Fede and Iván can, and none of them has one. That condition **cannot be met** with what you gave.
+The fifth row has an answer, but do the sum: go through the 10 shifts in the availability list, which is in the step “The whole page”, and look for who can come with a key. On Wednesday evening Eli, Fede and Iván can, and none of them has one. That condition **cannot be met** with what you gave.
 
 It is not badly written: it comes from what happened in February. Nor is it the receiver’s fault. But if the page does not say what to do, the receiver has to choose alone: they put Ana on a Wednesday she cannot make, write (key) next to Fede, or leave the cell empty without telling you. In the first two cases the rota looks complete, and you find out on Wednesday at 17.
 
