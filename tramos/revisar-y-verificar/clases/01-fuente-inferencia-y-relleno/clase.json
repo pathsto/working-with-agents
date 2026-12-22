@@ -1,0 +1,140 @@
+{
+  "id": "revisar-y-verificar/01",
+  "titulo": "Fuente, inferencia y relleno",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo Pedir trabajo claro: escribir condiciones de terminado que se contestan con sí o no mirando el resultado y su fuente, y saber qué hacer cuando todas dan sí y algo igual está mal.",
+    "Del tramo Elegir qué delegar: pedir un resultado con su fuente al lado, y saber que preguntarle dos veces a la misma fuente no es comprobar."
+  ],
+  "entender": [
+    "Qué diferencia hay entre lo que una fuente dice, lo que se infiere de ella y el relleno: lo que no tiene apoyo en la fuente, aunque suene igual de seguro.",
+    "Por qué una inferencia se sostiene solo si podés escribir el paso sin agregar ningún dato, y qué palabras suelen esconder un dato agregado.",
+    "Por qué la etiqueta dice qué apoyo tiene una frase y no si es verdadera, y qué se hace con cada una."
+  ],
+  "construir": {
+    "que": "La clasificación, frase por frase, de una respuesta a partir de un documento tuyo: cada frase con su etiqueta, la oración de la fuente o el paso que la apoya, y lo que decidiste hacer con ella.",
+    "comprobar": "Dale a otra persona el documento y la respuesta, sin tus etiquetas, y pedile que clasifique cada frase. Donde no coincidan, vuelvan juntos a la fuente: la etiqueta se decide señalando la oración o escribiendo el paso, no discutiendo qué suena mejor. Contrastá además tu clasificación del informe de los árboles con la solución. Si diste por inferencia una causa que el informe no da, o por relleno una cuenta que se puede hacer con sus números, tu manera de clasificar todavía falla ahí."
+  },
+  "objetivos": [
+    "Partir una respuesta en afirmaciones y clasificar cada una como fuente, inferencia o relleno, señalando la oración que la apoya",
+    "Escribir el paso de una inferencia y comprobar que no necesita ningún dato que la fuente no da",
+    "Detectar las dos formas del relleno: agregar lo que la fuente no dice y torcer lo que sí dice",
+    "Decidir qué hacer con cada frase según su etiqueta y según cuánto pesa en lo que vas a decidir"
+  ],
+  "requiere": [
+    "pedir-trabajo-claro/03"
+  ],
+  "minutos": 200,
+  "bibliografia": [
+    {
+      "ref": "ais-atribucion",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la prueba de la clase: anteponer «según la fuente» a la frase y ver si se sostiene. También que una cuenta hecha con los datos de la fuente cuenta como apoyo, y que tener apoyo no es lo mismo que ser verdad. Alcanza con las secciones 1 y 3.1."
+    },
+    {
+      "ref": "maynez-fidelidad",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen las dos formas del relleno, torcer lo que está y agregar lo que no está, y la cifra sobre cuánto de lo agregado era falso en los resúmenes que estudiaron. Alcanza con las secciones 1 y 2."
+    },
+    {
+      "ref": "nist-genai",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. La sección 2.2 explica qué es la confabulación, por qué aparece y por qué el tono seguro de la respuesta hace que se la crea."
+    },
+    {
+      "ref": "a3-alucinaciones",
+      "grupo": "profundizar",
+      "para_que": "En inglés, con edición en castellano en la misma documentación. Qué se le puede pedir a un agente para que haya menos relleno, por ejemplo que busque una cita de la fuente para cada afirmación y retire la que no la tenga, con la aclaración de que eso no lo elimina."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El informe del banco de herramientas (10 min)",
+      "texto": "Caso propio y ficticio. Estás en la comisión de un banco de herramientas de barrio: los vecinos retiran un taladro o una escalera, los usan y los devuelven. El sábado hay asamblea. Le diste a un agente de IA el informe del semestre y le pediste que contara cómo anduvo el banco. El informe dice, entre otras cosas: «De marzo a agosto hubo 96 préstamos. Se rompieron 3 herramientas: una amoladora, una lijadora y una escalera. El 1 de agosto se puso en la puerta un cartel que recuerda el plazo. En julio hubo 4 devoluciones tarde; en agosto, 1. En el semestre, 7 personas preguntaron si se podía retirar los sábados». La respuesta del agente trae estas cuatro frases: «Entre marzo y agosto el banco hizo 96 préstamos», «Se rompieron tres herramientas, por mal uso», «El cartel de la puerta redujo las devoluciones tarde» y «Los vecinos piden que se abra los sábados». Escribí en un papel, para cada frase, si la leerías en la asamblea tal como está, si la cambiarías o si la sacarías, y por qué. Después anotá de cuál estás menos seguro y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de los tramos anteriores (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Tres etiquetas (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "La pista, la resta y el horario (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Escribir el paso (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "Los sábados, los voluntarios y el cartel (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Qué hacés con cada una (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "Las razones para abrir el sábado (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Frase por frase (75 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "No te quedes con si la frase suena razonable. Para cada afirmación, volvé al informe y buscá la oración exacta. Cuando el informe no dice nada de un tema, preguntate qué se puede concluir de ese silencio.",
+      "titulo": "Las etiquetas de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

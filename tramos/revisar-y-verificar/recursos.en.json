@@ -1,5 +1,5 @@
 {
-  "original": "0ef80fc7c6a8",
+  "original": "2d1196a51fc9",
   "recursos": {
     "nist-genai": {
       "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
@@ -8,6 +8,18 @@
     "o3-evals": {
       "titulo": "Evaluate agent workflows",
       "por_que": "How to review not only an agent’s result but also the steps it took. Take the idea of cases and criteria that are repeated; the code part is optional."
+    },
+    "ais-atribucion": {
+      "titulo": "Measuring Attribution in Natural Language Generation Models",
+      "por_que": "It proposes a test for whether a sentence is supported by a document: put “according to the document” in front of it and see whether it can be stated. It makes clear that this does not say whether the document is reliable. It is an academic article: sections 1 and 3.1 are enough."
+    },
+    "maynez-fidelidad": {
+      "titulo": "On Faithfulness and Factuality in Abstractive Summarization",
+      "por_que": "A study in which people marked, in automatic news summaries, what the document did not support, split into what twists the information and what adds to it. It is from 2020 and uses one-sentence summaries: it helps you know what to look for, not how often an agent fails today."
+    },
+    "a3-alucinaciones": {
+      "titulo": "Reduce hallucinations",
+      "por_que": "What you can ask a model for so that there are fewer unsupported claims: that it may say “I don’t know”, that it works with quotes from the document and that it withdraws what it cannot back up. It makes clear that none of this eliminates them."
     }
   }
 }

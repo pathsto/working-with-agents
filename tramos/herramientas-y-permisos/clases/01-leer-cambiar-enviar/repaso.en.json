@@ -1,0 +1,32 @@
+{
+  "original": "e1621a0496f0",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An agent summarises the minutes of a parents’ association: “The purchase of a projector was approved and the families were satisfied”. The minutes say the purchase was approved by 14 votes to 9, and say nothing else on the subject. What do you do with the phrase about the families?",
+      "opciones": [
+        "You leave it: if the purchase was approved by a majority, that the families were satisfied follows from the result",
+        "You take it out: the minutes do not say it or let you infer it, and 9 votes against rather cast doubt on it",
+        "You ask the agent whether it is sure of that phrase, and leave it if it answers that it took it from the minutes"
+      ],
+      "explicacion": "The minutes support the approval, not the satisfaction: it is filler that sounds good. That a vote was won says how many voted in favour, not how the others felt, and 9 against point the other way. The most likely mistake is treating it as a reasonable inference because it comes alongside a true piece of data. Asking the agent is consulting again whoever wrote the phrase: what decides is opening the minutes and seeing whether it is there."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A club asks an agent for the list of the month’s matches based on the league’s spreadsheet, and writes: “I’ll consider the list done if it is complete and neat”. What is it better to put instead?",
+      "opciones": [
+        "“If all the matches in the spreadsheet are there, with their day, time and pitch, and none that the spreadsheet does not have”",
+        "“If it is complete, neat and without a single mistake, because the list goes up on the noticeboard and the families read it”",
+        "“If the agent compares it twice with the league’s spreadsheet and confirms at the end that no match is missing”"
+      ],
+      "explicacion": "A condition for done is answered with yes or no, by looking at the result and its source. With the spreadsheet alongside, two people answer the same: each match is there or not, matches or does not. The second adds what it is used for, which helps as context, but “complete” and “neat” still do not say what to look at. The third leaves the check to the same one who did the work: its confirmation is a clue, not a yes."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A guitar teacher wants an agent to write a message for the students who owe the month’s fee. The teacher has a spreadsheet with each one’s name, phone number and debt. How should the work be split?",
+      "opciones": [
+        "The teacher passes it the whole spreadsheet, so the agent writes each student a message with their name and their debt",
+        "The teacher writes it without help: any message that talks about debts has data that is not to be shared",
+        "The teacher asks for a text with blanks for the name and amount, without giving it the spreadsheet, and fills them in"
+      ],
+      "explicacion": "The first thing to ask is what you would have to give it. To write the text there is no need to know who owes or how much: the blanks are enough, and the teacher fills them in with the spreadsheet. Passing the whole thing gives it names, phone numbers and debts of people who did not give permission, for a part that does not use them. And writing it without help confuses the text with the data: the text can be delegated. In this class that same question comes back in another form: what the agent can read when you no longer pass it the data, but it opens the data itself."
+    }
+  }
+}
