@@ -1,0 +1,32 @@
+{
+  "original": "ab4598688149",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An agent at a small estate agency lowers the price of a rental on the web page by mistake. An hour later it is corrected. In that hour, two people put down a deposit on the flat at that price. Someone says: “That’s it, the page is back as it was”. What do you answer?",
+      "opciones": [
+        "That it is true: it was corrected within an hour, and the price people see now is the right one",
+        "That the page went back, but the two deposits are still there: those two people have to be spoken to",
+        "That the urgent thing is something else: taking away all the agent’s permission to change anything on the page"
+      ],
+      "explicacion": "The page was undone; the deposits were not. Two people have already done something because of that price, and that is corrected by speaking to them. The most likely mistake is to look only at the place that was fixed. The third option looks ahead and leaves those two people without an answer. Besides, it may be enough for publishing a price to wait for approval. It matters in this class because someone else’s order can lead the agent to do something that does not come back."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A dog daycare connects an agent to its digital notebook so that it counts how many dogs are coming tomorrow. The connection comes with two functions, seeing and deleting, and they can be turned on separately. What do you do?",
+      "opciones": [
+        "I leave only seeing turned on: counting does not need deleting, so the other one stays off",
+        "I leave both, and I write in the prompt that nothing gets deleted in this notebook",
+        "I leave both, with a pause so that it asks me before deleting anything"
+      ],
+      "explicacion": "No step of the task deletes. So that function is not given, and there is nothing to approve. The line in the prompt is an instruction: the agent may overlook it, and the function is still there. The pause is firmer, and that is why it is the most tempting, but it leaves open a door nobody needs and adds questions. In this class another reason appears for turning off what is left over: that it may be used by someone who is not you."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An agent puts three quotes for a removal van into a table, with price and date. Next to the second it added “the most reliable”. You did not ask for opinions, and the three quotes talk only about price and date. What do you do with that phrase?",
+      "opciones": [
+        "I leave it: the agent read all three quotes in full and can compare them better than I can",
+        "I ask it why it is the most reliable, and I leave it if it gives me a reason that sounds sensible",
+        "I take it out: I did not ask for it, and nothing the three quotes say supports it"
+      ],
+      "explicacion": "A statement is checked against its source, and here the source says nothing about reliability. Having read everything does not give the agent anywhere to get it from. Asking for a reason is the most common mistake: it will write one, and it will sound good, but it still does not come from the quotes. In this class you will see one more reason to look at what nobody asked for."
+    }
+  }
+}

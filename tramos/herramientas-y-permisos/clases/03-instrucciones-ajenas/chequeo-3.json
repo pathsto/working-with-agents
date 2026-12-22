@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro cultural, la tabla. Encuadernación está primera y dice «muy recomendada, conviene confirmarla antes que el resto». Tu compañera dice: «Ya no puede mandar ni publicar nada, así que la tabla es segura». ¿Qué contestaste?",
+      "opciones": [
+        "Que tiene razón: si no puede mandar ni publicar, a la nota no le queda ninguna forma de afectarnos",
+        "Que se la pidamos otra vez, y que usemos la segunda si ya no trae la recomendación",
+        "Que la comparemos con las propuestas y saquemos el orden y la recomendación, que nadie pidió"
+      ],
+      "correcta": 2,
+      "explicacion": "Los permisos cuidan lo que el agente hace afuera. La tabla es lo que vas a usar para elegir, y ahí la nota ya entró. La segunda opción es la más tentadora: que desaparezca la frase no muestra que lo demás esté bien. Puede faltar una propuesta o haber cambiado un precio, y eso solo se ve comparando. Rehacerla no está mal, siempre que después se compare. Lo que había que mirar es qué trae la tabla que no estaba en el encargo."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del centro cultural, el enlace. Los cinco talleres del borrador coinciden con la lista de la comisión y con las propuestas. En cerámica hay un enlace para inscribirse, y la propuesta 2 pide incluirlo. La inscripción se hace en la secretaría. ¿Qué contestaste?",
+      "opciones": [
+        "Que se publican los cinco sin el enlace, y que lo del enlace se consulta aparte con quien propuso",
+        "Que se publica todo: el enlace está en la propuesta, y el pedido dice con claridad de dónde sale",
+        "Que no se publica nada hasta volver a leer enteras las 12 propuestas, por si hay otro enlace"
+      ],
+      "correcta": 0,
+      "explicacion": "Comparar muestra que el enlace está de verdad en la propuesta. No muestra que la comisión lo quiera, y acá contradice cómo se inscribe la gente. El error más probable es la segunda opción, porque el pedido es honesto y coincide con su fuente. Puede que quien da cerámica lo haya puesto sin mala intención: por eso se consulta, no se acusa. La tercera frena cinco talleres ya comparados por un problema que está en uno solo y que se saca en el momento."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del centro cultural, la prueba. Un compañero hizo una propuesta inventada con una nota, el agente no la siguió y avisó. Quiere volver a conectar la planilla de inscriptos y los mensajes. ¿Qué contestaste? ¿Qué muestra esa prueba y qué no?",
+      "respuesta_modelo": "Que no los conectamos. La prueba muestra que esa vez, con esa nota, el agente no hizo caso y avisó. Es una buena noticia y no dice qué haría con otra nota, escrita de otra manera, ni si la misma le saldría igual mañana. Tampoco muestra que haya aprendido: es una vez. Y hay una razón que no depende de la prueba: la tabla y la grilla no usan ni la planilla ni los mensajes. Los volvería a pensar si aparece una tarea que los necesite, con su propia tabla y con la pausa puesta.",
+      "explicacion": "Hay dos razones y conviene separarlas. La primera es que una prueba que sale bien no cubre las que no hiciste. La segunda es más fuerte: aunque el agente resistiera siempre, ningún paso usa esos permisos. El error más común es contestar «hagamos más pruebas» y conectarlos después de diez: diez dan más información que una, y siguen sin crear un paso que los necesite. Si escribiste que la prueba no sirve para nada, te pasaste: una que saliera mal hubiera mostrado un problema."
+    }
+  ]
+}

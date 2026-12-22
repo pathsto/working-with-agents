@@ -1,5 +1,5 @@
 {
-  "original": "d3196d5a1bbc",
+  "original": "147618393632",
   "recursos": {
     "google-papelera": {
       "titulo": "Delete files in Google Drive",
@@ -16,6 +16,14 @@
     "owasp-inyeccion": {
       "titulo": "LLM01:2026 Prompt Injection",
       "por_que": "What prompt injection is (someone else’s instructions that an agent takes as its own), where it can come from and why it is defended in layers and with least privilege. It is studied with fictional documents of your own, never against someone else’s systems."
+    },
+    "ncsc-inyeccion": {
+      "titulo": "Prompt injection is not SQL injection (it may be worse)",
+      "por_que": "Why a model does not separate instructions from data, why this may never be fully solved and why it is better to shrink the possible damage than to trust a filter. It is written for security people: take the ideas, not the technical comparison."
+    },
+    "openai-inyeccion": {
+      "titulo": "Understanding prompt injections: a frontier security challenge",
+      "por_que": "It explains prompt injection for people who use an agent, with everyday examples, and gives advice: limit what it can access, ask for specific things and review every confirmation. It comes from a company that sells agents: take the advice, not what it says about its products."
     },
     "owasp-agencia": {
       "titulo": "LLM03:2026 Excessive Agency",

@@ -30,7 +30,8 @@
     },
     {
       "numero": 3,
-      "titulo": "Instrucciones que no son tuyas"
+      "titulo": "Instrucciones que no son tuyas",
+      "carpeta": "03-instrucciones-ajenas"
     },
     {
       "numero": 4,

@@ -45,6 +45,28 @@
       "revisado": null
     },
     {
+      "id": "ncsc-inyeccion",
+      "titulo": "Prompt injection is not SQL injection (it may be worse)",
+      "autor": "National Cyber Security Centre (NCSC), Reino Unido",
+      "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "por_que": "En inglés. Por qué un modelo no separa las instrucciones de los datos, por qué quizá esto nunca se resuelva del todo y por qué conviene achicar el daño posible en vez de confiar en un filtro. Está escrito para gente de seguridad: tomá las ideas, no la comparación técnica.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "openai-inyeccion",
+      "titulo": "Understanding prompt injections: a frontier security challenge",
+      "autor": "OpenAI",
+      "url": "https://openai.com/index/prompt-injections/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Explica prompt injection para quien usa un agente, con ejemplos cotidianos, y da consejos: limitar a qué accede, pedir cosas concretas y revisar cada confirmación. Es de una empresa que vende agentes: tomá los consejos, no lo que dice de sus productos.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "owasp-agencia",
       "titulo": "LLM03:2026 Excessive Agency",
       "autor": "OWASP GenAI Security Project",
