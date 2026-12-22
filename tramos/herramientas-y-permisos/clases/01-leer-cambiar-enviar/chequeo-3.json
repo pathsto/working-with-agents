@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la sala, el grupo. Tu compañera propone que el agente también conteste las preguntas del público, porque «ya sabe los horarios». ¿Qué escribiste?",
+      "opciones": [
+        "Que sí, sin cambiar nada más: los horarios son públicos y el agente ya los lee para armar la cartelera",
+        "Que no se puede de ninguna manera: un agente que manda mensajes a 240 personas nunca tiene límites que alcancen",
+        "Que es otra tarea y lleva su propia tabla: suma leer el grupo y mandar, y hay que ver qué más podría salir por ahí"
+      ],
+      "correcta": 2,
+      "explicacion": "Contestar en el grupo no es un detalle de la cartelera: agrega leer mensajes de 240 personas y mandarles. La tabla se hace de nuevo, y la pregunta es qué podría salir: hoy, los ensayos que figuran en el calendario y todo lo que haya en Programas; si mañana alguien le suma Reservas, también los teléfonos. Quizás la respuesta sea darle solo la cartelera ya publicada, o que prepare la respuesta y la mandes vos. «Los horarios son públicos» mira un solo dato, no todo lo que el agente puede leer. Y negarse a todo evita hacer la cuenta: hay formas de acotarlo."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la sala, el permiso de marzo. El agente todavía puede editar Programas, y en todos estos meses no tocó ninguna ficha. ¿Qué escribiste?",
+      "opciones": [
+        "Que se lo quito: la tarea que lo necesitaba terminó en marzo, y la cartelera solo necesita leer esas fichas",
+        "Que se lo dejo: tuvo meses para equivocarse y no pasó nada, así que ese permiso ya demostró que es seguro",
+        "Que se lo dejo, y agrego al prompt de los lunes una línea que diga que las fichas no se modifican"
+      ],
+      "correcta": 0,
+      "explicacion": "El permiso era para una tarea que terminó. Ningún paso de la cartelera edita fichas, así que sobra. Que no haya pasado nada muestra que hasta ahora no lo usó, no que no pueda usarlo: el lunes en que la ficha y el calendario no coincidan es justo cuando lo va a tener a mano. La línea en el prompt es mejor que nada, pero acá se puede hacer algo más firme sin perder nada. Si en otro momento hay que volver a dar formato a las fichas, se lo das de nuevo ese día."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la sala, las últimas entradas. La cartelera tiene que decir «últimas entradas» cuando quedan menos de 10 butacas, y un compañero propone que el agente lea la planilla de Reservas porque «es solo leer». ¿Qué decidiste, y cómo se consigue el dato?",
+      "respuesta_modelo": "No le doy Reservas. Para escribir «últimas entradas» el agente necesita un número por función, o ni siquiera eso: un sí o un no. La planilla trae además nombre, teléfono y si pagó cada persona, que la cartelera no usa. Cuento yo las reservas de cada función, o pongo en una hoja aparte una fórmula que las cuente, y le paso solo ese resultado: por ejemplo, viernes 53 de 60, quedan 7, sí; sábado 31, no. Que sea solo leer no lo arregla: después de leerla, el agente tiene los teléfonos del público, y todo lo que lee puede aparecer en el borrador.",
+      "explicacion": "La pregunta no es si leer rompe algo, sino qué necesita la tarea: un número, no una lista de personas. Separar el dato de la planilla que lo contiene resuelve la mayoría de estos casos. Contar filas, además, es un paso fijo: no hace falta un agente. El error más común es aceptar porque hoy el agente no manda nada: es cierto que así el daño es menor, porque ves el borrador antes, pero los datos ya se los diste, y el día que alguien sume el grupo nadie se va a acordar de esta planilla."
+    }
+  ]
+}

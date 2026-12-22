@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un consultorio quiere que un agente arme cada mañana la lista de horarios libres de la semana. La agenda permite ver los turnos, crearlos, moverlos y cancelarlos; cuando un turno se mueve o se cancela, el paciente recibe un aviso. ¿Qué le permitís al agente en la agenda?",
+      "opciones": [
+        "Ver los turnos y moverlos, pero solo cuando encuentre dos encimados, para que la lista salga bien",
+        "Ver qué horarios están ocupados, y nada más: con eso ya puede armar la lista de los que quedan libres",
+        "Todo lo que trae la agenda, con la indicación clara de que no toque ningún turno sin preguntar antes"
+      ],
+      "correcta": 1,
+      "explicacion": "Para saber qué está libre alcanza con ver qué está ocupado; ni siquiera hace falta el nombre de cada paciente. Mover un turno parece ordenar una agenda propia, pero también le avisa a una persona: cambia algo y envía algo. Si hay dos encimados, que el agente lo diga y lo resuelva quien atiende. La tercera opción es la más usada y la que más confianza da, pero deja la función prendida: si el agente entiende mal la indicación, nada impide el aviso. Había que mirar qué necesita la tarea, no qué trae la herramienta."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una agencia de viajes chica tiene una carpeta en línea que comparte con las 25 familias de un viaje: cada archivo nuevo les aparece a todas. Un agente guarda ahí el itinerario. ¿Qué tipo de acción es?",
+      "opciones": [
+        "Solo cambiar: la carpeta es de la agencia, y lo único distinto es que tiene un archivo más que antes",
+        "Solo leer: el agente no modifica ninguno de los archivos que la agencia ya tenía en esa carpeta",
+        "Cambiar y enviar: hay un archivo nuevo en la carpeta, y 25 familias tienen algo que antes no tenían"
+      ],
+      "correcta": 2,
+      "explicacion": "Son dos cosas distintas después de una sola acción: la carpeta tiene un archivo más y 25 familias pueden abrir el itinerario. El error más probable es quedarse con «guardar un archivo», que suena a algo propio. De quién es la carpeta no alcanza para decidir: hay que mirar quién la ve. Y no es leer, aunque no haya tocado los archivos que ya estaban, porque agregó uno. Si el itinerario tiene un horario equivocado, ya está en manos de las familias."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una librería conecta un agente a su sistema de ventas. El agente puede: consultar cuántos ejemplares quedan de un libro, bajar el precio de un libro en la tienda en línea y abrir la lista de clientes con lo que compró cada uno. Para cada acción, escribí qué es distinto después, de qué tipo es y una consecuencia posible.",
+      "respuesta_modelo": "Consultar los ejemplares: en el sistema no cambia nada y el agente sabe un número. Es leer. Si lo lee mal, puede decir que hay un libro que no está, pero el dato no es de nadie en particular. Bajar el precio: el precio es otro y, como la tienda es pública, cualquiera que entre lo ve y puede comprar a ese precio. Es cambiar y enviar. La consecuencia puede ser vender por menos de lo que costó. Abrir la lista de clientes: en el sistema no cambia nada, pero el agente ahora sabe quién compró qué. Es leer. La consecuencia es haberle dado datos de otras personas, que después pueden aparecer en algo que escriba.",
+      "explicacion": "Las dos lecturas no son iguales: una le da al agente un número y la otra le da datos de personas. El tipo te dice qué consecuencia mirar; sobre qué es la acción te dice cuánto importa. El error más común es anotar el precio solo como un cambio, porque se hace en un sistema propio: lo que lo vuelve también un envío es que lo ve el público. El otro error es escribir «ninguna» en la consecuencia de leer la lista, porque en el sistema no se movió nada."
+    }
+  ]
+}

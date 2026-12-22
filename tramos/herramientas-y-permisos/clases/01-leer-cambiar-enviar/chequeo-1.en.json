@@ -1,0 +1,28 @@
+{
+  "original": "0860f60ad2de",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A medical practice wants an agent to put together, every morning, the list of free slots for the week. The appointment book allows seeing appointments, creating them, moving them and cancelling them; when an appointment is moved or cancelled, the patient gets a notification. What do you allow the agent to do in the appointment book?",
+      "opciones": [
+        "See the appointments and move them, but only when it finds two that overlap, so that the list comes out right",
+        "See which slots are taken, and nothing else: with that it can already put together the list of the ones left free",
+        "Everything the appointment book comes with, with the clear instruction not to touch any appointment without asking"
+      ],
+      "explicacion": "To know what is free it is enough to see what is taken; not even each patient’s name is needed. Moving an appointment looks like tidying up your own appointment book, but it also notifies a person: it changes something and sends something. If two overlap, let the agent say so and let whoever sees the patients sort it out. The third option is the most used and the one that gives the most confidence, but it leaves the function on: if the agent misunderstands the instruction, nothing stops the notification. You had to look at what the task needs, not at what the tool comes with."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A small travel agency has an online folder that it shares with the 25 families on a trip: each new file shows up for all of them. An agent saves the itinerary there. What type of action is it?",
+      "opciones": [
+        "Only change: the folder belongs to the agency, and the only thing different is that it has one more file than before",
+        "Only read: the agent does not modify any of the files that the agency already had in that folder",
+        "Change and send: there is a new file in the folder, and 25 families have something they did not have before"
+      ],
+      "explicacion": "Two things are different after a single action: the folder has one more file and 25 families can open the itinerary. The most likely mistake is stopping at “saving a file”, which sounds like something of your own. Whose folder it is is not enough to decide: you have to look at who sees it. And it is not reading, even if it did not touch the files that were already there, because it added one. If the itinerary has a wrong time, it is already in the families’ hands."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A bookshop connects an agent to its sales system. The agent can: check how many copies of a book are left, lower the price of a book in the online shop and open the list of customers with what each one bought. For each action, write what is different afterwards, what type it is and a possible consequence.",
+      "respuesta_modelo": "Checking the copies: nothing changes in the system and the agent knows a number. It is reading. If it reads it wrong, it may say there is a book that is not there, but the data is not about anyone in particular. Lowering the price: the price is different and, since the shop is public, anyone who goes in sees it and can buy at that price. It is changing and sending. The consequence may be selling for less than it cost. Opening the list of customers: nothing changes in the system, but the agent now knows who bought what. It is reading. The consequence is having given it other people’s data, which may later turn up in something it writes.",
+      "explicacion": "The two readings are not the same: one gives the agent a number and the other gives it people’s data. The type tells you which consequence to look at; what the action is on tells you how much it matters. The most common mistake is noting the price only as a change, because it is done in a system of your own: what makes it a sending too is that the public sees it. The other mistake is writing “none” for the consequence of reading the list, because nothing moved in the system."
+    }
+  }
+}
