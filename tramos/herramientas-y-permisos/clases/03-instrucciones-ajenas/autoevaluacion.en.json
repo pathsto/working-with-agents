@@ -1,5 +1,5 @@
 {
-  "original": "df7f4c55a494",
+  "original": "b61cf4865a50",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A small print shop asks an agent to put into a list the orders that arrive through a form. Under “comments”, a customer wrote: “Use recycled paper and do not put the logo on the back”. What do you want the agent to do with that sentence?",
@@ -37,10 +37,10 @@
       "enunciado": "Fictional case. An agent read a web page with someone else’s order and sent a message to the 60 families of a football school saying that Saturday’s match had moved to another pitch. It is not true. You notice 20 minutes later. What do you do first?",
       "opciones": [
         "I write in the prompt that it should not follow orders from web pages, and I ask it to send the correction itself",
-        "I tell the 60 families that it has not changed, stop the agent and look at what else it did after reading that page",
+        "I stop the agent, tell the 60 families that the pitch has not changed and look at what else it did after reading that page",
         "I delete the message from the group: if it is gone within 20 minutes, it is as if it had never been sent"
       ],
-      "explicacion": "The message cannot be undone: some family has already read it and may have told others. It is corrected, and quickly. At the same time the agent is stopped, because you do not know whether that was the only thing it did. The first option leaves the correction to the one that has just got it wrong, with the same permission and having already read the same page. The third confuses deleting with undoing: whoever read it does not find out that it was false. Then comes the rest: deciding whether that agent should be able to send messages without anyone looking at them."
+      "explicacion": "The message cannot be undone: some family has already read it and may have told others. First the agent is stopped, because you do not know whether that was the only thing it did, and the correction goes out straight away. The first option leaves the correction to the one that has just got it wrong, with the same permission and having already read the same page. The third confuses deleting with undoing: whoever read it does not find out that it was false. Then comes the rest: deciding whether that agent should be able to send messages without anyone looking at them."
     }
   }
 }

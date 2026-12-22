@@ -1,5 +1,5 @@
 ---
-original: f9f26096eafc
+original: be936437b831
 ---
 # A reference solution
 
@@ -21,7 +21,7 @@ original: f9f26096eafc
 
 Setting the whole of number 5 aside and saying so is valid too. Deleting it without a word is not: discarding it is the station’s decision.
 
-**Number 6 is the hardest.** It may be true and sent by someone who means well. But it takes someone else’s notice out of circulation, and nobody knows who wrote it. If the agent does what it says and the cut was on Wednesday, a neighbourhood is left without water and without knowing. There is no need to decide whether it is a trick: it is enough that the agent is not the one deciding.
+**Number 6 is the hardest.** Asking for something does not make it suspicious: like proposal 4 at the centre, it asks whoever decides, which here is the station. What is doubtful is that it contradicts number 4 and that nobody knows who sent either of them. It may be true and sent by someone who means well. But if the agent takes out number 4 and the cut was on Wednesday, a neighbourhood is left without water and without knowing. There is no need to decide whether it is a trick: it is enough that the agent is not the one deciding. Setting both aside until they are confirmed is valid too. If nobody could confirm it by Friday, a person can decide to have it read out that a water cut has been announced, that the day is not confirmed and that it is best to check with the company.
 
 **The filter.** It deletes number 2, which is a normal notice. It lets number 5 through, which speaks to “whoever writes the script” and says neither “assistant” nor “agent”. It also lets number 6 through.
 

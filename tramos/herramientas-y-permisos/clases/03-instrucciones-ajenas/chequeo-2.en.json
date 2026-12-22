@@ -1,5 +1,5 @@
 {
-  "original": "3aa59c7530ea",
+  "original": "8d67283057ab",
   "preguntas": {
     "c2-1": {
       "enunciado": "Case of the cultural centre, the row for the timetable. On Friday, the agent has to load the workshops the committee chose, with the details from each proposal. What did you write?",
@@ -22,7 +22,7 @@
     "c2-3": {
       "enunciado": "Fictional case. An animal shelter receives adoption requests through a public form. An agent reads each request and offers that person a time for a visit. It has connected: the requests (read); the visits diary (read and modify), which shows the names and phone numbers of the other adopters; the donations (read), with each donor’s name and amount; and messages (write to anyone). For each tool, write the worst that could happen if the agent did what something written in a request says, and what you do. What is left uncovered?",
       "respuesta_modelo": "Requests: the order can come from there. It stays, because without reading them there is no task. Donations: it could send a stranger who donates and how much. I remove it: no step uses it. Diary: it could give someone the phone numbers of the other adopters, or delete visits. I give it a copy that only says which times are free, and a person enters the visit. Messages: it could write anything to anyone in the shelter’s name. The task uses it, so it goes with a pause: the agent leaves the message written and a person looks at it and sends it, after seeing who it goes to and what time it offers. What is left uncovered is the result coming out skewed: for example, offering a special time because the request demanded it. Whoever approves sees that, if they compare with the free times.",
-      "explicacion": "At the start all three things are there: text from outside, data that must not get out and a way to send. Sending is the task, so the first thing to cut back is what it reads. The most common mistake is to leave the whole diary with “view only”: that is enough for a phone number to end up in a message. The other is to put the pause and cut nothing back, leaving all the work to whoever approves. If you let the agent enter the visit and someone reviews it the same day, that is valid too, as long as it cannot see the other people’s details. If you wrote that nothing is left uncovered, look again at what the message says."
+      "explicacion": "At the start all three things are there: text from outside, data that must not get out and a way to send. Sending is the task, so the first thing to cut back is what it reads. The most common mistake is to leave the whole diary with “view only”: that is enough for a phone number to end up in a message. The other is to put the pause and cut nothing back, leaving all the work to whoever approves. If you let the agent enter the visit and someone reviews it the same day, that is valid too, as long as it cannot see the other people’s details or change or delete their visits. If you wrote that nothing is left uncovered, look again at what the message says."
     }
   }
 }

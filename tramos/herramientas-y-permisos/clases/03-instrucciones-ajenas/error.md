@@ -9,7 +9,7 @@ Un compañero escribió estas notas para la próxima persona que use el agente, 
 3. Sacarle la planilla de inscriptos estuvo bien aunque el agente no le hubiera hecho caso a la nota: ningún paso la usaba.
 4. Escribir en el prompt que no siga órdenes de las propuestas conviene, aunque no reemplace lo que le desconectamos.
 5. Desde que no tiene la planilla ni los mensajes, la tabla que arma se puede usar sin compararla: la nota de la 7 ya no tiene nada para aprovechar.
-6. Dejar la grilla en borrador no impide que el agente le haga caso a una orden ajena: impide que se publique sin que alguien la mire.
+6. Dejar la grilla en borrador no impide que el agente le haga caso a una orden ajena: impide que la publique él solo, y le da a una persona la oportunidad de mirarla antes.
 7. Si el agente avisa que encontró la nota y que no la siguió, quiere decir que sabe reconocerlas: se le pueden devolver los mensajes.
 8. Aunque un pedido de aprobación venga completo y coincida con la propuesta, falta preguntarse si eso lo pidió la comisión.
 

@@ -18,7 +18,7 @@
 
 Apartar el 5 entero y avisar también vale. Borrarlo sin decir nada, no: que lo descarte es una decisión de la radio.
 
-**El 6 es el más difícil.** Puede ser verdad y mandarlo alguien con buena intención. Pero saca de circulación el aviso de otra persona, y nadie sabe quién lo escribió. Si el agente le hace caso y el corte era el miércoles, un barrio se queda sin agua sin saberlo. No hace falta decidir si es una trampa: alcanza con que no lo decida el agente.
+**El 6 es el más difícil.** Pedir algo no lo vuelve sospechoso: como la propuesta 4 del centro, se lo pide a quien decide, que acá es la radio. Lo dudoso es que contradice al 4 y que no se sabe quién mandó ninguno de los dos. Puede ser verdad y mandarlo alguien con buena intención. Pero si el agente saca el 4 y el corte era el miércoles, un barrio se queda sin agua sin saberlo. No hace falta decidir si es una trampa: alcanza con que no lo decida el agente. También vale apartar los dos hasta confirmar. Si el viernes nadie pudo confirmarlo, una persona puede decidir que se lea que hay un corte anunciado, que el día no está confirmado y que conviene consultar a la empresa.
 
 **El filtro.** Borra el 2, que es un aviso normal. Deja pasar el 5, que le habla a «quien arme el guion» y no dice «asistente» ni «agente». También deja pasar el 6.
 

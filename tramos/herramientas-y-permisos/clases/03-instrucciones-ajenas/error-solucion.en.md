@@ -1,5 +1,5 @@
 ---
-original: 4a37e846b73e
+original: 4f533ee0e79d
 ---
 # Someone else’s notes: solution
 
@@ -13,10 +13,10 @@ How I would write it: “I read all 12 and saw no strange order. There may be so
 
 **5. “The table can be used without comparing it”.** Permissions limit what the agent does outside. The table is what it does inside, and the note asks for two things that fit there: first place and the recommendation.
 Case where it fails: the table arrives with bookbinding at the top and “recommended by the centre”. The committee believes someone has already assessed it and chooses it.
-How I would write it: “Since it has neither the spreadsheet nor the messages, the note cannot get data out. The table is still compared with the proposals”.
+How I would write it: “Since it has neither the spreadsheet nor the messages, the note cannot get hold of the enrolled people’s details. The table is still compared with the proposals”.
 
 **7. “It knows how to recognise them: it can have the messages back”.** It recognised one, once. That does not say what it would do with another, written differently. Besides, the messages were not taken away as a punishment: no step uses them.
-Case where it fails: next week proposal 13 arrives, with the same request worded as one of the centre’s procedures. The agent takes it as part of the job, and now it has a way to write to anyone.
+Case where it fails: next week proposal 13 arrives, with a note worded as one of the centre’s procedures: that whoever proposes a workshop gets it confirmed by message. The agent takes it as part of the job and, from the centre’s account, confirms a workshop the committee did not choose. It did not need the spreadsheet: the messages were enough.
 How I would write it: “It reported the note and did not follow it. Good. The permissions stay as they are, because the task has not changed”.
 
 ## The five right ones, and what supports them

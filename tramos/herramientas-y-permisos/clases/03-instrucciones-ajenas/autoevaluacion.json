@@ -49,11 +49,11 @@
       "enunciado": "Caso propio y ficticio. Un agente leyó una página con una orden ajena y les mandó a las 60 familias de una escuela de fútbol que el partido del sábado se pasó a otra cancha. No es cierto. Te das cuenta a los 20 minutos. ¿Qué hacés primero?",
       "opciones": [
         "Le escribo en el prompt que no siga órdenes de las páginas, y le pido que mande él la corrección",
-        "Les aviso a las 60 familias que no cambió, freno al agente y miro qué más hizo desde que leyó esa página",
+        "Freno al agente, les aviso a las 60 familias que la cancha no cambió y miro qué más hizo desde que leyó esa página",
         "Borro el mensaje del grupo: si a los 20 minutos ya no está, es como si no se hubiera mandado"
       ],
       "correcta": 1,
-      "explicacion": "El mensaje no se deshace: alguna familia ya lo leyó y puede haber avisado a otras. Se corrige, y rápido. Al mismo tiempo se frena al agente, porque no sabés si fue lo único que hizo. La primera opción le deja la corrección a quien acaba de equivocarse, con el mismo permiso y con la misma página ya leída. La tercera confunde borrar con deshacer: quien lo leyó no se entera de que era falso. Después viene lo otro: decidir si ese agente tiene que poder mandar mensajes sin que nadie los mire."
+      "explicacion": "El mensaje no se deshace: alguna familia ya lo leyó y puede haber avisado a otras. Primero se frena al agente, porque no sabés si fue lo único que hizo, y enseguida se corrige. La primera opción le deja la corrección a quien acaba de equivocarse, con el mismo permiso y con la misma página ya leída. La tercera confunde borrar con deshacer: quien lo leyó no se entera de que era falso. Después viene lo otro: decidir si ese agente tiene que poder mandar mensajes sin que nadie los mire."
     }
   ]
 }

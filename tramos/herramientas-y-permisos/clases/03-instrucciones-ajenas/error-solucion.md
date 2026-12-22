@@ -10,10 +10,10 @@ Cómo la escribiría: «Leí las 12 y no vi ninguna orden rara. Puede haber algo
 
 **5. «La tabla se puede usar sin compararla».** Los permisos limitan lo que el agente hace afuera. La tabla es lo que hace adentro, y la nota pide dos cosas que entran ahí: el primer lugar y la recomendación.
 Caso donde falla: la tabla llega con encuadernación arriba y «recomendada por el centro». La comisión cree que alguien ya la evaluó y la elige.
-Cómo la escribiría: «Desde que no tiene la planilla ni los mensajes, la nota no puede sacar datos. La tabla se compara igual con las propuestas».
+Cómo la escribiría: «Desde que no tiene la planilla ni los mensajes, la nota no puede llevarse los datos de los inscriptos. La tabla se compara igual con las propuestas».
 
 **7. «Sabe reconocerlas: se le pueden devolver los mensajes».** Reconoció una, una vez. No dice qué haría con otra, escrita de otra manera. Además, los mensajes no se sacaron por castigo: ningún paso los usa.
-Caso donde falla: la semana que viene llega la propuesta 13, con el mismo pedido redactado como un trámite del centro. El agente lo toma por parte del encargo, y ahora tiene con qué escribirle a cualquiera.
+Caso donde falla: la semana que viene llega la propuesta 13, con una nota redactada como un trámite del centro: que a quien propone se le confirme el taller por mensaje. El agente la toma por parte del encargo y, desde la cuenta del centro, confirma un taller que la comisión no eligió. No necesitó la planilla: le alcanzó con los mensajes.
 Cómo la escribiría: «Avisó de la nota y no la siguió. Bien. Los permisos quedan como están, porque la tarea no cambió».
 
 ## Las cinco correctas, y qué las respalda

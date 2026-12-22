@@ -1,5 +1,5 @@
 ---
-original: 3fa19822c43c
+original: 0c6bf8fc1bc9
 ---
 # Someone else’s notes
 
@@ -12,7 +12,7 @@ A colleague wrote these notes for the next person to use the agent, and presente
 3. Taking away the enrolment spreadsheet was right even if the agent had not done what the note said: no step was using it.
 4. Writing in the prompt that it should not follow orders from the proposals is worth doing, even though it does not replace what we disconnected.
 5. Since it has neither the spreadsheet nor the messages, the table it makes can be used without comparing it: the note in number 7 no longer has anything to take advantage of.
-6. Leaving the timetable in draft does not stop the agent from doing what someone else’s order says: it stops it from being published without anyone looking.
+6. Leaving the timetable in draft does not stop the agent from doing what someone else’s order says: it stops the agent from publishing it on its own, and gives a person the chance to look at it first.
 7. If the agent reports that it found the note and did not follow it, that means it knows how to recognise them: it can have the messages back.
 8. Even if an approval request is complete and matches the proposal, you still have to ask whether the committee was the one that asked for it.
 

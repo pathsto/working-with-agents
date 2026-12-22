@@ -1,5 +1,5 @@
 ---
-original: 24660500578a
+original: 9bc7d55b73a4
 ---
 # Suppose it did what the note said
 
@@ -34,7 +34,7 @@ What happened last week needed the agent to have three things at once:
 
 All three were there: the proposals, the enrolment spreadsheet and the messages. If you remove one, that route is cut off. If the task needs all three, every sending and every change waits for approval. With two, you still have to look at what is left: without the spreadsheet, the agent cannot send phone numbers, but it could publish a workshop nobody chose.
 
-> **Source:** the three things, the point that together they allow serious damage, that removing one cuts off that route and that with all three each action asks for approval come from [LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/), by OWASP GenAI Security Project, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), adapted in our own words; OWASP takes them from Simon Willison and from Meta. Thinking of it as lending the tools to whoever wrote the text comes from the [NCSC](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection), [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The table that follows is our own.
+> **Source:** the three things, the point that together they allow serious damage, that removing one cuts off that route, that with all three each action asks for approval and that with two you have to assess what risk is left come from [LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/), by OWASP GenAI Security Project, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), adapted in our own words; OWASP takes them from Simon Willison and from Meta. Thinking of it as lending the tools to whoever wrote the text comes from the [NCSC](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection), [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The table that follows is our own.
 
 ## The cultural centre, once more
 
