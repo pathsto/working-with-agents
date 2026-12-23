@@ -19,7 +19,7 @@
 
 **Si no tenés a nadie cerca,** podés mandarle la copia para mostrar a alguien de confianza, si lo que hay se puede mandar. Si tampoco, hacelo vos **otro día**: tapá el resultado, leé solo lo que dice la fila y hacé exactamente eso, sin completar de memoria. También podés pedírselo a un agente, en una conversación nueva y con el dossier solo. Anotá que la repitió un agente, y no una persona.
 
-Esa vía encuentra una fila incompleta o una cuenta mal hecha. **No reemplaza a otra persona:** vos ya sabés qué quisiste decir. En el dossier va así: «La repetí yo, el día tal. No la repitió nadie más».
+Repetirla vos encuentra una fila incompleta o una cuenta mal hecha. **No reemplaza a otra persona:** vos ya sabés qué quisiste decir. En el dossier va así: «La repetí yo, el día tal. No la repitió nadie más».
 
 ## Parte 7. Presentarlo en cinco minutos (13 min)
 

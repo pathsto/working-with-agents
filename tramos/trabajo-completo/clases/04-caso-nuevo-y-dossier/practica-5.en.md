@@ -1,5 +1,5 @@
 ---
-original: b2abb0bd18df
+original: d0194d91d14b
 ---
 # Having another person repeat it, and presenting it
 
@@ -22,7 +22,7 @@ original: b2abb0bd18df
 
 **If you have nobody nearby,** you can send the copy to show to someone you trust, if what is in it can be sent. If not even that, do it yourself **on another day**: cover the result, read only what the row says and do exactly that, without filling in from memory. You can also ask an agent, in a new conversation and with the dossier alone. Note that an agent repeated it, not a person.
 
-That route finds an incomplete row or a wrong count. **It does not replace another person:** you already know what you meant to say. In the dossier it goes like this: “I repeated it myself, on such a day. Nobody else repeated it”.
+Repeating it yourself finds an incomplete row or a wrong count. **It does not replace another person:** you already know what you meant to say. In the dossier it goes like this: “I repeated it myself, on such a day. Nobody else repeated it”.
 
 ## Part 7. Presenting it in five minutes (13 min)
 
