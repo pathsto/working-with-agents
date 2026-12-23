@@ -68,7 +68,7 @@ A veces la explicación trae un dato: «puse 18 a 20 porque la comisión cambió
 
 ## Qué se sabe de esto
 
-- **La explicación pesa.** Un estudio de 2026 les dio a seis modelos código con una falla de seguridad conocida. Cuando el pedido afirmaba que esa falla no estaba, cinco de los seis la detectaron mucho menos: entre 16 y 94 puntos porcentuales menos. En el otro bajó mucho menos: unos 7 puntos. En las pruebas con herramientas de revisión, sacar la descripción y los comentarios del cambio recuperó los casos que se habían perdido por eso.
+- **La explicación pesa.** Un estudio de 2026 les dio a seis modelos código con una falla de seguridad conocida. Cuando el pedido afirmaba que esa falla no estaba, cinco de los seis la detectaron mucho menos: entre 16 y 94 puntos porcentuales menos. En el otro la baja fue más chica: unos 7 puntos. En las pruebas con herramientas de revisión, sacar la descripción y los comentarios del cambio recuperó los casos que se habían perdido por eso.
 - **Tu opinión también.** En 2023, otro equipo probó cinco asistentes. Sus comentarios sobre un mismo texto solían ser más favorables si la persona decía que le gustaba o que lo había escrito, y menos si decía que no.
 
 El primero es sobre código, con afirmaciones falsas puestas a propósito. El segundo usó asistentes de hace años. Ninguno dice cuánto le pasa al agente que uses hoy. Alcanzan para no adelantarle la conclusión.
