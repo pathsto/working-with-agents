@@ -20,7 +20,7 @@ Cómo la escribiría: «Cada lunes, Selva mira qué escenas cambiaron y les hace
 
 - **1. Entregar con un límite.** Está escrito, y lo aceptó quien responde, con fecha y sabiendo qué faltaba.
 - **3. Una escena no son ocho.** Repitió una. De las otras siete no hay nada anotado.
-- **4. La versión 1.** Está identificada, y se entrega la 2, con sus propias pruebas.
+- **4. La versión 1.** Está en la carpeta con su fecha, y se entrega la 2, con sus propias pruebas.
 - **6. Lo que haría distinto.** Dice una decisión, un dato que la sostiene y un cambio. No promete que vaya a salir mejor.
 - **8. La otra lista.** Es otro trabajo, con sus propios errores posibles. Para saber cuál está mal hay que comparar las dos con el guion.
 

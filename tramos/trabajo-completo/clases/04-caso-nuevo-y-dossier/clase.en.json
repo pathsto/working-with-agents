@@ -1,5 +1,5 @@
 {
-  "original": "7967bbe4a70f",
+  "original": "e842909709f9",
   "titulo": "A new case, the dossier and the delivery",
   "objetivos": [
     "Identify, in a case you have not seen, which detail changes the plan",
@@ -18,18 +18,18 @@
     "What the difference is between repeating a test, approving a piece of work and showing it."
   ],
   "construir": {
-    "que": "A new case solved from start to finish, and the dossier of your work: choice, brief, sources, both versions, tests, limits, approval, follow-up and what you would do differently. With its proofs of permission and a copy that can be shown.",
+    "que": "A new case solved from start to finish, and the dossier of your work: choice, brief, sources, both versions, tests, limits, approval, follow-up and what you would do differently. With its records of permission and approval and a copy that can be shown.",
     "comprobar": "Give another person the dossier, with the result of one test covered, and ask them to repeat it without your help. They have to reach the same result. If they cannot, or if the dossier does not say which part of the result is unchecked, evidence is missing even if the work went well. If you have nobody nearby, repeat it yourself on another day with the result covered and note that it is a weaker test. Also compare your list for the rowing club with the solution."
   },
   "bibliografia": {
     "uk-atrs": {
-      "para_que": "In English, only available in that language. This is where the comparison with a public record, showing the draft to people from outside, naming the role and not the person, and explaining what is covered come from. Parts 3, 4, 6 and 7 are enough. It is for UK public offices."
+      "para_que": "In English, only available in that language. This is where the comparison with a public record, showing the draft to people who did not work on it, naming the role and not the person, and explaining what is covered come from. Parts 3, 4, 6 and 7 are enough. It is for UK public offices."
     },
     "wai-presentaciones": {
       "para_que": "In English, only available in that language. This is where the advice on presenting to a group where someone may not see, hear or speak comes from. Read the part about what is done during the presentation."
     },
     "turing-reproducible": {
-      "para_que": "In English, only available in that language. It adds names for something you do in the practice: repeating with the same data and steps is not the same as starting from scratch. Look at the table of definitions."
+      "para_que": "In English, only available in that language. It adds names for something you do in the practice: repeating with the same data and steps is not the same as doing it with new data. Look at the table of definitions."
     }
   },
   "pasos": {
@@ -44,7 +44,7 @@
       "titulo": "A new case, without being told what it is about (10 min)"
     },
     "chequeo-1": {
-      "titulo": "The flag, the letter and the notebook (7 min)"
+      "titulo": "The flag, the letter and the tickets (7 min)"
     },
     "lectura-2": {
       "titulo": "A folder that can be understood without you (9 min)"
@@ -68,10 +68,10 @@
       "titulo": "The rowing club: before you have the list (47 min)"
     },
     "practica-3": {
-      "titulo": "The rowing club: the list, put to the test (45 min)"
+      "titulo": "The rowing club: the list, put to the test (49 min)"
     },
     "practica-4": {
-      "titulo": "Your dossier (40 min)"
+      "titulo": "Your dossier (36 min)"
     },
     "practica-5": {
       "titulo": "Having another person repeat it, and presenting it (25 min)"

@@ -15,7 +15,7 @@
     {
       "id": "c3-2",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Ciro repitió la suma de los cinco carteles, solo con la carpeta, y le dio lo mismo. Noemí todavía no leyó los riesgos. ¿Qué ponés en la portada?",
+      "enunciado": "Caso propio y ficticio. Cambiemos algo de la historia: Noemí todavía no leyó los riesgos ni aceptó nada. El 7 de mayo, Ciro repitió la suma de los cinco carteles, solo con la carpeta, y le dio lo mismo. ¿Qué ponés en la portada?",
       "opciones": [
         "«Ciro repitió la suma el 7 de mayo y le dio lo mismo. Falta que Noemí acepte lo que no se comprobó»",
         "«Aprobado por Ciro el 7 de mayo. Noemí lo firma cuando pueda, porque la suma ya está bien»",
@@ -27,7 +27,7 @@
     {
       "id": "c3-3",
       "tipo": "abierta",
-      "enunciado": "Caso propio y ficticio. En la presentación, alguien pregunta: «Entonces está todo comprobado, ¿no?». Los números se compararon con la planilla. Se volvió a medir uno de los cuatro pedazos del camino, y dio 905 metros en lugar de 900. Noemí lo aceptó. Escribí qué le contestás, en dos o tres frases.",
+      "enunciado": "Caso propio y ficticio. Volvé a la historia como estaba. En la presentación, alguien pregunta: «Entonces está todo comprobado, ¿no?». Los números se compararon con la planilla. Se volvió a medir uno de los cuatro pedazos del camino, y dio 905 metros en lugar de 900. Noemí lo aceptó. Escribí qué le contestás, en dos o tres frases.",
       "respuesta_modelo": "No todo. Los números de los carteles son los de la planilla, los cinco. De las medidas repetimos una de cuatro, y dio cinco metros más. Noemí lo sabe y decidió grabar así, porque a quien camina no le cambia nada.",
       "explicacion": "El error más común es contestar «sí, está revisado», porque la pregunta lo pide y suena mejor. El otro es ponerse a dudar de todo: «y, nunca se sabe». La respuesta útil separa qué se miró, qué no y quién decidió. Si la tuya no dice quién lo aceptó, agregalo. Se puede contestar igual de bien por escrito o con señas."
     }

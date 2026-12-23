@@ -17,7 +17,7 @@ Contestá con sí o no:
 - ¿Dice qué no está comprobado?
 - ¿Dice quién lo aceptó y qué día, o «sin aceptar»?
 - ¿Alguien puede repetir una prueba sin preguntarme?
-- ¿La copia para mostrar no expone datos, ni a quien dio un permiso?
+- ¿La copia para mostrar no expone datos de personas, ni nada confidencial de un trabajo, ni a quien dio un permiso? Si la respuesta es «no» o «no sé», no la muestres todavía.
 - ¿Decidí yo a quién se lo mando, y no salió nada solo?
 
 Un «no» se corrige, o se escribe en los límites. Las constancias ya están en el dossier: **no las pidas ni las copies acá**. Si guardás esta página en un lugar compartido, poné solo qué hiciste y dónde está la copia para mostrar.
@@ -29,10 +29,10 @@ Terminar esta clase no aprueba el tramo. La guía de desafíos de Paths To pide 
 | Qué se pide | Lo que prevé el plan de este tramo | Cómo está hoy |
 | --- | --- | --- |
 | Los **desafíos**: problemas sin pasos ni pistas, que muestran si dominás una unidad | Ninguno | No hay nada que hacer |
-| El proyecto | Uno: tu dossier. La guía pide que lo aprueben dos pares y quien mantiene el camino | Todavía no está publicado cómo pedir esa revisión |
-| Una evaluación final sin ayuda. La guía habla de un oral | Un caso nuevo, comparado con una rúbrica, y otro día una variante | La rúbrica todavía no está publicada. El club de remo y su variante son práctica |
+| El proyecto | Uno: tu dossier. La guía pide que lo aprueben dos pares y quien mantiene el camino | No está publicado cómo pedir esa revisión |
+| Una evaluación final sin ayuda. La guía habla de un oral | Un caso nuevo, comparado con una rúbrica, y otro día una variante | No hay una rúbrica publicada. El club de remo y su variante son práctica |
 
-Por eso, **hoy nadie puede aprobar todavía el tramo**. Tu dossier queda listo para cuando se pueda revisar, y te sirve igual desde ahora.
+Por eso, **hoy nadie puede aprobar todavía el tramo**. Guardá tu dossier: te sirve igual, desde ahora.
 
 > **Fuente:** lo que prevé el tramo sale de su [plan](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/tramo.json). La regla para aprobar está en la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1.
 

@@ -1,5 +1,5 @@
 ---
-original: 09de7cf978ca
+original: 52deb2750aea
 ---
 # The rowing club: before you have the list
 
@@ -28,7 +28,7 @@ Before closing:
 
 **If you run out of time,** leave the easiest test unwritten and note which one it is.
 
-**To pick up again:** keep the four things with the date. It is a good place to stop. Next time open the solution to this step, if you have not seen it, and go on from part 3.
+**To pick up again:** keep the four things with the date. It is a good place to stop. Next time have the solution to this step at hand: part 3 starts by comparing.
 
 ## What you hand in
 

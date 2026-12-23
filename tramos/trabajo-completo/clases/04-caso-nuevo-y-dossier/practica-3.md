@@ -2,18 +2,20 @@
 
 **Ayuda permitida:** sin ayuda para decidir y para comparar. Si elegís la vía con agente, lo usás solo para pedirle la lista.
 
-Tené abiertos el paso «El club de remo», tu encargo y tu tabla de pruebas, ya comparados con la solución del paso anterior.
+Tené abiertos el paso «El club de remo», tu encargo, tu tabla de pruebas y la solución del paso anterior.
 
-## Parte 3. De la versión 1 a la que se entrega (30 min)
+## Parte 3. De la versión 1 a la que se entrega (34 min)
 
 **Antes de empezar,** anotá qué prueba creés que va a dar «no».
+
+**Compará con la solución del paso anterior** (4 min). Mirá solo tu encargo y tus pruebas, y anotá qué corregiste.
 
 **Conseguí la lista.** Hay dos vías, y valen lo mismo:
 
 - **Sin agente.** Usá la lista guardada, que está abajo. Si decidiste hacer el trabajo a mano, es la lista de otra persona que te pide que la revises.
 - **Con agente propio.** Mandale tu encargo y las tres actas, con el B4 cambiado y sin nada conectado. Guardá la respuesta con la fecha, sin tocarla. Si no contesta en 5 minutos, o si no encontrás ningún «no», hacé las pruebas también con la guardada.
 
-**La lista guardada, versión 1.** Es un texto propio y ficticio, escrito para la clase como si fuera de un agente. No salió de un agente real. Se consiguió con el encargo de la solución.
+**La lista guardada, versión 1.** Es un texto propio y ficticio, escrito para la clase como si fuera de un agente. No salió de un agente real. Está escrita como si respondiera al encargo de la solución.
 
 > **Pendiente**
 >

@@ -25,7 +25,7 @@ Antes de cerrar:
 
 **Si se te termina el tiempo,** dejá sin escribir la prueba más fácil y anotá cuál es.
 
-**Para retomar:** guardá las cuatro cosas con la fecha. Es un buen lugar para cortar. La próxima vez abrí la solución de este paso, si no la viste, y seguí por la parte 3.
+**Para retomar:** guardá las cuatro cosas con la fecha. Es un buen lugar para cortar. La próxima vez tené a mano la solución de este paso: la parte 3 empieza por comparar.
 
 ## Qué entregás
 

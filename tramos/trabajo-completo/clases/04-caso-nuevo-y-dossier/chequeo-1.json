@@ -22,14 +22,14 @@
         "Una carta con el precio de la cuota, que sale hoy impresa por correo para 300 socios"
       ],
       "correcta": 2,
-      "explicacion": "La carta no lleva metros ni inglés, y es la que más se parece: una vez que sale, no se corrige. Se puede mandar otra, y la primera ya la leyeron. El menú se parece por los dos idiomas. La planilla se parece por las sumas. Las dos se arreglan el mismo día. Es lo que engaña de un caso nuevo: el parecido está en el tema, y lo que decide es qué pasa si sale mal."
+      "explicacion": "La carta no lleva metros ni inglés, y es la que más se parece: una vez que sale, no se corrige. Se puede mandar otra, y la primera ya la leyeron. El menú se parece por los dos idiomas. La planilla se parece por las sumas. Las dos se arreglan el mismo día. Es lo que engaña de un caso nuevo: el parecido está en el tema, y acá lo que decide es que no se puede corregir."
     },
     {
       "id": "c1-3",
       "tipo": "abierta",
-      "enunciado": "Caso propio y ficticio, con números inventados. Un grupo de astronomía tiene un cuaderno de 1950 con 90 renglones escritos a mano. Quiere pasarlos a una planilla. Alguien del grupo tarda 1 minuto por renglón. Un agente los pasa todos en 5 minutos, desde fotos, y a veces confunde el 1 con el 7. Hay que comparar los 90 con el cuaderno, y comparar cada uno lleva 1 minuto. Nadie los necesita con apuro. ¿Qué pregunta decide este caso, qué hacés, y qué dato te haría cambiar?",
-      "respuesta_modelo": "Decide la primera: qué se delega. A mano son 90 minutos. Con el agente son 5, más 90 de comparar, más las correcciones. Lo paso a mano. Cambiaría si comparar llevara mucho menos que escribir, por ejemplo 15 segundos por renglón.",
-      "explicacion": "El error más común es ver un trabajo aburrido y dar por hecho que conviene delegarlo. Acá comparar cuesta lo mismo que escribir. Que haya más renglones no cambia nada, porque las dos cuentas crecen juntas. Una respuesta que delega también puede sostenerse, si da otra razón: por ejemplo, que quien escribe se cansa y también confunde el 1 con el 7, y dos versiones ayudan a encontrarlo. Fijate si tu dato, puesto al revés, cambia de verdad lo que harías."
+      "enunciado": "Caso propio y ficticio, con números inventados. Un museo de barrio tiene 80 boletos de tranvía en una caja. Quiere una planilla con el número y el año de cada uno. Alguien del museo tarda 1 minuto por boleto. Un agente los pasa todos en 5 minutos, desde fotos, y a veces confunde el 1 con el 7. Hay que comparar los 80 con el boleto, y comparar cada uno lleva 1 minuto. Nadie los necesita con apuro. ¿Qué pregunta decide este caso, qué hacés, y qué dato te haría cambiar?",
+      "respuesta_modelo": "Decide la primera: qué se delega. A mano son 80 minutos. Con el agente son 5, más 80 de comparar, más las correcciones. Lo paso a mano. Cambiaría si comparar llevara mucho menos que escribir, por ejemplo 15 segundos por boleto.",
+      "explicacion": "El error más común es ver un trabajo aburrido y dar por hecho que conviene delegarlo. Acá comparar cuesta lo mismo que escribir. Que haya más boletos no cambia nada, porque las dos cuentas crecen juntas. Una respuesta que delega también puede sostenerse, si da otra razón: por ejemplo, que quien escribe se cansa y también confunde el 1 con el 7, y dos versiones ayudan a encontrarlo. Fijate si tu dato, puesto al revés, cambia de verdad lo que harías."
     }
   ]
 }

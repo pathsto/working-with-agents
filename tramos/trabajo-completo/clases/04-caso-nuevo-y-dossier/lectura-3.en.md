@@ -1,5 +1,5 @@
 ---
-original: 097ea21e9691
+original: d113266bbac2
 ---
 # Delivering is not showing everything
 
@@ -10,10 +10,10 @@ The work on the signs is going to be seen by Noemí, by the engraver and, next m
 | | Who sees it | What it contains |
 | --- | --- | --- |
 | **The whole folder** | Whoever uses the work and answers for it | The nine parts, with the names that are needed |
-| **The proofs of permission** | They travel with the folder | That there was permission and that someone approved: what, what for, what day and where the original is kept |
+| **The records of permission and approval** | They travel with the folder | That there was permission and that someone approved: what, what for, what day and where the original is kept |
 | **The copy to show** | Anyone else | The same, without anybody’s details |
 
-A **proof of permission** is what shows that something was authorised. The path crosses a field, and its owner gave written permission to put up sign 3. The original message has the owner’s name and phone number. That message does not go in the folder. This line does:
+A **record** of this kind is what shows that something was authorised. The path crosses a field, and its owner gave written permission to put up sign 3. The original message has the owner’s name and phone number. That message does not go in the folder. This line does:
 
 > **Permission to put up sign 3 in a private field.** In writing, 14 April. Valid for one sign. The original is kept by whoever answers for the project.
 
@@ -21,14 +21,14 @@ Whoever reads it knows there is permission, how far it goes and who to ask for t
 
 ## The copy to show
 
-1. **Change the names to what people do.** “Whoever answers for the money” instead of Noemí. The British guidance from the previous reading asks for the same: that the role appears and not the person. If the role also points to someone, use a more general one.
+1. **Change the names to what people do.** “Whoever answers for the money” instead of Noemí. If the role also points to someone, use a more general one. The British guidance from the previous reading also asks for the role and not the person, for another reason: so that the public record is still useful if that person leaves, and for security.
 2. **About the permission, say that it exists, what for and since when.** Do not say who gave it or how they are related to anyone. “It was authorised by a neighbour who is my cousin” already says too much.
-3. **What cannot be shown is replaced or taken out, and you say so.** “The map went here, and I took it out because it shows a house”. The same guidance prefers a record with parts covered and the reason why to no record at all.
+3. **What cannot be shown is replaced or taken out, and you say so.** That goes for personal data and for anything confidential in a job, such as a price or a client. “The map went here, and I took it out because it shows a house”. The same guidance prefers a public record with parts covered and the reason why to none at all.
 4. **Read it as someone from the area would.** If they would say “I know who that is”, go back to 1.
 
 If a source can be neither shown nor replaced, the copy says what it was and what cannot be checked without it.
 
-> **Source:** naming the role and not the person (part 6) and covering some details with a brief explanation rather than not publishing (part 3) come from [Algorithmic Transparency Recording Standard – guidance for public sector bodies](https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies), by the UK government, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: translation, summary and use in a small job. The three things, the line for the permission and the case are our own.
+> **Source:** naming the role and not the person (part 6) and covering some details with a brief explanation rather than not publishing (part 3) come from [Algorithmic Transparency Recording Standard – guidance for public sector bodies](https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies), by the UK government, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: translation, summary and use in a small job. The three things, the line for the record and the case are our own.
 
 ## Repeating, approving and presenting
 

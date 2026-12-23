@@ -1,5 +1,5 @@
 {
-  "original": "5861ef70ad6a",
+  "original": "00afdbb2711e",
   "preguntas": {
     "c3-1": {
       "enunciado": "Fictional case. The group from the other town is going to receive the copy to show. The message authorising sign 3 says where the house is and on what days nobody is there. Someone wants to add the screenshot, “that way they can see it’s true”. What do you do?",
@@ -11,7 +11,7 @@
       "explicacion": "The line tells that group what it needs: that there is permission and how far it goes. The second is the most tempting, and fixes one part. What is left in view says where the house is and when it is empty. The first confuses showing with proving: a screenshot can be made up too. If someone really needs to check it, they ask whoever answers for the project, who has the original."
     },
     "c3-2": {
-      "enunciado": "Fictional case. Ciro repeated the sums for the five signs, with only the folder, and got the same. Noemí has not read the risks yet. What do you put on the cover?",
+      "enunciado": "Fictional case. Let us change one thing in the story: Noemí has not read the risks yet or accepted anything. On 7 May, Ciro repeated the sums for the five signs, with only the folder, and got the same. What do you put on the cover?",
       "opciones": [
         "“Ciro repeated the sums on 7 May and got the same. Noemí still has to accept what was not checked”",
         "“Approved by Ciro on 7 May. Noemí will sign it when possible, because the sums are already right”",
@@ -20,7 +20,7 @@
       "explicacion": "It says what happened and what is missing, each thing under its own name. Ciro repeated a test: that has value, and it is about the sums. Ciro cannot approve, because the money is not Ciro’s to answer for. The second leaves Noemí’s signature as a formality, and it is the only one that decides. The third takes one test and stretches it over the whole work. Neither the English texts nor the measurements went through it."
     },
     "c3-3": {
-      "enunciado": "Fictional case. At the presentation, someone asks: “So everything has been checked, right?”. The numbers were compared with the spreadsheet. One of the four stretches of the path was measured again, and it gave 905 metres instead of 900. Noemí accepted it. Write what you answer, in two or three sentences.",
+      "enunciado": "Fictional case. Go back to the story as it was. At the presentation, someone asks: “So everything has been checked, right?”. The numbers were compared with the spreadsheet. One of the four stretches of the path was measured again, and it gave 905 metres instead of 900. Noemí accepted it. Write what you answer, in two or three sentences.",
       "respuesta_modelo": "Not everything. The numbers on the signs are the ones on the spreadsheet, all five. Of the measurements we repeated one out of four, and it gave five metres more. Noemí knows and decided to engrave it like that, because it makes no difference to someone walking.",
       "explicacion": "The most common mistake is to answer “yes, it’s been reviewed”, because the question asks for it and it sounds better. The other is to start doubting everything: “well, you never know”. The useful answer separates what was looked at, what was not and who decided. If yours does not say who accepted it, add that. It can be answered just as well in writing or in sign language."
     }

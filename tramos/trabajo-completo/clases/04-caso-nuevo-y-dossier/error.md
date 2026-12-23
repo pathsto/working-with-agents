@@ -4,7 +4,7 @@ Caso propio y ficticio, con números inventados. Un grupo de vecinos filma un co
 
 De la entrega de Selva:
 
-- **La lista.** La versión 1 tenía 29 objetos. Al compararla con el guion, faltaban dos, uno de la escena 4 y otro de la 7, que son las más largas. La versión 2 tiene los 31, y Selva le pasó otra vez todas las pruebas.
+- **La lista.** El agente recibió el guion entero, de una vez. La versión 1 tenía 29 objetos. Al compararla con el guion, faltaban dos, uno de la escena 4 y otro de la 7, que son las más largas. La versión 2 tiene los 31, y Selva le pasó otra vez todas las pruebas. Las dos versiones están en la carpeta, con su fecha.
 - **La prueba 3.** «Leo la escena entera. Anoto cada objeto que alguien usa o nombra. Comparo con la lista. Espero los mismos». Se hizo con las 8 escenas.
 - **Lo que no se comprobó.** Si algún objeto que nadie nombra hace falta igual, como una lámpara para que se vea.
 - **La aceptación.** Marga leyó ese límite y contestó por escrito el 5 de mayo: «Lo sé, y lo veo en el ensayo».

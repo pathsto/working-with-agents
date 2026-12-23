@@ -1,22 +1,24 @@
 ---
-original: 9b2cdc4ed200
+original: 4ab3eca25044
 ---
 # The rowing club: the list, put to the test
 
 **Help allowed:** no help for deciding and for comparing. If you choose the route with an agent, you use it only to ask for the list.
 
-Have open the step “The rowing club”, your brief and your table of tests, already compared with the solution to the previous step.
+Have open the step “The rowing club”, your brief, your table of tests and the solution to the previous step.
 
-## Part 3. From version 1 to the one that is delivered (30 min)
+## Part 3. From version 1 to the one that is delivered (34 min)
 
 **Before starting,** note which test you think is going to give “no”.
+
+**Compare with the solution to the previous step** (4 min). Look only at your brief and your tests, and note what you corrected.
 
 **Get the list.** There are two routes, and they are worth the same:
 
 - **Without an agent.** Use the saved list, which is below. If you decided to do the work by hand, it is another person’s list that you have been asked to review.
 - **With your own agent.** Send it your brief and the three sets of minutes, with B4 changed and nothing connected. Keep the answer with the date, without touching it. If it does not answer in 5 minutes, or if you do not find any “no”, do the tests with the saved one as well.
 
-**The saved list, version 1.** It is a fictional text, written for the class as if it came from an agent. It did not come from a real agent. It was obtained with the brief in the solution.
+**The saved list, version 1.** It is a fictional text, written for the class as if it came from an agent. It did not come from a real agent. It is written as if it answered the brief in the solution.
 
 > **Pending**
 >

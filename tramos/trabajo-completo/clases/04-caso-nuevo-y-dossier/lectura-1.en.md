@@ -1,5 +1,5 @@
 ---
-original: 527cb880f20b
+original: c21d715a5f40
 ---
 # A new case, without being told what it is about
 
@@ -13,6 +13,8 @@ It takes about five and a quarter hours, in five sittings. Stop here:
 | Your brief and your tests for the rowing club | 2 hours 15 |
 | Your dossier | 3 hours 40 |
 | The new cases | 4 hours 45 |
+
+If the third sitting feels long, you can also stop after testing the rowing club’s list, before putting together your dossier.
 
 The last part is short and goes on **another day**. It has a variant of the case, and it is more useful when you no longer have it fresh.
 
@@ -66,7 +68,7 @@ Now go back to question 8 with that in mind. If Ciro measured one stretch wrongl
 
 ## What misleads you
 
-The case talks about sums and two languages, and neither of those things decides it. **The topic tells you what it is about. What decides is what happens if it goes wrong, and which detail changes that.**
+The case talks about sums and two languages, and neither of those things decides it. **The topic tells you what it is about. What decides is the detail that would make you change the plan if it were different.** With the signs, it is that what is engraved cannot be corrected. In another case it may be how long checking takes, or which paper is valid.
 
 Do not look for which stage “it is the turn of” either. The deciding question may be the first one, and the work may be done without an agent. That is a complete answer, if it says why.
 

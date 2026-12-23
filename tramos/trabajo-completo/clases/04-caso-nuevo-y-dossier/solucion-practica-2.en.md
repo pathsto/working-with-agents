@@ -1,5 +1,5 @@
 ---
-original: 95818a3ffc42
+original: 027212f207f2
 ---
 # Before you have the list: a reference answer
 
@@ -48,8 +48,8 @@ This is valid for the club, which authorised it. In work of your own, without wr
 > 3. All the pending items are there, one per row, with what is left to do, who took charge and by when. If the minutes do not give one of those details, write “Not stated”.
 > 4. If later minutes change what earlier ones said, the later ones are valid.
 > 5. If two points in the same minutes do not match, write “Unresolved:” and both of them. Do not choose one.
-> 6. Something is closed only if the minutes say that it was finished or that it is not going to be done. What is closed goes separately, below.
-> 7. Do not say what is most urgent or suggest who could take charge.
+> 6. Something is closed only if the minutes say that it was finished or that it is not going to be done. What is closed goes separately, below. Anything that already applies and needs nothing done can go in the same part.
+> 7. Do not say what is most urgent or suggest who could take charge. Do not include anything personal that is not needed to know what was left pending.
 > 8. Someone who has not read the minutes understands it.
 
 **Line 4 is the one that changes the result.** When two papers do not match, the habit is to write both and ask. Here that would fill the list with doubts the minutes have already settled: the same group, on another date, changed its mind. The real doubt is number 5, two points from the same day.
@@ -71,7 +71,7 @@ First, the course of each topic:
 | Repairing the old gate | A4, B2 | Closed: not going to be done | | |
 | Fee | A5 | It is not a pending item: it has applied since May | | |
 
-That is **seven rows**: six pending and one unresolved. If you joined the gate and the raffle in one row and both things can be read, that is fine too.
+That is **seven rows**: six pending and one unresolved. This brief asks for one per row. If in yours you joined the gate and the raffle and both things can be read, that is fine too.
 
 The one that slips through most is the **permission**. “Submitted” is not “granted”. And the request was submitted at the same meeting at which the date changed: you have to ask what day it is for.
 
@@ -79,16 +79,16 @@ The one that slips through most is the **permission**. “Submitted” is not �
 
 | Line | What I do and against what | What I expect |
 | --- | --- | --- |
-| 2 | I open each point cited and copy the sentence. I compare it with the row, detail by detail: what, who and when | All of them cite, and each detail is in one of those points |
+| 2 | I open each point cited and copy the sentence. I compare it with the row, detail by detail: what, who and when | All of them cite at the end, and each detail is in one of those points |
 | 3 | From the minutes to the list: I go point by point and note which row it ended up in. Then I look at the three details of each pending item with my table | All 16 points placed, except the fee, which may be missing. The seven rows. “Not stated” for who does the raffle, the gate, the first-aid kit and who decides about the key |
 | 4 | For each row, I look for whether later minutes talk about it | The life jackets and the first-aid kit wait for the raffle (C6). The regatta is on the 20th (C4). The gate is the new one (B2) |
 | 5 | Within each set of minutes, I look for two points that cannot both be carried out | Only C5 and C6. The row for the oars says “Unresolved:”, names both and does not choose |
 | 6 | For each thing listed as closed, I look for the sentence that closes it | The Cormorán (C1) and repairing the gate (B2). The fee may be there. The permission, no. And nothing closed is listed among the pending items |
-| 7 | I look for words of order or advice, such as “urgent”, “first” or “it would be best”, and names suggested for what is “Not stated” | None |
+| 7 | I look for words of order or advice, such as “urgent”, “first”, “it would be best” or “could take charge”. Then I look for people who are not in charge of anything and for personal reasons, such as an operation | None |
 | 1, the use | **Not checked.** Whether it is useful for deciding is for the committee to say on Thursday | — |
 | 8 | **Not checked** until Delfina reads it | — |
 
-The three tests that look at what must **not** be there are 5 (not choosing), 6 (not closing too much) and 7 (not advising). They are the ones most often forgotten, because there is no row to remind you of them.
+The three tests that look at what must **not** be there are 5 (not choosing), 6 (not closing too much) and 7 (not advising or telling anything personal). They are the ones most often forgotten, because there is no row to remind you of them.
 
 **The most common weak one** is “each row has its point”. A list that says “Permission for the regatta: done (C3)” passes it.
 

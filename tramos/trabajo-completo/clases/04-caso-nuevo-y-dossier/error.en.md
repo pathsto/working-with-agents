@@ -1,5 +1,5 @@
 ---
-original: 73b108128f68
+original: 231e04de4862
 ---
 # Selva’s notes
 
@@ -7,7 +7,7 @@ Fictional case, with made-up numbers. A group of neighbours is making a short fi
 
 From Selva’s delivery:
 
-- **The list.** Version 1 had 29 objects. When it was compared with the script, two were missing, one from scene 4 and one from scene 7, which are the longest. Version 2 has all 31, and Selva ran all the tests on it again.
+- **The list.** The agent was given the whole script at once. Version 1 had 29 objects. When it was compared with the script, two were missing, one from scene 4 and one from scene 7, which are the longest. Version 2 has all 31, and Selva ran all the tests on it again. Both versions are in the folder, with their dates.
 - **Test 3.** “I read the whole scene. I note each object that someone uses or names. I compare with the list. I expect the same ones”. It was done with all 8 scenes.
 - **What was not checked.** Whether some object that nobody names is needed anyway, such as a lamp so that things can be seen.
 - **The acceptance.** Marga read that limit and answered in writing on 5 May: “I know, and I’ll see to it at the rehearsal”.

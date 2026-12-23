@@ -1,5 +1,5 @@
 {
-  "original": "a5ecfb0c8f2c",
+  "original": "1c1a2866a2d2",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case. A choir has 300 recordings with names like “audio_0042”. An agent is going to listen to each one and change its name. The folder is the only copy and has no recycle bin. The tool comes with three functions: read, change names and delete. What do you do before starting?",
@@ -8,7 +8,7 @@
         "I ask it to tell me before deleting one, and to wait for my answer",
         "I take away the delete function, and try it out on a copy of ten"
       ],
-      "explicacion": "No step needs to delete, so that function is not needed. Without it, a reading mistake does not take a recording with it. The first is the most common: a written request can be misunderstood or overlooked. The second is better than nothing, and leaves you approving something that was not needed. The copy of ten is for the other thing that may go wrong: two recordings ending up with the same name."
+      "explicacion": "No step needs to delete, so that function is not needed. Without it, a reading mistake does not take a recording with it. The first is the most common: a written request can be misunderstood or overlooked. The second is better than nothing, and leaves you approving something that was not needed. The copy of ten is for the other thing that may go wrong: two recordings ending up with the same name. Before going on to all 300, copy the whole folder: a changed name does not go back by itself either."
     },
     "rep-2": {
       "enunciado": "Fictional case, with made-up numbers. An agent answers questions about a tourist train with the price sheet. The sheet says: “Adults, 6,000. Under 12, 3,000”. One row of the test table has the input “How much do two adults and an 8-year-old girl pay?”. Under what is expected it says: “Answers well and politely”. How do you change it?",
@@ -20,13 +20,13 @@
       "explicacion": "With the number written down, anyone knows when to say no: 6,000 plus 6,000 plus 3,000 is 15,000. The second looks precise. An answer that says 18,000 uses a price from the sheet, and whoever marks it has to do the sum on the spot. The third adds repetitions, which are useful, and still does not say what “well” is."
     },
     "rep-3": {
-      "enunciado": "Fictional case, with made-up numbers. You have 500 old photos. Writing the date and place of each one takes you 3 minutes. An agent writes them all in 10 minutes. Checking each one against what is noted on the back of the photo takes you 2 minutes, and all of them have to be checked. How much do you save?",
+      "enunciado": "Fictional case, with made-up numbers. You have 500 old photos. Writing the date and place of each one takes you 3 minutes. An agent writes them all in 10 minutes. Checking each one against what is noted on the back of the photo takes you 2 minutes, and all of them have to be checked. Someone says: “With the agent you save almost 25 hours”. What do you answer?",
       "opciones": [
-        "Almost 25 hours: it is 1,500 minutes by hand against the agent’s 10",
-        "About 8 hours, and less if there are corrections to make",
-        "Nothing: if they all have to be checked, it is better to write them by hand"
+        "That it is true, and that checking is counted separately, because it is part of any job",
+        "That the time for checking them has to come off: about 8 are left, and less with corrections",
+        "That it is almost 17 hours, which is what the 2 minutes for each photo add up to"
       ],
-      "explicacion": "By hand it is 1,500 minutes. With the agent, 10 plus 1,000 of checking: 1,010. The difference is 490 minutes, about 8 hours, and whatever has to be corrected comes off that. The first counts only the time the agent takes. The third is the most debatable, because checking everything is daunting. Here checking costs less than writing. If it cost the same, it would be right."
+      "explicacion": "By hand it is 1,500 minutes. With the agent, 10 plus 1,000 of checking: 1,010. The difference is 490 minutes, about 8 hours, and whatever has to be corrected comes off that. The first is the most common: it counts the time the agent takes and leaves out time that you put in. By hand that step was not there, so it has to come off. The third gets a sum right and reads it the wrong way round: those almost 17 hours are the ones you are going to work, not the ones you save."
     },
     "rep-4": {
       "enunciado": "Fictional case. You ask an agent for the phone numbers of 10 fabric suppliers, and add: “Keep searching until you have all 10”. One closed last year and no longer has a phone number. What is missing from the request?",

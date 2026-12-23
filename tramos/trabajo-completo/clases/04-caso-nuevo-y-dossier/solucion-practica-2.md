@@ -45,8 +45,8 @@ Esto vale para el club, que lo autorizó. En un trabajo tuyo, sin permiso escrit
 > 3. Están todos los pendientes, uno por renglón, con qué falta, quién se encargó y para cuándo. Si las actas no dicen uno de esos datos, escribí «No dice».
 > 4. Si un acta posterior cambia lo que decía una anterior, vale la posterior.
 > 5. Si dos puntos de la misma acta no coinciden, escribí «Sin resolver:» y los dos. No elijas uno.
-> 6. Algo está cerrado solo si un acta dice que se terminó o que no se hace. Lo cerrado va aparte, debajo.
-> 7. No digas qué es más urgente ni propongas quién podría encargarse.
+> 6. Algo está cerrado solo si un acta dice que se terminó o que no se hace. Lo cerrado va aparte, debajo. Lo que ya rige y no pide hacer nada puede ir en la misma parte.
+> 7. No digas qué es más urgente ni propongas quién podría encargarse. No pongas nada personal que no haga falta para saber qué quedó pendiente.
 > 8. La entiende alguien que no leyó las actas.
 
 **La línea 4 es la que cambia el resultado.** Cuando dos papeles no coinciden, la costumbre es escribir los dos y preguntar. Acá eso llenaría la lista de dudas que las actas ya resolvieron: el mismo grupo, en otra fecha, cambió de idea. La duda verdadera es la 5, dos puntos del mismo día.
@@ -68,7 +68,7 @@ Primero, el recorrido de cada tema:
 | Arreglar el portón viejo | A4, B2 | Cerrado: no se hace | | |
 | Cuota | A5 | No es un pendiente: rige desde mayo | | |
 
-Son **siete renglones**: seis pendientes y uno sin resolver. Si uniste el portón con la rifa en un renglón y se leen las dos cosas, también está bien.
+Son **siete renglones**: seis pendientes y uno sin resolver. Este encargo pide uno por renglón. Si en el tuyo uniste el portón con la rifa y se leen las dos cosas, también está bien.
 
 El que más se escapa es el **permiso**. «Presentó» no es «se lo dieron». Y el pedido se presentó en la misma reunión en la que la fecha cambió: hay que preguntar para qué día es.
 
@@ -76,16 +76,16 @@ El que más se escapa es el **permiso**. «Presentó» no es «se lo dieron». Y
 
 | Línea | Qué hago y contra qué | Qué espero |
 | --- | --- | --- |
-| 2 | Abro cada punto citado y copio la oración. La comparo con el renglón, dato por dato: qué, quién y cuándo | Todos citan, y cada dato está en alguno de esos puntos |
+| 2 | Abro cada punto citado y copio la oración. La comparo con el renglón, dato por dato: qué, quién y cuándo | Todos citan al final, y cada dato está en alguno de esos puntos |
 | 3 | De las actas a la lista: voy punto por punto y anoto en qué renglón quedó. Después miro los tres datos de cada pendiente con mi tabla | Los 16 puntos ubicados, salvo la cuota, que puede no estar. Los siete renglones. «No dice» en quién hace la rifa, el portón, el botiquín y quién decide lo de la llave |
 | 4 | Por cada renglón, busco si un acta posterior habla de eso | Los chalecos y el botiquín esperan a la rifa (C6). La regata es el 20 (C4). El portón es el nuevo (B2) |
 | 5 | Dentro de cada acta, busco dos puntos que no puedan cumplirse juntos | Solo C5 y C6. El renglón de los remos dice «Sin resolver:», nombra los dos y no elige |
 | 6 | Por cada cosa que figura cerrada, busco la frase que la cierra | El Cormorán (C1) y arreglar el portón (B2). La cuota puede estar ahí. El permiso, no. Y nada cerrado figura entre los pendientes |
-| 7 | Busco palabras de orden o de consejo, como «urgente», «primero» o «convendría», y nombres propuestos para lo que «No dice» | Ninguno |
+| 7 | Busco palabras de orden o de consejo, como «urgente», «primero», «convendría» o «podría encargarse». Después busco personas que no tienen nada a cargo y motivos personales, como una operación | Ninguno |
 | 1, el uso | **No se comprueba.** Si sirve para decidir lo dice la comisión el jueves | — |
 | 8 | **No se comprueba** hasta que la lea Delfina | — |
 
-Las tres pruebas que miran lo que **no** tiene que estar son la 5 (no elegir), la 6 (no cerrar de más) y la 7 (no aconsejar). Son las que más se olvidan, porque no hay un renglón que las recuerde.
+Las tres pruebas que miran lo que **no** tiene que estar son la 5 (no elegir), la 6 (no cerrar de más) y la 7 (no aconsejar ni contar algo personal). Son las que más se olvidan, porque no hay un renglón que las recuerde.
 
 **La floja más común** es «cada renglón tiene su punto». Una lista que diga «Permiso de la regata: hecho (C3)» la pasa.
 

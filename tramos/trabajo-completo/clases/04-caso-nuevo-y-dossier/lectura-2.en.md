@@ -1,5 +1,5 @@
 ---
-original: 0facccf3bfac
+original: 7a5c7ebde228
 ---
 # A folder that can be understood without you
 
@@ -41,17 +41,17 @@ The thread reaches the end in one piece. It does not say that everything is righ
 
 A thread breaks when a step does not answer what the previous one asked. The most common break is the one between versions: the tests talk about version 1, and what is delivered is version 2.
 
-Follow three: the sentence that would do the most harm if it were wrong, the one that was hardest for you and one picked at random.
+Follow two: the sentence that would do the most harm if it were wrong and the one that was hardest for you.
 
 This is not a quirk of this class. The British government asks its offices for a public record for each tool that has a lot of influence on decisions that affect people. The record says what it is used for, what it is not good for, who answers for it and what risks it has. It also suggests showing the draft to people who did not work on it, to see whether it can be understood.
 
-> **Source:** the record and the advice to show the draft come, summarised, from [Algorithmic Transparency Recording Standard – guidance for public sector bodies](https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies), parts 2, 4, 7 and 13, by the UK government, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: translation, summary and use in a small job. The nine parts come from the plan for this stage. Following a thread and the case are our own.
+> **Source:** the record and the advice to show the draft come, summarised, from [Algorithmic Transparency Recording Standard – guidance for public sector bodies](https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies), parts 2, 4, 6, 7 and 13, by the UK government, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: translation, summary and use in a small job. The nine parts come from the plan for this stage. Following a thread and the case are our own.
 
 ## What you would do differently
 
 “I would start earlier” and “I would review it more” are true of any work. For it to be useful to someone, say three things:
 
-> **What I decided:** I gave the agent the metres between signs and asked it to add them up. **What showed it:** sign 4 in version 1 came out 200 metres short. **What I would do:** give it the distances already added up, which is what I did in version 2.
+> **What I decided:** I gave the agent the whole spreadsheet, with the stretches and the totals. **What showed it:** sign 4 in version 1 came out 200 metres short. **What I would do:** give it only the two distances for each sign, which is what I did in version 2.
 
 If you would change nothing, say which decision you would make again and which detail supports it.
 

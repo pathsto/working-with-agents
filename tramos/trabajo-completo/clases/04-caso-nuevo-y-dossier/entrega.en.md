@@ -1,5 +1,5 @@
 ---
-original: aa77cdc904ff
+original: 4d59a6b9d3d5
 ---
 # Your delivery
 
@@ -20,10 +20,10 @@ Answer yes or no:
 - Does it say what has not been checked?
 - Does it say who accepted it and what day, or “not accepted”?
 - Can someone repeat a test without asking me?
-- Does the copy to show expose no details, and nobody who gave permission?
+- Does the copy to show expose no personal data, nothing confidential from a job, and nobody who gave permission? If the answer is “no” or “I don’t know”, do not show it yet.
 - Did I decide who I send it to, and did nothing go out by itself?
 
-A “no” is corrected, or written in the limits. The proofs of permission are already in the dossier: **do not ask for them or copy them here**. If you keep this page in a shared place, put only what you did and where the copy to show is.
+A “no” is corrected, or written in the limits. The records are already in the dossier: **do not ask for them or copy them here**. If you keep this page in a shared place, put only what you did and where the copy to show is.
 
 ## What is left to pass the stage (2 min)
 
@@ -32,10 +32,10 @@ Finishing this class does not pass the stage. The Paths To challenge guide asks 
 | What is asked for | What this stage’s plan includes | How it stands today |
 | --- | --- | --- |
 | The **challenges**: problems without steps or hints, which show whether you have mastered a unit | None | There is nothing to do |
-| The project | One: your dossier. The guide asks for it to be approved by two peers and whoever maintains the path | How to ask for that review has not been published yet |
-| A final assessment without help. The guide talks about an oral | A new case, compared with a rubric, and on another day a variant | The rubric has not been published yet. The rowing club and its variant are practice |
+| The project | One: your dossier. The guide asks for it to be approved by two peers and whoever maintains the path | How to ask for that review is not published |
+| A final assessment without help. The guide talks about an oral | A new case, compared with a rubric, and on another day a variant | There is no published rubric. The rowing club and its variant are practice |
 
-That is why **nobody can pass the stage yet**. Your dossier is ready for when it can be reviewed, and it is useful to you from now on anyway.
+That is why **nobody can pass the stage yet**. Keep your dossier: it is useful to you anyway, from now on.
 
 > **Source:** what the stage includes comes from its [plan](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/tramo.en.json). The rule for passing is in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1.
 

@@ -37,7 +37,7 @@ Es corto a propósito. El tuyo puede tener otra forma.
 | Bautista, Irene | «Quien compra», «quien pide el permiso» |
 | Delfina | «Quien coordina» |
 | El renglón de la llave, que dice quién la tiene | «Una llave de repuesto: falta decidir quién la guarda» |
-| Las tres actas | No están. «Se pueden pedir a la comisión. Sin ellas, esta copia no permite repetir la prueba 2» |
+| Las tres actas | No están. «Se pueden pedir a la comisión. Sin ellas, esta copia no permite repetir las pruebas 2 a 6» |
 | «Autorizado el 2 de julio…» | Igual: no nombra a nadie |
 
 Lo que más se escapa es la llave. No es un dato de salud, y le cuenta a cualquiera en qué casa está.

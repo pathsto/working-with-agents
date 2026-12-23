@@ -1,5 +1,5 @@
 ---
-original: bcbc932050cf
+original: 2b8da26a03a0
 ---
 # Having another person repeat it, and presenting it
 
@@ -10,7 +10,7 @@ original: bcbc932050cf
 **Before starting,** note where they are going to hesitate.
 
 1. Choose a test that compares the work with the source and that can be done in five minutes.
-2. Give someone the dossier, with the result of that test **covered**. If they cannot see the whole folder, use the copy to show, and a test that can be done with it.
+2. Before giving anything to anyone, check that they are allowed to see it, both for personal data and for anything confidential in your work. If in doubt, do not give it to them. If they are, give them the dossier, with the result of that test **covered**. If they cannot see the whole folder, use the copy to show, and a test that can be done with it. If you made the rowing club’s dossier, give them the whole folder, with the minutes: everything in it is made up.
 3. Ask them: “Do this test and tell me what you get”. Do not answer questions. Note them.
 4. Uncover it and compare.
 
@@ -26,7 +26,7 @@ That route finds an incomplete row or a wrong count. **It does not replace anoth
 
 ## Part 7. Presenting it in five minutes (13 min)
 
-1. **Prepare five cards** (5 min), one for each thing: who it is for, who did what, one test, what is not known and who accepted it, and what is looked at afterwards. One or two sentences on each.
+1. **Prepare five cards** (5 min), one for each thing: who it is for, who did what, one test, what is not known and who accepted it, and what is looked at afterwards. One or two sentences on each. If your audience cannot see the whole folder, use only what is in the copy to show.
 2. **Present it** (5 min). Choose the form. They are worth the same:
    - **Out loud,** to someone, to a recording or to nobody.
    - **In sign language or with a text reader,** live or recorded.

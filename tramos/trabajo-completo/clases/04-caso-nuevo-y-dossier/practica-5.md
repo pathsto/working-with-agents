@@ -7,7 +7,7 @@
 **Antes de empezar,** anotá en qué va a dudar.
 
 1. Elegí una prueba que compare el trabajo con la fuente y que se haga en cinco minutos.
-2. Dale a alguien el dossier, con el resultado de esa prueba **tapado**. Si no puede ver la carpeta entera, usá la copia para mostrar, y una prueba que se pueda hacer con ella.
+2. Antes de darle algo a alguien, fijate si puede verlo: por los datos de personas y por lo que sea confidencial en tu trabajo. Con duda, no se lo des. Si puede, dale el dossier, con el resultado de esa prueba **tapado**. Si no puede ver toda la carpeta, usá la copia para mostrar, y una prueba que se pueda hacer con ella. Si hiciste el dossier del club de remo, dale la carpeta entera, con las actas: todo es inventado.
 3. Pedile: «Hacé esta prueba y decime qué te da». No contestes preguntas. Anotalas.
 4. Destapá y comparen.
 
@@ -23,7 +23,7 @@ Esa vía encuentra una fila incompleta o una cuenta mal hecha. **No reemplaza a 
 
 ## Parte 7. Presentarlo en cinco minutos (13 min)
 
-1. **Prepará cinco tarjetas** (5 min), una por cada cosa: para quién es, quién hizo qué, una prueba, qué no se sabe y quién lo aceptó, y qué se mira después. Una o dos frases en cada una.
+1. **Prepará cinco tarjetas** (5 min), una por cada cosa: para quién es, quién hizo qué, una prueba, qué no se sabe y quién lo aceptó, y qué se mira después. Una o dos frases en cada una. Si quien escucha no puede ver la carpeta entera, usá solo lo que está en la copia para mostrar.
 2. **Presentalo** (5 min). Elegí la forma. Valen lo mismo:
    - **En voz alta,** a alguien, a una grabación o a nadie.
    - **Con señas o con un lector de texto,** en vivo o grabado.

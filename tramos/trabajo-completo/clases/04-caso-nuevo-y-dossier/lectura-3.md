@@ -18,9 +18,9 @@ Quien lo lee sabe que hay permiso, hasta dónde llega y a quién pedirle el orig
 
 ## La copia para mostrar
 
-1. **Cambiá los nombres por lo que hacen.** «Quien responde por la plata» en lugar de Noemí. La guía británica de la lectura anterior pide lo mismo: que figure el cargo y no la persona. Si el cargo también señala a alguien, usá uno más general.
+1. **Cambiá los nombres por lo que hacen.** «Quien responde por la plata» en lugar de Noemí. Si el cargo también señala a alguien, usá uno más general. La guía británica de la lectura anterior también pide el cargo y no la persona, por otro motivo: que la ficha siga sirviendo si esa persona se va, y por seguridad.
 2. **Del permiso, decí que existe, para qué y desde cuándo.** No digas quién lo dio ni qué relación tienen. «Lo autorizó una vecina que es prima mía» ya cuenta demasiado.
-3. **Lo que no se puede mostrar se reemplaza o se saca, y se dice.** «Acá iba el plano, y lo saqué porque muestra una casa». La misma guía prefiere una ficha con partes tapadas y el motivo antes que ninguna ficha.
+3. **Lo que no se puede mostrar se reemplaza o se saca, y se dice.** Vale para los datos de personas y para lo confidencial de un trabajo, como un precio o un cliente. «Acá iba el plano, y lo saqué porque muestra una casa». La misma guía prefiere una ficha con partes tapadas y el motivo antes que ninguna ficha.
 4. **Leela como alguien del lugar.** Si dice «ya sé quién es», volvé al 1.
 
 Si una fuente no se puede mostrar ni reemplazar, la copia dice qué era y qué no se puede comprobar sin ella.

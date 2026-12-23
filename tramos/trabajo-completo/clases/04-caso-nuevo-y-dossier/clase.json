@@ -31,7 +31,7 @@
     {
       "ref": "uk-atrs",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá salen la comparación con una ficha pública, mostrarle el borrador a gente de afuera, nombrar el cargo y no a la persona, y explicar lo que se tapa. Alcanza con las partes 3, 4, 6 y 7. Es para oficinas públicas del Reino Unido."
+      "para_que": "En inglés, solo en ese idioma. De acá salen la comparación con una ficha pública, mostrarle el borrador a gente que no trabajó en eso, nombrar el cargo y no a la persona, y explicar lo que se tapa. Alcanza con las partes 3, 4, 6 y 7. Es para oficinas públicas del Reino Unido."
     },
     {
       "ref": "wai-presentaciones",
@@ -41,7 +41,7 @@
     {
       "ref": "turing-reproducible",
       "grupo": "profundizar",
-      "para_que": "En inglés, solo en ese idioma. Agrega nombres para algo que hacés en la práctica: repetir con los mismos datos y pasos no es lo mismo que empezar de cero. Mirá la tabla de definiciones."
+      "para_que": "En inglés, solo en ese idioma. Agrega nombres para algo que hacés en la práctica: repetir con los mismos datos y pasos no es lo mismo que hacerlo con datos nuevos. Mirá la tabla de definiciones."
     }
   ],
   "decision": {
@@ -74,7 +74,7 @@
       "tipo": "autoevaluacion",
       "archivo": "chequeo-1.json",
       "sin_ia": true,
-      "titulo": "La bandera, la carta y el cuaderno (7 min)"
+      "titulo": "La bandera, la carta y los boletos (7 min)"
     },
     {
       "id": "lectura-2",
@@ -129,7 +129,7 @@
       "archivo": "practica-3.md",
       "entrega": true,
       "solucion": "solucion-practica-3.md",
-      "titulo": "El club de remo: la lista, a prueba (45 min)"
+      "titulo": "El club de remo: la lista, a prueba (49 min)"
     },
     {
       "id": "practica-4",
@@ -137,7 +137,7 @@
       "archivo": "practica-4.md",
       "entrega": true,
       "solucion": "solucion-practica-4.md",
-      "titulo": "Tu dossier (40 min)"
+      "titulo": "Tu dossier (36 min)"
     },
     {
       "id": "practica-5",

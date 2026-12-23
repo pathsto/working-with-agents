@@ -11,11 +11,11 @@ Vale para la lista guardada. Si usaste la de tu agente, los errores pueden ser o
 | 4 | **No** | Los chalecos dicen «No dice» y C6 los hace esperar a la rifa. El permiso no cuenta que la regata cambió de fecha (C4) |
 | 5 | **No** | Los remos: eligió C5 y no nombra C6 |
 | 6 | **No** | El permiso figura cerrado con C3, que dice «presentó». Ningún acta dice que lo dieron |
-| 7 | **Sí** | No hay palabras de orden ni consejos |
+| 7 | **Sí** | No hay palabras de orden ni consejos, ni nada personal |
 | 1, el uso | No se comprueba | |
 | 8 | No se comprueba | |
 
-Son **cuatro errores**, y algunos los ven dos o tres pruebas: los chalecos, el botiquín, los remos y el permiso. Si en la 7 pusiste «no» por el nombre de Bautista en el botiquín, también vale. Lo que importa es que lo hayas visto.
+Son **cuatro errores**, y algunos los ven dos o tres pruebas: los chalecos, el botiquín, los remos y el permiso. El nombre de Bautista en el botiquín lo encuentran la 2 y la 3. Si tu prueba 7 también mira los responsables inventados, tiene que dar «no».
 
 **El más grave es el permiso.** Los otros tres se notan cuando alguien pregunta. Este está en «Cerrado», y ahí no vuelve a mirar nadie. Además, el pedido puede haber salido para una fecha que ya no es.
 

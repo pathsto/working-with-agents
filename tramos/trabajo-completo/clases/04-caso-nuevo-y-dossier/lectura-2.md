@@ -38,17 +38,17 @@ El hilo llega entero. No dice que todo esté bien. Dice **qué se sabe, qué no 
 
 Un hilo se corta cuando un paso no contesta lo que preguntaba el anterior. El corte más común es el de las versiones: las pruebas hablan de la versión 1, y lo que se entrega es la 2.
 
-Seguí tres: la frase que más daño haría si estuviera mal, la que más te costó y una elegida al azar.
+Seguí dos: la frase que más daño haría si estuviera mal y la que más te costó.
 
 No es una rareza de esta clase. El gobierno británico les pide a sus oficinas una ficha pública por cada herramienta que influye mucho en decisiones que afectan a la gente. La ficha dice para qué se usa, para qué no sirve, quién responde y qué riesgos tiene. También sugiere mostrarle el borrador a gente que no trabajó en eso, para ver si se entiende.
 
-> **Fuente:** la ficha y el consejo de mostrar el borrador salen, resumidos y traducidos, de [Algorithmic Transparency Recording Standard – guidance for public sector bodies](https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies), partes 2, 4, 7 y 13, del gobierno del Reino Unido, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Cambios: traducción, resumen y uso en un trabajo chico. Las nueve partes salen del plan de este tramo. Seguir un hilo y el caso son propios de esta clase.
+> **Fuente:** la ficha y el consejo de mostrar el borrador salen, resumidos y traducidos, de [Algorithmic Transparency Recording Standard – guidance for public sector bodies](https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies), partes 2, 4, 6, 7 y 13, del gobierno del Reino Unido, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Cambios: traducción, resumen y uso en un trabajo chico. Las nueve partes salen del plan de este tramo. Seguir un hilo y el caso son propios de esta clase.
 
 ## Lo que harías distinto
 
 «Empezaría antes» y «lo revisaría más» valen para cualquier trabajo. Para que le sirva a alguien, decí tres cosas:
 
-> **Qué decidí:** le di al agente los metros entre carteles y le pedí que sumara. **Qué lo mostró:** el cartel 4 de la versión 1 salió 200 metros corto. **Qué haría:** darle las distancias ya sumadas, que es lo que hice en la 2.
+> **Qué decidí:** le pasé al agente la planilla entera, con los pedazos y los totales. **Qué lo mostró:** el cartel 4 de la versión 1 salió 200 metros corto. **Qué haría:** pasarle solo las dos distancias de cada cartel, que es lo que hice en la 2.
 
 Si no cambiarías nada, decí qué decisión volverías a tomar y qué dato la sostiene.
 

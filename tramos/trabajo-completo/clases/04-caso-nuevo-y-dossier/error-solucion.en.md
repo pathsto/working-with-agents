@@ -1,5 +1,5 @@
 ---
-original: d24d5bf4cf0c
+original: 24b844ef512c
 ---
 # Selva’s notes: solution
 
@@ -23,7 +23,7 @@ How I would write it: “Every Monday, Selva looks at which scenes changed and d
 
 - **1. Delivering with a limit.** It is written, and it was accepted by the person who answers, with a date and knowing what was missing.
 - **3. One scene is not eight.** He repeated one. Nothing is noted about the other seven.
-- **4. Version 1.** It is labelled, and version 2 is delivered, with its own tests.
+- **4. Version 1.** It is in the folder with its date, and version 2 is delivered, with its own tests.
 - **6. What she would do differently.** It gives a decision, a detail that supports it and a change. It does not promise that it will come out better.
 - **8. The other list.** It is another piece of work, with its own possible mistakes. To know which one is wrong you have to compare both with the script.
 

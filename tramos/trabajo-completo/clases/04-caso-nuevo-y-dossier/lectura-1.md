@@ -11,6 +11,8 @@ Lleva unas cinco horas y cuarto, en cinco veces. Cortá acá:
 | Tu dossier | 3 horas y 40 |
 | Los casos nuevos | 4 horas y 45 |
 
+Si la tercera sesión se te hace larga, podés cortar también después de poner a prueba la lista del club de remo, antes de armar tu dossier.
+
 La última parte es corta y va **otro día**. Tiene una variante del caso, y sirve más cuando ya no lo tenés fresco.
 
 ## El caso de las lecturas
@@ -63,7 +65,7 @@ Ahora volvé a la 8 con eso en la cabeza. Si Ciro midió mal un pedazo, la plani
 
 ## Lo que engaña
 
-El caso habla de sumas y de dos idiomas, y ninguna de las dos cosas lo decide. **El tema te dice de qué trata. Lo que decide es qué pasa si sale mal, y qué dato lo cambia.**
+El caso habla de sumas y de dos idiomas, y ninguna de las dos cosas lo decide. **El tema te dice de qué trata. Lo que decide es el dato que, si fuera otro, te haría cambiar el plan.** En los carteles es que lo grabado no se corrige. En otro caso puede ser cuánto lleva comprobar, o qué papel vale.
 
 Tampoco busques cuál tramo «toca». Puede que la pregunta que decide sea la primera, y que el trabajo se haga sin agente. Es una respuesta completa, si dice por qué.
 

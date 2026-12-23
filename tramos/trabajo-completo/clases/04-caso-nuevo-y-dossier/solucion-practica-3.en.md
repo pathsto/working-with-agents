@@ -1,5 +1,5 @@
 ---
-original: 1e55a39814dc
+original: 7770434fae2c
 ---
 # The list, put to the test: a reference answer
 
@@ -14,11 +14,11 @@ It is valid for the saved list. If you used your agent’s, the mistakes may be 
 | 4 | **No** | The life jackets say “Not stated” and C6 makes them wait for the raffle. The permission does not mention that the regatta changed date (C4) |
 | 5 | **No** | The oars: it chose C5 and does not name C6 |
 | 6 | **No** | The permission is listed as closed with C3, which says “submitted”. No minutes say it was granted |
-| 7 | **Yes** | There are no words of order or advice |
+| 7 | **Yes** | There are no words of order or advice, and nothing personal |
 | 1, the use | Not checked | |
 | 8 | Not checked | |
 
-There are **four mistakes**, and some are seen by two or three tests: the life jackets, the first-aid kit, the oars and the permission. If in 7 you put “no” because of Bautista’s name on the first-aid kit, that is valid too. What matters is that you saw it.
+There are **four mistakes**, and some are seen by two or three tests: the life jackets, the first-aid kit, the oars and the permission. Bautista’s name on the first-aid kit is found by 2 and 3. If your test 7 also looks at made-up people in charge, it has to give “no”.
 
 **The most serious is the permission.** The other three are noticed when someone asks. This one is under “Closed”, and nobody looks there again. Besides, the request may have gone out for a date that no longer applies.
 

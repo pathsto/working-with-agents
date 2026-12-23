@@ -1,5 +1,5 @@
 ---
-original: 676b30d9307d
+original: 7bbd6680205e
 ---
 # Your dossier
 
@@ -7,9 +7,11 @@ original: 676b30d9307d
 
 You need what you kept in this stage: the choice, the brief with its tests and the two pages on risks and follow-up. **If you do not have work of your own, or one of those parts is missing,** put together the dossier of the rowing club with what you have just solved. It is worth the same.
 
-## Part 5. The folder (40 min)
+## Part 5. The folder (36 min)
 
 **Before starting,** note which part you think is weakest.
+
+**If the work is real,** put nothing confidential in the dossier that you do not have permission to use: no personal data, and no prices, clients or internal documents. Replace it with a made-up detail and say so. If it cannot be understood without it, put together the rowing club’s dossier. Taking out the names is not enough.
 
 **1. Gathering (12 min).** Use a folder, or numbered sheets. The nine parts, in this order:
 
@@ -25,17 +27,17 @@ You need what you kept in this stage: the choice, the brief with its tests and t
 | 8. The follow-up | The rows of your plan, and until when |
 | 9. What you would do differently | It is left empty for now |
 
-Do not rewrite what is already there. If something is missing, put “missing” and go on.
+Do not rewrite what is already there. If something is missing, put “missing” and go on. If you are putting together the rowing club’s dossier, part 1 comes from “The situation” in the case and your table of what is delegated.
 
-Add a sheet of **proofs of permission**, with one line for each permission or approval: what was authorised, what for, what day and where the original is kept. Use the ones you already have: **there is no need to ask for them again**. If there never was permission to use or show something, do not take it for granted. Take it out of what you are going to show.
+Add a sheet of **records of permission and approval**, with one line for each permission or approval: what was authorised, what for, what day and where the original is kept. Use the ones you already have: **there is no need to ask for them again**. If there never was permission to use or show something, do not take it for granted. Take it out of what you are going to show.
 
-**2. Following three threads (12 min).** Pick one sentence from the work you are delivering: the one that would do the most harm if it were wrong. Follow it with these questions: who asked for it?, where does it come from?, what was looked at?, what did it give in this version?, what is not known?, who accepted it?, what is looked at afterwards? Repeat with the one that was hardest for you and with one at random.
+**2. Following two threads (8 min).** Pick one sentence from the work you are delivering: the one that would do the most harm if it were wrong. Follow it with these questions: who asked for it?, where does it come from?, what was looked at?, what did it give in this version?, what is not known?, who accepted it?, what is looked at afterwards? Repeat with the one that was hardest for you.
 
 Mark each break. If it can be fixed in five minutes, fix it. If not, note it under “The limits”.
 
 **3. What you would do differently (6 min).** One or two things, each with three parts: what you decided, what showed you that something else would have been better and what you would do. If you would change nothing, say what you would do again and which detail supports it.
 
-**4. The copy to show (10 min).** It is another folder. Change the names to what each person does. Take out or replace what cannot be shown, and say that it is missing. From the proofs of permission, leave what, what for and what day, without saying who gave the permission. Read it as someone who knows the place would.
+**4. The copy to show (10 min).** It is another folder. Change the names to what each person does. Take out or replace personal data and anything confidential, and say that it is missing. From the records, leave what, what for and what day, without saying who gave the permission. Read it as someone who knows the place would.
 
 **If you do not get to the copy,** do not show the whole folder in its place. Show only the cover and one test.
 
@@ -43,6 +45,6 @@ Mark each break. If it can be fixed in five minutes, fix it. If not, note it und
 
 ## What you hand in
 
-- The dossier, with the nine parts and the proofs of permission.
-- The three threads, with their breaks.
+- The dossier, with the nine parts and the records.
+- The two threads, with their breaks.
 - The copy to show.

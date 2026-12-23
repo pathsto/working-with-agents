@@ -1,5 +1,5 @@
 ---
-original: bd0973c3d6a7
+original: 59ab6d195e64
 ---
 # Your dossier: the rowing club’s, as a reference
 
@@ -19,7 +19,7 @@ It is short on purpose. Yours may take another form.
 
 **What I would do differently.** *What I decided:* asking an agent for the whole list. *What showed it:* to write what was expected I already had to follow each topic through each set of minutes, and then I corrected four rows. *What I would do:* with three sets of minutes, write it by hand. With thirty, I would first ask for the points on each topic, and compare them before asking for the list.
 
-**The proof of permission.** “Permission to use the three sets of minutes for this list, also with an agent, and to show it outside the club without the names. Condition: that nothing personal goes out that the list does not need. In writing, 2 July. The original is kept by whoever coordinates the committee”.
+**The record.** “Permission to use the three sets of minutes for this list, also with an agent, and to show it outside the club without the names. Condition: that nothing personal goes out that the list does not need. In writing, 2 July. The original is kept by whoever coordinates the committee”.
 
 ## A whole thread
 
@@ -40,7 +40,7 @@ It is short on purpose. Yours may take another form.
 | Bautista, Irene | “Whoever does the buying”, “whoever requests the permission” |
 | Delfina | “Whoever coordinates” |
 | The row for the key, which says who has it | “A spare key: who keeps it still has to be decided” |
-| The three sets of minutes | They are not there. “They can be requested from the committee. Without them, this copy does not allow test 2 to be repeated” |
+| The three sets of minutes | They are not there. “They can be requested from the committee. Without them, this copy does not allow tests 2 to 6 to be repeated” |
 | “Authorised on 2 July…” | The same: it names nobody |
 
 What slips through most is the key. It is not a health detail, and it tells anybody whose house it is in.
