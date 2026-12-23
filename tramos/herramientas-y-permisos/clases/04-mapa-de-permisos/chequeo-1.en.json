@@ -1,0 +1,28 @@
+{
+  "original": "7fc8782b874f",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A club gives an agent the job of tidying its mailbox. It is going to do three things: move advertising to the trash, where it stays for 30 days and the secretary looks at it on Fridays; put a star on the emails from members; and create a rule that forwards to each teacher, at their personal address, everything that mentions them. There is room for only one pause. Where do you put it?",
+      "opciones": [
+        "Before moving the advertising to the trash: it is the only one of the three actions that deletes anything of the club’s",
+        "Before putting the stars on: with a wrong one, a member’s email may be left unread",
+        "Before creating the rule: from then on emails go out on their own, including those that criticise a teacher"
+      ],
+      "explicacion": "The rule is created once and goes on sending. A family’s complaint about a teacher would reach that teacher, and that does not come back, even if the rule is deleted later. The trash has a time limit and someone who looks before it runs out; a star is removed, and the email is still in its place. The most likely mistake is choosing by the word “trash”. The other is noting the rule as a change in the club’s own mailbox: you have to look at what happens afterwards, when the agent has already finished."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A workers’ cooperative wants an agent to read its customers’ complaints and make a list by topic. The complaints arrive from a form, always with the subject “Complaint”, in the same inbox as the payslips. The mailbox can move emails with a given subject to a folder on its own. The agent’s tool lets you choose which folders it reads. What do you note on the map?",
+      "opciones": [
+        "That the mailbox moves the complaints to a folder by their subject, and the agent reads only that folder",
+        "That the agent reads the whole inbox: to separate the complaints from the rest it has to see everything",
+        "That the agent reads the whole inbox, and the prompt says it should not open the payslips"
+      ],
+      "explicacion": "Separating by subject does not need an agent: the mailbox does it, beforehand. That way the agent receives only what the task uses, and the payslips cannot end up in the list. The most likely mistake is the second option, because it looks like a step of the task. It would be one if there were no other way to separate them; here there is. The third names the problem and leaves it in the hands of an instruction. If someone sends a complaint another way, with a different subject, it will stay in the inbox: that is noted in part 4."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A ceramics teacher gets absence notices by email from her 30 students, in the Absences folder. She wants an agent to read them and note in a spreadsheet who is absent each day. The spreadsheet has two sheets, Attendance and Payments, and permission can be given per sheet. The email tool reads by folder, deletes and sends, and each function is switched off separately. On Fridays at 18:00, the teacher looks at Attendance and offers the free places to other people. Write the four parts of the map, with one or two lines for each.",
+      "respuesta_modelo": "Part 1: it reads Absences, on its own. It changes Attendance, on its own with review: it can be undone, but only until Friday at 18:00, because after that the place has already been offered. The teacher compares the sheet with the emails on Friday at 17:00. It sends nothing. Part 2: the other folders, the Payments sheet, deleting and sending are not connected. Part 3: other people’s text is the emails in Absences. If the agent did what one of them says, it could mark as absent someone who is coming. The teacher finds it when comparing. Part 4: someone writing in another person’s name. The map does not see it: the email says they are absent, and the spreadsheet matches.",
+      "explicacion": "The agent sends nothing, and even so there is something that cannot be undone: offering the place. The teacher does it, with what the agent noted. The most common mistake is writing “Attendance: can be undone, goes on its own” and stopping there, without looking at who uses that sheet and when. The other is putting “nothing” in part 4. If you put that the teacher approves each row before it is noted, that works too: there are few of them. They differ in what happens if she forgets: with approval, the absence does not appear; with review, the mistake reaches Friday."
+    }
+  }
+}

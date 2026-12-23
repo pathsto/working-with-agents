@@ -1,0 +1,33 @@
+# Tu decisión revisada
+
+## Volvé a la casilla del salón (8 min)
+
+Copiá el mapa que hiciste en la pregunta previa sin cambiarlo. Después contestá:
+
+- En mi primer mapa, el agente podía… Ahora no puede, porque… / Lo dejé igual, porque…
+- La parte de la que estaba menos seguro era… Ahora pienso que…
+- Algo que no se veía mirando las filas de a una era…
+- Lo que cambió mi decisión, o lo que la sostuvo, fue… (por ejemplo, la regla de reenvío, la lista del lunes, el jueves a las 16 ofrecido dos veces, el correo de Delia o las fotos de los documentos).
+
+## Tu mapa (10 min)
+
+Dejá en limpio el mapa de tu tarea, en una página, con la fecha y quién lo vuelve a mirar:
+
+1. **Los pasos:** qué hace y sobre qué, si lee, cambia o envía, si se deshace, y quién mira, cuándo y con qué compara.
+2. **Lo que no se conecta**, y por qué.
+3. **El texto ajeno:** quién puede escribir en lo que lee, y hasta dónde llegaría una orden.
+4. **Lo que queda sin cubrir**, y quién lo encontraría.
+
+Después contestá:
+
+- En los cruces encontré… Corregí…
+- El cambio que más probablemente deje viejo este mapa es… Tocaría las filas…
+- La parte de la tarea que me quedo yo es… porque…
+
+## Informe de verificación (7 min)
+
+- Hice por mi cuenta… Consulté…
+- En la veterinaria, mi primera impresión fue… Comparé mi mapa con la solución y encontré… Lo que dejé distinto, y por qué, es…
+- En los cinco correos usé la vía con agente / sin agente. Esperaba… Lo que encontré fue… Eso no demuestra que…
+- Lo que mi herramienta permite y no permite lo saqué de… (la pantalla de permisos, la ayuda, lo que recuerdo). Sigue sin quedar comprobado que…
+- Si usé un asistente, le pedí… Descarté esta sugerencia porque… Comprobé lo que acepté de esta manera… No incluyas conversaciones completas ni datos personales.

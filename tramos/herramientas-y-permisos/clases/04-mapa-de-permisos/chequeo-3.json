@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del salón, las vacaciones. Norma se va dos semanas y nadie más mira el calendario. Un compañero propone prender la función de enviar solo para los precios. ¿Qué decidiste?",
+      "opciones": [
+        "Que se prende por dos semanas y solo para los precios: es información que ya está publicada",
+        "Que sigue apagada: alguien aprende a comparar, o los borradores esperan y se avisa en la página",
+        "Que se prende, y Norma revisa a la vuelta los correos enviados para corregir los que estén mal"
+      ],
+      "correcta": 1,
+      "explicacion": "Cambió quién aprueba, y eso toca la pausa. La salida es otra persona que pueda ver el calendario, o que nada salga y la gente lo sepa. La primera opción es la más tentadora, porque el precio es público. Pero la función no distingue: prendida, sirve para cualquier texto y cualquier dirección, y «solo los precios» quedaría escrito en el prompt. Además, el agente lee lo que escribe cualquiera. Que casi no hubo que corregir dice que hubo alguien que corregía. Revisar a la vuelta encuentra el error cuando la persona ya organizó su fiesta."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "Caso del salón, los documentos. Desde hace diez días, quien quiere reservar manda una foto de su documento por el formulario, y llega a Consultas. Ya hay once. Los permisos del agente son los mismos. ¿Qué parte del mapa dejó de ser cierta? ¿Qué hacés con lo que viene y con las once que ya llegaron?",
+      "respuesta_modelo": "Cambió lo que llega. El mapa decía que en Consultas había preguntas sobre el salón, y ahora hay documentos de personas. El agente lee esa carpeta, así que ya los pudo leer. Lo que viene: saco ese pedido de la página, y el documento se muestra en la secretaría al firmar la reserva. Si la comisión necesita la foto, que llegue a una carpeta que el agente no lee. Las once: Norma las saca de Consultas y las guarda donde el agente no llega, o las borra si no hacen falta. Eso corta lo que sigue y no deshace lo que ya leyó. Miro si algún borrador usó un dato de esas fotos, averiguo si el servicio del agente guarda lo que lee y le cuento a la comisión.",
+      "explicacion": "Nadie tocó un permiso, y el agente tiene hoy algo que antes no tenía. El error más común es buscar qué permiso cambió, no encontrar ninguno y dar el mapa por bueno. El segundo es escribir en el prompt «no mires las fotos»: las sigue teniendo delante. El tercero es arreglar lo que viene y olvidarse de las once. Si decidiste apagar el agente hasta resolverlo, también vale: unos días sin borradores cuestan poco. Y vale otra forma de recibir los documentos, siempre que no pase por la carpeta que lee."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Caso del salón, la función nueva. Después de una actualización aparece prendida «Programar correos para más tarde». ¿Qué decidiste?",
+      "opciones": [
+        "La dejo prendida: un correo programado todavía no salió, así que se puede cancelar a tiempo",
+        "La dejo prendida, y anoto que el agente la use solo si alguna vez Norma se lo pide",
+        "La apago: es otra forma de enviar, y un correo saldría sin que Norma lo vea"
+      ],
+      "correcta": 2,
+      "explicacion": "Programar es enviar con otro nombre: a la hora elegida, el correo sale. El mapa dice que el agente no puede enviar, y con esta función dejó de ser cierto. La primera opción es la más tentadora, porque hay un plazo. Pero un plazo sirve si alguien mira antes, y nadie está mirando la lista de programados. La segunda deja la puerta abierta por las dudas y se apoya en una instrucción. Ningún paso la usa: se apaga. Y conviene anotar que la pantalla de permisos se mira después de cada actualización."
+    }
+  ]
+}
