@@ -1,0 +1,28 @@
+{
+  "original": "339d823aa8e8",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Case of the hall, the holiday. Norma is going away for two weeks and nobody else looks at the calendar. A colleague suggests switching on sending just for the prices. What did you decide?",
+      "opciones": [
+        "That it is switched on for two weeks and just for the prices: it is information that is already published",
+        "That it stays off: someone learns to compare, or the drafts wait and the web page says so",
+        "That it is switched on, and when Norma is back she reviews the sent emails to correct any that are wrong"
+      ],
+      "explicacion": "Who approves has changed, and that touches the pause. The way out is another person who can see the calendar, or nothing going out and people knowing it. The first option is the most tempting, because the price is public. But the function does not tell emails apart: once on, it works for any text and any address, and “just the prices” would be written in the prompt. Besides, the agent reads what anyone writes. Having hardly had to correct anything means there was someone correcting. Reviewing afterwards finds the mistake when the person has already organised their party."
+    },
+    "c3-2": {
+      "enunciado": "Case of the hall, the identity documents. For ten days now, anyone who wants to book has been sending a photo of their identity document through the form, and it reaches Enquiries. There are already eleven. The agent’s permissions are the same. Which part of the map stopped being true? What do you do with what is still to come and with the eleven that have already arrived?",
+      "respuesta_modelo": "What arrives has changed. The map said that Enquiries had questions about the hall, and now it has people’s identity documents. The agent reads that folder, so it may already have read them. What is still to come: I take that request off the web page, and the document is shown at the office when signing the booking. If the committee needs the photo, it should arrive in a folder the agent does not read. The eleven: Norma takes them out of Enquiries and keeps them where the agent cannot reach, or deletes them if they are not needed. That stops what comes next and does not undo what it has already read. I check whether any draft used a detail from those photos, find out whether the agent’s service keeps what it reads and tell the committee.",
+      "explicacion": "Nobody touched a permission, and today the agent has something it did not have before. The most common mistake is looking for which permission changed, finding none and accepting the map as it is. The second is writing in the prompt “do not look at the photos”: it still has them in front of it. The third is fixing what is still to come and forgetting the eleven. If you decided to switch the agent off until it is sorted out, that works too: a few days without drafts cost little. So does another way of receiving the documents, as long as it does not go through the folder it reads."
+    },
+    "c3-3": {
+      "enunciado": "Case of the hall, the new function. After an update, “Schedule emails for later” appears switched on. What did you decide?",
+      "opciones": [
+        "I leave it on: a scheduled email has not gone out yet, so it can be cancelled in time",
+        "I leave it on, and note that the agent should use it only if Norma ever asks it to",
+        "I switch it off: it is another way of sending, and an email would go out without Norma seeing it"
+      ],
+      "explicacion": "Scheduling is sending under another name: at the chosen time, the email goes out. The map says the agent cannot send, and with this function that stopped being true. The first option is the most tempting, because there is a time limit. But a time limit is useful if someone looks before it runs out, and nobody is looking at the list of scheduled emails. The second leaves the door open just in case and relies on an instruction. No step uses it: it is switched off. And it is worth noting that the permissions screen gets looked at after each update."
+    }
+  }
+}

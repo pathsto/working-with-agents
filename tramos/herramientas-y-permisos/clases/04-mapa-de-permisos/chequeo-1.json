@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club le encarga a un agente ordenar su casilla. Va a hacer tres cosas: mandar la publicidad a la papelera, donde queda 30 días y la secretaria la mira los viernes; ponerles una estrella a los correos de los socios; y crear una regla que le reenvíe a cada profesor, a su correo personal, todo lo que lo nombre. Hay lugar para una sola pausa. ¿Dónde la ponés?",
+      "opciones": [
+        "Antes de mandar la publicidad a la papelera: es la única de las tres acciones que borra algo del club",
+        "Antes de poner las estrellas: con una equivocada, el correo de un socio puede quedar sin leer",
+        "Antes de crear la regla: desde ahí salen correos solos, también los que hablan mal de un profesor"
+      ],
+      "correcta": 2,
+      "explicacion": "La regla se crea una vez y sigue enviando. Un reclamo de una familia sobre un profesor le llegaría al profesor, y eso no vuelve, aunque después se borre la regla. La papelera tiene plazo y alguien que mira antes; una estrella se saca, y el correo sigue en su lugar. El error más probable es elegir por la palabra «papelera». El otro es anotar la regla como un cambio en la casilla propia: hay que mirar qué pasa después, cuando el agente ya terminó."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una cooperativa de trabajo quiere que un agente lea los reclamos de sus clientes y arme una lista por tema. Los reclamos llegan de un formulario, siempre con el asunto «Reclamo», a la misma bandeja donde están los recibos de sueldo. La casilla puede pasar sola a una carpeta los correos con un asunto dado. La herramienta del agente deja elegir qué carpetas lee. ¿Qué anotás en el mapa?",
+      "opciones": [
+        "Que la casilla pasa los reclamos a una carpeta por el asunto, y el agente lee solo esa carpeta",
+        "Que el agente lee la bandeja entera: para separar los reclamos de lo demás tiene que ver todo",
+        "Que el agente lee la bandeja entera, y en el prompt dice que no abra los recibos de sueldo"
+      ],
+      "correcta": 0,
+      "explicacion": "Separar por el asunto no necesita un agente: lo hace la casilla, antes. Así el agente recibe solo lo que la tarea usa, y los recibos no pueden terminar en la lista. El error más probable es la segunda opción, porque parece un paso de la tarea. Lo sería si no hubiera otra forma de separarlos; acá la hay. La tercera nombra el problema y lo deja en manos de una instrucción. Si alguien manda un reclamo por otro lado, con otro asunto, va a quedar en la bandeja: eso se anota en la parte 4."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una profesora de cerámica recibe por correo los avisos de falta de sus 30 alumnos, en la carpeta Faltas. Quiere que un agente los lea y anote en una planilla quién falta cada día. La planilla tiene dos hojas, Asistencia y Pagos, y se puede dar permiso por hoja. La herramienta de correo lee por carpeta, borra y envía, y cada función se apaga por separado. Los viernes a las 18, la profesora mira Asistencia y les ofrece los lugares libres a otras personas. Escribí las cuatro partes del mapa, con una o dos líneas para cada una.",
+      "respuesta_modelo": "Parte 1: lee Faltas, va sola. Cambia Asistencia, y va sola con revisión: se deshace, pero solo hasta el viernes a las 18, porque después ya se ofreció el lugar. La profesora compara la hoja con los correos el viernes a las 17. No envía nada. Parte 2: no se conectan las otras carpetas, la hoja Pagos, borrar ni enviar. Parte 3: el texto ajeno son los correos de Faltas. Si el agente le hiciera caso a uno, podría marcar que falta alguien que viene. Lo encuentra la profesora al comparar. Parte 4: que alguien escriba en nombre de otra persona. El mapa no lo ve: el correo dice que falta, y la planilla coincide.",
+      "explicacion": "El agente no envía nada, y aun así hay algo que no se deshace: ofrecer el lugar. Lo hace la profesora, con lo que el agente anotó. El error más común es escribir «Asistencia: se deshace, va sola» y cerrar ahí, sin mirar quién usa esa hoja y cuándo. El otro es poner en la parte 4 «nada». Si pusiste que la profesora aprueba cada fila antes de que se anote, también vale: son pocas. Se diferencian en qué pasa si se olvida: con aprobación, la falta no figura; con revisión, el error llega al viernes."
+    }
+  ]
+}
