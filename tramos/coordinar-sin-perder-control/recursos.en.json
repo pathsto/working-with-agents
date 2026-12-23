@@ -1,5 +1,5 @@
 {
-  "original": "fff6d1a99970",
+  "original": "1a4297c14f7a",
   "recursos": {
     "a1-agentes": {
       "titulo": "Building effective agents (2024)",
@@ -20,6 +20,30 @@
     "openrn-delegar": {
       "titulo": "Nursing Management and Professional Concepts, 3.4: Delegation",
       "por_que": "An open nursing textbook from the United States that separates doing a delegated task from answering for the result. It talks about people and about a profession with laws of its own: it is useful for that idea, not as a rule for agents."
+    },
+    "cc-practicas": {
+      "titulo": "Best practices for Claude Code",
+      "por_que": "With an edition in Spanish on the same site. The part on reviewing against what was asked for: the reviewer did not see how the work was done, and it is worth telling it what to leave out. It is the guide to a product for programming: take the judgment, not the commands."
+    },
+    "sesgo-revision": {
+      "titulo": "When AI Agrees Too Much: Manipulating Automated Code Review via Bias Injection (2026)",
+      "por_que": "It measures how much a model’s review changes when the request already states that there are no flaws. It is about code security and with false statements on purpose: it does not give a figure for other texts."
+    },
+    "adulacion": {
+      "titulo": "Towards Understanding Sycophancy in Language Models (2023)",
+      "por_que": "It shows that five assistants commented on a text more favourably if the person said they liked it or had written it. They are assistants from 2023: it is useful for the question, not for the figures."
+    },
+    "sobrecorreccion": {
+      "titulo": "Are LLMs Reliable Code Reviewers? Systematic Overcorrection in Requirement Conformance Judgement (2026)",
+      "por_que": "Five models review programs and reject many that were right, some of them more when asked to explain and fix. It is about code, and the authors warn that asking in another way can change the numbers."
+    },
+    "errores-correlacionados": {
+      "titulo": "Correlated Errors in Large Language Models (2025)",
+      "por_que": "It compares more than 350 models and finds that, when two fail the same question, they tend to give the same wrong answer. It measures questions with options and scores for CVs, not reviews of texts."
+    },
+    "autocorreccion": {
+      "titulo": "Large Language Models Cannot Self-Correct Reasoning Yet (2023)",
+      "por_que": "It tests what happens when a model reviews its own answer with no new information: in those tests it did not improve, and at times got worse. The models are from 2023 and the problems are about reasoning."
     }
   }
 }

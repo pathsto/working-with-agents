@@ -1,0 +1,28 @@
+{
+  "original": "2b510d493898",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. For a neighbourhood festival, one agent made the list of bands with their times and another, the list of equipment. Each list matches its spreadsheet. At 20:00 two bands play, one on each stage, and both need the only sound desk. Who made a mistake? What does the coordinating agent have to do?",
+      "respuesta_modelo": "Neither of them made a mistake: each list is faithful to its spreadsheet. The problem shows up when they are joined. The coordinator does not choose which band moves or rent another desk. It shows me the two times and the fact about the desk, with the spreadsheet each one comes from, and waits for whoever organises the festival to decide.",
+      "explicacion": "Two well-made parts can give a whole that does not work. The most likely mistake is asking both to review their list: they are going to answer that it is right, and it is true. The other is for the coordinator to move a band on its own. Moving a time is choosing, and that choice belongs to whoever organises. In this class you are also going to see two answers that match and a problem that neither of them shows."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A plant nursery sends out a sheet every month with the care for the season, made from its record cards. October’s went out without saying that a fertiliser is no longer sold. The card said so. The checklist has a single step: “For each sentence on the sheet, copy the sentence from the card that supports it”. It was done in full, and flagged nothing. What is the list missing?",
+      "opciones": [
+        "A step that goes from the card to the sheet: for each notice on the card, copy the sentence that tells it",
+        "Doing the same step twice, or having another person do it, so that no sentence gets away",
+        "Changing the step to “check that the sheet is complete”, which is what failed in October"
+      ],
+      "explicacion": "The step always starts from a sentence on the sheet. What the sheet does not mention has no sentence, so that step cannot find it, even if ten people do it. You have to go the other way. The third option is the most tempting because it names the problem, but it does not say where to look or what to note: anyone can answer yes."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. You asked an agent for the poster for a food fair and set as the condition for it to be finished: “that it is easy to understand”. Your sister reads it and says yes. Your neighbour says no, because they could not find what time it ends. What do you change?",
+      "opciones": [
+        "I show the poster to one more person, and go with whatever the majority says",
+        "The condition: that it says the day, the place, the opening time and the closing time",
+        "The condition: that anyone in the neighbourhood understands it on reading it once"
+      ],
+      "explicacion": "Both answered sincerely, and each one took “easy to understand” to mean something different. With the list of data, both look at the same thing and give the same answer: the closing time is there or it is not. Adding readers gives more opinions about a condition that still does not say what to look at. The third seems more precise, but to answer it you would have to ask the whole neighbourhood."
+    }
+  }
+}

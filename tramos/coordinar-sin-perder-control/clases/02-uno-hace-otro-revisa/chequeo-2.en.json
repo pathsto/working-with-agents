@@ -1,0 +1,28 @@
+{
+  "original": "c6b09fb23774",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Music school case, observation 4: “H4 does not say how much a string costs. Families are going to ask”. The regulations give no price, and the brief said “do not add anything the regulations do not say: if something is missing, let me know”. What do you do?",
+      "opciones": [
+        "I pass it to the maker of the sheet, so that it finds out an approximate price and adds it at the end of H4",
+        "I take it as a suggestion: H4 is not missing anything asked for, and I see whether to ask the school the price",
+        "I discard it outright: if the regulations do not say it, the families do not need it"
+      ],
+      "explicacion": "You open the two things that count, and neither asks for the price: it is left open. So it is not a fault by the maker of the sheet. The observation may be useful all the same, and finding it out or not is your decision. The first is the one that sounds best, because families are going to ask. But it asks an agent for a piece of data that is not in what it has: a made-up number may come back. The third goes too far the other way: not being a fault does not mean it is no use."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. An agent copied the measurements of 12 windows into a spreadsheet, from a carpenter’s notes. Another agent reviewed it, with the notes, and returned: “Review complete. All correct. Excellent work”. The glass is cut with those measurements. What are you missing?",
+      "opciones": [
+        "For it to say what it compared: for each window, the measurement in the note next to the one in the spreadsheet",
+        "For it to confirm whether it is sure, and give from 1 to 10 how much confidence it has in the spreadsheet",
+        "For it to look harder: in 12 windows there has to be at least one mistake, and it flagged none"
+      ],
+      "explicacion": "“All correct” may be true, and you have no way of knowing. With the two measurements side by side you see it yourself in a minute, and you also see whether it skipped one. A confidence number is another opinion on the same thing. The third seems demanding and takes for granted something nobody knows: the spreadsheet may be right. If you demand a mistake, it is likely to bring you one, whether it exists or not."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A bicycle shop’s note says: “Hire: 3,000 pesos an hour. From the third hour, 2,000 each. An identity document has to be left”. The brief was for a poster with the prices and what has to be left. The poster says: “Bike hire: 3,000 pesos an hour; from the third, 2,000. Bring your identity document and we will give it back at the end”. The reviewer flagged three things. (1) “Three hours come to 9,000: the poster cannot say 2,000”. (2) “The poster promises that the document is given back at the end, and the note does not say so”. (3) “A poster like this needs a drawing of a bike”. Say what each one is and what you do.",
+      "respuesta_modelo": "1 does not hold. The note says that from the third hour 2,000 is charged, the same as the poster. Three hours come to 3,000 plus 3,000 plus 2,000: 8,000. I do not touch the price and I note the sum. 2 is right: the note says that a document is left, not when it is given back. It is a fault, because the poster adds something the note does not have. I take it out, or I ask the bicycle shop and leave it if they confirm it. 3 is a suggestion: neither the note nor the brief talk about drawings. I decide it.",
+      "explicacion": "1 brings a sum and sounds like the most serious of the three. It falls when you open the note: the reviewer charged the third hour like the first two. The most common mistake is accepting it because it has numbers. With 2 the opposite happens: it seems fussy, because it is obvious that the document is given back. It may be true, and it is still something the poster promises and the note does not say. If you called it a suggestion but took it out or asked about it, you got to the same place."
+    }
+  }
+}

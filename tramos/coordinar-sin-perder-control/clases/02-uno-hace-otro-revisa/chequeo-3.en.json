@@ -1,0 +1,28 @@
+{
+  "original": "170b149c63e3",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Music school case, the agreement. The two agents write that the sheet is ready. You went back to the regulations and the sheet. What do you do?",
+      "opciones": [
+        "I send it: one made it, another reviewed it with the regulations, and the two faults have been corrected",
+        "I do not send it: I ask a third agent to review it, and if it agrees with the other two, it goes out",
+        "I do not send it: R5 sets two conditions for renewing, and H5 says only that it can be done"
+      ],
+      "explicacion": "R5 says that it is renewed only once and if nobody is waiting for the instrument. H5 says “it can be renewed”. A family may count on the violin for next year and be left without it. Neither of them flagged it, and both had R5 in view. The first option describes a tidy process, and everything it says is true: it is not enough to know whether the sheet is right. The third agent may find it or repeat the oversight. Opening R5 next to H5 shows it. If you had noted the first, read the two sentences again."
+    },
+    "c3-2": {
+      "enunciado": "Music school case, the date. The reviewer says that H5 is wrong, because “the last week of classes” should be a date. The maker of the sheet answers that this is how it is in the regulations. How do you settle it?",
+      "opciones": [
+        "I open R5: it says “the last week of classes”. It is not a fault; if I want the date, I ask for it",
+        "I side with the reviewer: that is what it is there for, and a date is always clearer than a week",
+        "I ask them to reach an agreement between themselves, and use the version on which both agree"
+      ],
+      "explicacion": "The observation says that H5 is wrong on that point, and R5 sides with the sheet: it does not hold. A date would help the families, and you can ask the school for it. That idea is separate, and it does not turn the sentence into a mistake. Siding with the reviewer because of its role is the most likely mistake: reviewing does not make it right. And if you send them off to agree without a date on any document, they may agree on a made-up one."
+    },
+    "c3-3": {
+      "enunciado": "Music school case, the string. A notice with no date says: “Broken strings are replaced by the school”. R4 says that whoever has the instrument replaces it, and H4 says the same as R4. What do you do with H4? Write the message you send, if you send one.",
+      "respuesta_modelo": "I do not change it or accept it as right yet. H4 copies the regulations well, but there is another document from the school that says the opposite, and I do not know which one is valid. I write to the committee: “The regulations (R4) say that whoever has the instrument replaces a broken string. A notice from the school, with no date, says that the school replaces it. Which is valid today? If it is the regulations, the sheet stays as it is and the notice is best taken down. If it is the notice, I change the sheet and the regulations have to be corrected. I am waiting for the answer before sending it”.",
+      "explicacion": "Here the source is not enough, because there are two documents from the same school. Going with the regulations because they are more formal is a reasonable choice, and it is still a choice that falls to the committee: who pays for a string is a rule. The reviewer did well to bring it up. If you asked the school without naming the committee, that is fine. What cannot happen is for the doubt to disappear and the sheet to go out as if it did not exist."
+    }
+  }
+}

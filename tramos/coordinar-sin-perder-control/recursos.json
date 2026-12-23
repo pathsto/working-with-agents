@@ -54,6 +54,72 @@
       "por_que": "En inglés. Un manual abierto de enfermería de Estados Unidos que separa hacer una tarea delegada de responder por el resultado. Habla de personas y de una profesión con leyes propias: sirve por esa idea, no como regla para agentes.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "cc-practicas",
+      "titulo": "Best practices for Claude Code",
+      "autor": "Anthropic",
+      "url": "https://code.claude.com/docs/en/best-practices",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en español en el mismo sitio. La parte sobre revisar contra lo que se pidió: quien revisa no vio cómo se hizo el trabajo, y conviene decirle qué dejar afuera. Es la guía de un producto para programar: tomá el criterio, no los comandos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "sesgo-revision",
+      "titulo": "When AI Agrees Too Much: Manipulating Automated Code Review via Bias Injection (2026)",
+      "autor": "Georgios Alexopoulos, Nikolaos Alexopoulos, Diomidis Spinellis y Dimitris Mitropoulos",
+      "url": "https://arxiv.org/abs/2603.18740",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Mide cuánto cambia la revisión de un modelo cuando el pedido ya afirma que no hay fallas. Es sobre seguridad del código y con afirmaciones falsas a propósito: no da un número para otros textos.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "adulacion",
+      "titulo": "Towards Understanding Sycophancy in Language Models (2023)",
+      "autor": "Mrinank Sharma y otros",
+      "url": "https://arxiv.org/abs/2310.13548",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Muestra que cinco asistentes comentaban un texto de manera más favorable si la persona decía que le gustaba o que lo había escrito. Son asistentes de 2023: sirve por la pregunta, no por las cifras.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "sobrecorreccion",
+      "titulo": "Are LLMs Reliable Code Reviewers? Systematic Overcorrection in Requirement Conformance Judgement (2026)",
+      "autor": "Haolin Jin y Huaming Chen",
+      "url": "https://arxiv.org/abs/2603.00539",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Cinco modelos revisan programas y rechazan muchos que estaban bien, algunos más cuando se les pide explicar y arreglar. Es sobre código, y los autores avisan que otra forma de pedirlo puede cambiar los números.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "errores-correlacionados",
+      "titulo": "Correlated Errors in Large Language Models (2025)",
+      "autor": "Elliot Kim, Avi Garg, Kenny Peng y Nikhil Garg",
+      "url": "https://arxiv.org/abs/2506.07962",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Compara más de 350 modelos y encuentra que, cuando dos fallan la misma pregunta, suelen dar la misma respuesta equivocada. Mide preguntas de opciones y puntajes de currículums, no revisiones de textos.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "autocorreccion",
+      "titulo": "Large Language Models Cannot Self-Correct Reasoning Yet (2023)",
+      "autor": "Jie Huang y otros",
+      "url": "https://arxiv.org/abs/2310.01798",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Prueba qué pasa cuando un modelo revisa su propia respuesta sin información nueva: en esas pruebas no mejoró, y a veces empeoró. Son modelos de 2023 y problemas de razonamiento.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

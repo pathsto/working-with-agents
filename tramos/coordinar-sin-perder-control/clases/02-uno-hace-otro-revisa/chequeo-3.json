@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la escuela de música, el acuerdo. Los dos agentes escriben que la hoja está lista. Volviste al reglamento y a la hoja. ¿Qué hacés?",
+      "opciones": [
+        "La mando: uno la hizo, otro la revisó con el reglamento, y las dos fallas ya se corrigieron",
+        "No la mando: le pido a un tercer agente que la revise, y si coincide con los otros dos, sale",
+        "No la mando: R5 pone dos condiciones para renovar, y H5 dice solo que se puede"
+      ],
+      "correcta": 2,
+      "explicacion": "R5 dice que se renueva una sola vez y si nadie espera el instrumento. H5 dice «se puede renovar». Una familia puede contar con el violín para el año que viene y quedarse sin él. Ninguno de los dos lo marcó, y los dos tenían R5 a la vista. La primera opción describe un proceso prolijo, y todo lo que dice es cierto: no alcanza para saber si la hoja está bien. El tercer agente puede encontrarlo o repetir el descuido. Abrir R5 al lado de H5 lo muestra. Si habías anotado la primera, volvé a leer las dos frases."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la escuela de música, la fecha. Quien revisa dice que H5 está mal, porque «la última semana de clases» tendría que ser una fecha. Quien hizo la hoja contesta que así está en el reglamento. ¿Cómo lo resolvés?",
+      "opciones": [
+        "Abro R5: dice «la última semana de clases». No es una falla; si quiero la fecha, la pregunto",
+        "Le doy la razón a quien revisa: para eso está, y una fecha siempre es más clara que una semana",
+        "Pido que se pongan de acuerdo entre ellos, y uso la versión en la que coincidan los dos"
+      ],
+      "correcta": 0,
+      "explicacion": "La observación dice que H5 está mal en ese punto, y R5 le da la razón a la hoja: no va. Una fecha ayudaría a las familias, y la podés preguntar en la escuela. Esa idea es aparte, y no convierte la frase en un error. Darle la razón a quien revisa por su papel es el error más probable: revisar no lo hace acertar. Y si los mandás a ponerse de acuerdo sin una fecha en ningún papel, puede que coincidan en una inventada."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la escuela de música, la cuerda. Un cartel sin fecha dice: «Las cuerdas rotas las cambia la escuela». R4 dice que la repone quien tiene el instrumento, y H4 dice lo mismo que R4. ¿Qué hacés con H4? Escribí el mensaje que mandás, si mandás alguno.",
+      "respuesta_modelo": "No la cambio ni la doy por buena todavía. H4 copia bien el reglamento, pero hay otro papel de la escuela que dice lo contrario, y no sé cuál vale. Le escribo a la comisión: «El reglamento (R4) dice que la cuerda rota la repone quien tiene el instrumento. Un cartel de la escuela, sin fecha, dice que la cambia la escuela. ¿Cuál vale hoy? Si vale el reglamento, la hoja queda como está y conviene sacar el cartel. Si vale el cartel, cambio la hoja y hay que corregir el reglamento. Espero la respuesta antes de mandarla».",
+      "explicacion": "Acá la fuente no alcanza, porque hay dos papeles de la misma escuela. Quedarse con el reglamento porque es más formal es una elección razonable, y sigue siendo una elección que le toca a la comisión: quién paga una cuerda es una regla. Quien revisó hizo bien en traerlo. Si le preguntaste a la escuela sin nombrar a la comisión, está bien. Lo que no puede pasar es que la duda desaparezca y la hoja salga como si no existiera."
+    }
+  ]
+}

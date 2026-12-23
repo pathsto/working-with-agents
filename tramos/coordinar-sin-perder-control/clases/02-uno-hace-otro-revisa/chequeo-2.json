@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la escuela de música, la observación 4: «H4 no dice cuánto sale una cuerda. Las familias lo van a preguntar». El reglamento no trae ningún precio, y el encargo decía «no agregues nada que el reglamento no diga: si falta algo, avisame». ¿Qué hacés?",
+      "opciones": [
+        "Se la paso a quien hizo la hoja, para que averigüe un precio aproximado y lo agregue al final de H4",
+        "La tomo como sugerencia: a H4 no le falta nada de lo pedido, y veo si pregunto el precio en la escuela",
+        "La descarto sin más: si el reglamento no lo dice, a las familias no les hace falta"
+      ],
+      "correcta": 1,
+      "explicacion": "Abrís las dos cosas que valen, y ninguna pide el precio: queda abierto. Entonces no es una falla de quien hizo la hoja. La observación puede ser útil igual, y averiguarlo o no es decisión tuya. La primera es la que mejor suena, porque las familias van a preguntar. Pero le pide a un agente un dato que no está en lo que tiene: puede volver un número inventado. La tercera se va para el otro lado: que no sea una falla no quiere decir que no sirva."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente pasó a una planilla las medidas de 12 ventanas, a partir de las notas de un carpintero. Otro agente la revisó, con las notas, y devolvió: «Revisión completa. Todo correcto. Excelente trabajo». Con esas medidas se cortan los vidrios. ¿Qué te falta?",
+      "opciones": [
+        "Que diga qué comparó: por cada ventana, la medida de la nota al lado de la de la planilla",
+        "Que confirme si está seguro, y que ponga del 1 al 10 cuánta confianza tiene en la planilla",
+        "Que busque mejor: en 12 ventanas tiene que haber al menos un error, y no marcó ninguno"
+      ],
+      "correcta": 0,
+      "explicacion": "«Todo correcto» puede ser cierto, y no tenés manera de saberlo. Con las dos medidas una al lado de la otra lo ves vos en un minuto, y ves también si se salteó alguna. Un número de confianza es otra opinión sobre lo mismo. La tercera parece exigente y da por hecho algo que nadie sabe: la planilla puede estar bien. Si le exigís un error, es probable que te traiga uno, exista o no."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. La nota de una bicicletería dice: «Alquiler: 3.000 pesos la hora. Desde la tercera hora, 2.000 cada una. Hay que dejar un documento». El encargo era un cartel con los precios y lo que hay que dejar. El cartel dice: «Alquiler de bicis: 3.000 pesos la hora; desde la tercera, 2.000. Traé tu documento y te lo devolvemos al final». Quien revisa marcó tres cosas. (1) «Tres horas salen 9.000: el cartel no puede decir 2.000». (2) «El cartel promete que el documento se devuelve al final, y la nota no lo dice». (3) «Un cartel así necesita un dibujo de una bici». Decí qué es cada una y qué hacés.",
+      "respuesta_modelo": "La 1 no va. La nota dice que desde la tercera hora se cobran 2.000, igual que el cartel. Tres horas salen 3.000 más 3.000 más 2.000: 8.000. No toco el precio y anoto la cuenta. La 2 tiene razón: la nota dice que se deja un documento, no cuándo se devuelve. Es una falla, porque el cartel agrega algo que la nota no trae. Lo saco, o le pregunto a la bicicletería y lo dejo si me lo confirma. La 3 es una sugerencia: ni la nota ni el encargo hablan de dibujos. Lo decido yo.",
+      "explicacion": "La 1 trae una cuenta y suena a la más seria de las tres. Se cae al abrir la nota: quien revisa cobró la tercera hora como las dos primeras. El error más común es aceptarla porque tiene números. Con la 2 pasa lo contrario: parece quisquillosa, porque es obvio que el documento se devuelve. Puede ser cierto, y sigue siendo algo que el cartel promete y la nota no dice. Si la llamaste sugerencia pero la sacaste o la preguntaste, llegaste al mismo lugar."
+    }
+  ]
+}

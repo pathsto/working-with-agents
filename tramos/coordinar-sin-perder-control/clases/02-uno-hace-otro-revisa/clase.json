@@ -1,0 +1,163 @@
+{
+  "id": "coordinar-sin-perder-control/02",
+  "titulo": "Uno hace, otro revisa",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: escribir un encargo con qué tiene que lograr, con qué, hasta dónde y qué devuelve, y separar hacer una parte de responder por el resultado.",
+    "Del tramo Revisar y verificar: comparar cada frase con su fuente y ir también de la fuente al texto para ver qué falta."
+  ],
+  "entender": [
+    "Qué recibe quien revisa, y por qué la explicación de quien hizo el trabajo se guarda hasta el final.",
+    "Por qué una observación también se comprueba: puede ser una falla, no ir o ser una sugerencia.",
+    "Por qué dos agentes que coinciden pueden estar equivocados igual, y qué sigue mirando la persona que responde."
+  ],
+  "construir": {
+    "que": "El encargo de quien revisa para un trabajo tuyo: qué recibe y qué no, contra qué compara, qué devuelve, qué hacés si no coinciden y qué comparás vos.",
+    "comprobar": "Dale a otra persona tu encargo y las piezas, sin explicarle nada, con un error puesto por vos en el resultado. Mirá si lo que te devuelve dice dónde está, contra qué línea y qué cambia, y si podés comprobarlo sin preguntarle. Si no lo encuentra, no quiere decir que tu encargo sea malo: fijate si tenía con qué encontrarlo. Contrastá además tu tabla del concurso con la solución."
+  },
+  "objetivos": [
+    "Elegir qué piezas recibe quien revisa y escribir su encargo",
+    "Clasificar cada observación como «falla», «no va» o «sugerencia», con la línea que lo decide",
+    "Resolver un desacuerdo con el encargo y la fuente, o pasarlo a quien puede decidir",
+    "Explicar qué muestra y qué no muestra que quien hizo y quien revisa coincidan",
+    "Decidir qué compara la persona que responde, y cuándo una revisión no tiene contra qué comparar"
+  ],
+  "requiere": [
+    "coordinar-sin-perder-control/01"
+  ],
+  "minutos": 233,
+  "bibliografia": [
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen el nombre evaluator-optimizer y la condición de tener criterios claros para evaluar. Leé solo esa parte."
+    },
+    {
+      "ref": "cc-practicas",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en español. De acá sale el aviso de que un revisor al que se le piden problemas siempre encuentra algo. Es una guía para programar: buscá la parte sobre revisar contra lo que se pidió."
+    },
+    {
+      "ref": "sesgo-revision",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale cuánto cambia una revisión cuando el pedido afirma que no hay fallas. Alcanza con el resumen y la tabla II; el resto es para quien programa."
+    },
+    {
+      "ref": "adulacion",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que los comentarios de un asistente cambian según si la persona dice que el texto le gusta. Leé la sección 3.1 y la figura 1."
+    },
+    {
+      "ref": "sobrecorreccion",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen los porcentajes de programas correctos que un modelo rechazó. Mirá la tabla 2 y la sección sobre los límites del estudio."
+    },
+    {
+      "ref": "errores-correlacionados",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que dos modelos que fallan la misma pregunta suelen elegir la misma respuesta equivocada. Alcanza con el resumen y la introducción."
+    },
+    {
+      "ref": "autocorreccion",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Agrega el caso que la clase no trata: qué pasa cuando se le pide al mismo modelo que revise su propia respuesta sin darle nada nuevo. Son modelos de 2023."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La hoja de los instrumentos (10 min)",
+      "texto": "Caso propio y ficticio. Una escuela de música de barrio presta instrumentos y estás a cargo de la hoja que lo explica a las familias. Las reglas están en un reglamento que decidió la comisión de la escuela. Un agente escribió la hoja a partir de ese reglamento y de tu encargo, y agregó una explicación de por qué quedó bien. Pensás darle la hoja a otro agente para que la revise. Escribí en un papel qué le pasarías a ese segundo agente y qué no, y qué le pedirías que te devuelva. Después escribí qué harías en dos casos: si el segundo dice que hay un error y el primero dice que no, y si los dos dicen que está todo bien. Anotá también quién le contesta a una familia si la hoja sale con un error. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de lo anterior (7 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Qué recibe quien revisa (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Los precios, las mesas y la pileta (8 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Qué devuelve, y qué hacés con eso (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El precio, las ventanas y las bicis (8 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Cuando no coinciden, y cuando coinciden (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El acuerdo, la fecha y la cuerda (8 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "titulo": "El concurso: antes de la revisión (30 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "El concurso: la revisión y después (70 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada nota, preguntate qué se abrió y con qué se comparó antes de dar algo por bueno.",
+      "titulo": "Las notas para la próxima revisión (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (25 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (20 min)"
+    }
+  ]
+}
