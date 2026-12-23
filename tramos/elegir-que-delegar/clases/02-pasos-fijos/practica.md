@@ -1,6 +1,6 @@
 # La forma de cada parte
 
-**Ayuda permitida:** sin ayuda en los tramos 1 y 2. En el tramo 3, asistente permitido si elegís la vía con agente; la vía sin agente usa el log guardado que está más abajo. Las dos vías piden las mismas decisiones.
+**Ayuda permitida:** sin ayuda en los tramos 1 y 2. En el tramo 3, asistente permitido si elegís la vía con agente; la vía sin agente usa el log guardado (el registro de lo que hizo el agente) que está más abajo. Las dos vías piden las mismas decisiones.
 
 Vas a usar las dos preguntas de la clase: ¿podés escribir de antemano todos los pasos?, ¿hay algún paso que no entra en una regla? Y para cada agente, sus cuatro límites: qué hace solo, qué espera tu aprobación, cuándo para y qué te muestra al final.
 
