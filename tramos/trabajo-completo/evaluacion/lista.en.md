@@ -1,5 +1,5 @@
 ---
-original: bcef53ee168d
+original: 6e0d6baaebaf
 ---
 # Checklist for Complete work and delivery
 
@@ -23,8 +23,9 @@ Neatness and length neither add nor take away.
 
 Achieved:
 
-- [ ] I chose what gets done first and said who uses it, what for and when. What I chose has a source that is valid today and does not leave a decision about people to the agent.
-- [ ] For each of the other two pieces of work, I said whether it is made smaller, left for later or dropped, with a fact from the case that supports it.
+- [ ] I chose what gets done first and said who uses it, what for and when. What I chose has a source that is valid today.
+- [ ] I said why it goes before the others, with what happens if each one waits. With my order, the stand-ins have a valid sheet for the next Saturday.
+- [ ] For each of the other two pieces of work, I said whether it is made smaller, left for later or dropped, with a fact from the case that supports it. I did not drop, only because it does not fit today, something someone is expecting by a certain day.
 
 Outstanding:
 
@@ -34,13 +35,13 @@ Outstanding:
 
 Achieved:
 
-- [ ] My brief says who the sheet is for, which paper each fact comes from, what is left out and what gets written if something is missing or does not match.
+- [ ] My brief says who the sheet is for, where each fact comes from (a source that is valid today), what is left out and what gets written if something is missing or does not match.
 - [ ] I wrote one test that finds a wrong fact and another that finds a missing one. Each says what is done, what it is compared with (something the agent did not write) and what I expect to see, with the facts of the case.
 - [ ] I showed a wrong sheet that still passes Ovidio’s test.
 
 Outstanding:
 
-- [ ] I said which mistake neither of my two tests would find.
+- [ ] I said which line of my brief I would change if one of my tests gave “no”, and which tests I would repeat afterwards.
 
 ## 3. Say which risk remains and who follows it up · essential
 
@@ -59,8 +60,8 @@ Outstanding:
 Achieved:
 
 - [ ] My cover page says who it is for and what for, what the agent did and what a person did, one test with its result, what was not checked and who has to accept it. It does not take for granted anything that has not happened yet.
-- [ ] I wrote, before reading the new data, what is going to happen in the rehearsal, with a reason taken from the case, and what result would make me hold back the delivery.
-- [ ] With everything the new data says, and before reading on, I said what I got right and what I did not, and what changes in the cover page or in the work, or why nothing changes.
+- [ ] I wrote, before reading the new data, what is going to happen in the rehearsal, with a reason taken from the case, and what result would make me hold back the delivery: something you can see in the rehearsal, and not “if it goes wrong” or a count that lets through a cup with twice as much.
+- [ ] With everything the new data says, and before reading on, I said what I got right and what I did not, and what changes in the cover page or in the work, or why nothing changes. What I do neither lets through what failed nor throws away what went right.
 
 Outstanding:
 

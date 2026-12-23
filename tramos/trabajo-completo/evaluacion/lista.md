@@ -20,8 +20,9 @@ La prolijidad y el largo no suman ni restan.
 
 Logrado:
 
-- [ ] Elegí qué se hace primero y dije quién lo usa, para qué y cuándo. Lo que elegí tiene una fuente que hoy vale y no le deja al agente una decisión sobre personas.
-- [ ] Para cada uno de los otros dos trabajos, dije si se achica, se deja para después o se descarta, con un dato del caso que lo sostiene.
+- [ ] Elegí qué se hace primero y dije quién lo usa, para qué y cuándo. Lo que elegí tiene una fuente que hoy vale.
+- [ ] Dije por qué va antes que los otros, con lo que pasa si cada uno espera. Con mi orden, los suplentes tienen para el próximo sábado una hoja que vale.
+- [ ] Para cada uno de los otros dos trabajos, dije si se achica, se deja para después o se descarta, con un dato del caso que lo sostiene. No descarté, solo porque hoy no entra, algo que alguien espera para un día.
 
 Destacado:
 
@@ -31,13 +32,13 @@ Destacado:
 
 Logrado:
 
-- [ ] Mi encargo dice para quién es la hoja, de qué papel sale cada dato, qué queda afuera y qué se escribe si algo falta o no coincide.
+- [ ] Mi encargo dice para quién es la hoja, de dónde sale cada dato (una fuente que hoy vale), qué queda afuera y qué se escribe si algo falta o no coincide.
 - [ ] Escribí una prueba que encuentra un dato equivocado y otra que encuentra uno que falta. Cada una dice qué se hace, contra qué se compara (algo que no escribió el agente) y qué se espera ver, con los datos del caso.
 - [ ] Mostré una hoja equivocada que igual pasa la prueba de Ovidio.
 
 Destacado:
 
-- [ ] Dije qué error no encontraría ninguna de mis dos pruebas.
+- [ ] Dije qué línea de mi encargo cambiaría si una de mis pruebas diera «no», y qué pruebas repetiría después.
 
 ## 3. Decir qué riesgo queda y quién lo sigue · esencial
 
@@ -56,8 +57,8 @@ Destacado:
 Logrado:
 
 - [ ] Mi portada dice para quién es y para qué, qué hizo el agente y qué hizo una persona, una prueba con lo que dio, qué no se comprobó y quién tiene que aceptarla. No da por hecho nada que todavía no pasó.
-- [ ] Escribí, antes de leer el dato nuevo, qué va a pasar en el ensayo, con una razón tomada del caso, y qué resultado me haría frenar la entrega.
-- [ ] Con todo lo que dice el dato nuevo, y antes de seguir leyendo, dije en qué acerté y en qué no, y qué cambia en la portada o en el trabajo, o por qué no cambia nada.
+- [ ] Escribí, antes de leer el dato nuevo, qué va a pasar en el ensayo, con una razón tomada del caso, y qué resultado me haría frenar la entrega: algo que se ve en el ensayo, y no «si sale mal» ni una cuenta que deje pasar un vasito con el doble.
+- [ ] Con todo lo que dice el dato nuevo, y antes de seguir leyendo, dije en qué acerté y en qué no, y qué cambia en la portada o en el trabajo, o por qué no cambia nada. Lo que hago no deja pasar lo que falló ni tira lo que salió bien.
 
 Destacado:
 

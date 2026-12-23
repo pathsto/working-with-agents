@@ -1,5 +1,5 @@
 ---
-original: c736e5f95243
+original: 5b30b39e3e81
 ---
 # Your delivery
 
@@ -35,7 +35,7 @@ Finishing this class does not pass the stage. The Paths To challenge guide asks 
 | The project | One: your dossier. The guide asks for it to be approved by two peers and whoever maintains the path | How to ask for that review is not published |
 | A final assessment without help. The guide talks about an oral | A new case, compared with a rubric, and on another day a variant | There is one to mark yourself, with its case, its variant and its rubric: the [Assessment for “Complete work and delivery”](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/evaluacion/README.en.md). The rowing club and its variant are practice |
 
-You can do the assessment today, and it tells you whether you are ready to go on. It does not replace the review of the project, which cannot be asked for yet. That is why **nobody can pass the stage yet**. Keep your dossier: it is useful to you anyway, from now on.
+You can start the assessment today; the variant goes on another day. It helps you see whether you can now take a small piece of work from start to finish, and you mark it yourself. It does not replace the review of the project, which cannot be asked for yet. That is why **nobody can pass the stage yet**. Keep your dossier: it is useful to you anyway, from now on.
 
 > **Source:** what the stage includes comes from its [plan](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/tramo.en.json). The rule for passing is in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1.
 

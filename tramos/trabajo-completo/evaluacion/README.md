@@ -21,13 +21,13 @@ Los cuatro criterios son esenciales, uno por clase:
 3. Marcá la lista.
 4. Otro día, resolvé A2 y marcá una lista nueva.
 
-Calculá hasta una hora por caso, con el cotejo. Es una estimación sin medir.
+Calculá alrededor de una hora y cuarto por caso, con el cotejo. Es una estimación: todavía no la medimos con estudiantes. Si tardás más, terminá igual.
 
 ### Si un criterio queda en «todavía no»
 
 La lista dice qué clase repasar. Otro día, volvé a resolver ese caso sin mirar tus respuestas. Como ya leíste la comparación, que te salga bien dice poco. Por eso, antes de darte por aprobado, resolvé también uno que no hayas visto. Pedile a otra persona que cambie, sin contártelo, los datos que deciden la respuesta y el dato nuevo, y que te dé ese dato recién cuando hayas escrito tu predicción. Si no tenés a quién pedírselo, usá una tarea tuya: escribí tu predicción, hacé una prueba chica y tomá lo que observaste como dato nuevo. Para ese caso, sea el que cambió otra persona o una tarea tuya, no sirve «Para comparar»: cotejá cada casilla con los datos del caso y, si podés, pedile a otra persona que la marque con vos.
 
-En este tramo, los datos que deciden son para qué día hace falta cada trabajo, qué papel vale como fuente y quién responde si algo sale mal. Si usás una tarea tuya, elegí una con tres trabajos posibles, una fuente corta que puedas tener a la vista y alguien que vaya a usar el resultado sin vos. La prueba chica puede ser que esa persona lo use una vez mientras mirás, sin ayudarla. En la lista, leé «la prueba de Ovidio» como una prueba floja que alguien daría por buena, y «la hoja» como tu trabajo.
+En este tramo, los datos que deciden son para qué día hace falta cada trabajo, qué papel vale como fuente y quién responde si algo sale mal. Si usás una tarea tuya, elegí una con tres trabajos posibles, una fuente corta que puedas tener a la vista y alguien que vaya a usar el resultado sin vos. La prueba chica puede ser que esa persona lo use una vez mientras mirás, sin ayudarla. En la lista, leé «la prueba de Ovidio» como una prueba floja que alguien daría por buena, «la hoja» como tu trabajo, «los suplentes» y «el próximo sábado» como quien lo va a usar y el día en que lo necesita, y «un vasito con el doble» como un error que le haría daño a alguien.
 
 ## Cuándo está aprobado para vos
 

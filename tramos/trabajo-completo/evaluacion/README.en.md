@@ -1,5 +1,5 @@
 ---
-original: 74e1277534f8
+original: 9f49a1df8685
 ---
 # Assessment for “Complete work and delivery”
 
@@ -24,13 +24,13 @@ All four criteria are essential, one per class:
 3. Tick the checklist.
 4. On another day, solve A2 and tick a new checklist.
 
-Allow up to an hour per case, comparing included. It is an estimate we have not measured.
+Allow about an hour and a quarter per case, comparing included. It is an estimate: we have not measured it with students yet. If you take longer, finish anyway.
 
 ### If a criterion ends up at “not yet”
 
 The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. For that case, whether someone else changed it or it is a task of your own, “To compare” does not apply: compare each box with the facts of the case and, if you can, ask someone else to tick it with you.
 
-In this stage, the facts that decide are what day each piece of work is needed, which paper counts as the source and who answers for it if something goes wrong. If you use a task of your own, pick one with three possible pieces of work, a short source you can have in front of you and someone who is going to use the result without you. The small test can be that person using it once while you watch, without helping them. In the checklist, read “Ovidio’s test” as a weak test that someone would take as good enough, and “the sheet” as your work.
+In this stage, the facts that decide are what day each piece of work is needed, which paper counts as the source and who answers for it if something goes wrong. If you use a task of your own, pick one with three possible pieces of work, a short source you can have in front of you and someone who is going to use the result without you. The small test can be that person using it once while you watch, without helping them. In the checklist, read “Ovidio’s test” as a weak test that someone would take as good enough, “the sheet” as your work, “the stand-ins” and “the next Saturday” as whoever is going to use it and the day they need it, and “a cup with twice as much” as a mistake that would harm someone.
 
 ## When it is passed for you
 

@@ -32,7 +32,7 @@ Terminar esta clase no aprueba el tramo. La guía de desafíos de Paths To pide 
 | El proyecto | Uno: tu dossier. La guía pide que lo aprueben dos pares y quien mantiene el camino | No está publicado cómo pedir esa revisión |
 | Una evaluación final sin ayuda. La guía habla de un oral | Un caso nuevo, comparado con una rúbrica, y otro día una variante | Hay una para corregirte vos, con su caso, su variante y su rúbrica: la [Evaluación de Trabajo completo y entrega](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/evaluacion/README.md). El club de remo y su variante son práctica |
 
-Podés hacer la evaluación hoy, y te dice si ya podés seguir. No reemplaza la revisión del proyecto, que todavía no se puede pedir. Por eso, **hoy nadie puede aprobar todavía el tramo**. Guardá tu dossier: te sirve igual, desde ahora.
+Podés empezar la evaluación hoy; la variante va otro día. Te ayuda a ver si ya podés llevar un trabajo chico de punta a punta, y te corregís vos. No reemplaza la revisión del proyecto, que todavía no se puede pedir. Por eso, **hoy nadie puede aprobar todavía el tramo**. Guardá tu dossier: te sirve igual, desde ahora.
 
 > **Fuente:** lo que prevé el tramo sale de su [plan](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/tramo.json). La regla para aprobar está en la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1.
 
