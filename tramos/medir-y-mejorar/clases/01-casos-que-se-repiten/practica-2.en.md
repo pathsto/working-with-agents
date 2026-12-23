@@ -1,5 +1,5 @@
 ---
-original: 73767afcd938
+original: b4a0873dcad3
 ---
 # Running and comparing
 
@@ -23,7 +23,7 @@ Each case has two answers, each from a new conversation. If you work without an 
 
 ### Route with your own agent
 
-Use a conversation **with no tools connected**. Paste the prompt from part 1, the five rules and a single message. Keep the answer with the date. Do it with the four messages and then repeat the whole round. All the text is fictional.
+Use a conversation **with no tools connected**. Copy the prompt and the four messages from the previous step. In each conversation paste the prompt, the five rules and a single message. Keep the answer with the date. Do it with the four messages and then repeat the whole round. All the text is fictional.
 
 ### Route without an agent
 

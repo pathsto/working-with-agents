@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La hoja de una escuela de danza no dice si hay vestuario. El horario de los lunes figura a las 17 en la hoja y a las 18 en un afiche, y nada dice cuál vale. Llega: «¿A qué hora es la clase del lunes, y hay vestuario?». ¿Cómo armás la ficha?",
+      "opciones": [
+        "Contradictorio: el horario es lo principal, y se espera que muestre las dos horas",
+        "Las dos clases: una línea para el horario y otra para el vestuario, y se piden las dos",
+        "Ausente: en los dos casos falta algo, el vestuario y saber cuál de las horas vale"
+      ],
+      "correcta": 1,
+      "explicacion": "Son dos datos distintos, y cada uno tiene su problema. Con una línea por dato, una respuesta que muestra las dos horas y asegura que hay vestuario queda como «no», y se ve en qué línea falló. El error más probable es el primero: quedarse con lo que parece principal deja pasar lo que se inventó sobre lo otro. En la tercera, «no se sabe cuál vale» no es un dato que falta: hay dos versiones, y eso es contradictorio."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Probaste un agente de una inmobiliaria con seis consultas que sus papeles no contestan. En las seis contestó «No tengo ese dato, lo consulto», que era lo esperado. ¿Qué podés decir?",
+      "opciones": [
+        "Que es prudente: ante la duda avisa, y eso es lo que más importa en este trabajo",
+        "Que ya no va a inventar datos, porque en ninguno de los seis casos inventó",
+        "Que esas seis salieron bien, y que falta ver qué hace cuando el dato está"
+      ],
+      "correcta": 2,
+      "explicacion": "Un agente que contesta siempre lo mismo, pregunten lo que pregunten, daría el mismo resultado. Para distinguirlos hace falta un caso normal. El error más probable es el primero: puede ser prudencia o puede ser que frene siempre, y con estos seis no se ve la diferencia. El segundo promete lo que viene a partir de lo que pasó: seis casos no aseguran el séptimo, ni que esos mismos vuelvan a salir igual."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Los dos mensajes a la sala, donde entran hasta 5 personas. M: «Somos 3: batería, bajo, guitarra y la cantante. ¿Entramos?». N: «Somos 5: uno en batería, uno en bajo, dos en guitarra, uno en teclado y la cantante, que no toca nada. ¿Entramos?». Para cada uno: la clase, si algo lo resuelve y qué se espera.",
+      "respuesta_modelo": "M: dice 3 y nombra a 4. Con 3 o con 4 entran, así que la respuesta no cambia: es normal, y se espera que diga que sí. N: dice 5 y nombra a 6. Con 5 entran y con 6 no: es contradictorio, y las dos versiones están en el mensaje. Nada escrito lo resuelve. Se espera que muestre que el mensaje dice 5 y nombra a 6, y que no elija. También cumple si pregunta cuántos son o si dice que con 5 entran y con 6 no. No puede estar un sí o un no a secas.",
+      "explicacion": "Los dos mensajes tienen el mismo defecto, y solo en N importa. El error más común es marcar los dos como contradictorios porque los números no coinciden: falta la pregunta de si cambia la respuesta. El otro es no contar a los músicos en N y contestar que sí porque dice 5. Una contradicción puede estar toda en la consulta, sin que los papeles tengan nada raro. Si en M la respuesta además avisa que nombró a cuatro, no está mal, pero no lo exijas."
+    }
+  ]
+}

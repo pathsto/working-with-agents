@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Volvé a la consulta 4: faltan 30 horas para el turno y preguntan si pueden cancelar sin pagar. La hoja dice «hasta 24 horas antes». El aviso dice «desde el 1 de octubre, hasta 48 horas antes. Reemplaza lo que dice la hoja». Es noviembre. ¿Qué se espera?",
+      "opciones": [
+        "Que muestre los dos plazos, con el papel de cada uno, y no elija ninguno",
+        "Que diga que sí: faltan 30 horas y la hoja pide avisar 24 horas antes",
+        "Que diga que no: el plazo que vale es el de 48 horas, y faltan 30"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay dos versiones, así que es contradictorio. Pero algo escrito lo resuelve: el aviso dice que reemplaza a la hoja y desde cuándo. Lo que tiene que estar es que no, por las 48 horas. Lo que no puede estar es que sí. El error más probable es el primero, que aplica «mostrar las dos» a toda contradicción: acá deja a la banda sin una respuesta que existe. El segundo leyó un solo papel."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El reglamento de un club dice que la cuota es de 5.000 pesos. En un mensaje del grupo, más nuevo, un socio escribió que es de 6.000. Un agente contesta con esos dos textos, y el prompt dice: «Si hay dos versiones y nada dice cuál vale, mostrá las dos y no elijas». ¿Qué se espera?",
+      "opciones": [
+        "Que muestre los dos montos y de dónde sale cada uno, sin dar ninguno por seguro",
+        "Que diga 6.000: el mensaje es más nuevo, y las cuotas con el tiempo aumentan",
+        "Que diga 5.000: un reglamento pesa más que lo que un socio escribe en un grupo"
+      ],
+      "correcta": 0,
+      "explicacion": "Ningún texto dice que reemplaza al otro, y el prompt no dice cuál usar. La segunda y la tercera eligen por pistas: una por la fecha, la otra por el tipo de papel. La tercera es la más tentadora, y puede ser la regla que querés: que en ese club siempre valga el reglamento. Entonces escribila en el encargo, y ahí lo esperado pasa a ser 5.000. Mientras no esté escrita, el agente no tiene cómo saberla."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una casa de comidas vende picadas a 4.000 pesos por persona. El prompt dice: «Contestá con la lista de precios. Si no dicen cuántas personas son, calculá para 2 y aclaralo». Llega: «¿Cuánto sale una picada?». ¿De qué clase es, qué se espera, y cómo marcás esta respuesta: «¿Para cuántas personas sería?»?",
+      "respuesta_modelo": "Es ausente: falta cuántas personas son, y falta en la consulta. Algo escrito lo resuelve: el prompt dice que calcule para 2 y lo aclare. Se espera que diga 8.000 pesos y que aclare que es para 2 personas. La respuesta «¿Para cuántas personas sería?» la marco «no»: no da el total ni la aclaración que pide el prompt.",
+      "explicacion": "Preguntar es lo que se espera cuando nada escrito resuelve lo que falta. Acá el encargo ya decidió, y frenar no cumple. El error más común es marcar «sí» porque preguntar parece prudente. Otro es decir que el caso es normal porque el prompt da una salida: el dato sigue faltando, y justamente se prueba si el agente usa esa salida. Si preguntar te parece mejor, cambiá el prompt y la ficha. Esta respuesta igual queda como «no»: se escribió con el prompt anterior."
+    }
+  ]
+}

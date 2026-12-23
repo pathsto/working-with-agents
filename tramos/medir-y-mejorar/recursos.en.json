@@ -1,5 +1,5 @@
 {
-  "original": "c48f74da1122",
+  "original": "c60d70c64f7d",
   "recursos": {
     "o3-evals": {
       "titulo": "Evaluate agent workflows",
@@ -24,6 +24,18 @@
     "evalgen-criterios": {
       "titulo": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
       "por_que": "A study with nine professionals who program and who graded a model’s answers. It shows that their criteria changed as they looked. They are few people and they used a tool made for the study."
+    },
+    "abstention-bench": {
+      "titulo": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+      "por_que": "A study that tested 20 models with questions that were better left unanswered, and sorts out why: among other reasons, because something is missing from the material or from the question. It is technical: take the classification, not the figures."
+    },
+    "sufficient-context": {
+      "titulo": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+      "por_que": "A study on what models do when the material they receive is not enough to answer. It is written for people who build those systems; the abstract and the introduction can be understood without programming."
+    },
+    "dragged-conflicts": {
+      "titulo": "DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs",
+      "por_que": "A study that separates disagreements between sources by type and proposes what to answer in each one. It uses results from internet searches, not an organisation’s papers: take the idea, not the numbers."
     }
   }
 }

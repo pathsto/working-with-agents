@@ -65,6 +65,39 @@
       "por_que": "En inglés. Un estudio con nueve profesionales que programan y que calificaron respuestas de un modelo. Muestra que sus criterios cambiaban a medida que miraban. Son pocas personas y usaban una herramienta propia del estudio.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "abstention-bench",
+      "titulo": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+      "autor": "Polina Kirichenko, Mark Ibrahim, Kamalika Chaudhuri y Samuel J. Bell (2025)",
+      "url": "https://arxiv.org/abs/2506.09038",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio que probó 20 modelos con preguntas que no convenía contestar, y ordena por qué: entre otras razones, porque falta algo en el material o en la pregunta. Es técnico: tomá la clasificación, no las cifras.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "sufficient-context",
+      "titulo": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+      "autor": "Hailey Joren, Jianyi Zhang, Chun-Sung Ferng, Da-Cheng Juan, Ankur Taly y Cyrus Rashtchian (2024)",
+      "url": "https://arxiv.org/abs/2411.06037",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio sobre qué hacen los modelos cuando el material que reciben no alcanza para contestar. Está escrito para quienes construyen esos sistemas; el resumen y la introducción se entienden sin programar.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "dragged-conflicts",
+      "titulo": "DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs",
+      "autor": "Arie Cattan, Alon Jacovi, Ori Ram, Jonathan Herzig, Roee Aharoni, Sasha Goldshtein, Eran Ofek, Idan Szpektor y Avi Caciularu (2025)",
+      "url": "https://arxiv.org/abs/2506.08500",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio que separa los desacuerdos entre fuentes por tipo y propone qué conviene contestar en cada uno. Usa resultados de búsquedas en internet, no los papeles de una organización: tomá la idea, no los números.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

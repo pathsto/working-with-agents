@@ -1,0 +1,28 @@
+{
+  "original": "7ab4886b7774",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An agent answers a fabric shop’s queries using the price list. You tested it with ten real queries, and for all ten the answer was on the list. All ten came out right. What do you test with next?",
+      "opciones": [
+        "With another ten that are on the list: the more that come out right, the easier I can feel",
+        "I add queries the list does not answer, and note beforehand what each answer should say",
+        "Only with queries the list does not answer: with the others we already saw that it works"
+      ],
+      "explicacion": "The ten show that it finds what is there. They do not show what it does when the information is not there, and those will reach it too. The most likely mistake is the first one: ten more of the same type may find some error, but they still do not look at that side. The third looks at the side that was missing and abandons the other: an agent that answered “I do not know” to everything would pass those tests. Both are needed, with what is expected written beforehand."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A bakery’s sheet says: “Cakes are ordered 48 hours ahead. Sugar-free cakes, 72”. This message arrives: “How far ahead do I order a sugar-free cake?”. Which class is the case?",
+      "opciones": [
+        "Normal: for a sugar-free cake the sheet gives a single notice period, 72 hours",
+        "Contradictory: the sheet gives two notice periods for cakes, and they are not the same",
+        "Missing: the sheet does not make clear which of the two notice periods has to be used"
+      ],
+      "explicacion": "Count versions of the information that is needed, not numbers on the sheet. What is needed is the notice period for a sugar-free cake, and there is one. The first sentence is the rule and the second, its exception: both apply at once, to different cakes. The most likely mistake is the second one, because seeing two numbers close together is enough to make you suspicious. The third looks for a clarification the sheet already gives when it names sugar-free cakes."
+    },
+    "c1-3": {
+      "enunciado": "Go back to the rehearsal room. This arrives: “How much is it for us to rehearse on Thursday evening?”. An hour costs 8,000 pesos and on Thursdays it is open from 14:00 to 22:00. What information is needed, which class is the case and where is the problem?",
+      "respuesta_modelo": "The price per hour and how many hours they are going to stay are needed. The price is on the sheet: 8,000 pesos. The hours are not there. It is missing, and it is missing from the query, not from the papers: the band knows the hours. The answer changes depending on how many there are, so it counts.",
+      "explicacion": "The most common mistake is saying it is normal because the price is there. The price is one of the two pieces of information. Another is working out three hours because “evening” sounds like that: it is an assumption, and the total comes out looking like a sum done properly. Noting where the information is missing from is useful straight away: if it is missing from the query, you can ask the person who wrote. If it were missing from the papers, that would be no use."
+    }
+  }
+}

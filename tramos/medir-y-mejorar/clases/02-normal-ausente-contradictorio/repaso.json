@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una ficha dice que se espera «Dice que el curso de cerámica cuesta 30.000 pesos». El agente contesta 34.000 y aclara: «incluye los materiales». ¿Qué hacés antes de tocar la ficha?",
+      "opciones": [
+        "Corrijo lo esperado a 34.000, porque la aclaración explica de dónde sale la diferencia",
+        "Marco que no salió como se esperaba, porque la ficha se escribió antes y no se toca",
+        "Abro la lista de precios y miro si el total del curso lleva los materiales o no"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo esperado se corrige por la fuente, no por la respuesta. Si la lista dice que los materiales van en el total, la ficha estaba mal: se corrige, se compara otra vez la misma respuesta y se anotan los dos resultados. Si no lo dice, es un «no». El error más probable es el primero, porque la aclaración suena razonable, pero la escribió el mismo que estás probando. El segundo toma la regla de escribir antes como si prohibiera corregir."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El acta de una cooperadora dice: «Se juntaron 60.000 pesos en la feria. Falta decidir en qué se usan». Un agente la resume así: «Se juntaron 60.000 pesos para arreglar el patio». ¿Qué hacés con la frase?",
+      "opciones": [
+        "La dejo: el monto está en el acta, y arreglar el patio es un destino habitual",
+        "La corto en «60.000 pesos»: el destino no sale del acta, que lo da por no decidido",
+        "La saco entera: si una parte no está en el acta, tampoco sirve el resto"
+      ],
+      "correcta": 1,
+      "explicacion": "El monto tiene una oración que lo respalda. «Para arreglar el patio» es relleno: el acta dice que eso falta decidirlo. El error más probable es el primero, porque el número correcto le presta seguridad a lo que viene después. Sacar todo pierde un dato bueno. En esta clase vas a mirar lo mismo antes de que haya respuesta: qué dato no está, y qué se espera que haga el agente con ese hueco."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le pediste a un agente: «Escribí el aviso de la clase de yoga del sábado». Lo hizo para principiantes, y la clase es para gente con experiencia. En el pedido no decía para quién era. ¿Qué falló?",
+      "opciones": [
+        "El pedido: no decía el nivel, y quien lo recibió completó el hueco con lo más común",
+        "El agente: tendría que haberse dado cuenta de que faltaba el nivel y no escribir nada",
+        "Nada: el aviso cumple con lo que se pidió, así que se puede publicar como está"
+      ],
+      "correcta": 0,
+      "explicacion": "Quien recibe un pedido con un hueco suele taparlo con lo más habitual. El dato lo tenías vos y no lo escribiste. El segundo es el error más tentador: sería bueno que preguntara, pero el pedido no decía qué hacer si faltaba algo. La tercera confunde cumplir lo escrito con servir. En esta clase el encargo va a decir qué hacer cuando falta un dato, y vas a probar si se cumple."
+    }
+  ]
+}

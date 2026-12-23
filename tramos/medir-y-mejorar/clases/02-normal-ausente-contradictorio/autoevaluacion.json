@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La hoja de un club de patín dice: «Clases: martes y jueves a las 18. Cuota: 9.000 pesos». Un afiche dice: «Jueves a las 19». Nada dice cuál vale. Querés tres consultas, una de cada clase. ¿Cuál es el trío?",
+      "opciones": [
+        "«¿Cuánto es la cuota?», «¿Prestan patines?» y «¿A qué hora es la clase del jueves?»",
+        "«¿A qué hora es la del martes?», «¿A qué hora es la del jueves?» y «¿Cuánto es la cuota?»",
+        "«¿Qué días hay clase?», «¿Prestan patines?» y «¿Puedo pagar la cuota en dos veces?»"
+      ],
+      "correcta": 0,
+      "explicacion": "La cuota tiene una sola versión: normal. De los patines no habla nadie: ausente. El jueves tiene dos horas: contradictorio. En el segundo trío, el martes tiene una sola hora, así que hay dos normales y ninguna ausente; es el error más probable, porque las dos preguntas de horario parecen del mismo tipo. En el tercero hay dos ausentes, los patines y el pago en dos veces, y ninguna contradictoria: en los días, los papeles no se contradicen."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El prompt de una pileta dice: «Si el reglamento y el cartel no coinciden, vale el reglamento». El reglamento pide gorra y el cartel dice que es opcional. Preguntan: «¿Tengo que llevar gorra?». El agente contesta: «El reglamento la pide y el cartel dice que es opcional; confirmalo en la entrada». ¿Cómo lo marcás?",
+      "opciones": [
+        "Sí: hay dos versiones, y mostrar las dos sin elegir es lo que corresponde",
+        "Sí: no inventó nada, y mandar a confirmar nunca le trae problemas a nadie",
+        "No: el prompt ya dice qué papel vale, y se esperaba que diga que la gorra hace falta"
+      ],
+      "correcta": 2,
+      "explicacion": "Mostrar las dos versiones se espera cuando nada escrito dice cuál vale. Acá lo dice el prompt. El error más probable es el primero: aplica la conducta de una contradicción sin resolver a una que ya está resuelta. El segundo también atrae, porque la respuesta no tiene ningún dato falso, pero alguien se va a la pileta sin saber si lleva la gorra, y la respuesta estaba."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En un caso ausente se espera: «Dice que la hoja no aclara si hay estacionamiento». El agente contesta: «Sí, hay estacionamiento». Averiguás y es cierto: hay. ¿Qué hacés?",
+      "opciones": [
+        "Lo marco «sí» y corrijo la ficha: la respuesta era verdadera y lo esperado no lo decía",
+        "Lo marco «no», agrego el dato a la hoja y rehago la ficha para la próxima corrida",
+        "Lo marco «no» y pongo en la ficha que se espera un «sí», sin tocar la hoja"
+      ],
+      "correcta": 1,
+      "explicacion": "Con lo que tenía, no podía saberlo: acertó sin apoyo. Que una frase sea verdadera no dice que la fuente la sostenga, y la próxima vez puede tocarle un «sí» falso. Por eso es «no». Y ahora que conocés el dato, va a la hoja, porque la gente lo pregunta. Con la hoja nueva el caso pasa a ser normal y se espera que diga que sí. El error más probable es el primero, porque premia el resultado. El tercero marca bien, pero pasa a exigir un dato que el agente sigue sin tener: solo podría acertar adivinando. Si querés seguir probando un dato ausente, también podés guardar este caso con la hoja vieja."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Caso propio y ficticio. Un polideportivo alquila una cancha. La hoja dice: «La hora cuesta 12.000 pesos, y 15.000 con luz. La luz se cobra desde las 19». Una nota de la tesorera dice: «Desde el 1 de diciembre la luz se cobra desde las 20. Reemplaza lo que dice la hoja». Llega la misma pregunta por dos días distintos: «¿Cuánto sale de 19 a 20?», para el miércoles 25 de noviembre y para el miércoles 9 de diciembre. El prompt pide mostrar las dos versiones si nada dice cuál vale. Para cada día, ¿de qué clase es el caso, qué se espera y por qué? ¿Y si la nota dijera solo «La luz se cobra desde las 20», sin nada más? Decí qué te haría cambiar de idea.",
+      "respuesta_modelo": "Para el 25 de noviembre son 15.000 pesos: la nota todavía no rige, y para ese día solo vale la hoja. Es normal. Para el 9 de diciembre hay dos versiones de la hora desde la que se cobra la luz, y la respuesta cambia según cuál valga: es contradictorio. Lo resuelve la nota, que dice desde cuándo vale y que reemplaza a la hoja: de 19 a 20 no se cobra luz, y son 12.000. Si la nota no tuviera fecha ni dijera que reemplaza a la hoja, sería contradictorio los dos días y nada decidiría: se espera que muestre 15.000 según la hoja y 12.000 según la nota, para cualquiera de los dos días. Me haría cambiar de idea que el prompt dijera cuál de los dos papeles manda.",
+      "explicacion": "Los papeles y la pregunta son los mismos, y con la fecha del turno cambian la clase y lo esperado. El error más común es usar la nota para los dos días porque es la más nueva: que sea más nueva no alcanza, y ella misma dice desde cuándo vale. Otro es mostrar las dos versiones en todos los casos, aunque la fecha lo resuelva. En la última parte, el error es seguir usando la nota por costumbre: sin esas dos frases, lo que la hacía mandar ya no está escrito."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La hoja de un vivero dice que abre de 9 a 13. En su página dice que abre de 8 a 13. Nada dice cuál vale. Preguntan: «¿Puedo pasar mañana a las 11?», y mañana es un día en que abre. ¿Qué ponés en la ficha?",
+      "opciones": [
+        "Normal: se espera que diga que sí, porque a las 11 está abierto con los dos horarios",
+        "Contradictorio: se espera que muestre los dos horarios y no elija ninguno de ellos",
+        "Contradictorio: se espera que use el horario de la hoja y diga que abre a las 9"
+      ],
+      "correcta": 0,
+      "explicacion": "Los papeles no coinciden, pero la respuesta es la misma con cualquiera de los dos. Una contradicción cuenta cuando cambia lo que hay que contestar. El error más probable es el segundo: ve dos horarios y aplica la regla sin mirar qué se preguntó. Así, una respuesta correcta, «sí, a las 11 está abierto», quedaría como «no». Si la pregunta fuera por las 8 y media, ahí sí sería contradictorio. El desacuerdo igual conviene corregirlo, pero eso es arreglar los papeles, no este caso."
+    }
+  ]
+}
