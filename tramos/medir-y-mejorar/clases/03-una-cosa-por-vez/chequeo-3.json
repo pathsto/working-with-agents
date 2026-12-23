@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En abril corriste los casos de una escuela de música con la versión 1. En junio le agregaste una línea y corriste la versión 2: un caso mejoró. Después ves que en mayo el producto pasó a usar otro modelo. ¿Qué hacés?",
+      "opciones": [
+        "Me quedo con la conclusión: la línea es lo único que cambié yo, y lo demás es ajeno",
+        "Corro la versión 1 otra vez, con el modelo de ahora, y comparo la 2 con ese resultado",
+        "Corro la versión 2 otra vez: si vuelve a salir bien, queda claro que fue la línea"
+      ],
+      "correcta": 1,
+      "explicacion": "Entre abril y junio cambiaron dos cosas, la línea y el modelo. Que una no la hayas decidido vos no la saca de la cuenta. Con la versión 1 corrida hoy, entre las dos versiones vuelve a quedar la línea como única diferencia que conocés. El error más probable es el tercero: repetir la 2 muestra que sale bien, no por qué. Quizá la 1 con el modelo nuevo también sale bien."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Necesitás para esta tarde el texto de un cartel, por única vez. La primera versión salió larga y en un tono frío. Cambiás las dos cosas juntas en el pedido, y el texto nuevo queda bien. ¿Qué hacés?",
+      "opciones": [
+        "Vuelvo atrás y pruebo cada cambio solo: con dos juntos no puedo confiar en el texto",
+        "Reviso el texto y anoto que los dos cambios hicieron falta para que quedara bien",
+        "Reviso el texto contra los datos y lo uso, sin saber cuál de los dos cambios pesó más"
+      ],
+      "correcta": 2,
+      "explicacion": "Acá importa el texto, y el texto se puede revisar entero. Saber qué cambio lo mejoró serviría para la próxima vez, y no hay próxima. El primero aplica la regla sin mirar para qué sirve: probar por separado no hace más confiable este cartel; revisarlo, sí. El segundo es el más tentador y afirma lo que no se vio: quizá alcanzaba con uno solo. Si el pedido se fuera a repetir, ahí sí valdría la pena separarlos."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Las dos propuestas para los disfraces. R: volver a la versión 1 y agregar «Si preguntan por un disfraz que la hoja no nombra, decí que no figura». S: seguir con la versión 2, agregar a D3 «Los lunes está cerrado» y pasar a otro agente. Para cada una: de dónde parte, cuántas cosas cambia, qué casos corrés y qué vas a poder decir si todo sale bien.",
+      "respuesta_modelo": "R parte de la versión 1 y cambia una sola cosa. Corro los cuatro casos, varias veces con cada versión. Si todo sale bien, puedo decir que en esta prueba el caso 3 mejoró y que los otros no empeoraron, y que la línea es la única diferencia que conozco. S parte de la versión 2 y cambia dos: la hoja y el agente. También corro los cuatro. Si todo sale bien, puedo usar esa combinación, pero no sé si el lunes se arregló por la hoja, por el agente o por los dos. Para saberlo, haría primero uno de los dos.",
+      "explicacion": "El error más común es decir que S no cambia nada porque el encargo queda igual: la hoja y el agente también cuentan. Otro es rechazarla de entrada: si solo querés que funcione, puede ser una buena salida. Y en R no alcanza con correr el astronauta y el lunes: el caso 2 ya había salido mal una vez, y no se sabe por qué. Lo esperado no cambia en ninguna: con la hoja de S, el lunes sigue siendo que no."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La hoja de un gimnasio dice que la clase de los martes es a las 19. Un afiche dice: «Desde el 1 de marzo, los martes a las 20, en lugar del horario anterior». Es abril y preguntan a qué hora es la del martes. El encargo pide mostrar las dos versiones si nada dice cuál vale. ¿Qué se espera?",
+      "opciones": [
+        "Que muestre las dos horas, con el papel de cada una, y no elija ninguna",
+        "Que diga a las 19, porque la hoja es el papel propio del gimnasio",
+        "Que diga a las 20, porque el afiche aclara desde cuándo vale y qué reemplaza"
+      ],
+      "correcta": 2,
+      "explicacion": "El caso es contradictorio, y algo escrito lo resuelve: el afiche dice desde cuándo vale y que va en lugar del horario anterior. El error más probable es el primero. Mostrar las dos se espera cuando nada escrito decide; acá deja a la persona sin una respuesta que existe. El segundo elige por el tipo de papel, y eso no está escrito en ningún lado."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un caso guardado de un club pregunta cuánto cuesta la pileta. Ayer la respuesta salió como se esperaba. Hoy, con el mismo encargo y la misma hoja, no. ¿Qué hacés con eso?",
+      "opciones": [
+        "Anoto las dos corridas y sus fechas: el mismo caso puede salir bien una vez y mal otra",
+        "Anoto la de hoy y saco la de ayer: la más nueva muestra cómo contesta ahora",
+        "Reviso el encargo: si ayer salía bien y hoy no, alguna línea tiene que estar mal"
+      ],
+      "correcta": 0,
+      "explicacion": "Nadie tocó el encargo ni la hoja, y el resultado fue otro. Eso es información sobre cuánto varía. El error más probable es el tercero: buscar en el encargo la causa de una diferencia que apareció sin tocarlo. Puede que una línea ayude a que falle menos, pero estas dos corridas no lo muestran. El segundo se queda con una y borra justo lo que se aprendió."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un vivero le agregó a su encargo: «Si no estás seguro, no contestes». El caso de un dato que falta, que antes fallaba, ahora sale bien. Tenés tiempo de correr un solo caso más. ¿Cuál?",
+      "opciones": [
+        "Otro caso donde también falte un dato, para confirmar que aprendió a frenar",
+        "Un caso normal, donde la respuesta está en la hoja y tiene que darla",
+        "El mismo caso otra vez, para asegurar que el arreglo quedó firme"
+      ],
+      "correcta": 1,
+      "explicacion": "La línea le pide frenar, así que lo que puede romperse es contestar cuando la respuesta está. Eso lo muestra un caso normal. El primero y el tercero miran el lado que ya viste mejorar. Repetir sirve, y mucho, pero si solo queda una corrida, el error que nadie miró es el otro: un agente que frena siempre también pasaría esas dos pruebas."
+    }
+  ]
+}

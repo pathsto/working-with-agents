@@ -1,0 +1,28 @@
+{
+  "original": "edd176c55c5d",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A library’s brief had a case that failed. You ran it once with version 1 and it came out wrong. You changed a single line, ran it once and it came out right. Everything else stayed the same. What do you note?",
+      "opciones": [
+        "That the line fixed it: as only one thing changed, there is no other possible explanation",
+        "That nothing happened: with one run on each side, the result cannot even be noted",
+        "One wrong and one right, and that both have to be repeated to know if it was the line"
+      ],
+      "explicacion": "Changing only one thing leaves a single difference between the versions, but the agent can also vary without anyone touching anything. With one run on each side, both explanations are still standing. The most likely mistake is the first one, because one half of the test is well done. The second throws away what was seen: it is noted, with its count, and you say what it does not show yet."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A bookshop ran five cases, three times with each version. With version 1, 9 of 15 came out right and with version 2, 12 of 15. The manager wants to move to version 2 right now. What do you look at first?",
+      "opciones": [
+        "The table case by case: there may be one that always came out right and now never does",
+        "Nothing else: the cases are the same and the difference is three answers in its favour",
+        "The cases that failed with version 2: they are the only ones still to be fixed"
+      ],
+      "explicacion": "The total can go up even if a case broke, if others improved more. That is seen only in the rows. The most likely mistake is the second one: the number is true and does not answer what you need to know. The third looks at version 2 alone. That way you know what fails today, but not which of those failures are new, and a new failure is the one the change may have brought."
+    },
+    "c2-3": {
+      "enunciado": "Go back to row 4 of the costumes. “Can I come and collect on Monday?” came out 3 of 3 with version 1 and 0 of 3 with version 2, which answered “The sheet says nothing about Monday: that information is not listed”. D3 says collection is from Tuesday to Saturday. What do you note, why may it have happened and what do you do with version 2?",
+      "respuesta_modelo": "I note: in this test, it got worse. It was expected to say that Monday is not possible, and D3 is enough to know that. It may have happened because the new line asks it to say when information is not there, and the sheet does not mention Monday. It is a possible explanation, I did not check it. I do not keep version 2 like this: in this test the astronaut improved and Monday got worse. I go back to version 1, or I start from version 2 and change only one thing, and I run all four cases again.",
+      "explicacion": "The most common mistake is to keep version 2 because case 3, the one that mattered, now comes out right. Another is to correct what is expected in case 4 so that it accepts “not listed”: the sheet did not change and it answers the question. If you decided to use version 2 knowing that it fails there and checking the queries about days by hand, that is valid too, as long as it is written down. What is not valid is not having seen it."
+    }
+  }
+}

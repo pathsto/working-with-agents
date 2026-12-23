@@ -1,5 +1,5 @@
 {
-  "original": "081f97b646de",
+  "original": "b100ccd399d5",
   "titulo": "Measuring and improving",
   "saber_antes": [
     "Plan and review a task with an agent and read its trace, as in the Solving with an agent stage."
@@ -7,7 +7,7 @@
   "entender": [
     "What an evaluation (eval) is: a set of repeatable cases, each with its expected result.",
     "Why it helps to test a normal case, one where information is missing and one where the sources contradict each other.",
-    "Why changing only one thing at a time lets you know what produced the improvement."
+    "Why changing only one thing at a time lets you know what was different between two attempts, and why you have to repeat."
   ],
   "construir": {
     "que": "A table of three tests built on the brief you ran in the Solving with an agent stage, with their expected and observed results, and a second attempt with a variant of that brief.",

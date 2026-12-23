@@ -1,5 +1,5 @@
 {
-  "original": "c60d70c64f7d",
+  "original": "885523ab2ad1",
   "recursos": {
     "o3-evals": {
       "titulo": "Evaluate agent workflows",
@@ -36,6 +36,22 @@
     "dragged-conflicts": {
       "titulo": "DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs",
       "por_que": "A study that separates disagreements between sources by type and proposes what to answer in each one. It uses results from internet searches, not an organisation’s papers: take the idea, not the numbers."
+    },
+    "fair-tests": {
+      "titulo": "Fair tests: A do-it-yourself guide",
+      "por_que": "It explains with a cookie recipe how to compare two things fairly: what to keep the same, how not to fool yourself and how to tell chance from a real difference. It does not talk about agents."
+    },
+    "prompt-regression": {
+      "titulo": "(Why) Is My Prompt Getting Worse? Rethinking Regression Testing for Evolving LLM APIs",
+      "por_que": "A study that kept some prompts the same, changed the version of the model and looked at which answers broke. It is a single task, classifying toxic comments, with models from those years: take the idea, not the figures."
+    },
+    "non-determinism": {
+      "titulo": "Non-Determinism of \"Deterministic\" LLM Settings",
+      "por_que": "A study that ran the same thing ten times on five models set up not to vary, and found that they vary anyway. They are exam-style tasks, mostly multiple choice: it does not say how much your agent varies."
+    },
+    "prompt-practices": {
+      "titulo": "Exploring Prompt Engineering Practices in the Enterprise",
+      "por_que": "A study of how people at one company correct their prompts, based on 57 sessions. It describes what they do; it does not measure which way gives better results."
     }
   }
 }

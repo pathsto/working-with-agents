@@ -8,7 +8,7 @@
   "entender": [
     "Qué es una evaluación (en inglés eval): un conjunto de casos que se repiten, cada uno con su resultado esperado.",
     "Por qué conviene probar un caso normal, uno donde falta información y uno donde las fuentes se contradicen.",
-    "Por qué cambiar una sola cosa por vez permite saber qué produjo la mejora."
+    "Por qué cambiar una sola cosa por vez permite saber qué fue distinto entre dos intentos, y por qué hay que repetir."
   ],
   "construir": {
     "que": "Una tabla de tres pruebas armadas sobre el encargo que ejecutaste en el tramo Resolver con un agente, con su resultado esperado y el observado, y un segundo intento con una variante de ese encargo.",
@@ -30,7 +30,8 @@
     },
     {
       "numero": 3,
-      "titulo": "Una cosa por vez"
+      "titulo": "Una cosa por vez",
+      "carpeta": "03-una-cosa-por-vez"
     },
     {
       "numero": 4,

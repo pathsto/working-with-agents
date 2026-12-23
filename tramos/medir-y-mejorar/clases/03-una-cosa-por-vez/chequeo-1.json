@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente contesta los mensajes de una peluquería, y dos respuestas salían mal. Cambiás dos líneas del encargo a la vez, probás de nuevo los mismos dos mensajes y los dos salen bien. ¿Qué sabés?",
+      "opciones": [
+        "Que hacían falta las dos líneas: había dos errores, y cada una se ocupó de uno",
+        "Que esta vez salieron bien, y no qué tuvo que ver cada línea con eso",
+        "Que la prueba no vale: con dos cambios juntos hay que descartar el resultado"
+      ],
+      "correcta": 1,
+      "explicacion": "El resultado existe: con el encargo nuevo, esta vez, salieron bien. Lo que no se puede decir es si fue una de las líneas, la otra o las dos. Quizá una alcanzaba y la otra no hizo nada. El error más probable es el primero, porque dos errores y dos líneas parecen formar parejas, y nadie comprobó que las formen. El tercero exagera: el encargo nuevo se puede usar, con revisión. Lo que se perdió es saber la causa."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La hoja de una juguetería dice: «Envíos al barrio, sin cargo». Al encargo le agregás: «Ejemplo: si preguntan “¿Me lo mandan a casa?”, contestá “Sí, en el barrio el envío es sin cargo”». ¿Cuántas cosas cambiaste?",
+      "opciones": [
+        "Una: lo único nuevo es que hay un ejemplo, porque lo del envío ya estaba en la hoja",
+        "Dos: agregué un ejemplo y además le conté al agente cómo son los envíos",
+        "Ninguna: un ejemplo solo muestra cómo contestar, no le pide nada distinto"
+      ],
+      "correcta": 0,
+      "explicacion": "Un ejemplo cuenta como una cosa. Son dos solo si trae un dato que el agente no tenía. Acá el dato ya estaba en la hoja que recibe. El error más probable es el segundo: el ejemplo habla de envíos y parece información nueva, pero hay que compararlo con todo lo que el agente recibe, no solo con el prompt. El tercero tampoco va: el encargo es distinto del anterior, y las respuestas pueden cambiar."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la casa de disfraces y a la versión 1 del encargo. Hay dos cambios posibles. P: sacar «No más de 80 palabras». Q: agregar «Contestá en dos oraciones y tratá de usted». Para cada uno: ¿cuántas cosas cambia, y por qué? Después elegí P y escribí qué podría empeorar.",
+      "respuesta_modelo": "P es una: saca un solo pedido, y no se puede sacar por la mitad. Q son dos: el largo y el trato. Puedo pedir dos oraciones sin hablar del trato, y al revés. Si aplico P, podría empeorar lo que ese límite cuidaba: respuestas largas que agreguen cosas que la hoja no dice, por ejemplo en el caso del astronauta o en el del lunes. Por eso corro los cuatro casos.",
+      "explicacion": "Sacar también es cambiar. El error más común es contar Q como una porque está en una sola oración: la prueba de partir mira pedidos, no renglones. El otro es escribir en «qué podría empeorar» algo que no se puede mirar, como «que conteste peor». Si nombrás un caso, después podés ir a ver. Tu predicción puede ser otra: vale si nombra un caso y se escribió antes."
+    }
+  ]
+}

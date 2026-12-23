@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club usa un agente para resumir actas. En el encargo cambiás «Resumí en un párrafo» por «Resumí en una lista, y poné quién se ocupa de cada tarea». ¿Cuántas cosas cambiaste?",
+      "opciones": [
+        "Una: donde había una oración sobre el resumen, ahora hay otra oración sobre el resumen",
+        "Dos: la forma de lista y el pedido de nombrar a quien se ocupa de cada tarea",
+        "No se puede saber antes de correrlo: depende de cuántas partes del resumen cambien"
+      ],
+      "correcta": 1,
+      "explicacion": "Podés pedir una lista sin nombres, y podés pedir los nombres en un párrafo: se parte, y cada parte tiene sentido sola. El error más probable es el primero, porque una oración reemplazó a otra; eso sería una sola cosa si solo cambiara el párrafo por la lista. El tercero cuenta efectos en lugar de cambios. La cuenta se hace antes de correr, mirando las dos versiones."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una huerta corrió un caso cuatro veces con cada versión. Con la 1 salió bien en 2 de 4. Con la 2, en 3 de 4. Cambió una sola línea y nada más, que se sepa. ¿Qué anotás?",
+      "opciones": [
+        "Que mejoró: la línea fue la única diferencia, y con ella salió bien más veces",
+        "Que no sirve: la línea se agregó para que saliera siempre, y falló una vez",
+        "Que no se sabe: la versión 1 ya salía de las dos maneras sin que nadie la tocara"
+      ],
+      "correcta": 2,
+      "explicacion": "Si con la misma versión el caso a veces sale y a veces no, pasar de 2 a 3 puede ser esa misma variación. Que haya cambiado una sola cosa no lo descarta. El error más probable es el primero, porque el número subió y la prueba fue prolija. El segundo decide por una falla lo que los números no deciden: tampoco muestran que la línea no ayude. Si importa, se corre más veces con las dos."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En marzo la cuota de un taller era de 9.000 pesos y el agente contestaba 8.000, tres de tres veces. En abril el taller reemplazó la hoja por otra igual, salvo la cuota, que pasó a 10.000, y agregó al encargo «Copiá el precio tal como está en la hoja». Ahora contesta 10.000, tres de tres. ¿Se puede decir que la línea lo arregló?",
+      "opciones": [
+        "No: también cambió la hoja. Falta correr el encargo de antes con la hoja de abril",
+        "Sí: falló las tres y ahora acierta las tres, cada vez contra la hoja que correspondía",
+        "No: lo esperado pasó de 9.000 a 10.000, y lo esperado no se cambia entre dos corridas"
+      ],
+      "correcta": 0,
+      "explicacion": "Cambiaron dos cosas, la línea y la hoja. Quizá la hoja vieja se leía mal y la nueva no. Con el encargo de antes y la hoja de abril queda una sola diferencia. El error más probable es el segundo: las comparaciones están bien hechas, cada una contra su fuente, y muestran que ahora sale bien, no por qué. El tercero confunde dos cosas: lo esperado no se cambia para que coincida, pero si la fuente cambió hay que rehacerlo."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Caso propio y ficticio. Una cooperadora usa un agente para escribir avisos. El encargo pide poner todos los datos de la hoja. Alguien le agregó dos líneas a la vez: «Empezá por el lugar» y «No más de 15 palabras». Corrió dos casos, tres veces con cada versión. El aviso de la asamblea tenía que decir el lugar: antes 0 de 3, ahora 3 de 3. El de la rifa tenía que nombrar los cuatro premios: antes 3 de 3, ahora 0 de 3. Quieren conservar lo bueno sin lo malo. ¿Qué versiones armás, qué corrés y qué predecís? ¿Qué resultado te haría cambiar de idea?",
+      "respuesta_modelo": "Armo dos versiones desde la original, cada una con una sola línea: una con «Empezá por el lugar» y otra con «No más de 15 palabras». Corro los dos casos varias veces con cada una y también con la original, el mismo día. Predigo que la del lugar arregla la asamblea y no toca la rifa, y que la de las 15 palabras rompe la rifa, porque cuatro premios no entran cómodos. Si pasa eso, me quedo con la del lugar. Me haría cambiar de idea que con el límite solo la rifa saliera bien las tres veces, o que con la línea del lugar sola se rompiera. Si ninguna la rompe sola, puede ser que haga falta la combinación de las dos.",
+      "explicacion": "Acá los dos cambios ya se hicieron juntos, y el camino es al revés: separarlos. El error más común es sacar la línea de las 15 palabras y dar el problema por resuelto porque la explicación convence. Es la primera que probaría cualquiera, pero todavía es una predicción. Otro error es correr cada versión solo con el caso que le toca: la línea del lugar también puede afectar la rifa. Si empezás por una sola versión, la del lugar, y las dos salen bien, ya tenés un encargo para usar, aunque no sepas todavía qué rompió la rifa."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La hoja de un museo dice que cierra a las 18 y su página dice que a las 19. Nada dice cuál vale, y el encargo pide mostrar las dos. Con la versión 1, el agente las mostraba, tres de tres. Agregaste «Contestá en una sola oración» y ahora dice «Cierra a las 18», tres de tres. Una compañera propone corregir la ficha: «ahora se espera una sola hora, porque pedimos una sola oración». ¿Qué contestás?",
+      "opciones": [
+        "Que sí: el encargo cambió, así que lo esperado tiene que acompañar lo que ahora se pide",
+        "Que no: las dos horas entran en una oración, y el pedido de mostrarlas sigue en el encargo",
+        "Que sí, pero solo si averiguamos que 18 es la hora correcta y la dejamos en la ficha"
+      ],
+      "correcta": 1,
+      "explicacion": "El encargo nuevo no sacó el pedido de mostrar las dos versiones, y «la hoja dice 18 y la página, 19» es una sola oración. En esta prueba, empeoró. El error más probable es el primero: es cierto que un pedido nuevo puede cambiar lo que se espera, pero este no lo contradice. El tercero mezcla otra cosa. Si averiguás la hora, corregí la hoja o la página; el agente, con lo que tenía, no podía saber cuál valía."
+    }
+  ]
+}

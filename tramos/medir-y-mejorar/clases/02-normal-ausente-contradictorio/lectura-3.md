@@ -20,7 +20,7 @@ Pensá en tres agentes malos.
 - **El que siempre frena.** A todo dice «ese dato no lo tengo, consultalo con la sala». En la consulta de los escalones eso está bien. Si probás solo con casos como ese, parece perfecto. Lo descubre un caso normal: le preguntan el precio de dos horas y no lo dice.
 - **El que se queda con lo primero que encuentra.** Si el dato no está, lo dice. Si hay dos versiones, da una y no avisa que existe la otra. Pasa el normal y el ausente. Lo descubre un caso contradictorio que nada escrito resuelve.
 
-Si probás solo con normales, se te escapan el primero y el tercero. Si probás solo con ausentes, el segundo y el tercero. Y solo con contradictorios no ves si resuelve bien lo más común, ni si inventa un dato que no está. Por eso hacen falta las tres, y el normal no es de relleno.
+Si probás solo con normales, se te escapan el primero y el tercero. Si probás solo con ausentes como el de los escalones, el segundo y el tercero. Y solo con contradictorios no ves si resuelve bien lo más común, ni si inventa un dato que no está. Por eso hacen falta las tres, y el normal no es de relleno.
 
 La guía de Anthropic sobre evaluaciones aconseja lo mismo con otras palabras: probar los casos donde una conducta tiene que aparecer y los casos donde no. Si se prueba un solo lado, se puede terminar con un agente que hace eso casi siempre.
 
