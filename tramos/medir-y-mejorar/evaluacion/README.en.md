@@ -1,5 +1,5 @@
 ---
-original: 8b41d00ee519
+original: 29a71bc4d3ef
 ---
 # Assessment for “Measuring and improving”
 
@@ -28,7 +28,7 @@ Allow up to an hour per case, comparing included. It is an estimate we have not 
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. That case has no “To compare” section: check each box against the facts of the case and, if you can, ask someone else to mark it with you.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. For that case, whether someone else changed it or it is a task of your own, “To compare” does not apply: compare each box with the facts of the case and, if you can, ask someone else to tick it with you.
 
 In this stage, the facts that decide are what each paper says, which one applies if they do not match and what each error costs. The new data is version 2’s answers. If you use a task of your own, pick one that repeats, with four requests like those in the cases: one normal, one with missing information, one contradictory that something written settles and another that nothing settles. Read “pile” as answering and “shelf” as saying what is missing or what does not match. The small test is running both versions, three rounds each. If you are not using an agent, play the one who answers yourself, on another day and following each version to the letter, and note that it is a weaker test.
 
