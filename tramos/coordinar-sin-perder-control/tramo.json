@@ -25,7 +25,8 @@
     },
     {
       "numero": 2,
-      "titulo": "Uno hace, otro revisa"
+      "titulo": "Uno hace, otro revisa",
+      "carpeta": "02-uno-hace-otro-revisa"
     },
     {
       "numero": 3,

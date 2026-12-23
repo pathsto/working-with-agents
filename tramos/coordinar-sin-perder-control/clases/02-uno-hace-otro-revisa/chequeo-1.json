@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una distribuidora le mandó a una dietética su lista de precios. Un agente armó con ella el cartel de precios del local, según lo que le pediste, y agregó un texto que explica por qué quedó bien. Otro agente lo va a revisar antes de que lo imprimas. ¿Qué le pasás?",
+      "opciones": [
+        "El cartel y el texto que lo explica, para que entienda cómo se hizo antes de opinar",
+        "El cartel, lo que habías pedido y la lista de la distribuidora, y me guardo el texto que lo explica",
+        "El cartel solo, sin nada más y sin decirle quién lo hizo, para que lo mire con ojos nuevos y nada lo condicione"
+      ],
+      "correcta": 1,
+      "explicacion": "Para encontrar un precio mal copiado hay que tener la lista, y para ver si falta un producto hay que tener el pedido. Con el cartel y su explicación, quien revisa solo puede ver si las dos cosas coinciden entre sí, y las escribió el mismo agente. La tercera acierta en no condicionarlo y se pasa: sin la lista, un precio equivocado se lee igual que uno correcto. Si te quedó la duda de que la explicación traiga algo útil, leela vos: si hay un dato, comprobalo y pasáselo con su origen."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente armó el plano de mesas para una cena a partir de la planilla del salón, que dice 12 mesas. Puso 10 y explicó: «Puse 10 porque Marta, del salón, avisó hoy que dos están rotas. El plano quedó muy bien aprovechado». Todavía no lo revisó nadie. ¿Qué hacés con esa explicación?",
+      "opciones": [
+        "No la uso: es de quien hizo el plano, y quien revisa tiene que mirar solo la planilla",
+        "Se la paso entera a quien revisa, porque sin ella va a marcar las 10 mesas como un error",
+        "Le pregunto a Marta y, si es así, le paso a quien revisa ese dato con su origen, sin el resto"
+      ],
+      "correcta": 2,
+      "explicacion": "La explicación mezcla dos cosas: un dato que la planilla no tiene y un elogio al propio trabajo. El dato hace falta. Sin él, quien revisa va a marcar 10 donde la planilla dice 12, y con lo que recibió va a tener razón. Pero hasta que Marta lo confirme es algo que dijo un agente. Pasarla entera es lo más cómodo, y le llega como cierto lo que nadie comprobó, junto con la conclusión de que quedó bien."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente resumió en una página las reglas de una pileta municipal para el grupo de padres. Las reglas ocupan seis páginas. Le habías pedido que contara horarios, qué hay que llevar y desde qué edad se puede entrar sin un adulto. Otro agente va a revisar el resumen. Escribí su encargo con las cuatro partes.",
+      "respuesta_modelo": "Qué tiene que lograr: encontrar en qué se aparta el resumen de las reglas o de lo que pedí, antes de que llegue a los padres. Con qué: mi pedido, las seis páginas de reglas y el resumen. Hasta dónde: señala; no reescribe, no manda nada al grupo y no opina sobre el estilo. Qué devuelve: por cada problema, qué frase del resumen o qué falta, contra qué línea de las reglas o de mi pedido, y qué le puede pasar a una familia. Al final, qué comparó y qué no pudo comprobar. Si no encontró nada, que lo diga así.",
+      "explicacion": "Lo que más se olvida es pasarle tu pedido. Con las reglas y el resumen puede ver si cada frase es cierta, pero no que falta la edad, porque no sabe que la habías pedido. Lo segundo es el límite: si también corrige, te llega un texto nuevo que nadie revisó. «Fijate si está bien» deja todo eso librado a lo que el agente suponga. Si agregaste tu lista de chequeo, mejor."
+    }
+  ]
+}

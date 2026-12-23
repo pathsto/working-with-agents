@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Para un festival de barrio, un agente armó la lista de bandas con sus horarios y otro, la lista de equipos. Cada lista coincide con su planilla. A las 20 tocan dos bandas, una en cada escenario, y las dos necesitan la única consola de sonido. ¿Quién se equivocó? ¿Qué tiene que hacer el agente que coordina?",
+      "respuesta_modelo": "Ninguno de los dos se equivocó: cada lista es fiel a su planilla. El problema aparece al juntarlas. Quien coordina no elige qué banda se mueve ni alquila otra consola. Me muestra los dos horarios y el dato de la consola, con la planilla de donde sale cada uno, y espera a que decida quien organiza el festival.",
+      "explicacion": "Dos partes bien hechas pueden dar un conjunto que no funciona. El error más probable es pedirles a los dos que revisen su lista: van a contestar que está bien, y es cierto. El otro es que quien coordina corra una banda por su cuenta. Mover un horario es elegir, y esa elección es de quien organiza. En esta clase también vas a ver dos respuestas que coinciden y un problema que ninguna de las dos muestra."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un vivero manda todos los meses una hoja con los cuidados de temporada, hecha a partir de sus fichas. La de octubre salió sin avisar que un fertilizante se dejó de vender. La ficha lo decía. La lista de chequeo tiene un solo paso: «Por cada frase de la hoja, copiá la oración de la ficha que la apoya». Se hizo completo, y no marcó nada. ¿Qué le falta a la lista?",
+      "opciones": [
+        "Un paso que vaya de la ficha a la hoja: por cada aviso de la ficha, copiar la frase que lo cuenta",
+        "Hacer el mismo paso dos veces, o que lo haga otra persona, para que no se escape ninguna frase",
+        "Cambiar el paso por «comprobar que la hoja esté completa», que es lo que falló en octubre"
+      ],
+      "correcta": 0,
+      "explicacion": "El paso arranca siempre en una frase de la hoja. Lo que la hoja no menciona no tiene frase, así que ese paso no lo puede encontrar, aunque lo hagan diez personas. Hay que ir al revés. La tercera opción es la más tentadora porque nombra el problema, pero no dice dónde mirar ni qué anotar: cualquiera puede contestar que sí."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le encargaste a un agente el cartel de una feria de platos y pusiste como condición de terminado: «que se entienda bien». Tu hermana lo lee y dice que sí. Tu vecino dice que no, porque no encontró hasta qué hora es. ¿Qué cambiás?",
+      "opciones": [
+        "Le muestro el cartel a otra persona más, y me quedo con lo que diga la mayoría",
+        "La condición: que diga el día, el lugar, la hora de apertura y la de cierre",
+        "La condición: que lo entienda cualquier persona del barrio que lo lea una vez"
+      ],
+      "correcta": 1,
+      "explicacion": "Los dos contestaron con sinceridad, y cada uno entendió otra cosa por «bien». Con la lista de datos, los dos miran lo mismo y contestan igual: la hora de cierre está o no está. Sumar lectores da más opiniones sobre una condición que sigue sin decir qué mirar. La tercera parece más precisa, pero para contestarla habría que preguntarle a todo el barrio."
+    }
+  ]
+}

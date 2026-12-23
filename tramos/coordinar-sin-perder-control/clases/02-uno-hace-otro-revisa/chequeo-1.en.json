@@ -1,0 +1,28 @@
+{
+  "original": "667078ebe881",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A distributor sent a health food shop its price list. An agent used it to make the shop’s price poster, following what you asked for, and added a text that explains why it came out well. Another agent is going to review it before you print it. What do you pass to it?",
+      "opciones": [
+        "The poster and the text that explains it, so that it understands how it was made before giving an opinion",
+        "The poster, what you had asked for and the distributor’s list, and I keep back the text that explains it",
+        "The poster alone, with nothing else and without saying who made it, so that it looks with fresh eyes and nothing influences it"
+      ],
+      "explicacion": "To find a price copied wrongly you need the list, and to see whether a product is missing you need the request. With the poster and its explanation, the reviewer can only see whether the two match each other, and the same agent wrote both. The third is right about not influencing it and goes too far: without the list, a wrong price reads just like a right one. If you were left wondering whether the explanation has something useful, read it yourself: if there is a piece of data, check it and pass it on, saying where it came from."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. An agent made the table plan for a dinner from the venue’s spreadsheet, which says 12 tables. It put 10 and explained: “I put 10 because Marta, from the venue, said today that two are broken. The plan makes very good use of the space”. Nobody has reviewed it yet. What do you do with that explanation?",
+      "opciones": [
+        "I do not use it: it comes from the maker of the plan, and the reviewer has to look only at the spreadsheet",
+        "I pass it whole to the reviewer, because without it the 10 tables are going to be flagged as a mistake",
+        "I ask Marta and, if it is so, I pass the reviewer that fact and where it came from, without the rest"
+      ],
+      "explicacion": "The explanation mixes two things: a fact the spreadsheet does not have and praise for its own work. The fact is needed. Without it, the reviewer is going to flag 10 where the spreadsheet says 12, and with what it received it is going to be right. But until Marta confirms it, it is something an agent said. Passing it whole is the easiest, and what nobody checked arrives as if it were certain, together with the conclusion that it came out well."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. An agent summarised on one page the rules of a public swimming pool for the parents’ group. The rules take up six pages. You had asked it to give the opening times, what to bring and from what age you can go in without an adult. Another agent is going to review the summary. Write its brief with the four parts.",
+      "respuesta_modelo": "What it has to achieve: find where the summary departs from the rules or from what I asked for, before it reaches the parents. With what: my request, the six pages of rules and the summary. How far: it points things out; it does not rewrite, does not send anything to the group and gives no opinion on style. What it returns: for each problem, which sentence of the summary or what is missing, against which line of the rules or of my request, and what can happen to a family. At the end, what it compared and what it could not check. If it found nothing, it should say so.",
+      "explicacion": "What gets forgotten most is passing on your request. With the rules and the summary it can see whether each sentence is true, but not that the age is missing, because it does not know you had asked for it. The second is the limit: if it also corrects, you get a new text that nobody reviewed. “See whether it is all right” leaves all of that to whatever the agent assumes. If you added your checklist, even better."
+    }
+  }
+}

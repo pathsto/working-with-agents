@@ -1,0 +1,90 @@
+{
+  "original": "b8516ae1e9a5",
+  "titulo": "One does, another reviews",
+  "objetivos": [
+    "Choose which pieces the reviewer receives and write its brief",
+    "Classify each observation as a fault, does not hold or a suggestion, with the line that decides it",
+    "Settle a disagreement with the brief and the source, or pass it to whoever can decide",
+    "Explain what it shows and does not show that the maker and the reviewer agree",
+    "Decide what the person who answers compares, and when a review has nothing to compare against"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: writing a brief with what it has to achieve, with what, how far and what it returns, and separating doing a part from answering for the result.",
+    "From the Reviewing and verifying stage: comparing each sentence with its source and also going from the source to the text to see what is missing."
+  ],
+  "entender": [
+    "What the reviewer receives, and why the maker’s explanation is kept back until the end.",
+    "Why an observation is checked too: it can be a fault, not hold or be a suggestion.",
+    "Why two agents that agree can be wrong in the same way, and what the person who answers still looks at."
+  ],
+  "construir": {
+    "que": "The reviewer’s brief for a piece of work of yours: what it receives and what it does not, what it compares against, what it returns, what you do if they disagree and what you compare yourself.",
+    "comprobar": "Give another person your brief and the pieces, without explaining anything, with a mistake you put in the result. See whether what they return says where it is, against which line and what changes, and whether you can check it without asking them. If they do not find it, it does not mean that your brief is bad: see whether they had what they needed to find it. Also compare your table of the contest with the solution."
+  },
+  "bibliografia": {
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. The name evaluator-optimizer and the condition of having clear criteria for evaluating come from here. Read only that part."
+    },
+    "cc-practicas": {
+      "para_que": "In English, with an edition in Spanish. The warning that a reviewer asked for problems always finds something comes from here. It is a guide for programming: look for the part on reviewing against what was asked for."
+    },
+    "sesgo-revision": {
+      "para_que": "In English, only available in that language. How much a review changes when the request states that there are no flaws comes from here. The abstract and table II are enough; the rest is for people who program."
+    },
+    "adulacion": {
+      "para_que": "In English, only available in that language. That an assistant’s comments change depending on whether the person says they like the text comes from here. Read section 3.1 and figure 1."
+    },
+    "sobrecorreccion": {
+      "para_que": "In English, only available in that language. The percentages of correct programs that a model rejected come from here. Look at table 2 and the section on the limits of the study."
+    },
+    "errores-correlacionados": {
+      "para_que": "In English, only available in that language. That two models that fail the same question tend to choose the same wrong answer comes from here. The abstract and the introduction are enough."
+    },
+    "autocorreccion": {
+      "para_que": "In English, only available in that language. It adds the case the class does not cover: what happens when the same model is asked to review its own answer without being given anything new. The models are from 2023."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The instruments sheet (10 min)",
+      "texto": "Fictional case. A neighbourhood music school lends instruments and you are in charge of the sheet that explains it to the families. The rules are in regulations decided by the school’s committee. An agent wrote the sheet from those regulations and your brief, and added an explanation of why it came out well. You are thinking of giving the sheet to another agent to review. On paper, write what you would pass to that second agent and what you would not, and what you would ask it to return. Then write what you would do in two cases: if the second says there is a mistake and the first says there is not, and if both say that everything is right. Also note who replies to a family if the sheet goes out with a mistake. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of what came before (7 min)"
+    },
+    "lectura": {
+      "titulo": "What the reviewer receives (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The prices, the tables and the pool (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "What it returns, and what you do with it (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The price, the windows and the bikes (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "When they disagree, and when they agree (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The agreement, the date and the string (8 min)"
+    },
+    "practica": {
+      "titulo": "The contest: before the review (30 min)"
+    },
+    "practica-2": {
+      "titulo": "The contest: the review and after (70 min)"
+    },
+    "error": {
+      "titulo": "The notes for the next review (20 min)",
+      "pista": "For each note, ask yourself what was opened and what it was compared with before accepting something as right."
+    },
+    "final": {
+      "titulo": "New cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (20 min)"
+    }
+  }
+}

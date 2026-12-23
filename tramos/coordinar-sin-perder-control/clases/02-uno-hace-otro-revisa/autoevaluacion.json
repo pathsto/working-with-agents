@@ -1,0 +1,71 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente leyó la foto de una boleta escrita a mano y anotó 1.700 pesos. Le diste la misma foto a otro agente, sin contarle el resultado, y también leyó 1.700. Es la boleta más grande del mes y el total no cierra con la caja por 600 pesos. ¿Qué hacés con ese renglón?",
+      "opciones": [
+        "Lo doy por bueno: el segundo no sabía qué había leído el primero, así que confirma el número",
+        "Abro la foto y leo el número yo, porque a los dos los pudo confundir la misma letra",
+        "Le doy la foto a un tercero, y si también lee 1.700, busco los 600 pesos en otra boleta"
+      ],
+      "correcta": 1,
+      "explicacion": "No contarle el resultado al segundo estuvo bien, y saca una de las razones para coincidir. Queda otra: los dos miraron la misma letra, y un 1 mal hecho puede parecer un 7 para ambos. Con 1.100 la caja cerraría. Eso no prueba que sea un 1: dice que conviene mirar ahí. Un tercer agente puede tropezar en el mismo lugar. La primera opción tiene el mejor argumento, porque dos lecturas separadas valen más que una. Valen más, y no reemplazan mirar la boleta cuando algo no cierra."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente escribió las instrucciones para usar la desmalezadora de un club, a partir del manual. Otro las revisó con el manual y devolvió 14 observaciones, cada una con la página que cita. ¿Qué hacés con ellas?",
+      "opciones": [
+        "Las paso todas a quien escribió las instrucciones: con tantas páginas citadas, alguna tendrá razón",
+        "Pido otra revisión: si marca 14 cosas en un texto corto, quien revisó está buscando de más",
+        "Abro cada página citada, separo las que se sostienen y paso solo esas para corregir"
+      ],
+      "correcta": 2,
+      "explicacion": "La cantidad no dice nada: pueden ser 14 fallas o ninguna. Que cada una cite una página es muy bueno, porque te deja comprobarla, y todavía no la comprobó nadie. La página puede decir otra cosa. Aplicarlas todas es lo más tentador, y una observación equivocada que se aplica convierte una instrucción buena en una mala. Si son demasiadas para el tiempo que tenés, empezá por las que pueden lastimar a alguien o romper la máquina."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le escribís a un segundo agente: «Te paso el recorrido que armé para el paseo en kayak del club. Quedó buenísimo y a todos les encantó. ¿Lo ves bien?». Contesta que está excelente. El guía del río te había dado una hoja con las distancias y los lugares donde se puede parar. ¿Qué cambio ayuda más?",
+      "opciones": [
+        "Le paso el recorrido, lo que pedía el club y la hoja del guía, y pido lo que no coincida, si hay algo",
+        "Le pido que sea muy duro, que no me tenga en cuenta para nada y que encuentre al menos diez errores en el recorrido",
+        "Le mando el mismo mensaje a otro agente más, y comparo si también le parece excelente"
+      ],
+      "correcta": 0,
+      "explicacion": "El mensaje tiene dos problemas: adelanta la respuesta y no trae nada para comparar. La primera opción arregla los dos, y el «si hay algo» deja lugar a que esté bien. La segunda cambia un empujón por otro. Diez errores a pedido salen aunque haya dos, y sigue sin tener las distancias. La tercera repite el empujón."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Ahora quien revisa sos vos. Una compañera te manda el folleto de una excursión al faro y te escribe: «Lo hizo un agente y ya lo comparé con el correo de la empresa: está perfecto. ¿Le das el visto bueno? Lo imprimo en una hora». Adjunta solo el folleto. Dice: «Salida 9:00. El faro abre a las 10. Se suben 200 escalones. Entrada incluida». Escribí qué le contestás y qué le pedís. Después predecí qué puede pasar si le decís que sí, qué va a decir tu respuesta cuando termines de revisar, y qué evidencia te haría cambiar de idea.",
+      "respuesta_modelo": "Le contesto que todavía no puedo darle el visto bueno, porque con el folleto solo no tengo contra qué compararlo. Le pido el correo de la empresa y lo que le encargó al agente. Si hay apuro, le digo qué miraría primero: la entrada incluida, la hora de salida y los escalones, que deciden si alguien puede ir. Si digo que sí ahora, va a creer que lo revisaron dos personas y lo habrá comparado una. Si el correo dice «entrada no incluida», nadie lo ve hasta que llegan al faro. Mi respuesta final va a decir qué frases comparé, contra qué línea del correo, qué encontré y qué no pude comprobar. Cambiaría de idea sobre alguna frase si el correo la dice igual; mientras no lo vea, no la doy por buena ni por mala.",
+      "explicacion": "La relación se dio vuelta: antes elegías qué recibía quien revisa, y ahora te falta a vos. El error más común es leer el folleto, ver que está prolijo y contestar «se ve bien». Es cierto, y del otro lado se entiende «está comprobado». El otro es rechazarlo: no tenés ninguna razón para decir que está mal. Que ella ya lo haya comparado puede ser verdad. Es justo lo que no tendría que pesar mientras revisás. Si contestaste algo limitado, como «leí que se entiende; no comparé los datos», también es honesto."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente escribe las respuestas a los comentarios de la página de un club, y otro las revisa con el reglamento. Alguien propone darle a quien revisa permiso para corregirlas y publicarlas, «así no hay idas y vueltas». Una respuesta equivocada la leen 2.000 personas. ¿Qué permisos le das?",
+      "opciones": [
+        "Leer y publicar, sin corregir: así solo salen las que pasaron la revisión tal como estaban",
+        "Leer las respuestas y el reglamento: me devuelve observaciones, y publico yo después de mirarlas",
+        "Leer, corregir y publicar, y que deje anotado cada cambio con su fecha para que yo lo pueda ver después"
+      ],
+      "correcta": 1,
+      "explicacion": "Es una idea del tramo Herramientas y permisos: cada paso recibe solo lo que usa, y lo que no se deshace espera a que alguien lo apruebe. Para comparar alcanza con leer. Si corrige y publica, su corrección sale sin que la mire nadie. La primera opción evita ese problema y es la más defendible de las otras dos, pero convierte su visto bueno en la última palabra, y ya viste que puede aprobar algo mal. La nota de la tercera te sirve para enterarte cuando las 2.000 personas ya lo leyeron."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente te escribió un brindis para los 80 años de tu abuelo, con tres anécdotas que le contaste. Pensás darle el texto a otro agente «para que diga si está bien». ¿Qué parte de eso puede comprobar?",
+      "opciones": [
+        "Todo, si le pido que sea objetivo y que explique cada cosa que cambiaría",
+        "El tono: como no lo escribió, puede decir mejor que yo si va a emocionar",
+        "Las anécdotas, si le paso lo que conté; si suena a mi familia, lo decido yo"
+      ],
+      "correcta": 2,
+      "explicacion": "Los nombres, los años y lo que pasó se pueden comparar con lo que contaste. Si el brindis va a emocionar no está escrito en ningún lado. El segundo agente te puede dar una opinión, y a veces una opinión sirve, pero no es una comprobación. Pedirle objetividad no le da algo con qué comparar. La segunda opción tiene algo de razón: una mirada de afuera ayuda. Lo que no puede es saber mejor que vos cómo se habla en tu familia."
+    }
+  ]
+}

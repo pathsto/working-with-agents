@@ -1,0 +1,55 @@
+{
+  "original": "df0e5a551656",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. An agent read the photo of a handwritten receipt and noted 1,700 pesos. You gave the same photo to another agent, without telling it the result, and it also read 1,700. It is the largest receipt of the month and the total does not match the cash by 600 pesos. What do you do with that line?",
+      "opciones": [
+        "I accept it as right: the second did not know what the first had read, so it confirms the number",
+        "I open the photo and read the number myself, because the same handwriting may have misled both",
+        "I give the photo to a third one, and if it also reads 1,700, I look for the 600 pesos in another receipt"
+      ],
+      "explicacion": "Not telling the second one the result was right, and it removes one of the reasons for agreeing. Another is left: both looked at the same handwriting, and a badly written 1 can look like a 7 to both. With 1,100 the cash would match. That does not prove that it is a 1: it says that it is worth looking there. A third agent may trip in the same place. The first option has the best argument, because two separate readings are worth more than one. They are worth more, and they do not replace looking at the receipt when something does not add up."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. An agent wrote the instructions for using a club’s brush cutter, based on the manual. Another reviewed them with the manual and returned 14 observations, each one with the page it cites. What do you do with them?",
+      "opciones": [
+        "I pass them all to the writer of the instructions: with so many pages cited, some of them must be right",
+        "I ask for another review: if it flags 14 things in a short text, the reviewer is looking too hard",
+        "I open each page cited, separate the ones that hold up and pass on only those to be corrected"
+      ],
+      "explicacion": "The number says nothing: they may be 14 faults or none. That each one cites a page is very good, because it lets you check it, and nobody has checked it yet. The page may say something else. Applying them all is the most tempting, and a wrong observation that is applied turns a good instruction into a bad one. If there are too many for the time you have, start with the ones that can injure someone or break the machine."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. You write to a second agent: “Here is the route I put together for the club’s kayak trip. It came out great and everyone loved it. Does it look good to you?”. It answers that it is excellent. The river guide had given you a sheet with the distances and the places where you can stop. What change helps most?",
+      "opciones": [
+        "I pass it the route, what the club asked for and the guide’s sheet, and ask for what does not match, if anything",
+        "I ask it to be very tough, not to take me into account at all and to find at least ten mistakes in the route",
+        "I send the same message to one more agent, and compare whether it also finds it excellent"
+      ],
+      "explicacion": "The message has two problems: it gives the answer in advance and brings nothing to compare with. The first option fixes both, and the “if anything” leaves room for it to be right. The second swaps one push for another. Ten mistakes on request come out even if there are two, and it still does not have the distances. The third repeats the push."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Now the reviewer is you. A colleague sends you the leaflet for a trip to the lighthouse and writes: “An agent made it and I have already compared it with the company’s email: it is perfect. Do you approve it? I am printing it in an hour”. She attaches only the leaflet. It says: “Departure 9:00. The lighthouse opens at 10:00. There are 200 steps to climb. Admission included”. Write what you answer and what you ask for. Then predict what can happen if you say yes, what your answer is going to say when you finish reviewing, and what evidence would change your mind.",
+      "respuesta_modelo": "I answer that I cannot approve it yet, because with the leaflet alone I have nothing to compare it against. I ask for the company’s email and what she asked the agent for. If there is a rush, I say what I would look at first: the admission included, the departure time and the steps, which decide whether someone can go. If I say yes now, she is going to believe that two people reviewed it when one compared it. If the email says “admission not included”, nobody sees it until they get to the lighthouse. My final answer is going to say which sentences I compared, against which line of the email, what I found and what I could not check. I would change my mind about a sentence if the email says the same; until I see it, I do not call it right or wrong.",
+      "explicacion": "The relationship was turned around: before, you chose what the reviewer received, and now you are the one missing it. The most common mistake is reading the leaflet, seeing that it is tidy and answering “it looks good”. It is true, and on the other side it is understood as “it has been checked”. The other is rejecting it: you have no reason to say that it is wrong. That she has already compared it may be true. It is exactly what should not carry weight while you review. If you answered something limited, such as “I read it and it is easy to follow; I did not compare the data”, that is honest too."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. One agent writes the replies to the comments on a club’s page, and another reviews them with the regulations. Someone suggests giving the reviewer permission to correct and publish them, “so there is no back-and-forth”. A wrong reply is read by 2,000 people. What permissions do you give it?",
+      "opciones": [
+        "Read and publish, without correcting: that way only the ones that passed the review go out, just as they were",
+        "Read the replies and the regulations: it returns observations to me, and I publish after looking at them",
+        "Read, correct and publish, and have it keep a note of each change with its date so that I can see it afterwards"
+      ],
+      "explicacion": "It is an idea from the Tools and permissions stage: each step receives only what it uses, and what cannot be undone waits for someone to approve it. Reading is enough for comparing. If it corrects and publishes, its correction goes out without anyone looking at it. The first option avoids that problem and is the more defensible of the other two, but it turns its approval into the last word, and you have already seen that it can approve something wrong. The note in the third helps you find out when the 2,000 people have already read it."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. An agent wrote you a toast for your grandfather’s 80th birthday, with three anecdotes you told it. You are thinking of giving the text to another agent “so that it says whether it is good”. What part of that can it check?",
+      "opciones": [
+        "All of it, if I ask it to be objective and to explain each thing it would change",
+        "The tone: since it did not write it, it can tell better than me whether it will move people",
+        "The anecdotes, if I pass it what I told; whether it sounds like my family, I decide"
+      ],
+      "explicacion": "The names, the years and what happened can be compared with what you told. Whether the toast is going to move people is not written anywhere. The second agent can give you an opinion, and sometimes an opinion is useful, but it is not a check. Asking it for objectivity does not give it something to compare against. The second option has a point: an outside look helps. What it cannot do is know better than you how your family talks."
+    }
+  }
+}
