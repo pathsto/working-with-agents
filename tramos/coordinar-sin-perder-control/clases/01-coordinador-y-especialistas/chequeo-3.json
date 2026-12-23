@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la kermés, el «listo». Quien coordina escribe: «La hoja está lista. Los tres agentes confirmaron su parte. ¿La mando a las 180 familias?». ¿Qué contestaste?",
+      "opciones": [
+        "Que sí: cada parte la confirmó quien la hizo, que es quien mejor la conoce",
+        "Que todavía no: quiero ver la hoja, las tres partes y qué resolvió por su cuenta",
+        "Que todavía no: que les pida a los tres que confirmen otra vez, renglón por renglón"
+      ],
+      "correcta": 1,
+      "explicacion": "Vas a responder por la hoja, y todavía no la viste. Las tres confirmaciones pueden ser ciertas y la hoja estar mal, porque ninguno de los tres la vio entera. Pedir que confirmen de nuevo parece más cuidadoso, y repite la misma mirada: cada uno sobre su parte. Lo que pasa al juntar queda afuera las dos veces."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la kermés, la torta. La carpeta dice 600 pesos, la parte de Comida dice 3 fichas y la hoja dice 2 fichas. Cada ficha vale 200 pesos. ¿Dónde entró el error y qué se arregla?",
+      "opciones": [
+        "Al juntar: se corrige la hoja, y se comparan con las partes los otros precios que pasaron por el mismo paso",
+        "En la parte de Comida: se le devuelve para que calcule otra vez los tres precios a partir de la carpeta",
+        "En el encargo: hay que volver a escribirlo, porque no quedó claro cuánto vale cada ficha"
+      ],
+      "correcta": 0,
+      "explicacion": "Se va hacia atrás. 600 dividido 200 son 3, así que la parte está bien y la hoja no: el error entró entre las dos. El error más probable es devolvérselo a Comida, porque el precio es de comida. Va a calcular de nuevo, va a decir 3, y la hoja puede seguir diciendo 2. El encargo también estaba bien: con él, Comida llegó al número correcto. Conviene mirar los otros precios porque pasaron por el mismo paso."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la kermés, la carta. Son doce renglones, tiene que sonar cálida y proponen que un agente escriba el saludo, otro el agradecimiento y otro la despedida. ¿La repartís? Usá la prueba de la lectura y decí qué te haría cambiar de idea.",
+      "respuesta_modelo": "No. No puedo escribir el encargo de la despedida sin saber qué dice el agradecimiento ni en qué tono está, y lo mismo al revés. Las tres partes se necesitan todo el tiempo, y juntarlas sería volver a escribir la carta. La escribe uno solo, sea la directora, yo o un agente, y ella la lee antes de firmarla. Cambiaría de idea si hubiera una parte que se puede describir sola. Por ejemplo, si la carta tuviera que decir cuánto se juntó y qué se va a comprar, otro puede averiguar esos dos datos antes, y se los paso a quien escribe.",
+      "explicacion": "El reparto propuesto sigue la forma de la carta, no el trabajo. Que un texto tenga tres partes no quiere decir que se puedan hacer por separado. El error más común es contestar que sí porque «así es más rápido», sin mirar qué queda por hacer al juntar. Si propusiste que uno busque los datos y otro escriba, también está bien: eso pasa la prueba, porque van en orden."
+    }
+  ]
+}

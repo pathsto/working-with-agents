@@ -1,0 +1,142 @@
+{
+  "id": "coordinar-sin-perder-control/01",
+  "titulo": "Coordinador y especialistas",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo Pedir trabajo claro: escribir un encargo con lo que quien recibe no sabe, y decir qué hacer cuando falta un dato.",
+    "Del tramo Revisar y verificar: comparar una cifra con su fuente y mirar de qué es, no solo si está.",
+    "Del tramo Herramientas y permisos: dar solo los permisos que un paso usa, y aprobar lo que no se deshace después de mirarlo."
+  ],
+  "entender": [
+    "Qué recibe y qué devuelve cada uno cuando alguien coordina y otros hacen una parte, y por qué un especialista solo sabe lo que le pasaron.",
+    "Por qué las partes pueden estar bien una por una y el resultado mal, y qué se puede ver solo al juntarlas.",
+    "Por qué repartir el trabajo no cambia quién responde por el resultado, y cuándo una tarea no se puede repartir."
+  ],
+  "construir": {
+    "que": "El reparto de una tarea tuya: lo común a todas las partes, el encargo de cada una con sus cuatro cosas, qué se mira al juntar y quién responde por el resultado. O la razón para no repartirla, y el reparto de otra.",
+    "comprobar": "Dale a otra persona uno de tus encargos, sin explicarle nada, y pedile que diga qué le toca, qué no le toca y qué tiene que devolver. Si te pregunta algo que vos sabías, faltaba en el encargo. Después tomá el resultado que hace falta y señalá quién tiene a cargo cada cosa: si algo no tiene a nadie, o lo tienen dos, el reparto está mal hecho aunque cada parte esté bien escrita. Contrastá además tu tabla de los campings con la solución."
+  },
+  "objetivos": [
+    "Escribir el encargo de un especialista con cuatro cosas: qué tiene que lograr, con qué, hasta dónde y qué devuelve",
+    "Juntar las partes con cuatro preguntas: si falta algo, si algo está dos veces, si hablan igual y si se contradicen",
+    "Decidir qué resuelve quien coordina, qué vuelve al especialista y qué tiene que decidir otra persona",
+    "Señalar dónde entró un error y quién responde por el resultado",
+    "Decidir si una tarea se reparte, va en orden o la hace uno solo"
+  ],
+  "requiere": [
+    "herramientas-y-permisos/02"
+  ],
+  "minutos": 215,
+  "bibliografia": [
+    {
+      "ref": "a2-multiagente",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen las cuatro cosas que necesita cada especialista, el relato de los agentes que repitieron el trabajo de otros y los casos en que no conviene repartir. Alcanza con el comienzo y con la parte sobre enseñarle a delegar a quien coordina; el resto es para quien programa."
+    },
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen el nombre orchestrator-workers y la descripción de quien divide, delega y une los resultados. Leé solo esa parte."
+    },
+    {
+      "ref": "o1-guia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen el nombre manager para quien coordina y el consejo de aprovechar primero un solo agente. Leé la parte sobre cuándo conviene sumar agentes."
+    },
+    {
+      "ref": "openrn-delegar",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la diferencia entre ser responsable de hacer una tarea y responder por el resultado. Es un manual de enfermería: tomá esa idea, no las reglas de esa profesión."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La hoja de la kermés (10 min)",
+      "texto": "Caso propio y ficticio. Trabajás en la secretaría de una escuela de barrio y estás a cargo de la kermés del sábado 15, de 14 a 18. Hay que mandarles una hoja a las 180 familias. La información está en tres carpetas, que lleva gente distinta: la comida con sus precios en pesos, los juegos con sus precios en fichas y el programa con los horarios. Vos sabés, además, que todos los precios tienen que ir en fichas, que cada ficha vale 200 pesos y que, si llueve, pasa al sábado 22. Un agente va a coordinar a otros tres, uno por carpeta. Cada uno ve solo su carpeta y lo que le escriban. Escribí en un papel qué le pasarías a cada uno de los tres, qué dejarías a cargo de quien coordina y qué no le dejarías decidir a ninguno de los cuatro. Anotá también qué mirarías en la hoja terminada antes de mandarla, y quién le contesta a una familia si hay un error. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de lo anterior (7 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Qué recibe cada uno (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "La merienda, el camping y las termas (8 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Qué devuelve cada uno y qué hace quien junta (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El patio, las bicis y la pintura (8 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Quién responde por el resultado (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El «listo», la torta y la carta (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Tres folletos y un campamento (85 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate qué recibió cada agente, qué se ve solo con las tres partes juntas y quién le contesta a una familia.",
+      "titulo": "El reparto de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (25 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (20 min)"
+    }
+  ]
+}

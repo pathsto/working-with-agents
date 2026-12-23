@@ -1,0 +1,79 @@
+{
+  "original": "8e1cf5da3cd9",
+  "titulo": "Coordinator and specialists",
+  "objetivos": [
+    "Write a specialist’s brief with four things: what it has to achieve, with what, how far and what it returns",
+    "Join the parts with four questions: whether anything is missing, whether anything is there twice, whether they use the same terms and units and whether they contradict each other",
+    "Decide what the coordinator resolves, what goes back to the specialist and what someone else has to decide",
+    "Point to where a mistake came in and who answers for the result",
+    "Decide whether a task is split, goes in order or is done by one alone"
+  ],
+  "saber_antes": [
+    "From the Asking for clear work stage: writing a brief with what the recipient does not know, and saying what to do when a piece of data is missing.",
+    "From the Reviewing and verifying stage: comparing a figure with its source and looking at what it is a figure of, not only whether it is there.",
+    "From the Tools and permissions stage: giving only the permissions a step uses, and approving what cannot be undone after looking at it."
+  ],
+  "entender": [
+    "What each one receives and returns when someone coordinates and others do a part, and why a specialist knows only what it was told.",
+    "Why the parts can be right one by one and the result wrong, and what can be seen only when joining them.",
+    "Why splitting the work does not change who answers for the result, and when a task cannot be split."
+  ],
+  "construir": {
+    "que": "The split of a task of yours: the common ground for all the parts, the brief for each one with its four things, what is looked at when joining and who answers for the result. Or the reason for not splitting it, and the split of another.",
+    "comprobar": "Give one of your briefs to another person, without explaining anything, and ask them to say what is theirs, what is not and what they have to return. If they ask you something you knew, it was missing from the brief. Then take the result that is needed and point to who is in charge of each thing: if something has nobody, or has two, the split is badly made even if each part is well written. Also compare your table of the campsites with the solution."
+  },
+  "bibliografia": {
+    "a2-multiagente": {
+      "para_que": "In English, only available in that language. The four things each specialist needs, the account of the agents that repeated others’ work and the cases where splitting is not a good fit come from here. The beginning and the part on teaching the coordinator to delegate are enough; the rest is for people who program."
+    },
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. The name orchestrator-workers and the description of the one that divides, delegates and joins the results come from here. Read only that part."
+    },
+    "o1-guia": {
+      "para_que": "In English, only available in that language. The name manager for the coordinator and the advice to make the most of a single agent first come from here. Read the part on when to add agents."
+    },
+    "openrn-delegar": {
+      "para_que": "In English, only available in that language. The difference between being responsible for doing a task and answering for the result comes from here. It is a nursing textbook: take that idea, not the rules of that profession."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The school fair sheet (10 min)",
+      "texto": "Fictional case. You work in the office of a neighbourhood school and you are in charge of the school fair on Saturday the 15th, from 14:00 to 18:00. A sheet has to be sent to the 180 families. The information is in three folders, kept by different people: the food with its prices in pesos, the games with their prices in tokens and the programme with the times. You also know that all prices have to go in tokens, that each token is worth 200 pesos and that, if it rains, it moves to Saturday the 22nd. An agent is going to coordinate three others, one per folder. Each one sees only its folder and what is written to it. On paper, write what you would pass to each of the three, what you would leave to the coordinator and what you would not let any of the four decide. Also note what you would look at on the finished sheet before sending it, and who replies to a family if there is a mistake. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of what came before (7 min)"
+    },
+    "lectura": {
+      "titulo": "What each one receives (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The afternoon tea, the campsite and the hot springs (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "What each one returns and what the one who joins does (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The yard, the bicycles and the paint (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "Who answers for the result (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The “done”, the cake and the letter (7 min)"
+    },
+    "practica": {
+      "titulo": "Three leaflets and a camp (85 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s split (20 min)",
+      "pista": "For each statement, ask yourself what each agent received, what can be seen only with the three parts together and who replies to a family."
+    },
+    "final": {
+      "titulo": "New cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (20 min)"
+    }
+  }
+}

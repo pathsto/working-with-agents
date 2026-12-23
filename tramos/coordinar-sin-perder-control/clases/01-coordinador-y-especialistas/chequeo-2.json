@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la kermés, las 16:30. El bingo y la danza están a la misma hora en el patio cubierto. ¿Qué tiene que hacer el agente que coordina?",
+      "opciones": [
+        "Mostrarte los dos renglones con la carpeta de cada uno, y esperar a que decidas cuál se mueve",
+        "Correr la danza a las 17, porque el patio está libre, y avisarte cuando la hoja ya esté mandada",
+        "Dejar los dos como están, porque cada uno coincide con su carpeta y las carpetas no se tocan"
+      ],
+      "correcta": 0,
+      "explicacion": "Ninguna carpeta dice cuál de las dos se mueve: hay que elegir, y la kermés está a tu cargo. Correr la danza parece resolverlo, pero quien coordina no sabe si el grupo puede a las 17 ni si Teo prefiere mover el bingo. Con la hoja ya mandada, tu decisión llega tarde. Si te propone las 17 como idea y espera, está muy bien. La tercera opción confunde dos cosas: que cada parte sea fiel a su carpeta no hace que las dos entren en el mismo patio."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club recibe un torneo y encarga una guía para quienes visitan: cómo llegar, dónde comer, el reglamento y dónde dejar las bicis. Quien coordina reparte los tres primeros temas entre tres agentes. Las tres partes vuelven bien hechas. ¿Cuál de estas revisiones encuentra lo que falta?",
+      "opciones": [
+        "Pedirle a cada agente que relea su parte y confirme si está completa",
+        "Leer la guía de corrido, como si fueras una visita, y ver si se entiende",
+        "Tomar el pedido del club y señalar en la guía dónde está cada cosa"
+      ],
+      "correcta": 2,
+      "explicacion": "El pedido tiene cuatro cosas y la guía, tres. Se ve al ponerlos uno al lado del otro. Cada agente va a contestar que su parte está completa, y va a ser verdad: las bicis no se las dieron a nadie. Leer de corrido sirve para otra cosa, saber si se entiende. Puede que extrañes las bicis, si justo vas en bici, pero un texto al que le falta un tema se puede leer sin tropiezos."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una cooperadora va a pintar un aula y pidió un plan con los materiales, los turnos y quién abre la escuela. Vuelven dos partes. Materiales: «Dos latas de pintura. La etiqueta dice que hay que esperar 4 horas entre una mano y la otra». Turnos: «Sábado: a las 9, primera mano, Lidia y Hugo; a las 11, segunda mano, Marta y Raúl». Coordinás vos y las personas de los turnos ya dijeron a qué hora pueden. Hacé las cuatro preguntas. ¿Qué encontrás y qué hacés con cada cosa?",
+      "respuesta_modelo": "¿Falta algo? Sí: quién abre la escuela. Lo pregunto en la cooperadora, porque ninguna de las dos partes lo tenía a cargo. ¿Algo está dos veces? No. ¿Hablan igual? Sí. ¿Se contradicen? Sí: entre las 9 y las 11 hay dos horas, y la pintura necesita cuatro. La primera mano no termina antes de las 9, así que la segunda no puede empezar antes de las 13. Eso lo dice la etiqueta y no se elige. Lo que hay que resolver es quién viene a esa hora: Marta y Raúl habían dicho a las 11. No los cambio por mi cuenta. Les pregunto si pueden a las 13 o más tarde y, si no, llevo a la cooperadora las opciones: buscar a otras personas o dar la segunda mano otro día.",
+      "explicacion": "El choque de las horas no está en ninguna parte por separado: quien hizo los turnos no tenía la etiqueta. El error más común es verlo y escribir «13, Marta y Raúl» sin preguntarles. La hora mínima sale de una fuente; la disponibilidad, no. El otro es no notar lo que falta, porque las dos partes están bien escritas. Si calculaste una hora posterior porque pintar también lleva tiempo, está mejor todavía. Si anotaste que en los materiales no hay pinceles ni rodillos, también es algo que falta: se le devuelve a quien hizo esa parte."
+    }
+  ]
+}

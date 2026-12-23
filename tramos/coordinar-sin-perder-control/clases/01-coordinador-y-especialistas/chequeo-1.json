@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le contás a un agente que organizás una merienda para 20 chicos y que tres son celíacos. Ese agente coordina a otros. A uno le escribe: «Armá el menú de una merienda para 20 chicos», y es lo único que ese otro recibe. El menú vuelve con tarta de harina de trigo para todos. ¿Qué hay que cambiar para que no vuelva a pasar?",
+      "opciones": [
+        "A quien hizo el menú: con ese mensaje tenía que darse cuenta de que había celíacos",
+        "El mensaje: lo que le contaste al primer agente tiene que llegarle a quien arma el menú",
+        "La cantidad de agentes: hace falta sumar uno que se ocupe solo de las alergias"
+      ],
+      "correcta": 1,
+      "explicacion": "El dato existía y llegó hasta quien coordina. Quien arma el menú recibió una línea que no lo decía. El error más probable es culpar a quien hizo la parte equivocada: podría haber preguntado, y ayudaría, pero nada en su mensaje le avisaba que faltaba algo. Sumar un agente no alcanza: si tampoco le pasan que hay celíacos, va a saber lo mismo que el otro. Había que seguir el dato y ver dónde se cortó."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un camping renueva su folleto cada temporada. Un agente escribe «las instalaciones» y otro «las actividades», y ninguno ve lo que hace el otro. Los dos contaron la pileta: uno con el horario, el otro con las clases de natación. ¿Qué cambiás en los encargos para la próxima temporada?",
+      "opciones": [
+        "Les agrego a los dos: «No repitan nada que ya esté en la otra parte del folleto»",
+        "Les pido a los dos que escriban más corto, así queda menos lugar para repetirse",
+        "Les digo a los dos que la pileta, con su horario y sus clases, es de «actividades»"
+      ],
+      "correcta": 2,
+      "explicacion": "La pileta podía ir en cualquiera de las dos partes, y nadie había dicho en cuál. Ahora tiene un solo lugar y los dos lo saben. También servía dársela a «instalaciones»: lo que importa es que esté decidido. La primera opción es la más tentadora porque nombra el problema, pero pide algo que no pueden cumplir: ninguno ve la otra parte. Escribir más corto cambia el largo, no el reparto."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un centro de jubilados va un día a las termas: 34 personas, salida a las 7 y vuelta a las 20. Coordinás vos. Ana se ocupa del micro y de las paradas en la ruta, con el desayuno incluido. Beto se ocupa de la comida allá. Sabés que hay parrilla, que cinco personas comen sin sal y que hay 4.000 pesos por persona para el almuerzo y la merienda. Escribí el encargo para Beto con las cuatro partes.",
+      "respuesta_modelo": "Qué tiene que lograr: que las 34 personas almuercen y merienden en las termas. Con qué: hay parrilla en el lugar; hay 4.000 pesos por persona para las dos comidas, 136.000 en total; cinco comen sin sal. Salimos a las 7 y volvemos a las 20. Hasta dónde: el almuerzo y la merienda. El desayuno y las paradas son de Ana. Si la plata no alcanza, me avisás antes de recortar algo. Qué devuelve: una lista con qué se come en cada comida, qué hay que comprar, cuánto cuesta en total y qué comen las cinco personas sin sal. Al final, lo que no pudiste averiguar.",
+      "explicacion": "Dos cosas se olvidan mucho. Una es el límite: sin «el desayuno es de Ana», puede que lo compren los dos o que no lo compre nadie. La otra es lo que sabés vos y Beto no, como la sal o la parrilla. Si pusiste otra forma de respuesta, está bien mientras te sirva para juntarla con la parte de Ana. «Encargate de la comida» le deja a Beto adivinar todo lo demás."
+    }
+  ]
+}

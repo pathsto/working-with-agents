@@ -1,0 +1,28 @@
+{
+  "original": "e7bc58b480e6",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The school fair, the “done”. The coordinator writes: “The sheet is ready. The three agents confirmed their part. Shall I send it to the 180 families?”. What did you answer?",
+      "opciones": [
+        "Yes: each part was confirmed by the one who did it, who knows it best",
+        "Not yet: I want to see the sheet, the three parts and what it resolved on its own",
+        "Not yet: it should ask the three to confirm again, line by line"
+      ],
+      "explicacion": "You are going to answer for the sheet, and you have not seen it yet. The three confirmations may be true and the sheet wrong, because none of the three saw it whole. Asking them to confirm again seems more careful, and it repeats the same look: each one at its own part. What happens when joining is left out both times."
+    },
+    "c3-2": {
+      "enunciado": "The school fair, the cake. The folder says 600 pesos, the Food part says 3 tokens and the sheet says 2 tokens. Each token is worth 200 pesos. Where did the mistake come in and what gets fixed?",
+      "opciones": [
+        "When joining: the sheet is corrected, and the other prices that went through the same step are compared with the parts",
+        "In the Food part: it goes back so that the three prices are worked out again from the folder",
+        "In the brief: it has to be written again, because it was not clear what each token is worth"
+      ],
+      "explicacion": "You go backwards. 600 divided by 200 is 3, so the part is right and the sheet is not: the mistake came in between the two. The most likely mistake is sending it back to Food, because the price is a food price. It will work it out again, it will say 3, and the sheet may go on saying 2. The brief was fine too: with it, Food got to the right number. It is worth looking at the other prices because they went through the same step."
+    },
+    "c3-3": {
+      "enunciado": "The school fair, the letter. It is twelve lines, it has to sound warm and the suggestion is that one agent writes the greeting, another the thanks and another the farewell. Do you split it? Use the test from the reading and say what would make you change your mind.",
+      "respuesta_modelo": "No. I cannot write the brief for the farewell without knowing what the thanks say or what tone they are in, and the same the other way round. The three parts need each other all the time, and joining them would be writing the letter again. One alone writes it, be it the head teacher, me or an agent, and the head teacher reads it before signing. I would change my mind if there were a part that can be described on its own. For example, if the letter had to say how much was raised and what is going to be bought, someone else can find out those two pieces of data first, and I pass them to whoever writes.",
+      "explicacion": "The suggested split follows the shape of the letter, not the work. That a text has three parts does not mean they can be done separately. The most common mistake is answering yes because “it’s faster that way”, without looking at what is left to do when joining. If you suggested that one finds the data and another writes, that is fine too: it passes the test, because they go in order."
+    }
+  }
+}

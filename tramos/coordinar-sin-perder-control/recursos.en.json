@@ -1,5 +1,5 @@
 {
-  "original": "81ea90157d1b",
+  "original": "fff6d1a99970",
   "recursos": {
     "a1-agentes": {
       "titulo": "Building effective agents (2024)",
@@ -8,6 +8,18 @@
     "ms-autogen": {
       "titulo": "AutoGen to Microsoft Agent Framework Migration Guide",
       "por_que": "A guide for moving from one agent framework to another from the same vendor. It shows that tools change: what this stage teaches is the judgment, not a framework."
+    },
+    "a2-multiagente": {
+      "titulo": "How we built our multi-agent research system (2025)",
+      "por_que": "It tells how one agent splits a search among others, what went wrong at first and what each one needs so as not to repeat the work of the one next to it. The company is talking about its own product: take what it says about splitting work, not its performance figures."
+    },
+    "o1-guia": {
+      "titulo": "A Practical Guide to Building AI Agents (2026)",
+      "por_que": "The part on when to add agents: it recommends making the most of a single one first, and describes one that coordinates several specialists. Take the criteria; no programming needed."
+    },
+    "openrn-delegar": {
+      "titulo": "Nursing Management and Professional Concepts, 3.4: Delegation",
+      "por_que": "An open nursing textbook from the United States that separates doing a delegated task from answering for the result. It talks about people and about a profession with laws of its own: it is useful for that idea, not as a rule for agents."
     }
   }
 }

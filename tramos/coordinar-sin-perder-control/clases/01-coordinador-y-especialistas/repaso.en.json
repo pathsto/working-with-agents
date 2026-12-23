@@ -1,0 +1,28 @@
+{
+  "original": "ed250d844939",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A granddaughter asks an agent: “Write the invitation for my grandmother’s birthday”. Back comes a formal text, for “a gala evening”, with a blank space where the time goes. She wanted something simple for a lunch in the yard, with about 15 people from the family. What do you change and why?",
+      "respuesta_modelo": "I change the request, not just the text. I add what she knew and the agent did not: it is a lunch in the yard, for about 15 people from the family, with the day, the time and the address. I say that the tone should be simple, and I can add as an example an earlier invitation she liked. With that it does not have to guess what kind of party it is.",
+      "explicacion": "The agent filled in what nobody told it with what is most common. The most likely mistake is correcting the text by hand and leaving the request as it was: this time it comes out right, and next time the same thing is missing again. Leaving the time blank, on the other hand, was right, because it did not make it up. In this class something similar happens, with one difference: between whoever knows the data and whoever needs it there is someone else."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. An agent compares two swimming schools and writes: “The cheaper one is Delfines, at 5,000 pesos. The other, Olas, charges 12,000”. In the leaflets, Delfines charges 5,000 pesos per week and Olas 12,000 per month. You are going to sign your child up for the whole year. What do you do with the sentence?",
+      "opciones": [
+        "I accept it: both numbers are in the leaflets, and 5,000 is less than 12,000",
+        "I take it out: if one sentence compares wrongly, the rest of what the agent says is no use either",
+        "I correct it: with both taken to one month, Delfines costs more than Olas"
+      ],
+      "explicacion": "A month has more than four weeks: Delfines costs 20,000 pesos or more per month, and Olas 12,000. Both numbers are true and the comparison is the wrong way round, because one is per week and the other per month. The most likely mistake is checking that the figure is in the source and stopping there. You also have to look at what it is a figure of. Discarding everything goes too far the other way: the rest gets reviewed, not thrown away."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An agent writes to you: “I have the purchase of classroom supplies ready, with everything the teacher asked for. Once paid it cannot be returned. Shall I pay for it?”. You have the teacher’s list. What do you answer?",
+      "opciones": [
+        "That it should send me what it is going to buy, how much of each thing and the total, and I compare it with the list",
+        "That it should pay, because it warned that it cannot be returned and says everything the teacher asked for is there",
+        "That it should confirm whether it is sure nothing is missing and, if it answers yes, pay"
+      ],
+      "explicacion": "With that message there is nothing to compare: “everything the teacher asked for” is what the agent says. To be able to say no, you need to see the quantities and the total next to the list. Warning that it cannot be returned is right, and it is the reason to look, not to trust. Asking whether it is sure is the most tempting option, and it gives you back the word of the one who already claimed it."
+    }
+  }
+}
