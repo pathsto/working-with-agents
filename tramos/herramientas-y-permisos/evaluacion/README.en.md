@@ -1,5 +1,5 @@
 ---
-original: 288987b65bfd
+original: dc32564d0ee3
 ---
 
 # Assessment for “Tools and permissions”
@@ -29,7 +29,7 @@ Allow about an hour and a quarter per case, including the comparison. That's an 
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. That case has no “To compare” section: check each box against the facts of the case and, if you can, ask someone else to mark it with you.
 
 In this stage, the facts that decide are which action has an effect outside and which can be taken back. If you use a task of your own, pick one with parts like those in the cases: a tool with more functions than you need, something that can't be undone, a text written by other people and someone who looks first. Run the test with made-up data and without anything going out.
 
@@ -37,7 +37,7 @@ In this stage, the facts that decide are which action has an effect outside and 
 
 When all four criteria are “achieved” or “outstanding” in case A and, on another day, in variant A2 as well. There's no average: a “not yet” isn't made up for by an “outstanding”. It tells you whether you're ready to move on. It is not a qualification.
 
-If you had to retry a case, you also need one you have not seen, again with all the criteria at “achieved” or “outstanding” (see “If a criterion ends up at ‘not yet’”). The site cannot check that step: it may show you the stage as passed before you do it.
+If you had to retry a case, you also need a third one, which is neither A nor A2: the one someone else changed or a task of your own. One is enough, even if you retried both, and it also has to end up with all the criteria at “achieved” or “outstanding” (see “If a criterion ends up at ‘not yet’”). The site cannot check that step: it may show you the stage as passed before you do it.
 
 **“Passed for you” is not passing the stage in the path.** That also takes the stage's project, reviewed by two peers and by whoever maintains the path, as the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1, says. How to ask for that review hasn't been published yet, so nobody can pass the stage today. This path has no challenges or oral exam planned.
 
