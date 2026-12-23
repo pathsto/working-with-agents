@@ -33,7 +33,7 @@ Terminar esta clase no termina el tramo. Faltan dos cosas, y las dos las validá
 
 No hace falta que nadie más apruebe nada: decidís vos. Podés empezar hoy; la variante va otro día.
 
-Este camino no tiene **desafíos**, que son problemas sin pasos ni pistas. En los caminos que sí tienen, también los valida cada persona: son para practicar y no frenan lo que sigue.
+Este camino no tiene **desafíos**, que son problemas sin pasos ni pistas: no te falta ninguno.
 
 > **Fuente:** lo que prevé el tramo sale de su [plan](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/tramo.json).
 

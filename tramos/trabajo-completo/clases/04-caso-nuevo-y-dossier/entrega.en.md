@@ -1,5 +1,5 @@
 ---
-original: 4eeb50597d33
+original: 02063074ff29
 ---
 # Your delivery
 
@@ -36,7 +36,7 @@ Finishing this class does not finish the stage. Two things are left, and you val
 
 Nobody else needs to approve anything: you decide. You can start today; the variant goes on another day.
 
-This path has no **challenges**, which are problems without steps or hints. In the paths that do have them, each person validates those too: they are for practice and do not hold up what comes next.
+This path has no **challenges**, which are problems without steps or hints: you are not missing any.
 
 > **Source:** what the stage includes comes from its [plan](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/tramo.en.json).
 

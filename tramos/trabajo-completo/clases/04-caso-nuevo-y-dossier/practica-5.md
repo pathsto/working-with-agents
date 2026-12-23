@@ -17,7 +17,7 @@
 | Llegó a lo mismo, y preguntó algo | Al dossier le falta esa respuesta | Escribila en la carpeta. Si podés, probá con alguien más |
 | Llegó a otra cosa | O la prueba se lee de dos maneras, o una de las dos cuentas está mal | Vayan renglón por renglón hasta el primero que no coincide. Corregí lo que haya que corregir y repetí la prueba |
 
-**Si no tenés a nadie cerca,** podés mandarle la copia para mostrar a alguien de confianza, si lo que hay se puede mandar. Si tampoco, hacelo vos **otro día**: tapá el resultado, leé solo lo que dice la fila y hacé exactamente eso, sin completar de memoria.
+**Si no tenés a nadie cerca,** podés mandarle la copia para mostrar a alguien de confianza, si lo que hay se puede mandar. Si tampoco, hacelo vos **otro día**: tapá el resultado, leé solo lo que dice la fila y hacé exactamente eso, sin completar de memoria. También podés pedírselo a un agente, en una conversación nueva y con el dossier solo. Anotá que la repitió un agente, y no una persona.
 
 Esa vía encuentra una fila incompleta o una cuenta mal hecha. **No reemplaza a otra persona:** vos ya sabés qué quisiste decir. En el dossier va así: «La repetí yo, el día tal. No la repitió nadie más».
 

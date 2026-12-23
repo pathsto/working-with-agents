@@ -1,5 +1,5 @@
 {
-  "original": "c2f62ad1ccc3",
+  "original": "0392766ad92f",
   "titulo": "What cannot be undone",
   "objetivos": [
     "Classify an agent’s action as can be undone, can be undone within a time limit or cannot be undone, with three questions and without going by the name of the button",
@@ -19,7 +19,7 @@
   ],
   "construir": {
     "que": "A table with the actions of a task of yours that change or send something: whether each one can be undone and until when, whether it goes on its own, on its own with a review or waits for approval, and who reviews or approves. And the approval request for the most delicate one.",
-    "comprobar": "Put a mistake on purpose in your approval request, for example a quantity or a name, and give it to another person along with its source. If they do not find it, first check whether the request is missing something needed to compare it. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. Also compare your table for the music school with the solution. If an action that reaches another person was left as “can be undone”, or if a review does not say who or when, the table is badly made even if the task went well."
+    "comprobar": "Put a mistake on purpose in your approval request, for example a quantity or a name, and give it to another person along with its source. If they do not find it, first check whether the request is missing something needed to compare it. If you have nobody to ask, use an agent in a new conversation, without telling it there is a mistake. If you do it yourself on another day, note that it is a weaker test: you already know where it is. Also compare your table for the music school with the solution. If an action that reaches another person was left as “can be undone”, or if a review does not say who or when, the table is badly made even if the task went well."
   },
   "bibliografia": {
     "o1-guia": {
