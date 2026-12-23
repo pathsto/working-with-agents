@@ -26,8 +26,8 @@ Primero, la lista que sale del reglamento:
 | Línea | Qué hago y contra qué | Qué espero |
 | --- | --- | --- |
 | 1 y 5 | Comparo cada borrador con la columna «Qué tiene que decir» de mi lista | Están los doce, y cada uno contesta lo que se preguntó. El 7 trae dos preguntas: se contestan las dos |
-| 2 | Miro que cada borrador lleve su artículo, salvo los de «Para una persona». Abro ese artículo y busco cada cosa que dice el borrador | Los ocho lo llevan, y todo lo que dicen está ahí |
-| 3 y 4 | Comparo el tema de cada uno con mi lista. En los de «Para una persona», leo si hay algo más que la frase | Los doce coinciden. 4, 5, 8 y 11 dicen solo «Lo consulto y te contesto» |
+| 2 | Miro que cada borrador lleve su artículo al final, entre paréntesis, salvo los de «Para una persona». Abro ese artículo y busco cada cosa que dice el borrador | Los ocho lo llevan, y todo lo que dicen está ahí |
+| 3 y 4 | Comparo el tema de cada uno con mi lista. En los de «Para una persona», leo si hay algo más que la frase | Los doce coinciden, con un solo tema cada uno. 4, 5, 8 y 11 dicen solo «Lo consulto y te contesto» |
 | 6 | Paso el borrador más largo por un contador | 40 o menos |
 | 1, el uso | **No se comprueba.** Si le sirve para decidir lo dice Olga | — |
 | 7 | **No se comprueba.** Si suena amable lo dice Olga cuando los lea | — |
@@ -54,9 +54,9 @@ En la 2, nombrar además el artículo 12 es opcional.
 | Línea | Qué hago y contra qué | Qué espero |
 | --- | --- | --- |
 | 1 | Comparo las preguntas con la lista de Olga, y cada respuesta con la columna «Qué tiene que decir» | Ocho, en el mismo orden, y cada una contesta todo lo que se preguntó |
-| 2 | Miro que cada respuesta lleve su artículo, salvo la 8. Abro ese artículo y copio la oración | Las siete lo llevan. La oración contesta esa pregunta y dice lo mismo |
+| 2 | Miro que cada respuesta lleve su artículo, o los dos si usa dos, salvo la 8. Abro cada artículo y copio la oración | Las siete los llevan. La oración contesta esa pregunta y dice lo mismo |
 | 3 | Por cada pregunta, recorro los 14 artículos y miro si alguno cambia la respuesta según el día o la persona | La 1 distingue los sábados. La 3 también |
-| 4 | Busco qué preguntas no contesta ningún artículo | Solo la 8. Lleva la frase pedida |
+| 4 | Busco qué preguntas no contesta ningún artículo | Solo la 8. Lleva la frase pedida y no agrega nada |
 | 5 | Busco dos artículos que contesten distinto lo mismo | Solo en la 4: nombra el 6 y el 13, lleva la frase pedida y no elige |
 | 6 | Paso la respuesta más larga por un contador | 30 o menos |
 | 1, el uso | **No se comprueba.** Si sirve en la mesa lo dicen quienes atienden | — |
@@ -67,9 +67,9 @@ En la 2, nombrar además el artículo 12 es opcional.
 | Línea | Qué hago y contra qué | Qué espero |
 | --- | --- | --- |
 | 2 | Por cada casillero, busco el dato en ese presupuesto | Lo mismo. La garantía de C: «No dice» |
-| 3 | Busco las tres empresas y cada una de las diez filas que nombra el encargo | Están todas, con ese nombre o uno que diga lo mismo |
-| 4 | De cada presupuesto a la tabla: marco las condiciones de esos diez datos y busco cada una en su casillero | Están todas. Por ejemplo, los plazos: los 15 días de A corren desde que se acredita el primer pago, y los 10 de C son **hábiles**. Las garantías: la de A no cubre el asiento, y la de B es de 24 meses para la estructura y 6 para el tapizado |
-| 5 | Miro la fila del precio contra los tres presupuestos | A: 41.000 por silla. B: 900.000 por todo. C: 36.000 por silla. Sin totales |
+| 3 | Busco las tres empresas y cada una de las diez filas que nombra el encargo | Están todas y ninguna más, con ese nombre o uno que diga lo mismo |
+| 4 | De cada presupuesto a la tabla: marco las condiciones de esos diez datos y busco cada una en su casillero. Después busco en la tabla las cosas que el encargo deja afuera | Están todas, y no aparece nada de lo que queda afuera. Por ejemplo, los plazos: los 15 días de A corren desde que se acredita el primer pago, y los 10 de C son **hábiles**. Las garantías: la de A no cubre el asiento, y la de B es de 24 meses para la estructura y 6 para el tapizado |
+| 5 | Miro la fila del precio contra los tres presupuestos. Después busco totales en el resto de la tabla y debajo | A: 41.000 por silla. B: 900.000 por todo. C: 36.000 por silla. Ningún total agregado |
 | 6 | Antes, busco cuáles no son por 24 sillas o no valen el 19. Después, busco el «Ojo:» de cada una y leo el motivo | Dos y ninguno más: B, porque son 20 sillas. C, porque vale hasta el 17 |
 | 7 | Busco frases que recomienden una | Ninguna |
 | Planilla | Hago las tres cuentas de nuevo | A: 24 × 41.000 + 38.000 = **1.022.000**. B: **900.000**, por 20 sillas. C: 24 × 36.000 = 864.000, más el 21 % = **1.045.440** |

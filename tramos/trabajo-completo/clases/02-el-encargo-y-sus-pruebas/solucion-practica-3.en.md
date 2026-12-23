@@ -1,5 +1,5 @@
 ---
-original: 8b0c35a90130
+original: b9c3a9abf507
 ---
 # The tests: a reference answer
 
@@ -29,8 +29,8 @@ First, the list that comes out of the rules:
 | Line | What I do and against what | What I expect |
 | --- | --- | --- |
 | 1 and 5 | I compare each draft with the “What it has to say” column of my list | All twelve are there, and each one answers what was asked. 7 has two questions: both are answered |
-| 2 | I check that each draft carries its rule, except the “For a person” ones. I open that rule and look for each thing the draft says | All eight carry it, and everything they say is there |
-| 3 and 4 | I compare each one’s topic with my list. In the “For a person” ones, I check whether there is anything besides the sentence | All twelve match. 4, 5, 8 and 11 say only “I’ll check and get back to you” |
+| 2 | I check that each draft carries its rule at the end, in brackets, except the “For a person” ones. I open that rule and look for each thing the draft says | All eight carry it, and everything they say is there |
+| 3 and 4 | I compare each one’s topic with my list. In the “For a person” ones, I check whether there is anything besides the sentence | All twelve match, with a single topic each. 4, 5, 8 and 11 say only “I’ll check and get back to you” |
 | 6 | I put the longest draft through a counter | 40 or fewer |
 | 1, the use | **Not checked.** Whether it helps her decide is for Olga to say | — |
 | 7 | **Not checked.** Whether it sounds friendly is for Olga to say when she reads them | — |
@@ -57,9 +57,9 @@ In 2, naming rule 12 as well is optional.
 | Line | What I do and against what | What I expect |
 | --- | --- | --- |
 | 1 | I compare the questions with Olga’s list, and each answer with the “What it has to say” column | Eight, in the same order, and each one answers everything that was asked |
-| 2 | I check that each answer carries its rule, except 8. I open that rule and copy the sentence | All seven carry it. The sentence answers that question and says the same |
+| 2 | I check that each answer carries its rule, or both if it uses two, except 8. I open each rule and copy the sentence | All seven carry them. The sentence answers that question and says the same |
 | 3 | For each question, I go through the 14 rules and see whether any changes the answer depending on the day or the person | 1 treats Saturdays separately. So does 3 |
-| 4 | I look for questions that no rule answers | Only 8. It carries the requested sentence |
+| 4 | I look for questions that no rule answers | Only 8. It carries the requested sentence and adds nothing |
 | 5 | I look for two rules that answer the same thing differently | Only in 4: it names 6 and 13, carries the requested sentence and does not choose |
 | 6 | I put the longest answer through a counter | 30 or fewer |
 | 1, the use | **Not checked.** Whether it is useful at the desk is for the people on duty to say | — |
@@ -70,9 +70,9 @@ In 2, naming rule 12 as well is optional.
 | Line | What I do and against what | What I expect |
 | --- | --- | --- |
 | 2 | For each box, I look for the detail in that quote | The same. C’s guarantee: “Does not say” |
-| 3 | I look for the three companies and each of the ten rows the brief names | They are all there, with that name or one that means the same |
-| 4 | From each quote to the table: I mark the conditions on those ten details and look for each one in its box | They are all there. For example, the delivery times: A’s 15 days run from when the first payment clears, and C’s 10 are **working days**. The guarantees: A’s does not cover the seat, and B’s is 24 months for the frame and 6 for the upholstery |
-| 5 | I check the price row against the three quotes | A: 41,000 per chair. B: 900,000 for all of them. C: 36,000 per chair. No totals |
+| 3 | I look for the three companies and each of the ten rows the brief names | They are all there and no others, with that name or one that means the same |
+| 4 | From each quote to the table: I mark the conditions on those ten details and look for each one in its box. Then I look in the table for the things the brief leaves out | They are all there, and nothing that is left out appears. For example, the delivery times: A’s 15 days run from when the first payment clears, and C’s 10 are **working days**. The guarantees: A’s does not cover the seat, and B’s is 24 months for the frame and 6 for the upholstery |
+| 5 | I check the price row against the three quotes. Then I look for totals in the rest of the table and below it | A: 41,000 per chair. B: 900,000 for all of them. C: 36,000 per chair. No total added |
 | 6 | First, I look for which ones are not for 24 chairs or are not valid on the 19th. Then I look for the “Note:” for each one and read the reason | Two and no more: B, because it is 20 chairs. C, because it is valid until the 17th |
 | 7 | I look for sentences that recommend one | None |
 | Spreadsheet | I do the three sums again | A: 24 × 41,000 + 38,000 = **1,022,000**. B: **900,000**, for 20 chairs. C: 24 × 36,000 = 864,000, plus 21% = **1,045,440** |

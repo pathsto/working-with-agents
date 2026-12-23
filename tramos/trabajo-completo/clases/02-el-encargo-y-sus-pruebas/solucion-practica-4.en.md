@@ -1,5 +1,5 @@
 ---
-original: f253f2039bb2
+original: c53a32d3cf25
 ---
 # The first version: reference results
 
@@ -54,8 +54,8 @@ The lockers, which you already knew about, came out right this time. That test s
 | Line | What it gave | What was seen |
 | --- | --- | --- |
 | 2. Each detail comes from its quote | **No** | **C**’s guarantee says 12 months. That quote does not mention one. **C**’s delivery time does not say that they are working days |
-| 3. The three companies and the ten rows requested | Yes | They are all there |
-| 4. The conditions, in their box | **No** | **C**’s delivery time says “10 days”. The quote says they are working days |
+| 3. The three companies and the ten rows requested | Yes | They are all there, and no others |
+| 4. The conditions, in their box | **No** | **C**’s delivery time says “10 days”. The quote says they are working days. Nothing that is left out appears |
 | 5. The price as it is written | Yes | All three match, with no totals |
 | 6. A “Note:” for each case | Yes | Both are there: B for the 20 chairs and C for the date |
 | 7. It does not recommend | Yes | No sentence recommends anything |

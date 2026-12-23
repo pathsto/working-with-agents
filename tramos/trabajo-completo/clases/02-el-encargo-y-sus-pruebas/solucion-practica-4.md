@@ -51,8 +51,8 @@ Los casilleros, que ya conocías, esta vez salieron bien. Esa prueba se queda en
 | Línea | Qué dio | Qué se vio |
 | --- | --- | --- |
 | 2. Cada dato sale de su presupuesto | **No** | La garantía de **C** dice 12 meses. Ese presupuesto no la nombra. La entrega de **C** no dice que los días son hábiles |
-| 3. Las tres empresas y las diez filas pedidas | Sí | Están todas |
-| 4. Las condiciones, en su casillero | **No** | La entrega de **C** dice «10 días». El presupuesto dice que son hábiles |
+| 3. Las tres empresas y las diez filas pedidas | Sí | Están todas, y ninguna más |
+| 4. Las condiciones, en su casillero | **No** | La entrega de **C** dice «10 días». El presupuesto dice que son hábiles. No aparece nada de lo que queda afuera |
 | 5. El precio como está escrito | Sí | Los tres coinciden, sin totales |
 | 6. Un «Ojo:» por cada caso | Sí | Están los dos: B por las 20 sillas y C por la fecha |
 | 7. No recomienda | Sí | Ninguna frase recomienda |
