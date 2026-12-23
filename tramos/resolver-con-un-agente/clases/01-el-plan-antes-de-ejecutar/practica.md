@@ -35,7 +35,7 @@ Después:
 1. Para cada paso, escribí de dónde saca lo que usa y qué deja. Marcá los que haya que partir o precisar.
 2. Hacé el recorrido al revés: las cinco condiciones y las tres filas de la tabla. ¿Qué paso se ocupa de cada una?
 3. Marcá lo que no se deshace y decí qué tiene que estar comprobado antes.
-4. Escribí el plan corregido, con quién hace cada paso, los controles enteros (qué se compara, con qué, quién) y tus minutos. Al lado de cada cambio, anotá qué lo pide: una condición, una fuente, un paso que no se puede revisar o algo que no se deshace.
+4. Escribí el plan corregido, con quién hace cada paso, los controles enteros (qué se compara, con qué, quién) y tus minutos. Al lado de cada cambio, anotá qué lo pide: una condición, una fuente, un paso que no se puede revisar o un control que falta antes de algo que no se deshace o antes de que un error se copie.
 5. Predecí qué hubiera pasado con el plan original: cuántas remeras se pedían, por cuánta plata y en qué paso alguien se daba cuenta.
 
 Al abrir la solución vas a encontrar una hoja que cuenta qué pasó según lo que decía cada plan. Buscá ahí el tuyo.

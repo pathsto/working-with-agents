@@ -34,7 +34,7 @@ El plan es de la tarea, no solo del agente. Si hace falta que alguien llame, fir
 
 En ese estudio, cuando las personas pudieron modificar los planes, algunas arreglaron el que juntaba dos operaciones, y otras no notaron la falla. En promedio, la calidad de los planes bajó, sobre todo en los que ya estaban bien. El estudio no probó cómo evitarlo.
 
-Para esta clase usamos una regla simple: **cada cambio nombra lo que lo pide**. Puede ser una condición, una fuente, un paso que no se puede revisar o algo que no se deshace y no tiene un control antes. «Agrego que termine antes de las 20, por la condición (c)» es un cambio. «Agrego otra revisión para que quede más completo» no nombra nada, y suma tiempo.
+Para esta clase usamos una regla simple: **cada cambio nombra lo que lo pide**. Puede ser una condición, una fuente, un paso que no se puede revisar o un control que falta antes de algo que no se deshace o antes de que un error se copie. «Agrego que termine antes de las 20, por la condición (c)» es un cambio. «Agrego otra revisión para que quede más completo» no nombra nada, y suma tiempo.
 
 Que no encuentres nada para cambiar también es un resultado, si miraste paso por paso, hiciste el recorrido y revisaste dónde está cada control. De los controles se ocupa el bloque que viene.
 

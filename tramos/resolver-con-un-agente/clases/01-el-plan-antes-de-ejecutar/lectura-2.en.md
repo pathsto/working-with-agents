@@ -1,5 +1,5 @@
 ---
-original: 81a848088b2f
+original: 057ffad5c8a7
 ---
 # What the plan does not say
 
@@ -37,7 +37,7 @@ The plan belongs to the task, not only to the agent. If someone has to make a ca
 
 In that study, when people were able to modify the plans, some fixed the one that joined two operations, and others did not notice the flaw. On average, the quality of the plans went down, above all in the ones that were already good. The study did not test how to avoid it.
 
-For this class we use a simple rule: **each change names what asks for it**. It can be a condition, a source, a step that cannot be reviewed or something that cannot be undone and has no check before it. “I add that it ends before 20:00, because of condition (c)” is a change. “I add another review so that it is more complete” names nothing, and it takes time.
+For this class we use a simple rule: **each change names what asks for it**. It can be a condition, a source, a step that cannot be reviewed or a check that is missing before something that cannot be undone or before a mistake gets copied. “I add that it ends before 20:00, because of condition (c)” is a change. “I add another review so that it is more complete” names nothing, and it takes time.
 
 Finding nothing to change is also a result, if you looked step by step, went backwards through the plan and reviewed where each check is. The next block deals with the checks.
 
