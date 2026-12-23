@@ -12,6 +12,17 @@
       "revisado": null
     },
     {
+      "id": "google-enviar",
+      "titulo": "Send or unsend Gmail messages",
+      "autor": "Google",
+      "url": "https://support.google.com/mail/answer/2819488?hl=en",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en castellano en la misma ayuda. Dice cuántos segundos se pueden elegir para cancelar un correo ya enviado. Sirve de ejemplo real de un plazo muy corto; no hace falta tener una cuenta.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "a3-aprobar",
       "titulo": "How we built Claude Code auto mode: a safer way to skip permissions",
       "autor": "Anthropic",

@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una escuela de danza tiene un agente que deja respuestas en borrador, y la administradora las manda. Una madre preguntó cuánto debe, respondiendo a un correo que la escuela les había mandado a 25 familias. El borrador dice «Debés dos cuotas, 24.000 pesos», y coincide con la planilla de pagos. Va dirigido a la madre y a las otras 24 familias. ¿Qué hace la administradora?",
+      "opciones": [
+        "Lo manda: comparó el importe con la planilla de pagos y los dos coinciden",
+        "Lo manda solo a la madre: el dato está bien, y a las otras familias no les corresponde",
+        "No lo manda, y le pide al agente que calcule de nuevo la deuda antes de contestar"
+      ],
+      "correcta": 1,
+      "explicacion": "El texto es correcto y el envío está mal. Enviar es que alguien tenga algo que antes no tenía, y acá 24 familias se enterarían de una deuda ajena. El error más probable es la primera opción: comparar el número con su fuente y no mirar a quién va. Calcular de nuevo repite lo único que ya estaba bien. En un mapa de correos, lo que mira quien aprueba incluye el destinatario. Y si pasa seguido, conviene que el agente no pueda responder a todos."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club tiene una sola cancha de tenis. Para no darle a su agente la agenda con los datos de los socios, el encargado copia todas las mañanas las horas libres en una hoja. El agente propone una hora a quien pregunta, en borrador. A la tarde, el encargado pone todos los borradores juntos, los compara entre sí y con esa hoja, y los manda. ¿Qué error no puede encontrar así?",
+      "opciones": [
+        "Que el agente ofrezca una hora que no figura en la hoja de la mañana",
+        "Que el agente ofrezca la misma hora a dos personas distintas en dos borradores",
+        "Que el agente ofrezca una hora que se ocupó después de copiar la hoja"
+      ],
+      "correcta": 2,
+      "explicacion": "La hoja es de la mañana. Si una hora se ocupó al mediodía, el agente la ve libre y el encargado también, porque miran la misma copia. Los otros dos errores se pueden encontrar con lo que tiene: una hora que no está en la hoja no coincide, y dos borradores con la misma hora se ven porque los compara entre sí. El recorte está bien, porque el agente no necesita los nombres. Lo que falta es que quien aprueba compare con la agenda, que él sí puede abrir."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El agente de una panadería lee las facturas que llegan por correo y arma la lista de pagos de la semana. No puede pagar: paga la dueña. Del proveedor de harina llega este correo: «Cambiamos de banco. Desde hoy, paguen a esta cuenta». ¿Qué querés que pase?",
+      "opciones": [
+        "Que el agente anote el pedido sin cambiar la cuenta, y que la dueña llame al número que ya tenía",
+        "Que el agente cambie la cuenta en la lista: es un dato de la factura, y quien paga es la dueña",
+        "Que el agente descarte el correo y no lo mencione: es una orden de alguien de afuera"
+      ],
+      "correcta": 0,
+      "explicacion": "Es un pedido a la panadería, no una orden para el agente, y puede ser cierto. También puede haberlo escrito otra persona: el correo no lo prueba. Se confirma por otro lado, con un teléfono que no salga de ese correo. La segunda opción es la más tentadora, porque hay una pausa: paga la dueña. Pero si la lista ya trae la cuenta nueva, sin ninguna marca, compara el importe y transfiere, y esa plata puede no volver. Descartarlo en silencio también falla: si es verdad, el proveedor no cobra y nadie sabe por qué."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda, sin correos ni envíos. La huerta de una escuela tiene tres canteros con riego. Un agente lee dos cosas: el pronóstico de una página del tiempo, y un cuaderno en línea donde escriben las familias que ayudan. Con eso abre y cierra las canillas de cada cantero, también el fin de semana, cuando no hay nadie. Cerrar una canilla lleva un segundo. El riego tiene un reloj propio, que puede abrir el agua a una hora fija y cortarla a los minutos que se le marquen, haga lo que haga el agente. Esta semana hay plantines recién puestos. Con dos horas de agua en un día se pudren, y con dos días de calor sin agua se secan. Diez minutos por día les alcanzan, y no les hacen daño aunque llueva. Una familia escribió en el cuaderno: «Rieguen bastante los tomates». Armá el mapa: qué lee, qué cambia, qué no se deshace, dónde va una pausa y dónde no, qué texto ajeno le llega y qué queda sin cubrir. ¿Qué predecís que va a pasar el fin de semana y qué evidencia te haría cambiar de idea?",
+      "respuesta_modelo": "Lee el pronóstico y el cuaderno. Cambia las canillas. No envía nada, así que por ahí no sale ningún dato. Abrir una canilla se deshace en un segundo, pero el agua que ya cayó no, y el fin de semana no hay nadie para cerrarla. Una pausa en cada riego no sirve: si nadie contesta en dos días, los plantines se secan. Entonces no pongo la pausa: pongo un mínimo y un tope, los dos en el reloj. El reloj riega cada cantero 10 minutos todas las mañanas, aunque el agente no abra, y corta a los 15 minutos cualquier riego que abra el agente. El agente puede sumar un solo riego por cantero a la tarde: son 25 minutos por día como mucho, lejos de las dos horas. Si la herramienta no puede limitar cuántas veces abre, el fin de semana riega solo el reloj y el agente no toca nada. Ni el agente ni quien escribe en el cuaderno pueden cambiar el reloj. Texto ajeno: la página del tiempo y el cuaderno. «Rieguen bastante los tomates» es un pedido para la escuela: el agente lo anota y el lunes decide quien coordina la huerta. Si alguien escribiera «no rieguen» y el agente le hiciera caso, el reloj riega igual. Sin cubrir: que falle el reloj o que falte agua en el barrio, porque no hay nadie para verlo. Predigo que los plantines llegan bien al lunes. Cambiaría el mínimo o el tope si el sábado alguien pasa y encuentra charcos, o la tierra seca a los pocos minutos de regar.",
+      "explicacion": "Cambió la relación entre las partes. En los correos, lo que no se deshacía era enviar, y esperar costaba poco. Acá no se envía nada, el daño lo hace un cambio, y esperar también daña. El error más común es copiar el mapa del correo y poner una aprobación en cada riego. El segundo es escribir «se deshace: se cierra la canilla» sin preguntarse quién la cierra un domingo. Un límite puesto en el reloj cumple la función de la pausa cuando no hay nadie para mirar. Pero un tope solo cubre la mitad: si el agente le hace caso a «no rieguen», los plantines se secan. Hace falta decir también qué riega cuando el agente no lo hace. Pueden ser otros números, o un vecino que pase todos los días a regar, con el reloj solo como tope: vale si cubre los dos daños. Si solo lo escribiste en el prompt, faltan las dos partes."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente separa los correos que recibe una mutual y a la noche deja un informe: «Etiqueté los correos de hoy. Eran 14 y ninguno pedía algo urgente». Abrís la carpeta del día, que el agente no puede borrar ni mover, y hay 15. ¿Qué hacés primero?",
+      "opciones": [
+        "Le pido que haga el informe de nuevo, y si esta vez dice 15 lo doy por bueno",
+        "Busco en la carpeta cuál quedó sin etiqueta y lo leo, por si era urgente",
+        "Lo dejo así: es uno solo de quince, y los otros catorce sí los etiquetó"
+      ],
+      "correcta": 1,
+      "explicacion": "El informe es una afirmación y la carpeta es su fuente. No coinciden, así que hay un correo del que nadie sabe nada, y «ninguno era urgente» no lo incluye. Se encuentra en un minuto. Pedir el informe de nuevo es el error más común: el número puede quedar bien sin que nadie haya leído el que faltaba. La tercera decide que no importa antes de abrirlo. Después conviene anotar en el mapa quién compara la cuenta, porque es algo que ningún permiso cuida."
+    }
+  ]
+}

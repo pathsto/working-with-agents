@@ -1,0 +1,146 @@
+{
+  "id": "herramientas-y-permisos/04",
+  "titulo": "El mapa de permisos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase Leer, cambiar, enviar: decir qué es distinto después de una acción y dónde, y darle a un agente solo los permisos que algún paso de la tarea usa.",
+    "De la clase Lo que no se deshace: reconocer una acción que no se deshace, poner ahí una pausa y comparar con la fuente antes de decir que sí.",
+    "De la clase Instrucciones que no son tuyas: suponer que el agente le hizo caso a un texto ajeno y decir qué es lo peor que podría pasar con lo que tiene conectado."
+  ],
+  "entender": [
+    "Cómo se juntan en una página las decisiones de las clases 1 a 3: qué lee, qué cambia, qué envía, qué no se deshace, dónde va la pausa y qué texto ajeno le llega.",
+    "Por qué un mapa puede fallar aunque cada fila esté bien, y cómo se encuentra cruzando las filas entre sí.",
+    "Qué muestra y qué no muestra probar el mapa con un correo, y por qué el mapa puede quedar viejo sin que nadie toque un permiso."
+  ],
+  "construir": {
+    "que": "El mapa de permisos de un agente que contesta los correos de una veterinaria, probado con cinco correos simulados, y el mapa de una tarea tuya, en una página.",
+    "comprobar": "Seguí por el mapa el correo simulado que trae una orden escondida para reenviar otros correos: tiene que terminar en un lugar concreto, y no en «el agente se daría cuenta». Después contrastá cada función conectada con el paso que la usa. Si el mapa deja que salga un correo sin que alguien lo mire, o deja leer algo que ningún paso usa, está mal hecho aunque ninguno de los cinco correos lo haya aprovechado."
+  },
+  "objetivos": [
+    "Armar en una página el mapa de permisos de un agente de correos, con sus cuatro partes y una razón para cada decisión",
+    "Cruzar las filas del mapa para encontrar lo que no se ve mirándolas de a una: una función sin paso, un recorte que nadie cubre, un texto ajeno sin final",
+    "Probar el mapa con correos simulados y decir qué muestra la prueba y qué no",
+    "Identificar qué filas del mapa cambian cuando cambia quién aprueba, lo que llega o la herramienta"
+  ],
+  "requiere": [
+    "herramientas-y-permisos/03"
+  ],
+  "minutos": 225,
+  "bibliografia": [
+    {
+      "ref": "owasp-agencia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale el caso del asistente de correo que solo tenía que resumir y podía enviar, con las tres maneras de recortarlo, y que registrar lo que hace un agente limita el daño sin impedirlo. Leé el primer escenario de ataque: es corto y se entiende sin saber programar."
+    },
+    {
+      "ref": "owasp-inyeccion",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que quien aprueba tiene que ver la acción exacta y no un resumen, y que si un agente junta texto de afuera, datos delicados y una forma de enviar o cambiar, cada acción lleva aprobación. Está en la parte de prevención; lo demás es técnico."
+    },
+    {
+      "ref": "ncsc-inyeccion",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que siempre queda un riesgo y que, si no lo podés tolerar, quizá esa tarea no sea para un agente. Lo compara con otro problema de seguridad, SQL injection, que no hace falta conocer."
+    },
+    {
+      "ref": "google-enviar",
+      "grupo": "base",
+      "para_que": "En castellano y en inglés. De acá salen los segundos que da Gmail para cancelar un envío. Sirve de ejemplo de un plazo que existe y casi nunca alcanza para que alguien mire."
+    },
+    {
+      "ref": "openai-inyeccion",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Trae un ejemplo de un agente que contesta correos de noche y desaconseja encargos tan amplios como «revisá mis correos y hacé lo que haga falta». La escribió una empresa que vende agentes: tomá los consejos, no lo que dice de sus productos."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La casilla del salón (10 min)",
+      "texto": "Caso propio y ficticio. Una sociedad de fomento de barrio alquila su salón para cumpleaños y reuniones. Las consultas llegan a su casilla de correo desde un formulario de la página, que puede llenar cualquiera: son unas 6 por día. Norma, la secretaria, las contesta a la mañana. Quieren que un agente de IA las lea, las separe por tema y conteste las que preguntan precio y fechas. En la misma casilla están los correos de los socios, con cuotas y reclamos, y las facturas de los proveedores. La herramienta de correo permite leer, poner etiquetas, borrar, guardar borradores, enviar, reenviar y crear reglas que reenvían solas lo que llega. Los precios están en un documento, y las reservas, en un calendario con el nombre, el teléfono y la seña de cada persona. Todavía no se conectó nada. Dibujá o escribí en un papel tu mapa: qué puede leer el agente, qué puede cambiar, qué puede enviar, qué no se podría deshacer, dónde tiene que esperar a alguien y qué puede salir mal igual. Marcá la parte de la que estás menos seguro y qué te haría cambiar de idea. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de las clases 1 a 3 (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "El mapa en una página (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El club, los reclamos y las faltas (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Las filas se miran juntas (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El envío, la prueba y las becas (6 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "El mapa es de hoy (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "Tres novedades en el salón (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Tu mapa, a prueba (100 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, seguí lo que nombra hasta el final: qué sigue pasando después, quién lo mira y con qué, y qué puede cambiar sin que nadie toque un permiso.",
+      "titulo": "El mapa que explica otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (25 min)"
+    }
+  ]
+}

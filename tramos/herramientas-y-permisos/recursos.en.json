@@ -1,9 +1,13 @@
 {
-  "original": "147618393632",
+  "original": "a0c1809efb96",
   "recursos": {
     "google-papelera": {
       "titulo": "Delete files in Google Drive",
       "por_que": "With an edition in Spanish in the same help centre. It explains how long a file stays in the trash, what happens when it is emptied and who can still see the file in the meantime. It works as a real example of a time limit for undoing; you do not need to have an account."
+    },
+    "google-enviar": {
+      "titulo": "Send or unsend Gmail messages",
+      "por_que": "With an edition in Spanish in the same help centre. It says how many seconds you can choose for cancelling an email that has already been sent. It works as a real example of a very short time limit; you do not need to have an account."
     },
     "a3-aprobar": {
       "titulo": "How we built Claude Code auto mode: a safer way to skip permissions",

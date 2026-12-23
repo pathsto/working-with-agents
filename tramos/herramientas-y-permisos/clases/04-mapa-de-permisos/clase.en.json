@@ -1,0 +1,81 @@
+{
+  "original": "7acccbcc773a",
+  "titulo": "The permission map",
+  "objetivos": [
+    "Build, on one page, the permission map for an email agent, with its four parts and a reason for each decision",
+    "Cross-check the rows of the map to find what cannot be seen looking at them one by one: a function with no step, a cut nobody covers, someone else’s text with no end point",
+    "Test the map with simulated emails and say what the test shows and what it does not",
+    "Identify which rows of the map change when there is a change in who approves, in what arrives or in the tool"
+  ],
+  "saber_antes": [
+    "From the class Read, change, send: saying what is different after an action and where, and giving an agent only the permissions that some step of the task uses.",
+    "From the class What cannot be undone: recognising an action that cannot be undone, putting a pause there and comparing with the source before saying yes.",
+    "From the class Instructions that are not yours: supposing the agent did what someone else’s text says, and saying what is the worst that could happen with what it has connected."
+  ],
+  "entender": [
+    "How the decisions from classes 1 to 3 come together on one page: what it reads, what it changes, what it sends, what cannot be undone, where the pause goes and what text from other people reaches it.",
+    "Why a map can fail even if each row is right, and how to find that by checking the rows against each other.",
+    "What testing the map with an email shows and what it does not, and why the map can go out of date without anyone touching a permission."
+  ],
+  "construir": {
+    "que": "The permission map for an agent that answers a vet’s emails, tested with five simulated emails, and the map for a task of yours, on one page.",
+    "comprobar": "Follow through the map the simulated email that carries a hidden order to forward other emails: it has to end somewhere specific, and not in “the agent would notice”. Then check each connected function against the step that uses it. If the map lets an email go out without anyone looking at it, or lets the agent read something no step uses, it is wrong even if none of the five emails took advantage of it."
+  },
+  "bibliografia": {
+    "owasp-agencia": {
+      "para_que": "In English, only available in that language. The case of the email assistant that only had to summarise and was able to send, with the three ways of cutting it back, comes from here, and so does the point that logging what an agent does limits the damage without preventing it. Read the first attack scenario: it is short and you can follow it without knowing how to program."
+    },
+    "owasp-inyeccion": {
+      "para_que": "In English, only available in that language. From here come the points that whoever approves has to see the exact action and not a summary, and that if an agent brings together text from outside, sensitive data and a way to send or change, each action needs approval. It is in the part on prevention; the rest is technical."
+    },
+    "ncsc-inyeccion": {
+      "para_que": "In English, only available in that language. From here comes the point that some risk always remains and that, if you cannot tolerate it, that task may not be one for an agent. It compares it with another security problem, SQL injection, which you do not need to know about."
+    },
+    "google-enviar": {
+      "para_que": "In Spanish and in English. The seconds Gmail gives you to cancel a sent message come from here. It works as an example of a time limit that exists and is hardly ever long enough for someone to look."
+    },
+    "openai-inyeccion": {
+      "para_que": "In English, only available in that language. It has an example of an agent that answers emails overnight and advises against jobs as broad as “go through my emails and do whatever is needed”. It was written by a company that sells agents: take the advice, not what it says about its products."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The hall’s mailbox (10 min)",
+      "texto": "Fictional case. A neighbourhood association rents out its hall for birthdays and meetings. Enquiries reach its mailbox from a form on the web page, which anyone can fill in: there are about 6 a day. Norma, the secretary, answers them in the morning. They want an AI agent to read them, sort them by topic and answer the ones asking about price and dates. In the same mailbox are the emails from members, with fees and complaints, and the suppliers’ invoices. The email tool allows reading, adding labels, deleting, saving drafts, sending, forwarding and creating rules that forward what arrives on their own. The prices are in a document, and the bookings in a calendar with each person’s name, phone number and deposit. Nothing has been connected yet. Draw or write your map on paper: what the agent can read, what it can change, what it can send, what could not be undone, where it has to wait for someone and what can go wrong anyway. Mark the part you are least sure about and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of classes 1 to 3 (6 min)"
+    },
+    "lectura": {
+      "titulo": "The map on one page (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The club, the complaints and the absences (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "The rows are looked at together (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The sending, the test and the grants (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "The map is for today (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Three pieces of news at the hall (7 min)"
+    },
+    "practica": {
+      "titulo": "Your map, put to the test (100 min)"
+    },
+    "error": {
+      "titulo": "The map as someone else explains it (20 min)",
+      "pista": "For each statement, follow what it names to the end: what goes on happening afterwards, who looks at it and with what, and what can change without anyone touching a permission."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (25 min)"
+    }
+  }
+}
