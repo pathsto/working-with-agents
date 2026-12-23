@@ -1,7 +1,7 @@
 {
   "id": "revisar-y-verificar/04",
   "titulo": "Revisar un resumen con citas",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: señalar la oración que apoya una afirmación o escribir la cuenta, y reconocer lo que no sale de la fuente.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "La revisión, afirmación por afirmación, de un resumen ficticio con citas, hecha con tu lista de chequeo, con el texto corregido, lo que no se sabe y una nota que dice qué se revisó.",
-    "comprobar": "Dales a otra persona los documentos y el resumen, sin tu registro, y comparen las marcas abriendo el documento donde no coincidan. Contrastá además tu registro de la feria con la solución. Si tu revisión deja pasar una cita que no existe, dos citas que salen del mismo lugar, una cifra con otro total o algo importante que el resumen no cuenta, hay que corregir la lista. Si hace sacar una frase que un documento apoya, también."
+    "comprobar": "Dales a otra persona los documentos y el resumen, sin tu registro, y comparen las marcas abriendo el documento donde no coincidan. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Contrastá además tu registro de la feria con la solución. Si tu revisión deja pasar una cita que no existe, dos citas que salen del mismo lugar, una cifra con otro total o algo importante que el resumen no cuenta, hay que corregir la lista. Si hace sacar una frase que un documento apoya, también."
   },
   "objetivos": [
     "Preparar una revisión: escribir qué se decide con el texto, numerar todas las frases y encontrar qué parte no mira la lista",

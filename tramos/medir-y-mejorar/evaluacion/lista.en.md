@@ -1,9 +1,9 @@
 ---
-original: e52ee2d3ec4f
+original: d38526ccb6ee
 ---
 # Checklist for Measuring and improving
 
-It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You can tick it yourself or give it to someone else along with your answers.
+It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You tick it yourself.
 
 **How to tick.**
 
@@ -74,6 +74,10 @@ Outstanding:
 | 2. Write what is expected | 1 · Cases that repeat; for the bad and the good answer, 4, “The two-answer test” |
 | 3. Change one thing | 3 · One thing at a time; to find out what failed, 1, “When it does not match, there are three places to look” |
 | 4. Predict and decide | 4 · The test table; to read each row, 3, “How to read each row” |
+
+## Your project
+
+This checklist is for the cases. You validate the stage’s project separately, also yourself: with a prompt for your agent or with a short checklist. Both are in [Validate your project](validar-proyecto.en.md).
 
 ## Where it comes from
 

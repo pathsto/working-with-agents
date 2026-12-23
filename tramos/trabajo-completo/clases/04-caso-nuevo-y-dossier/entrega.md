@@ -22,19 +22,20 @@ Contestá con sí o no:
 
 Un «no» se corrige, o se escribe en los límites. Las constancias ya están en el dossier: **no las pidas ni las copies acá**. Si guardás esta página en un lugar compartido, poné solo qué hiciste y dónde está la copia para mostrar.
 
-## Qué falta para aprobar el tramo (2 min)
+## Qué falta para terminar el tramo (2 min)
 
-Terminar esta clase no aprueba el tramo. La guía de desafíos de Paths To pide tres cosas, y así están hoy en este:
+Terminar esta clase no termina el tramo. Faltan dos cosas, y las dos las validás vos:
 
-| Qué se pide | Lo que prevé el plan de este tramo | Cómo está hoy |
-| --- | --- | --- |
-| Los **desafíos**: problemas sin pasos ni pistas, que muestran si dominás una unidad | Ninguno | No hay nada que hacer |
-| El proyecto | Uno: tu dossier. La guía pide que lo aprueben dos pares y quien mantiene el camino | No está publicado cómo pedir esa revisión |
-| Una evaluación final sin ayuda. La guía habla de un oral | Un caso nuevo, comparado con una rúbrica, y otro día una variante | Hay una para corregirte vos, con su caso, su variante y su rúbrica: la [Evaluación de Trabajo completo y entrega](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/evaluacion/README.md). El club de remo y su variante son práctica |
+| Qué | Cómo la validás |
+| --- | --- |
+| **El proyecto:** tu dossier | Pegalo en tu agente con el prompt de [Validar tu proyecto](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/evaluacion/validar-proyecto.md), o usá la lista corta de esa misma página |
+| **La evaluación sin ayuda:** un caso nuevo y, otro día, una variante | Con la rúbrica de la [Evaluación de Trabajo completo y entrega](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/evaluacion/README.md). El club de remo y su variante son práctica |
 
-Podés empezar la evaluación hoy; la variante va otro día. Te ayuda a ver si ya podés llevar un trabajo chico de punta a punta, y te corregís vos. No reemplaza la revisión del proyecto, que todavía no se puede pedir. Por eso, **hoy nadie puede aprobar todavía el tramo**. Guardá tu dossier: te sirve igual, desde ahora.
+No hace falta que nadie más apruebe nada: decidís vos. Podés empezar hoy; la variante va otro día.
 
-> **Fuente:** lo que prevé el tramo sale de su [plan](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/tramo.json). La regla para aprobar está en la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1.
+Este camino no tiene **desafíos**, que son problemas sin pasos ni pistas: no te falta ninguno.
+
+> **Fuente:** lo que prevé el tramo sale de su [plan](https://github.com/pathsto/working-with-agents/blob/main/tramos/trabajo-completo/tramo.json).
 
 ## Informe de verificación (5 min)
 

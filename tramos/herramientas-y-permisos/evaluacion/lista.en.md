@@ -1,10 +1,10 @@
 ---
-original: 4423438a3b5b
+original: f8995bb6112d
 ---
 
 # Checklist for Tools and permissions
 
-It's the stage's rubric, as boxes you can observe. Use it after answering a [case](casos.en.md). You can tick it yourself, or give your answers to someone else to tick.
+It's the stage's rubric, as boxes you can observe. Use it after answering a [case](casos.en.md). You tick it yourself.
 
 **How to tick.**
 
@@ -72,6 +72,10 @@ Outstanding:
 | 2. Put the wait where it can't be undone | 2 · What cannot be undone |
 | 3. Follow someone else's instruction to where it ends | 3 · Instructions that are not yours |
 | 4. Cross-check the map, predict and check | 4 · The permission map |
+
+## Your project
+
+This checklist is for the cases. You validate the stage’s project separately, also yourself: with a prompt for your agent or with a short checklist. Both are in [Validate your project](validar-proyecto.en.md).
 
 ## Where it comes from
 

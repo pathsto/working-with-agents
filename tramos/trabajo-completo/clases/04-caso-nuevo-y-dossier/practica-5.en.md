@@ -1,5 +1,5 @@
 ---
-original: 2b8da26a03a0
+original: d0194d91d14b
 ---
 # Having another person repeat it, and presenting it
 
@@ -20,9 +20,9 @@ original: 2b8da26a03a0
 | They reached the same result, and asked something | The dossier is missing that answer | Write it in the folder. If you can, try with someone else |
 | They reached something else | Either the test can be read two ways, or one of the two counts is wrong | Go row by row to the first one that does not match. Correct whatever has to be corrected and repeat the test |
 
-**If you have nobody nearby,** you can send the copy to show to someone you trust, if what is in it can be sent. If not even that, do it yourself **on another day**: cover the result, read only what the row says and do exactly that, without filling in from memory.
+**If you have nobody nearby,** you can send the copy to show to someone you trust, if what is in it can be sent. If not even that, do it yourself **on another day**: cover the result, read only what the row says and do exactly that, without filling in from memory. You can also ask an agent, in a new conversation and with the dossier alone. Note that an agent repeated it, not a person.
 
-That route finds an incomplete row or a wrong count. **It does not replace another person:** you already know what you meant to say. In the dossier it goes like this: “I repeated it myself, on such a day. Nobody else repeated it”.
+Repeating it yourself finds an incomplete row or a wrong count. **It does not replace another person:** you already know what you meant to say. In the dossier it goes like this: “I repeated it myself, on such a day. Nobody else repeated it”.
 
 ## Part 7. Presenting it in five minutes (13 min)
 

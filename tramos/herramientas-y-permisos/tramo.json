@@ -15,8 +15,8 @@
     "comprobar": "Recorré el mapa con un correo simulado que trae una instrucción escondida para reenviar datos. Contrastá cada acción que el agente podría hacer con la lista de lo que la tarea necesita. Si el mapa deja enviar un correo sin aprobación, o deja leer carpetas que la tarea no usa, está mal hecho aunque el correo de prueba no lo haya aprovechado."
   },
   "objetivo": "Decidir qué puede leer, cambiar o enviar un agente en una tarea, dónde tiene que pedir aprobación y qué pasa si lee instrucciones que no son tuyas.",
-  "proyecto": "Un mapa de permisos para un agente que ordena y responde correos simulados, con el punto donde tiene que pedir aprobación. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
-  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "proyecto": "Un mapa de permisos para un agente que ordena y responde correos simulados, con el punto donde tiene que pedir aprobación. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas. Lo validás vos, con un prompt para tu agente o con una lista corta: el enlace está en la página de la evaluación. No hace falta que lo apruebe nadie más.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. La corregís vos. Sirve para comprobar lo aprendido; no es un título.",
   "evaluacion": {
     "carpeta": "evaluacion",
     "casos": {

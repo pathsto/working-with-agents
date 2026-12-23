@@ -1,7 +1,7 @@
 {
   "id": "medir-y-mejorar/01",
   "titulo": "Casos que se repiten",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "estado": "publicada",
   "saber_antes": [
     "Del tramo Pedir trabajo claro: escribir condiciones de terminado que se contestan con sí o no mirando el resultado y su fuente.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Dos fichas de caso de una tarea tuya que se repite: el pedido real que entra, lo que se espera, de dónde sale y lo que salió, con sus fechas.",
-    "comprobar": "Dale a otra persona una de tus fichas y la respuesta que obtuviste, sin decirle qué marcaste, y pedile que diga sí o no. Si no llegan al mismo veredicto, lo esperado está flojo: busquen qué palabra lo permitió. Contrastá además tus fichas de la biblioteca con la solución. Si una de tus fichas rechaza una respuesta que cumple las reglas con otras palabras, o acepta la que recibe la enciclopedia, la ficha está mal hecha aunque el resto haya coincidido."
+    "comprobar": "Dale a otra persona una de tus fichas y la respuesta que obtuviste, sin decirle qué marcaste, y pedile que diga sí o no. Si no llegan al mismo veredicto, lo esperado está flojo: busquen qué palabra lo permitió. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Contrastá además tus fichas de la biblioteca con la solución. Si una de tus fichas rechaza una respuesta que cumple las reglas con otras palabras, o acepta la que recibe la enciclopedia, la ficha está mal hecha aunque el resto haya coincidido."
   },
   "objetivos": [
     "Armar la ficha de un caso con un pedido real, lo que se espera, de dónde sale y un lugar para lo que salió",

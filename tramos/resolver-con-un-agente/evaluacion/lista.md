@@ -1,6 +1,6 @@
 # Lista para cotejar Resolver con un agente
 
-Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](casos.md). Podés marcarla vos o dársela a otra persona junto con tus respuestas.
+Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](casos.md). La marcás vos.
 
 **Cómo se marca.**
 
@@ -72,6 +72,10 @@ Destacado:
 | 2. Leer la traza | 2 · Leer una traza |
 | 3. Decidir con el tiempo a la vista | 3 · Cuándo parar |
 | 4. Predecir, comprobar y corregir | 4 · Una tarea de punta a punta |
+
+## Tu proyecto
+
+Esta lista es para los casos. El proyecto del tramo lo validás aparte, también vos: con un prompt para tu agente o con una lista corta. Los dos están en [Validar tu proyecto](validar-proyecto.md).
 
 ## De dónde sale
 

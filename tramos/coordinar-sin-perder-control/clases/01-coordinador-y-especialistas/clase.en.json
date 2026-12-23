@@ -1,5 +1,5 @@
 {
-  "original": "8e1cf5da3cd9",
+  "original": "8444dadade5a",
   "titulo": "Coordinator and specialists",
   "objetivos": [
     "Write a specialist’s brief with four things: what it has to achieve, with what, how far and what it returns",
@@ -20,7 +20,7 @@
   ],
   "construir": {
     "que": "The split of a task of yours: the common ground for all the parts, the brief for each one with its four things, what is looked at when joining and who answers for the result. Or the reason for not splitting it, and the split of another.",
-    "comprobar": "Give one of your briefs to another person, without explaining anything, and ask them to say what is theirs, what is not and what they have to return. If they ask you something you knew, it was missing from the brief. Then take the result that is needed and point to who is in charge of each thing: if something has nobody, or has two, the split is badly made even if each part is well written. Also compare your table of the campsites with the solution."
+    "comprobar": "Give one of your briefs to another person, without explaining anything, and ask them to say what is theirs, what is not and what they have to return. If they ask you something you knew, it was missing from the brief. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. Then take the result that is needed and point to who is in charge of each thing: if something has nobody, or has two, the split is badly made even if each part is well written. Also compare your table of the campsites with the solution."
   },
   "bibliografia": {
     "a2-multiagente": {

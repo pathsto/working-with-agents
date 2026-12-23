@@ -1,9 +1,9 @@
 ---
-original: a9ee61f8949c
+original: f655b37e0697
 ---
 # Checklist for Choosing what to delegate
 
-It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You can tick it yourself or give it to someone else along with your answers.
+It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You tick it yourself.
 
 **How to tick.**
 
@@ -74,6 +74,10 @@ Outstanding:
 | 2. Choose the form | 2 · Fixed steps or decided steps |
 | 3. The sum and the review | 3 · What reviewing costs |
 | 4. Sheet, prediction and data | 4 · The decision sheet; for the prediction, also 3, “Measuring instead of assuming” |
+
+## Your project
+
+This checklist is for the cases. You validate the stage’s project separately, also yourself: with a prompt for your agent or with a short checklist. Both are in [Validate your project](validar-proyecto.en.md).
 
 ## Where it comes from
 

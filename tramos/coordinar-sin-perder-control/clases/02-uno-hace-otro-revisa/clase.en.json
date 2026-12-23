@@ -1,5 +1,5 @@
 {
-  "original": "f5c79b4ce845",
+  "original": "c8c5d779fcc2",
   "titulo": "One does, another reviews",
   "objetivos": [
     "Choose which pieces the reviewer receives and write its brief",
@@ -19,7 +19,7 @@
   ],
   "construir": {
     "que": "The reviewer’s brief for a piece of work of yours: what it receives and what it does not, what it compares against, what it returns, what you do if they disagree and what you compare yourself.",
-    "comprobar": "Give another person your brief and the pieces, without explaining anything, with a mistake you put in the result. See whether what they return says where it is, against which line and what changes, and whether you can check it without asking them. If they do not find it, it does not mean that your brief is bad: see whether they had what they needed to find it. Also compare your table of the contest with the solution."
+    "comprobar": "Give another person your brief and the pieces, without explaining anything, with a mistake you put in the result. See whether what they return says where it is, against which line and what changes, and whether you can check it without asking them. If they do not find it, it does not mean that your brief is bad: see whether they had what they needed to find it. If you have nobody to ask, use an agent in a new conversation, without telling it there is a mistake. If you do it yourself on another day, note that it is a weaker test: you already know where it is. Also compare your table of the contest with the solution."
   },
   "bibliografia": {
     "a1-agentes": {

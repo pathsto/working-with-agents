@@ -1,5 +1,5 @@
 {
-  "original": "dc69eca4c456",
+  "original": "f2060ac97d87",
   "titulo": "Solving with an agent",
   "saber_antes": [
     "Decide what to delegate, write the request, review the result and set permissions, as in stages 1 to 4."
@@ -14,8 +14,8 @@
     "comprobar": "Before starting, write down which steps you expect, how long and at which points you will review. When it is done, compare the trace, or the simulation sheet, with your plan, step by step. If the work went past a checkpoint without a review, if it kept going after the stopping condition, or if there is a step in the trace you cannot explain, the plan did not control the run."
   },
   "objetivo": "Plan and carry out a task with an agent, with a time limit, checkpoints, a condition for stopping and a review, and read what it did step by step.",
-  "proyecto": "The plan of a task of your own, with a time budget, checkpoints, a stopping condition and a review, and its run with an agent of your own or with the stage’s simulation. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
-  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "proyecto": "The plan of a task of your own, with a time budget, checkpoints, a stopping condition and a review, and its run with an agent of your own or with the stage’s simulation. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself, with a prompt for your agent or with a short checklist: the link is on the assessment page. Nobody else needs to approve it.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. You mark it yourself. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {
       "titulo": "The plan before running"

@@ -1,5 +1,5 @@
 {
-  "original": "66379cd6a1c0",
+  "original": "6790adf22c0f",
   "titulo": "The plan before running",
   "objetivos": [
     "Review each step of a plan with three questions, and split or make more precise the ones that cannot be reviewed",
@@ -19,7 +19,7 @@
   ],
   "construir": {
     "que": "The plan for a task of yours, written before starting: the steps with who does them, where they get what they use and what they leave; the checks; what cannot be undone, and your minutes.",
-    "comprobar": "Take out a step on purpose and give the plan to another person with the conditions for being finished and the sources, to see whether they find what is missing. Also compare your plan for the shirts with the solution. If a condition or a source has no step, if a check does not say what is compared with what, or if the check of something that cannot be undone comes afterwards, the plan is badly made even if the task goes well."
+    "comprobar": "Take out a step on purpose and give the plan to another person with the conditions for being finished and the sources, to see whether they find what is missing. If you have nobody to ask, use an agent in a new conversation, without telling it there is a mistake. If you do it yourself on another day, note that it is a weaker test: you already know where it is. Also compare your plan for the shirts with the solution. If a condition or a source has no step, if a check does not say what is compared with what, or if the check of something that cannot be undone comes afterwards, the plan is badly made even if the task goes well."
   },
   "bibliografia": {
     "he-plan": {

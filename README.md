@@ -36,10 +36,19 @@ Un solo camino, en este orden. Cada tramo pide lo del anterior.
 
 El orden es una propuesta a probar con personas de perfiles distintos, no un plan validado por estudios.
 
+## Cómo se valida
+
+Cada persona se valida sola: nadie tiene que revisar ni aprobar su trabajo. En la carpeta `evaluacion/` de cada tramo hay dos cosas:
+
+- **Los casos y su lista**, para la evaluación sin ayuda. Un caso nuevo y, otro día, su variante.
+- **`validar-proyecto.md`**, para el proyecto. Trae un prompt para validarlo con un agente propio y una lista corta para quien no usa uno.
+
+Este camino no tiene desafíos ni oral. Si algún día suma desafíos, también los valida cada persona: son para practicar y no frenan lo que sigue.
+
 ## Qué hay
 
 - `camino.json`: los ocho tramos, en orden, con sus correlativas. Su traducción está en `camino.en.json`.
-- `tramos/<id>/`: una carpeta por tramo, con su plan (`tramo.json`), sus fuentes (`recursos.json`) y sus clases. Cada plan dice qué conviene saber antes, qué vas a entender y qué podés construir para comprobarlo. Las traducciones van al lado de cada original, por ejemplo `tramo.en.json`.
+- `tramos/<id>/`: una carpeta por tramo, con su plan (`tramo.json`), sus fuentes (`recursos.json`), sus clases y su evaluación (`evaluacion/`). Cada plan dice qué conviene saber antes, qué vas a entender y qué podés construir para comprobarlo. Las traducciones van al lado de cada original, por ejemplo `tramo.en.json`.
 - `INICIO.md`: la presentación del camino en el sitio.
 - [COMO-ARMAR-UNA-CLASE.md](COMO-ARMAR-UNA-CLASE.md): lo propio de este camino para escribir una clase. La forma común está en la [guía de Ciberseguridad](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md).
 

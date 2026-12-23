@@ -1,5 +1,5 @@
 {
-  "original": "a1df81562960",
+  "original": "9cd6f3e011d5",
   "titulo": "Source, inference and filler",
   "objetivos": [
     "Split an answer into claims and classify each one as source, inference or filler, pointing to the sentence that supports it",
@@ -18,7 +18,7 @@
   ],
   "construir": {
     "que": "The classification, sentence by sentence, of an answer based on a document of yours: each sentence with its label, the sentence in the source or the step that supports it, and what you decided to do with it.",
-    "comprobar": "Give someone else the document and the answer, without your labels, and ask them to classify each sentence. Where you do not agree, go back to the source together: the label is decided by pointing to the sentence or writing the step, not by arguing about what sounds better. Also compare your classification of the tree report with the solution. If you marked as an inference a cause the report does not give, or as filler a sum that can be done with its numbers, your way of classifying still fails there."
+    "comprobar": "Give someone else the document and the answer, without your labels, and ask them to classify each sentence. Where you do not agree, go back to the source together: the label is decided by pointing to the sentence or writing the step, not by arguing about what sounds better. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. Also compare your classification of the tree report with the solution. If you marked as an inference a cause the report does not give, or as filler a sum that can be done with its numbers, your way of classifying still fails there."
   },
   "bibliografia": {
     "ais-atribucion": {

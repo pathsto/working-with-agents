@@ -1,7 +1,7 @@
 {
   "id": "trabajo-completo/03",
   "titulo": "Riesgos que quedan y seguimiento",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "Del tramo Revisar y verificar: comparar un resultado con su fuente y dejar anotado qué se comprobó.",
@@ -16,7 +16,7 @@
   ],
   "construir": {
     "que": "Dos páginas sobre tu trabajo, o sobre un caso preparado: la tabla de riesgos que quedan, con quién acepta cada uno, y el plan de seguimiento, con señal, dueño, día, disparador y qué se hace. Van en el dossier de la última clase del tramo.",
-    "comprobar": "Dale las dos páginas a otra persona, sin explicarle nada, y contale una noticia: cambió la fuente. Pedile que diga quién se entera, qué día, qué hace y qué se usa mientras tanto. Después señalale un riesgo y pedile que diga quién lo aceptó y si esa persona podía decir que no. Si tiene que preguntarte, falta escribirlo. Contrastá además la nota de Nahuel y los dos puestos de libros con las soluciones."
+    "comprobar": "Dale las dos páginas a otra persona, sin explicarle nada, y contale una noticia: cambió la fuente. Pedile que diga quién se entera, qué día, qué hace y qué se usa mientras tanto. Después señalale un riesgo y pedile que diga quién lo aceptó y si esa persona podía decir que no. Si tiene que preguntarte, falta escribirlo. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Contrastá además la nota de Nahuel y los dos puestos de libros con las soluciones."
   },
   "objetivos": [
     "Escribir un riesgo que diga qué no se comprobó, a quién afecta, qué tan grave sería y quién lo acepta",

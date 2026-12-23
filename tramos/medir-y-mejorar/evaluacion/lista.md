@@ -1,6 +1,6 @@
 # Lista para cotejar Medir y mejorar
 
-Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](casos.md). Podés marcarla vos o dársela a otra persona junto con tus respuestas.
+Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](casos.md). La marcás vos.
 
 **Cómo se marca.**
 
@@ -71,6 +71,10 @@ Destacado:
 | 2. Escribir lo esperado | 1 · Casos que se repiten; para la mala y la buena, la 4, «La prueba de las dos respuestas» |
 | 3. Cambiar una sola cosa | 3 · Una cosa por vez; para saber qué falló, la 1, «Cuando no coincide, hay tres lugares para mirar» |
 | 4. Predecir y decidir | 4 · La tabla de pruebas; para leer cada fila, la 3, «Cómo se lee cada fila» |
+
+## Tu proyecto
+
+Esta lista es para los casos. El proyecto del tramo lo validás aparte, también vos: con un prompt para tu agente o con una lista corta. Los dos están en [Validar tu proyecto](validar-proyecto.md).
 
 ## De dónde sale
 

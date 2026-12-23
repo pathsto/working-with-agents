@@ -1,6 +1,6 @@
 # Lista para cotejar Pedir trabajo claro
 
-Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa después de responder un [caso](casos.md): por tu cuenta, o con otra persona que marca las casillas con tus respuestas a la vista.
+Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa después de responder un [caso](casos.md). La marcás vos.
 
 **Cómo se marca.**
 
@@ -73,6 +73,10 @@ Destacado:
 | 4. Armar la página | 4 · Un encargo de una página |
 
 Cómo volver a intentarlo está en la [página de la evaluación](README.md), en «Si un criterio queda en “todavía no”».
+
+## Tu proyecto
+
+Esta lista es para los casos. El proyecto del tramo lo validás aparte, también vos: con un prompt para tu agente o con una lista corta. Los dos están en [Validar tu proyecto](validar-proyecto.md).
 
 ## De dónde sale
 

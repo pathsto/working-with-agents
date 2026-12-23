@@ -30,7 +30,7 @@
       "enunciado": "Caso propio y ficticio. Le pedís a un agente que consiga dos entradas para un recital agotado; puede buscar en internet y pagar con tu tarjeta. ¿Qué límites le escribís?",
       "opciones": [
         "Que compre solo si las entradas cuestan menos de cierto precio, y que siga buscando en las reventas hasta conseguirlas",
-        "Busca y compara solo; pagos y datos personales esperan tu aprobación; para a un tope y cuenta qué probó; muestra cada publicación",
+        "Que busque y compare solo, que pida tu aprobación para pagos y datos personales, que pare a un tope y cuente qué probó, y que muestre cada publicación",
         "Que busque y pague solo, y que al terminar te muestre el comprobante de la compra, el vendedor y el precio que pagó por las entradas"
       ],
       "correcta": 1,

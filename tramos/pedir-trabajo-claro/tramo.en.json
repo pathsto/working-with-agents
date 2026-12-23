@@ -1,5 +1,5 @@
 {
-  "original": "699bfb6da378",
+  "original": "073ff72328db",
   "titulo": "Asking for clear work",
   "saber_antes": [
     "Split a task into what you decide and what you delegate, with a reason for each part, as in the Choosing what to delegate stage."
@@ -11,11 +11,11 @@
   ],
   "construir": {
     "que": "A one-page request for a task of your own, with context, constraints, an example and conditions for done.",
-    "comprobar": "Before using the request, write down what result you expect. Give it to another person or to an agent and check what comes back against each condition for done, one by one. If a condition cannot be decided with yes or no by looking at the result, for example «clear and complete», it is badly written even if the result looks good."
+    "comprobar": "Before using the request, write down what result you expect. Give it to an agent, or do the task yourself on another day following only what is written, and check what comes back against each condition for done, one by one. If a condition cannot be decided with yes or no by looking at the result, for example «clear and complete», it is badly written even if the result looks good."
   },
   "objetivo": "Write a request that another person or an agent can carry out without guessing: with context, constraints and a definition of done that can be checked.",
-  "proyecto": "A one-page request for a task of your own, with context, constraints, an example and conditions for done. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
-  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "proyecto": "A one-page request for a task of your own, with context, constraints, an example and conditions for done. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself, with a prompt for your agent or with a short checklist: the link is on the assessment page. Nobody else needs to approve it.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. You mark it yourself. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {
       "titulo": "What the receiver does not know"

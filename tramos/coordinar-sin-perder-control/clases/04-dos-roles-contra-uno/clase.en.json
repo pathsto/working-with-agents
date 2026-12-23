@@ -1,5 +1,5 @@
 {
-  "original": "4093a9222a37",
+  "original": "c33ca4a57bee",
   "titulo": "Two roles against one",
   "objetivos": [
     "Decide whether it is worth dividing a job, with the clock counted in two ways",
@@ -20,7 +20,7 @@
   ],
   "construir": {
     "que": "A fictional process with two roles and a final human decision, compared with a single run of the same task: the tests, the account for each version, the decision and its reason.",
-    "comprobar": "Give another person your process and your table, without your decision. Ask them to point out where it stops and who decides, and to apply the four questions. If they place the decision with one of the roles, or reach another answer, look together for the row, the limit or the step you read differently. If no test that you need improved and one alone fits within your limits, the split is not justified: check that your decision says so. If neither way fits, it has to say what you change. Also compare your account for the framing workshop with the solution."
+    "comprobar": "Give another person your process and your table, without your decision. Ask them to point out where it stops and who decides, and to apply the four questions. If they place the decision with one of the roles, or reach another answer, look together for the row, the limit or the step you read differently. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. If no test that you need improved and one alone fits within your limits, the split is not justified: check that your decision says so. If neither way fits, it has to say what you change. Also compare your account for the framing workshop with the solution."
   },
   "bibliografia": {
     "uno-o-varios": {

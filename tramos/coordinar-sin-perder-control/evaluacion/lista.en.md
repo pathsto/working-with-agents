@@ -1,9 +1,9 @@
 ---
-original: 6113d63795c1
+original: e76878a8d1c7
 ---
 # Checklist for Coordinating without losing control
 
-It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You can tick it yourself or give it to someone else along with your answers.
+It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You tick it yourself.
 
 **How to tick.**
 
@@ -74,6 +74,10 @@ Outstanding:
 | 2. The reviewer | 2 · One does, another reviews |
 | 3. The sums | 3 · What splitting costs |
 | 4. Decide and check | 4 · Two roles against one |
+
+## Your project
+
+This checklist is for the cases. You validate the stage’s project separately, also yourself: with a prompt for your agent or with a short checklist. Both are in [Validate your project](validar-proyecto.en.md).
 
 ## Where it comes from
 

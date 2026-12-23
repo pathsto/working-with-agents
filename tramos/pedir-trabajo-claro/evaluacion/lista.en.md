@@ -1,10 +1,10 @@
 ---
-original: 5f6dd4b4d57a
+original: dae6396ae7bc
 ---
 
 # Checklist for Asking for clear work
 
-It is the stage's rubric, written as boxes you can observe. Use it after answering a [case](casos.en.md): on your own, or with another person who ticks the boxes with your answers in front of them.
+It is the stage's rubric, written as boxes you can observe. Use it after answering a [case](casos.en.md). You tick it yourself.
 
 **How to tick.**
 
@@ -77,6 +77,10 @@ Outstanding:
 | 4. Put the page together | 4 · A one-page request |
 
 How to try again is on the [assessment page](README.en.md), under “If a criterion ends up at ‘not yet’”.
+
+## Your project
+
+This checklist is for the cases. You validate the stage’s project separately, also yourself: with a prompt for your agent or with a short checklist. Both are in [Validate your project](validar-proyecto.en.md).
 
 ## Where it comes from
 

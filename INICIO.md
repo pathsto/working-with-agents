@@ -30,6 +30,15 @@ Se practica con trabajos que cualquiera tiene a mano, sin programar. Por ejemplo
 
 En el tramo 1 decidís qué delegar en uno de ellos y en el tramo 8 hacés uno de punta a punta.
 
+## Te validás vos
+
+No necesitás a otra persona para avanzar ni para terminar. En cada tramo:
+
+- **La evaluación:** resolvés un caso nuevo sin ayuda y, otro día, una variante. La corregís vos, con una lista.
+- **El proyecto:** lo validás con un prompt para tu agente o con una lista corta, y decidís vos.
+
+No es un título: te dice si estás para seguir.
+
 ## Reglas del camino
 
 - Lo que se delega se revisa antes de usarlo. La decisión y la responsabilidad no se delegan.

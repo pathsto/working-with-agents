@@ -1,5 +1,5 @@
 ---
-original: a1c686938ed9
+original: 80eba26145a6
 ---
 # Working with agents
 
@@ -32,6 +32,15 @@ You practice with work anyone has at hand, without programming. For example:
 - Sorting enquiries that keep coming back and drafting replies, which you review and send yourself: nothing goes out on its own.
 
 In stage 1 you decide what to delegate in one of them and in stage 8 you do one end to end.
+
+## You validate yourself
+
+You do not need anyone else to move forward or to finish. In each stage:
+
+- **The assessment:** you solve a new case without help and, on another day, a variant. You mark it yourself, with a checklist.
+- **The project:** you validate it with a prompt for your agent or with a short checklist, and you decide.
+
+It is not a qualification: it tells you whether you are ready to go on.
 
 ## Path rules
 

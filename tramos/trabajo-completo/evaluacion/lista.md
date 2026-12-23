@@ -1,6 +1,6 @@
 # Lista para cotejar Trabajo completo y entrega
 
-Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](casos.md). Podés marcarla vos o dársela a otra persona junto con tus respuestas.
+Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](casos.md). La marcás vos.
 
 **Cómo se marca.**
 
@@ -72,6 +72,10 @@ Destacado:
 | 2. El encargo y sus pruebas | 2 · El encargo y sus pruebas |
 | 3. El riesgo y su seguimiento | 3 · Riesgos que quedan y seguimiento |
 | 4. Portada, predicción y dato | 4 · Un caso nuevo, el dossier y la entrega; para lo que no se comprobó, también la 3 |
+
+## Tu proyecto
+
+Esta lista es para los casos. El proyecto del tramo lo validás aparte, también vos: con un prompt para tu agente o con una lista corta. Los dos están en [Validar tu proyecto](validar-proyecto.md).
 
 ## De dónde sale
 

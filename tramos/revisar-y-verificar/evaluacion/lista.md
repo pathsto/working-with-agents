@@ -1,6 +1,6 @@
 # Lista para cotejar Revisar y verificar
 
-Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa después de responder un [caso](casos.md), a partir de lo que escribiste. La podés marcar vos, o puede marcarla otra persona con tus respuestas a la vista.
+Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa después de responder un [caso](casos.md), a partir de lo que escribiste. La marcás vos.
 
 **Cómo se marca.**
 
@@ -76,6 +76,10 @@ Destacado:
 Si una frase te hizo dudar porque dos documentos no dicen lo mismo, repasá «Un documento mira al otro», en la clase 4. Predecir algo que no pasó no baja el criterio 4. Lo que se mira es si la predicción podía fallar y qué hiciste con el dato.
 
 Qué hacer después de repasar está en la [página de la evaluación](README.md), en «Si un criterio queda en "todavía no"».
+
+## Tu proyecto
+
+Esta lista es para los casos. El proyecto del tramo lo validás aparte, también vos: con un prompt para tu agente o con una lista corta. Los dos están en [Validar tu proyecto](validar-proyecto.md).
 
 ## De dónde sale
 

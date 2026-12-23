@@ -1,5 +1,5 @@
 {
-  "original": "fae0f78c94ab",
+  "original": "0190592f5c0b",
   "titulo": "Reading a trace",
   "objetivos": [
     "Compare a trace with the plan, row by row, and point out the first one that departs from it",
@@ -19,7 +19,7 @@
   ],
   "construir": {
     "que": "The complete reading of a trace: each row with its step in the plan, the first one that departs from it and each sentence of the final message with the row that supports it, plus the trace of a task of yours done by hand.",
-    "comprobar": "Contrast your table of the seedlings with the solution. Then give another person your trace and your final message, with one sentence changed for something you did not do, and see whether they find it. If you accepted a sentence because it sounded fine, if you said that something did not happen without asking whether it would have been recorded, or if you cannot point out the first row that departs, the reading is incomplete."
+    "comprobar": "Contrast your table of the seedlings with the solution. Then give another person your trace and your final message, with one sentence changed for something you did not do, and see whether they find it. If you have nobody to ask, use an agent in a new conversation, without telling it there is a mistake. If you do it yourself on another day, note that it is a weaker test: you already know where it is. If you accepted a sentence because it sounded fine, if you said that something did not happen without asking whether it would have been recorded, or if you cannot point out the first row that departs, the reading is incomplete."
   },
   "bibliografia": {
     "hf-trazas": {

@@ -1,7 +1,7 @@
 {
   "id": "coordinar-sin-perder-control/02",
   "titulo": "Uno hace, otro revisa",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: escribir un encargo con qué tiene que lograr, con qué, hasta dónde y qué devuelve, y separar hacer una parte de responder por el resultado.",
@@ -14,7 +14,7 @@
   ],
   "construir": {
     "que": "El encargo de quien revisa para un trabajo tuyo: qué recibe y qué no, contra qué compara, qué devuelve, qué hacés si no coinciden y qué comparás vos.",
-    "comprobar": "Dale a otra persona tu encargo y las piezas, sin explicarle nada, con un error puesto por vos en el resultado. Mirá si lo que te devuelve dice dónde está, contra qué línea y qué cambia, y si podés comprobarlo sin preguntarle. Si no lo encuentra, no quiere decir que tu encargo sea malo: fijate si tenía con qué encontrarlo. Contrastá además tu tabla del concurso con la solución."
+    "comprobar": "Dale a otra persona tu encargo y las piezas, sin explicarle nada, con un error puesto por vos en el resultado. Mirá si lo que te devuelve dice dónde está, contra qué línea y qué cambia, y si podés comprobarlo sin preguntarle. Si no lo encuentra, no quiere decir que tu encargo sea malo: fijate si tenía con qué encontrarlo. Si no tenés a quién, usá un agente en una conversación nueva, sin decirle que hay un error. Si lo hacés vos otro día, anotá que es una prueba más débil: ya sabés dónde está. Contrastá además tu tabla del concurso con la solución."
   },
   "objetivos": [
     "Elegir qué piezas recibe quien revisa y escribir su encargo",

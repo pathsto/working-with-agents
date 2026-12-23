@@ -1,5 +1,5 @@
 {
-  "original": "aa8bb5c8906d",
+  "original": "4cd8580fb4cd",
   "titulo": "The brief and its tests",
   "objetivos": [
     "Write the brief for your work in numbered lines, with one request in each or requests that are looked at together",
@@ -20,7 +20,7 @@
   ],
   "construir": {
     "que": "The brief for your work, with its lines numbered; a table with the test for each line and what is expected written beforehand; and the first version of the work, untouched, with what went wrong and what was not checked.",
-    "comprobar": "Give another person the brief, the source, version 1 and a row of your table that compares with the source, with the result covered, and ask them to do it without your help. They have to reach the same result. If they cannot, the row does not say what is looked at, against what, what is done or what counts as yes. Then go through the brief line by line: if one has no test and the table does not say so, evidence is missing even if the work went well. Also compare your correction of Lidia’s table with the solution."
+    "comprobar": "Give another person the brief, the source, version 1 and a row of your table that compares with the source, with the result covered, and ask them to do it without your help. They have to reach the same result. If they cannot, the row does not say what is looked at, against what, what is done or what counts as yes. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. Then go through the brief line by line: if one has no test and the table does not say so, evidence is missing even if the work went well. Also compare your correction of Lidia’s table with the solution."
   },
   "bibliografia": {
     "nasa-matriz": {

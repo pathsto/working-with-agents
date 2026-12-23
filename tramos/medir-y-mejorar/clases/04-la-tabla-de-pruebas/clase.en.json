@@ -1,5 +1,5 @@
 {
-  "original": "d23828d72344",
+  "original": "bfdfb3a642bc",
   "titulo": "The test table",
   "objetivos": [
     "Check a test table before using it, with one bad answer and one good one per row",
@@ -19,7 +19,7 @@
   ],
   "construir": {
     "que": "A table of three tests on a brief of yours or on a prepared one, with what is expected and what was observed, a second attempt with a variant that changes only one thing and a conclusion that says what is not known.",
-    "comprobar": "Write what is expected before running each test or opening the saved output. In each row, make up a bad answer that sounds good and a good one put another way: the row has to stop the first and let the second through. Show both versions to someone else and ask them to count what changed. If you changed what is expected so that it matches what was observed, or if the variant changes two things and you do not know which one made the difference, the test measures nothing."
+    "comprobar": "Write what is expected before running each test or opening the saved output. In each row, make up a bad answer that sounds good and a good one put another way: the row has to stop the first and let the second through. Show both versions to someone else and ask them to count what changed. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. If you changed what is expected so that it matches what was observed, or if the variant changes two things and you do not know which one made the difference, the test measures nothing."
   },
   "bibliografia": {
     "anthropic-evals": {

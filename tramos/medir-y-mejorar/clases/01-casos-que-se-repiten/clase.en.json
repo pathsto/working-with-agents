@@ -1,5 +1,5 @@
 {
-  "original": "4c8f209f6a57",
+  "original": "181ed2021373",
   "titulo": "Cases that repeat",
   "objetivos": [
     "Make a case card with a real request, what is expected, where it comes from and a place for what came out",
@@ -19,7 +19,7 @@
   ],
   "construir": {
     "que": "Two case cards for a task of yours that repeats: the real request that goes in, what is expected, where it comes from and what came out, with their dates.",
-    "comprobar": "Give someone else one of your cards and the answer you got, without telling them what you marked, and ask them to say yes or no. If you do not reach the same verdict, what is expected is loose: find which word allowed it. Also compare your library cards with the solution. If one of your cards rejects an answer that follows the rules in other words, or accepts the one that takes the encyclopaedia, the card is badly made even if the rest matched."
+    "comprobar": "Give someone else one of your cards and the answer you got, without telling them what you marked, and ask them to say yes or no. If you do not reach the same verdict, what is expected is loose: find which word allowed it. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. Also compare your library cards with the solution. If one of your cards rejects an answer that follows the rules in other words, or accepts the one that takes the encyclopaedia, the card is badly made even if the rest matched."
   },
   "bibliografia": {
     "anthropic-evals": {

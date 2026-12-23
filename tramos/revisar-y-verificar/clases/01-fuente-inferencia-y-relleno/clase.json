@@ -1,7 +1,7 @@
 {
   "id": "revisar-y-verificar/01",
   "titulo": "Fuente, inferencia y relleno",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "Del tramo Pedir trabajo claro: escribir condiciones de terminado que se contestan con sí o no mirando el resultado y su fuente, y saber qué hacer cuando todas dan sí y algo igual está mal.",
@@ -14,7 +14,7 @@
   ],
   "construir": {
     "que": "La clasificación, frase por frase, de una respuesta a partir de un documento tuyo: cada frase con su etiqueta, la oración de la fuente o el paso que la apoya, y lo que decidiste hacer con ella.",
-    "comprobar": "Dale a otra persona el documento y la respuesta, sin tus etiquetas, y pedile que clasifique cada frase. Donde no coincidan, vuelvan juntos a la fuente: la etiqueta se decide señalando la oración o escribiendo el paso, no discutiendo qué suena mejor. Contrastá además tu clasificación del informe de los árboles con la solución. Si diste por inferencia una causa que el informe no da, o por relleno una cuenta que se puede hacer con sus números, tu manera de clasificar todavía falla ahí."
+    "comprobar": "Dale a otra persona el documento y la respuesta, sin tus etiquetas, y pedile que clasifique cada frase. Donde no coincidan, vuelvan juntos a la fuente: la etiqueta se decide señalando la oración o escribiendo el paso, no discutiendo qué suena mejor. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Contrastá además tu clasificación del informe de los árboles con la solución. Si diste por inferencia una causa que el informe no da, o por relleno una cuenta que se puede hacer con sus números, tu manera de clasificar todavía falla ahí."
   },
   "objetivos": [
     "Partir una respuesta en afirmaciones y clasificar cada una como fuente, inferencia o relleno, señalando la oración que la apoya",

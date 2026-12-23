@@ -1,6 +1,6 @@
 # Lista para cotejar Elegir qué delegar
 
-Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](casos.md). Podés marcarla vos o dársela a otra persona junto con tus respuestas.
+Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](casos.md). La marcás vos.
 
 **Cómo se marca.**
 
@@ -71,6 +71,10 @@ Destacado:
 | 2. Elegir la forma | 2 · Pasos fijos o pasos decididos |
 | 3. La cuenta y la revisión | 3 · Cuánto cuesta revisar |
 | 4. Ficha, predicción y dato | 4 · La ficha de decisión; para la predicción, también la 3, «Medir en vez de suponer» |
+
+## Tu proyecto
+
+Esta lista es para los casos. El proyecto del tramo lo validás aparte, también vos: con un prompt para tu agente o con una lista corta. Los dos están en [Validar tu proyecto](validar-proyecto.md).
 
 ## De dónde sale
 

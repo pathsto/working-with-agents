@@ -1,7 +1,7 @@
 {
   "id": "coordinar-sin-perder-control/04",
   "titulo": "Dos roles contra uno",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: hacer la prueba de si un trabajo se puede dividir y ver qué aparece solo al juntar las partes.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea: las pruebas, la cuenta de cada versión, la decisión y su razón.",
-    "comprobar": "Dale a otra persona tu proceso y tu tabla, sin tu decisión. Pedile que señale dónde se frena y quién decide, y que aplique las cuatro preguntas. Si ubica la decisión en uno de los roles, o llega a otra respuesta, busquen qué fila, qué tope o qué paso leyeron distinto. Si ninguna prueba que te haga falta mejoró y uno solo entra en tus topes, el reparto no se justifica: revisá que tu decisión lo diga. Si no entra ninguna de las dos maneras, tiene que decir qué cambiás. Contrastá además tu cuenta del taller de marcos con la solución."
+    "comprobar": "Dale a otra persona tu proceso y tu tabla, sin tu decisión. Pedile que señale dónde se frena y quién decide, y que aplique las cuatro preguntas. Si ubica la decisión en uno de los roles, o llega a otra respuesta, busquen qué fila, qué tope o qué paso leyeron distinto. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Si ninguna prueba que te haga falta mejoró y uno solo entra en tus topes, el reparto no se justifica: revisá que tu decisión lo diga. Si no entra ninguna de las dos maneras, tiene que decir qué cambiás. Contrastá además tu cuenta del taller de marcos con la solución."
   },
   "objetivos": [
     "Decidir si conviene dividir un trabajo, con el reloj contado de dos maneras",

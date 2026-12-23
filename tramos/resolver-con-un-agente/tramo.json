@@ -15,8 +15,8 @@
     "comprobar": "Antes de empezar, anotá qué pasos esperás, cuánto tiempo y en qué puntos vas a revisar. Al terminar, compará la traza, o la hoja de la simulación, con tu plan, paso por paso. Si el trabajo pasó un punto de control sin revisión, si siguió después de la condición de parada, o si hay un paso en la traza que no sabés explicar, el plan no controló la ejecución."
   },
   "objetivo": "Planificar y llevar adelante una tarea con un agente, con un límite de tiempo, puntos de control, una condición para parar y una revisión, y leer lo que hizo paso a paso.",
-  "proyecto": "El plan de una tarea propia, con presupuesto de tiempo, puntos de control, condición de parada y revisión, y su ejecución con un agente propio o con la simulación del tramo. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
-  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "proyecto": "El plan de una tarea propia, con presupuesto de tiempo, puntos de control, condición de parada y revisión, y su ejecución con un agente propio o con la simulación del tramo. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas. Lo validás vos, con un prompt para tu agente o con una lista corta: el enlace está en la página de la evaluación. No hace falta que lo apruebe nadie más.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. La corregís vos. Sirve para comprobar lo aprendido; no es un título.",
   "evaluacion": {
     "carpeta": "evaluacion",
     "casos": { "archivo": "casos.md", "pares": [{ "caso": "A", "variante": "A2" }] },

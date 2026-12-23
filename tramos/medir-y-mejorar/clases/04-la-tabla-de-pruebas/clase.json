@@ -1,7 +1,7 @@
 {
   "id": "medir-y-mejorar/04",
   "titulo": "La tabla de pruebas",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: armar la ficha de un caso, escribir lo esperado antes de mirar y corregirlo por la fuente, no por la respuesta.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Una tabla de tres pruebas sobre un encargo tuyo o sobre uno preparado, con lo esperado y lo observado, un segundo intento con una variante que cambia una sola cosa y una conclusión que dice qué no se sabe.",
-    "comprobar": "Escribí lo esperado antes de correr cada prueba o de abrir la salida guardada. En cada fila, inventá una respuesta mala que suene bien y una buena dicha de otra manera: la fila tiene que frenar la primera y dejar pasar la segunda. Mostrale las dos versiones a otra persona y pedile que cuente qué cambió. Si cambiaste lo esperado para que coincida con lo observado, o si la variante cambia dos cosas y no sabés cuál produjo la diferencia, la prueba no mide nada."
+    "comprobar": "Escribí lo esperado antes de correr cada prueba o de abrir la salida guardada. En cada fila, inventá una respuesta mala que suene bien y una buena dicha de otra manera: la fila tiene que frenar la primera y dejar pasar la segunda. Mostrale las dos versiones a otra persona y pedile que cuente qué cambió. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Si cambiaste lo esperado para que coincida con lo observado, o si la variante cambia dos cosas y no sabés cuál produjo la diferencia, la prueba no mide nada."
   },
   "objetivos": [
     "Comprobar una tabla de pruebas antes de usarla, con una respuesta mala y una buena por fila",
