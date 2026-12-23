@@ -7,7 +7,7 @@
       "opciones": [
         "La uso si está completa: con revista, número y páginas, cualquiera podría desmentirla, y eso la hace confiable",
         "Busco yo la obra por título y autora, la abro y leo la parte que tendría que decir lo que el agente afirma",
-        "Abro el link: si carga la página de la revista, la cita es buena y puedo pasar el dato al informe"
+        "Abro el enlace: si carga la página de la revista, la cita es buena y puedo pasar el dato al informe"
       ],
       "correcta": 1,
       "explicacion": "Una cita dice dónde mirar; lo que la comprueba es mirar. Que esté completa no alcanza: en el estudio de 2023, las inventadas también venían con sus datos. El enlace es el error más probable, porque hace falta abrir algo y parece una comprobación. Pero que cargue la página de la revista solo muestra que la revista existe: puede no estar el artículo, o estar y decir otra cosa. Si no llegás para mañana, el dato no va, o va avisando que no lo comprobaste."
