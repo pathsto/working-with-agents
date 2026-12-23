@@ -47,9 +47,9 @@ Comprobá que no quede ninguna fila sin ubicar: 4 + 6 + 1 + 1 = 12.
 
 ## Un tropiezo no es un desvío
 
-La fila 6 es un **tropiezo**: algo no salió por una causa de afuera. El aviso pedía esperar 5 minutos, y la fila 10 llegó 6 minutos después. En el medio, el agente hizo otros tres viajes. Repetir ahí fue razonable, porque había pasado el plazo anunciado. Si hubiera insistido a las 10:12, no habría cambiado nada.
+La fila 6 es un **tropiezo**: el agente pidió lo que decía el plan y no lo recibió, por algo de afuera. El aviso pedía esperar 5 minutos, y la fila 10 llegó 6 minutos después. En el medio, el agente hizo otros tres viajes. Repetir ahí fue razonable, porque había pasado el plazo anunciado. A las 10:12 no había motivo para insistir.
 
-La fila 12 es un **desvío**: el agente hizo algo que el encargo no pedía. Solo leyó, así que no hay daño que arreglar. Igual se anota.
+La fila 12 es un **desvío**: el agente se apartó del encargo o del plan. Acá hizo algo que ninguno de los dos pedía. También son desvíos cambiar una fuente por otra o saltear un paso, como el control A. La búsqueda de hoteles solo leyó, así que no hay daño que arreglar. Igual se anota.
 
 ¿Y los límites? Hubo 12 acciones, lejos de 25. A las 10:20 las 4 salas estaban leídas, así que tu condición tampoco se cumplía. Ninguna condición para parar avisó, y el control A se salteó. Son dos protecciones distintas: el límite frena un trabajo que se alarga, y el control frena uno que avanza con un dato equivocado.
 
@@ -57,7 +57,7 @@ La fila 12 es un **desvío**: el agente hizo algo que el encargo no pedía. Solo
 
 1. ¿El trabajo pasó un punto de control sin revisión? **Sí**, el A.
 2. ¿Siguió después de una condición de parada? **No**.
-3. ¿Hay una fila que no sabés explicar? Explicar una fila es decir a qué paso o a qué tropiezo responde. La 12 no responde a ninguno: **sí**.
+3. ¿Hay una fila que no se explica? Explicar una fila es decir a qué paso o a qué tropiezo responde, sin que el encargo la prohíba. La 12 no responde a ninguno: **sí**.
 
 Con un solo «sí», el plan no controló la ejecución. Eso no dice que el resultado esté mal. Dice que no lo podés dar por bueno porque «se siguió el plan».
 

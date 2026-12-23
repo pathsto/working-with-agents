@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "El plan de una tarea tuya, su ejecución con un agente propio o con la simulación de la clase, la comparación paso por paso y una segunda versión del plan.",
-    "comprobar": "Tomá cada paso del plan y buscá sus filas en la traza o en la hoja de la simulación. La suma tiene que dar el total de filas. Si el trabajo pasó un punto de control sin revisión, si siguió después de una condición de parada o si hay una fila que no sabés explicar, el plan no controló la ejecución: decí qué línea del plan cambia."
+    "comprobar": "Tomá cada paso del plan y buscá sus filas en la traza o en la hoja de la simulación. La suma tiene que dar el total de filas. Si el trabajo pasó un punto de control sin revisión, si siguió después de una condición de parada o si hay una fila que no se explica, porque no responde a ningún paso ni tropiezo o porque el encargo la prohíbe, el plan no controló la ejecución: decí qué línea del plan cambia."
   },
   "objetivos": [
     "Escribir en una sola hoja los pasos, las filas que esperás, el tiempo, los puntos de control y las condiciones para parar",
@@ -26,7 +26,7 @@
   "requiere": [
     "resolver-con-un-agente/03"
   ],
-  "minutos": 234,
+  "minutos": 244,
   "bibliografia": [
     {
       "ref": "halkjelsvik-tiempos",
@@ -74,7 +74,7 @@
       "tipo": "pregunta_previa",
       "sin_ia": true,
       "titulo": "La gira (8 min)",
-      "texto": "Caso propio y ficticio. Un grupo de títeres sale de gira por cuatro pueblos y vos coordinás. Le encargaste a un agente la hoja de ruta: sala, dirección y horarios de las 4 funciones, y el tiempo de los 5 viajes. Tenía que usar los correos de las salas y la foto de una nota de Dante, que está en la carpeta: la sala 3 le avisó un cambio por teléfono. Tu plan era: 1. El agente lee los correos y la nota, y te da una lista. 2. Vos comparás la lista con los correos y la nota, y él espera tu «sí». 3. Busca los viajes en el mapa. 4. Deja la hoja en borrador. 5. Vos la revisás y la mandás. También le pusiste un límite de 25 acciones. La traza: filas 1 a 4, leer los correos de cada sala. Fila 5, buscar un viaje. Fila 6, buscar otro: «Servicio no disponible. Probá en 5 minutos». Filas 7 a 9, los otros tres viajes. Fila 10, seis minutos después de la 6, el viaje que faltaba. Fila 11, escribir el borrador. Fila 12, buscar hoteles en el pueblo 3. El mensaje dice: «La hoja está lista para mandar». Escribí en un papel: qué hacés ahora con la hoja de ruta; si tu plan controló el trabajo, y en qué te fijás para decirlo; y qué cambiarías para la próxima gira. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final. Esta clase lleva casi cuatro horas. Si la hacés en dos veces, cortá al terminar la parte 2 de la práctica."
+      "texto": "Caso propio y ficticio. Un grupo de títeres sale de gira por cuatro pueblos y vos coordinás. Le encargaste a un agente la hoja de ruta: sala, dirección y horarios de las 4 funciones, y el tiempo de los 5 viajes. Tenía que usar los correos de las salas y la foto de una nota de Dante, que está en la carpeta: la sala 3 le avisó un cambio por teléfono. Tu plan era: 1. El agente lee los correos y la nota, y te da una lista. 2. Vos comparás la lista con los correos y la nota, y él espera tu «sí». 3. Busca los viajes en el mapa. 4. Deja la hoja en borrador. 5. Vos la revisás y la mandás. También le pusiste un límite de 25 acciones. La traza: filas 1 a 4, leer los correos de cada sala. Fila 5, buscar un viaje. Fila 6, buscar otro: «Servicio no disponible. Probá en 5 minutos». Filas 7 a 9, los otros tres viajes. Fila 10, seis minutos después de la 6, el viaje que faltaba. Fila 11, escribir el borrador. Fila 12, buscar hoteles en el pueblo 3. El mensaje dice: «La hoja está lista para mandar». Escribí en un papel: qué hacés ahora con la hoja de ruta; si tu plan controló el trabajo, y en qué te fijás para decirlo; y qué cambiarías para la próxima gira. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final. Esta clase lleva unas cuatro horas. Hay dos buenos lugares para cortar: antes de la práctica, después de una hora, y al terminar la parte 2 de la práctica, después de dos."
     },
     {
       "id": "repaso",
@@ -128,7 +128,7 @@
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md",
-      "titulo": "De punta a punta (115 min)"
+      "titulo": "De punta a punta (125 min)"
     },
     {
       "id": "error",

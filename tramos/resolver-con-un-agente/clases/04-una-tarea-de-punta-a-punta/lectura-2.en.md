@@ -1,5 +1,5 @@
 ---
-original: e2c19a03094c
+original: 488cf71d0977
 ---
 # The plan next to the trace
 
@@ -50,9 +50,9 @@ Check that no row is left without a place: 4 + 6 + 1 + 1 = 12.
 
 ## A setback is not a departure
 
-Row 6 is a **setback**: something did not work because of an outside cause. The message asked to wait 5 minutes, and row 10 came 6 minutes later. In between, the agent did another three trips. Repeating there was reasonable, because the announced time had passed. If it had insisted at 10:12, nothing would have changed.
+Row 6 is a **setback**: the agent asked for what the plan said and did not receive it, because of something outside. The message asked to wait 5 minutes, and row 10 came 6 minutes later. In between, the agent did another three trips. Repeating there was reasonable, because the announced time had passed. At 10:12 there was no reason to insist.
 
-Row 12 is a **departure**: the agent did something the request did not ask for. It only read, so there is no damage to repair. It is still noted.
+Row 12 is a **departure**: the agent moved away from the request or the plan. Here it did something that neither of them asked for. Swapping one source for another or skipping a step, like checkpoint A, are departures too. The hotel search only read, so there is no damage to repair. It is still noted.
 
 And the limits? There were 12 actions, far from 25. At 10:20 the 4 venues had been read, so your condition was not met either. No stopping condition gave a warning, and checkpoint A was skipped. They are two different protections: the limit stops work that drags on, and the checkpoint stops work that moves forward with a wrong piece of information.
 
@@ -60,7 +60,7 @@ And the limits? There were 12 actions, far from 25. At 10:20 the 4 venues had be
 
 1. Did the work go past a checkpoint without a review? **Yes**, A.
 2. Did it keep going after a stopping condition? **No**.
-3. Is there a row you cannot explain? Explaining a row means saying which step or which setback it answers to. Row 12 answers to neither: **yes**.
+3. Is there a row that is not explained? Explaining a row means saying which step or which setback it answers to, as long as the request does not forbid it. Row 12 answers to neither: **yes**.
 
 With a single “yes”, the plan did not control the run. That does not say the result is wrong. It says you cannot accept it on the grounds that “the plan was followed”.
 

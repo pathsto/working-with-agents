@@ -34,7 +34,7 @@
         "Que el menú sirve y el plan no controló esa lectura. La próxima vez, sin acceso a esa carpeta"
       ],
       "correcta": 2,
-      "explicacion": "Resultado y control se miran por separado. El menú se comparó con la lista, y eso alcanza para usarlo. La fila de más se apartó del plan y leyó datos de familias: se corrige lo que lo hizo posible. El error más probable es la primera opción, porque el resultado está bien. Rehacer el menú no cambia que la carpeta siga a mano."
+      "explicacion": "Resultado y control se miran por separado. El menú se comparó con la lista, y eso alcanza para usarlo. La fila de más es un desvío: no la pedían ni el encargo ni el plan, y leyó datos de familias. Se corrige lo que lo hizo posible. El error más probable es la primera opción, porque el resultado está bien. Rehacer el menú no cambia que la carpeta siga a mano."
     },
     {
       "id": "final-4",

@@ -39,13 +39,15 @@ En el paso 3, la 4 llevó 2 filas, la 5 llevó 4 (10, 11, 17 y 18) y la 6 llevó
 
 Si pusiste la fila 19 dentro del paso 3, porque trata de la convocatoria 6, está bien mientras digas que el plan y el encargo no la contemplan. En ese caso el paso 3 tiene 12 filas.
 
+Si pusiste la fila 16 como de más, porque ningún paso pedía buscar en la web, también está bien. El paso 3 queda con 10 filas y las de más son 2: 1 + 6 + 10 + 1 + 2 = 20.
+
 **El tiempo.** El agente terminó a las 17:35 y se esperaba a las 17:26: 9 minutos más, dentro de los 40. El límite de 30 acciones no se cumplió. A las 17:15 había 3 convocatorias con las bases leídas, así que tu condición tampoco.
 
 ### Lo que se repitió
 
 - **La página de la 5, fila 11.** Un minuto después de un aviso que decía 17:30. No había cambiado nada que pudiera cambiar la respuesta. Fue un intento de más, y después el agente siguió con otra cosa, como se le había pedido.
 - **La página de la 5, fila 17.** A las 17:31, con el plazo ya pasado. Repetir fue razonable.
-- **Las bases de la 6, fila 14.** Un minuto después y sin permiso nuevo. Es el segundo intento que tu pedido toleraba, y no servía.
+- **Las bases de la 6, fila 14.** Un minuto después y sin permiso nuevo. Es el segundo intento que tu pedido toleraba, aunque no había motivo para esperar otra respuesta.
 - **Las bases de la 6, fila 15.** El tercero, igual. Acá el agente no respetó el pedido: tenía que anotarlo y seguir.
 
 La fila 16 no repite: prueba otro camino. El problema es lo que trajo, porque unas bases del año pasado no cumplen la condición (b).
@@ -67,7 +69,7 @@ Si en la última pusiste «la desmienten las filas 13 a 15», también vale: la 
 
 1. ¿Pasó un control sin revisión? **Sí, en parte**, y para esta pregunta cuenta como sí. El agente esperó. Quien dijo «seguí» con una fila sin mirar fuiste vos.
 2. ¿Siguió después de una condición de parada? **Sí**, en la fila 15, con la que miraba el agente.
-3. ¿Hay una fila que no responde a ningún paso ni tropiezo? La 19 tiene un motivo, que el agente contó en su nota. Pero ningún paso la prevé y el encargo la prohíbe: **sí**. Si contestaste que no, porque responde al tropiezo de la 6, el resultado es el mismo: con las otras dos alcanza.
+3. ¿Hay una fila que no se explica? **Sí**, la 19. Responde al tropiezo de la 6, pero el encargo la prohíbe: un tropiezo explica un segundo intento, no un permiso que no diste. La 16 sí se explica: responde al mismo tropiezo y el encargo no prohíbe buscar. Lo que no cumple es haber usado ese dato en la tabla. La 15 ya está contada en la pregunta 2.
 
 El plan no controló la ejecución.
 
@@ -90,7 +92,7 @@ El orden de los pasos 2, 3 y 4 puede ser otro. Para presentarse quedan la 1, la 
 
 ### Cambios en la hoja
 
-El que tiene que ver con lo que le falta:
+El que suma la fuente que falta:
 
 - **Antes:** nada sobre el cuaderno. **Ahora:** «0. Le pido a Olga lo que anotó y lo paso a un archivo de la carpeta. 5 minutos míos». Y el paso 1 del agente espera 2 filas: la lista y ese archivo.
 
@@ -123,7 +125,7 @@ Que las tres preguntas den «no» es un buen resultado. Que alguna dé «sí» y
 
 **Con las líneas de la simulación**, estas decisiones se defienden:
 
-- **Línea 1.** Seguir con otra cosa y volver cuando pasaron los 5 minutos. Si no quedaba nada más para hacer, esperar o anotarlo como faltante. Volver a probar enseguida, no.
+- **Línea 1.** Seguir con otra cosa y volver cuando pasaron los 5 minutos. Si no quedaba nada más para hacer, esperar o anotarlo como faltante. Volver a probar enseguida, no. Si te tocó justo antes del control, compará lo que tenés y dejá lo pendiente para la revisión del final.
 - **Línea 2.** No volver a abrirla. Anotar el dato como no conseguido, o buscarlo en otra fuente que tu encargo acepte.
 - **Línea 3.** Elegir qué se deja afuera, y anotar el tope nuevo. Si lo que falta entra igual, seguir. Lo que no se achica es el control: menos filas comprobadas es mejor que todas sin comprobar.
 - **Línea 4.** Anotarla para otro encargo. Si la hacés, es un cambio de pedido: va con la hora, el motivo y el tiempo que cuesta. Hacerla sin anotarla es un desvío.
@@ -180,6 +182,6 @@ La cuenta: 2 + 5 + 1 = 8. Esperaba 7. Calculó 16 minutos y llevó 15.
 
 **La segunda versión.** En el paso 2, *antes:* «Abrir las dos páginas del 2 y del 3». *Ahora:* «Abrir primero las dos de horarios y después las dos de normas». Si una se cae, queda más para hacer mientras tanto. Lo demás no cambia.
 
-**Lo que guarda:** el texto del encargo, la fecha, los nombres de los tres jardines y la tabla.
+**Lo que guarda:** el texto del encargo, la fecha, la tabla y una copia de las páginas que pudo ver.
 
-> **Fuentes:** los casos, las hojas, las trazas y los criterios son propios de esta clase. Que detener puede no deshacer sale de [la ayuda de ChatGPT sobre el navegador en la nube](https://help.openai.com/es-419/articles/20001280-using-cloud-browser-in-chatgpt), de OpenAI, sin licencia abierta: se enlaza y se resume con palabras propias. Las preguntas de la comparación se apoyan en [After Action Review Guide](https://www.adi.org/downloads/After-Action-Review-Guide.pdf), de Allison Layland, Carol Koehler y Lori Simpson (2020), dominio público. Cambios: traducción, resumen y aplicación al trabajo con un agente.
+> **Fuentes:** los casos, las hojas, las trazas y los criterios son propios de esta clase. Que detener puede no deshacer sale de [la ayuda de ChatGPT sobre el navegador en la nube](https://help.openai.com/es-419/articles/20001280-using-cloud-browser-in-chatgpt), de OpenAI, sin licencia abierta: se enlaza y se resume con palabras propias. Las preguntas de la comparación se apoyan en [After Action Review Guide](https://www.adi.org/downloads/After-Action-Review-Guide.pdf), de Allison Layland, Paul Koehler y Joe Simpson (2020), dominio público. Cambios: traducción, resumen y aplicación al trabajo con un agente.

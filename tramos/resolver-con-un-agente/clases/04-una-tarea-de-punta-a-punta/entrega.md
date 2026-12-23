@@ -14,10 +14,10 @@ Dejá en limpio, en este orden:
 
 1. **El plan**, como estaba antes de empezar: pasos, filas esperadas, tiempo, puntos de control, condiciones de terminado y para parar.
 2. **La comparación** con la traza o la hoja de la simulación, paso por paso.
-3. **Las tres preguntas:** ¿un control pasó sin revisión?, ¿siguió después de una condición de parada?, ¿hay una fila que no sé explicar? Cada respuesta, con su fila o su hora.
+3. **Las tres preguntas:** ¿un control pasó sin revisión?, ¿siguió después de una condición de parada?, ¿hay una fila que no responde a ningún paso ni tropiezo, o que el encargo prohíbe? Cada respuesta, con su fila o su hora.
 4. **Lo que cambia** en la segunda versión, y por qué.
 
-Aparte, guardá el encargo exacto, la fecha, el material que usaste y el resultado. Lo vas a usar en el tramo Medir y mejorar.
+Aparte, guardá el encargo exacto, la fecha, el resultado y una copia de lo que consultaste. Si usaste un agente, anotá cuál. Lo vas a usar en el tramo Medir y mejorar.
 
 ## Informe de verificación (5 min)
 

@@ -22,7 +22,7 @@
         "Nada: la ficha está completa, y si el resultado está entero no hace falta explicar de dónde salió cada fila"
       ],
       "correcta": 1,
-      "explicacion": "El segundo intento responde a algo de afuera, y llegó 4 minutos después de un aviso que pedía 3. El error más probable es la primera opción: contar filas de más y llamarlo desvío. Contar avisa que hay algo para mirar, y después se mira qué fue. La tercera se saltea la explicación, y hay filas de más que sí importan."
+      "explicacion": "El segundo intento pide lo mismo que decía el plan. El primero falló por algo de afuera, y el segundo llegó 4 minutos después de un aviso que pedía 3. El error más probable es la primera opción: contar filas de más y llamarlo desvío. Contar avisa que hay algo para mirar, y después se mira qué fue. La tercera se saltea la explicación, y hay filas de más que sí importan."
     },
     {
       "id": "c2-3",

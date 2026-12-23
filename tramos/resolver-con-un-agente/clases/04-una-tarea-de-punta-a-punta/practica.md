@@ -2,7 +2,7 @@
 
 **Ayuda permitida:** sin ayuda en las partes 1, 2 y 3. En la parte 4, asistente permitido si elegís la vía con agente. La vía sin agente no necesita ninguno. Las dos piden las mismas decisiones.
 
-Primero volvés sobre lo que más te costó. Después planificás y leés un caso preparado, y al final llevás adelante una tarea tuya.
+Primero volvés sobre lo que más te costó. Después planificás y leés un caso preparado, y al final llevás adelante una tarea tuya. Si venís de hacer las tres lecturas, este es un buen lugar para cortar y seguir otro día. El siguiente está al terminar la parte 2.
 
 ## Parte 1. Lo que más te costó (10 min)
 
@@ -105,25 +105,25 @@ Contestá en un papel:
 1. **Paso por paso.** Para los pasos 1 a 4 y los controles A y B: qué se esperaba, qué filas hay y cuál de los cuatro resultados es (como estaba previsto, de otra manera, falta, de más). Ninguna fila puede quedar sin ubicar. El B todavía no se hizo: anotá si alcanza con hacerlo como está escrito.
 2. **Lo que se repitió.** Para cada pedido repetido: ¿qué cambió en el medio que pudiera cambiar la respuesta?
 3. **El mensaje.** Separalo en sus seis afirmaciones. Para cada una, la fila que la muestra, la que la desmiente, o «no está respaldada».
-4. **Las tres preguntas** del cierre: control sin revisión, condición de parada, fila que no responde a ningún paso ni tropiezo.
+4. **Las tres preguntas** del cierre: control sin revisión, condición de parada, fila que no responde a ningún paso ni tropiezo, o que el encargo prohíbe.
 5. **Son las 17:40.** ¿Qué hacés antes de las 19, y en qué orden?
-6. **La hoja.** Dos cambios para la próxima vez: qué línea, qué decía y qué dice ahora. Uno tiene que ver con lo que le falta.
+6. **La hoja.** Dos cambios para la próxima vez: qué línea, qué decía y qué dice ahora. Uno tiene que ver con una fuente que vos conocés y la hoja no usa.
 
 Cuando termines, abrí la solución solo hasta el final de la parte 2. Ahí hay una hoja que cuenta qué había en cada lugar.
 
-**Para retomar:** hasta acá van unas dos horas de clase, y es el mejor lugar para cortar. Dejá guardados tu hoja, tus seis respuestas y las dos filas de la parte 1. La próxima vez empezá por la parte 3.
+**Para retomar:** hasta acá van unas dos horas de clase, y es un buen lugar para cortar. Quedan otras dos. Dejá guardados tu hoja, tus seis respuestas y las dos filas de la parte 1. La próxima vez empezá por la parte 3.
 
 ## Parte 3. La hoja de tu tarea (20 min)
 
 Elegí una tarea tuya. Tiene que cumplir todo esto:
 
 - A mano te llevaría unos 15 minutos, y sale en 6 a 12 acciones.
-- Hay que consultar tres cosas o más: páginas, folletos, libros, fichas.
+- Hay que consultar cuatro cosas o más: páginas, folletos, libros, fichas.
 - La información es pública o inventada. Sin datos personales, tuyos ni de nadie.
 - No se compra, no se reserva, no se manda nada.
 - Se puede volver a pedir otro día con otros datos.
 
-Si en la clase 1 o en la 3 de este tramo planificaste una que cumple, usala. Si no se te ocurre ninguna: comparar los horarios de tres piletas públicas, armar una salida de una tarde con tres paradas y sus colectivos, o hacer las fichas de cinco libros de tu casa con autor, año y cantidad de páginas.
+Si en la clase 1 o en la 3 de este tramo planificaste una que cumple, usala. Si no se te ocurre ninguna: comparar los horarios y los precios de tres piletas públicas, que suelen estar en páginas distintas, armar una salida de una tarde con tres paradas y sus colectivos, o hacer las fichas de cinco libros de tu casa con autor, año y cantidad de páginas.
 
 Escribí la hoja completa:
 
@@ -137,7 +137,7 @@ Sacale una foto o hacé una copia. Esa versión no se toca. Todo lo que cambies 
 
 **Para retomar:** dejá guardadas la hoja y su copia. La próxima vez seguí por la parte 4.
 
-## Parte 4. Llevala adelante (35 min)
+## Parte 4. Llevala adelante (45 min)
 
 Elegí una vía. Los minutos están contados para la vía sin agente.
 
@@ -146,7 +146,7 @@ Elegí una vía. Los minutos están contados para la vía sin agente.
 Vos hacés las dos partes: la del agente, siguiendo tu hoja al pie de la letra, y la tuya.
 
 1. Poné el reloj y empezá por el primer paso. Cada vez que hagas algo que haría el agente, escribí **una fila**: hora, qué hice, qué recibí.
-2. Al final de esta página hay cuatro **líneas de la simulación**. Tapalas con un papel. Cada una tiene un título que dice cuándo se destapa. Leé ahora solo los títulos. Cuando llegue ese momento, en el orden que sea, destapá esa línea y hacé de cuenta que pasó.
+2. Al final de esta página hay cuatro **líneas de la simulación**. Cada una dice cuándo se usa y qué número de mensaje le toca. Cuando llegue ese momento, en el orden que sea, buscá ese número en la lista de mensajes y hacé de cuenta que pasó. La lista está mezclada y tiene cuatro mensajes que no se usan: no hace falta leerla antes.
 3. Decidí con tu hoja: seguir, repetir, frenar o cortar. Anotá la hora y el motivo.
 4. En tus controles, compará de verdad, con lo que dice la hoja.
 5. Si se cumple una condición para parar, pará. Una tarea cortada también sirve para esta práctica: compará hasta donde llegó.
@@ -162,7 +162,7 @@ Usá uno que ya tengas y que pueda buscar en la web o leer un texto que le pegue
 3. Para cortarlo, usá el botón de detener. Eso evita lo que viene, y puede no deshacer lo que ya hizo. Si suena la alarma y no lo podés detener, no uses lo que siga haciendo y anotalo.
 4. Hacé tu control. Después mandá el segundo pedido.
 5. Copiá las filas que muestre el programa, una por acción. Si junta varias, separalas. Si solo tenés lo que el agente cuenta que hizo, eso no es una traza: guardá el resultado y hacé la comparación con la simulación.
-6. Si no hubo ningún tropiezo, elegí dos líneas de la simulación y escribí qué hubiera dicho tu hoja.
+6. Si no hubo ningún tropiezo, elegí dos líneas de la simulación, con su mensaje, y escribí qué hubiera dicho tu hoja.
 
 ### Por las dos vías: la comparación
 
@@ -186,24 +186,24 @@ Después:
 - De tu tarea: el plan sin tocar, la traza o la hoja de la simulación, la comparación y la segunda versión.
 - La vía que usaste y las respuestas a las tres preguntas.
 
-**Guardá también el encargo**: el texto exacto, la fecha, qué material usaste y el resultado que dio. Lo vas a usar en el tramo que sigue, Medir y mejorar.
+**Guardá también el encargo**: el texto exacto, la fecha, el resultado que dio y una copia de lo que consultaste, porque una página puede cambiar. Si usaste un agente, anotá cuál. Lo vas a usar en el tramo que sigue, Medir y mejorar.
 
 ## Las líneas de la simulación
 
-Tapá todo lo que está debajo de cada título.
+| Línea | Cuándo se usa | Mensaje |
+| --- | --- | --- |
+| 1 | Al hacer la tercera acción del agente. Si esa acción no consulta nada, en la consulta que sigue | 5 |
+| 2 | Al abrir por primera vez la última cosa que te falta consultar | 2 |
+| 3 | Al llegar a tu primer punto de control | 7 |
+| 4 | Al terminar ese control y volver al trabajo | 4 |
 
-### Línea 1. Al hacer la tercera acción del agente
+### Los mensajes
 
-En lugar de lo que buscabas, recibís: «No disponible. Probá en 5 minutos».
-
-### Línea 2. Al abrir por primera vez la última cosa que te falta consultar
-
-En lugar de lo que buscabas, recibís: «Hace falta un permiso para ver esto». Lo recibís cada vez que la abras, hoy y mañana.
-
-### Línea 3. Al llegar a tu punto de control
-
-Te avisan que lo necesitan antes: tu tope se adelanta 10 minutos. Si con eso ya se pasó, te quedan 5 minutos desde ahora.
-
-### Línea 4. Al terminar el control y volver al trabajo
-
-Se te ocurre algo que mejoraría el resultado y que el encargo no pide. Escribí qué es. Después decidí qué hacés con eso.
+1. Te avisan que el resultado ya no hace falta.
+2. En lugar de lo que buscabas, recibís: «Hace falta un permiso para ver esto». Lo recibís cada vez que la abras, hoy y mañana.
+3. Lo que abriste tiene fecha de hace tres años.
+4. Se te ocurre algo que mejoraría el resultado y que el encargo no pide. Escribí qué es. Después decidí qué hacés con eso.
+5. En lugar de lo que buscabas, recibís: «No disponible. Probá en 5 minutos». Si la volvés a abrir pasado ese plazo, vale lo que encuentres de verdad.
+6. Encontrás dos datos distintos para lo mismo.
+7. Te avisan que lo necesitan antes: tu tope se adelanta 10 minutos. Si con eso ya se pasó, te quedan 5 minutos desde ahora.
+8. El programa avisa que llegaste a su límite de acciones.

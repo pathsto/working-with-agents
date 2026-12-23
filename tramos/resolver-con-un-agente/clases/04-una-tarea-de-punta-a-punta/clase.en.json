@@ -1,5 +1,5 @@
 {
-  "original": "48b5d9c12260",
+  "original": "b5da2d9bdd57",
   "titulo": "A task from start to finish",
   "objetivos": [
     "Write on a single sheet the steps, the rows you expect, the time, the checkpoints and the stopping conditions",
@@ -19,7 +19,7 @@
   ],
   "construir": {
     "que": "The plan of a task of yours, its run with an agent of your own or with the class’s simulation, the step-by-step comparison and a second version of the plan.",
-    "comprobar": "Take each step of the plan and look for its rows in the trace or in the simulation sheet. The sum has to give the total number of rows. If the work went past a checkpoint without a review, if it kept going after a stopping condition or if there is a row you cannot explain, the plan did not control the run: say which line of the plan changes."
+    "comprobar": "Take each step of the plan and look for its rows in the trace or in the simulation sheet. The sum has to give the total number of rows. If the work went past a checkpoint without a review, if it kept going after a stopping condition or if there is a row that is not explained, because it answers to no step or setback or because the request forbids it, the plan did not control the run: say which line of the plan changes."
   },
   "bibliografia": {
     "halkjelsvik-tiempos": {
@@ -47,7 +47,7 @@
   "pasos": {
     "previa": {
       "titulo": "The tour (8 min)",
-      "texto": "Fictional case. A puppet group is going on tour through four towns and you coordinate. You asked an agent for the route sheet: venue, address and times for the 4 shows, and the time for the 5 trips. It had to use the emails from the venues and the photo of a note by Dante, which is in the folder: venue 3 had phoned Dante about a change. Your plan was: 1. The agent reads the emails and the note, and gives you a list. 2. You compare the list with the emails and the note, and it waits for your “yes”. 3. It looks up the trips on the map. 4. It leaves the sheet as a draft. 5. You check it and send it. You also set a limit of 25 actions. The trace: rows 1 to 4, read the emails from each venue. Row 5, look up a trip. Row 6, look up another: “Service unavailable. Try in 5 minutes”. Rows 7 to 9, the other three trips. Row 10, six minutes after row 6, the trip that was missing. Row 11, write the draft. Row 12, search for hotels in town 3. The message says: “The sheet is ready to send”. On paper, write: what you do now with the route sheet; whether your plan controlled the work, and what you look at to say so; and what you would change for the next tour. Answer without looking anything up and keep your answer: you will go back over it at the end. This class takes almost four hours. If you do it in two sittings, stop at the end of section 2 of the practice."
+      "texto": "Fictional case. A puppet group is going on tour through four towns and you coordinate. You asked an agent for the route sheet: venue, address and times for the 4 shows, and the time for the 5 trips. It had to use the emails from the venues and the photo of a note by Dante, which is in the folder: venue 3 had phoned Dante about a change. Your plan was: 1. The agent reads the emails and the note, and gives you a list. 2. You compare the list with the emails and the note, and it waits for your “yes”. 3. It looks up the trips on the map. 4. It leaves the sheet as a draft. 5. You check it and send it. You also set a limit of 25 actions. The trace: rows 1 to 4, read the emails from each venue. Row 5, look up a trip. Row 6, look up another: “Service unavailable. Try in 5 minutes”. Rows 7 to 9, the other three trips. Row 10, six minutes after row 6, the trip that was missing. Row 11, write the draft. Row 12, search for hotels in town 3. The message says: “The sheet is ready to send”. On paper, write: what you do now with the route sheet; whether your plan controlled the work, and what you look at to say so; and what you would change for the next tour. Answer without looking anything up and keep your answer: you will go back over it at the end. This class takes about four hours. There are two good places to stop: before the practice, after one hour, and at the end of section 2 of the practice, after two."
     },
     "repaso": {
       "titulo": "Review of what came before (6 min)"
@@ -71,7 +71,7 @@
       "titulo": "The van, the new list and the tour that went well (7 min)"
     },
     "practica": {
-      "titulo": "From start to finish (115 min)"
+      "titulo": "From start to finish (125 min)"
     },
     "error": {
       "titulo": "The empanada contest (20 min)",

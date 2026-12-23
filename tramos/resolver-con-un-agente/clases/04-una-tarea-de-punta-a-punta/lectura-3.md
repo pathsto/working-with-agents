@@ -30,7 +30,7 @@ Está pensada para equipos de personas. Acá la usamos con tu hoja y la traza. C
 
 Una diferencia puede ir a los dos primeros.
 
-> **Fuente:** adaptado de [After Action Review Guide](https://www.adi.org/downloads/After-Action-Review-Guide.pdf), de Allison Layland, Carol Koehler y Lori Simpson (2020), del National Comprehensive Center, dominio público. Cambios: traducción, resumen y aplicación al trabajo con un agente. Los tres lugares son propios de esta clase.
+> **Fuente:** adaptado de [After Action Review Guide](https://www.adi.org/downloads/After-Action-Review-Guide.pdf), de Allison Layland, Paul Koehler y Joe Simpson (2020), del National Comprehensive Center, dominio público. Cambios: traducción, resumen y aplicación al trabajo con un agente. Los tres lugares son propios de esta clase.
 
 ## Un buen resultado no prueba que el plan funcionó
 
@@ -55,7 +55,7 @@ Si cambiás el plan con el trabajo en marcha, no borres lo anterior. Anotá la h
 
 - Plan, filas que esperás y condiciones para parar van en una sola hoja, escrita antes.
 - Se compara desde el plan hacia la traza. Así aparece lo que falta.
-- Un tropiezo se explica por algo de afuera. Un desvío se aparta del encargo o del plan.
+- En un tropiezo, el agente pidió lo previsto y no lo recibió. En un desvío, se apartó del encargo o del plan. Un tropiezo no autoriza lo que el encargo prohíbe.
 - Resultado y control se miran por separado. Uno puede estar bien y el otro no.
 
 ## Decidilo solo

@@ -1,5 +1,5 @@
 {
-  "original": "a581d73f5171",
+  "original": "7f28e5b3fe88",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. The plan for pairing players in a chess tournament expected three rows: read the list of players, read the results of the previous round and write the pairings. The trace keeps everything the agent used, and it has two: read the list and write the pairings. The final message says: “I made the pairings according to the results of the previous round”. What do you note?",
@@ -17,7 +17,7 @@
         "A setback: the site was overloaded and it repeated once the time had passed. It helps to work out the time better",
         "Nothing: the card is complete, and if the result is whole there is no need to explain where each row came from"
       ],
-      "explicacion": "The second attempt answers to something outside, and it came 4 minutes after a message that asked for 3. The most likely mistake is the first option: counting extra rows and calling it a departure. Counting tells you there is something to look at, and then you look at what it was. The third skips the explanation, and there are extra rows that do matter."
+      "explicacion": "The second attempt asks for the same thing the plan said. The first failed because of something outside, and the second came 4 minutes after a message that asked for 3. The most likely mistake is the first option: counting extra rows and calling it a departure. Counting tells you there is something to look at, and then you look at what it was. The third skips the explanation, and there are extra rows that do matter."
     },
     "c2-3": {
       "enunciado": "Fictional case. At the checkpoint, the agent sent you a list of 15 medicines from a first-aid cabinet with their expiry dates and waited. You were on the bus, did not have the boxes at hand and answered: “Sure, go on”. What do you write on the line for that checkpoint?",

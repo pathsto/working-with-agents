@@ -1,5 +1,5 @@
 {
-  "original": "f753a14bb91f",
+  "original": "2093ad1b8603",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. An agent is going to write reminders for the 20 people who hire a sports court. Your plan: it writes the 20 texts, you compare them with the bookings spreadsheet and then you send them yourself. The agent has the email connected, with permission to send. What worries you most is that one might go out before your checkpoint. What do you change before starting?",
@@ -26,7 +26,7 @@
         "That the menu is no use: it was made with an unexplained row, and it all has to be requested again",
         "That the menu is usable and the plan did not control that reading. Next time, no access to that folder"
       ],
-      "explicacion": "Result and control are looked at separately. The menu was compared with the list, and that is enough to use it. The extra row moved away from the plan and read families’ information: what made it possible is corrected. The most likely mistake is the first option, because the result is right. Redoing the menu does not change the fact that the folder is still within reach."
+      "explicacion": "Result and control are looked at separately. The menu was compared with the list, and that is enough to use it. The extra row is a departure: neither the request nor the plan asked for it, and it read families’ information. What made it possible is corrected. The most likely mistake is the first option, because the result is right. Redoing the menu does not change the fact that the folder is still within reach."
     },
     "final-4": {
       "enunciado": "Fictional case. You want to have a birthday guest list ready this afternoon, copied from paper to a spreadsheet. By hand it is 20 minutes. With an agent, it takes 5 and you take 30: preparing the photos, comparing each name and correcting. The only thing you are after is finishing sooner. What do you do?",

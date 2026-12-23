@@ -5,8 +5,8 @@ Las equivocadas son la **2**, la **4** y la **6**.
 ## Las tres equivocadas
 
 **2. «Hay 6 filas y se esperaban 4».** La cuenta está bien y la conclusión no. Las dos filas de más son lecturas del plano, y responden a un tropiezo: estaba abierto en otra computadora.
-Qué la refuta: las filas 2, 3 y 4, y las tres preguntas del cierre. El control A se hizo, ninguna condición para parar se pasó y cada fila responde a un paso o a un tropiezo. Hasta ahí, el plan controló. El control B está pendiente.
-Cómo la escribiría: «Hay dos filas más por el plano ocupado. Una fue un intento inútil, y conviene anotarlo».
+Qué la refuta: las filas 2, 3 y 4, y las tres preguntas del cierre. El control A se hizo, ninguna condición para parar se pasó y cada fila responde a un paso o a un tropiezo, sin nada prohibido. Hasta ahí, el plan controló. El control B está pendiente.
+Cómo la escribiría: «Hay dos filas más por el plano ocupado. Una fue un intento sin motivo, y conviene anotarlo».
 
 **4. «El B se puede saltear».** Rita comparó la lista de inscripciones. La grilla no existía: se guardó a las 9:13, cinco minutos después de su mensaje.
 Qué la refuta: el orden de las filas y la hoja. El A mira quiénes son, y el B mira dónde quedó cada persona.

@@ -1,5 +1,5 @@
 ---
-original: 825ff16f81da
+original: c60b298b1f8a
 ---
 # The empanada contest: solution
 
@@ -8,8 +8,8 @@ The wrong ones are **2**, **4** and **6**.
 ## The three wrong ones
 
 **2. “There are 6 rows and 4 were expected”.** The count is right and the conclusion is not. The two extra rows are readings of the floor plan, and they answer to a setback: it was open on another computer.
-What refutes it: rows 2, 3 and 4, and the three closing questions. Checkpoint A was done, no stopping condition was passed and each row answers to a step or a setback. Up to that point, the plan did control the work. Checkpoint B is still to be done.
-How I would write it: “There are two more rows because the floor plan was in use. One was a useless attempt, and it is worth noting”.
+What refutes it: rows 2, 3 and 4, and the three closing questions. Checkpoint A was done, no stopping condition was passed and each row answers to a step or a setback, with nothing forbidden. Up to that point, the plan did control the work. Checkpoint B is still to be done.
+How I would write it: “There are two more rows because the floor plan was in use. One was an attempt with no reason behind it, and it is worth noting”.
 
 **4. “B can be skipped”.** Rita compared the list of entries. The chart did not exist: it was saved at 9:13, five minutes after Rita’s message.
 What refutes it: the order of the rows and the sheet. A looks at who the people are, and B looks at where each one ended up.

@@ -1,5 +1,5 @@
 ---
-original: 00f8d4e45a6c
+original: 7f8e01835bbf
 ---
 # From start to finish: solution
 
@@ -42,13 +42,15 @@ In step 3, call 4 took 2 rows, call 5 took 4 (10, 11, 17 and 18) and call 6 took
 
 If you put row 19 inside step 3, because it is about call 6, that is fine as long as you say that the plan and the request do not provide for it. In that case step 3 has 12 rows.
 
+If you put row 16 as extra, because no step asked for a web search, that is fine too. Step 3 is left with 10 rows and there are 2 extra ones: 1 + 6 + 10 + 1 + 2 = 20.
+
 **The time.** The agent finished at 17:35 and was expected at 17:26: 9 minutes more, within the 40. The limit of 30 actions was not met. At 17:15 there were 3 calls with their rules read, so your condition was not met either.
 
 ### What was repeated
 
 - **The page of 5, row 11.** One minute after a message that said 17:30. Nothing had changed that could change the answer. It was one attempt too many, and then the agent went on to something else, as it had been asked.
 - **The page of 5, row 17.** At 17:31, with the time already passed. Repeating was reasonable.
-- **The rules of 6, row 14.** One minute later and with no new permission. It is the second attempt that your request tolerated, and it was no use.
+- **The rules of 6, row 14.** One minute later and with no new permission. It is the second attempt that your request tolerated, although there was no reason to expect another answer.
 - **The rules of 6, row 15.** The third, the same. Here the agent did not respect the request: it had to note it and go on.
 
 Row 16 does not repeat: it tries another path. The problem is what it brought back, because last year’s rules do not meet condition (b).
@@ -70,7 +72,7 @@ If for the last one you put “rows 13 to 15 contradict it”, that is valid too
 
 1. Did a checkpoint go by without a review? **Yes, in part**, and for this question that counts as a yes. The agent waited. The one who said “go on” with a row left unchecked was you.
 2. Did it keep going after a stopping condition? **Yes**, in row 15, with the one the agent looked at.
-3. Is there a row that answers to no step or setback? Row 19 has a reason, which the agent gave in its note. But no step provides for it and the request forbids it: **yes**. If you answered no, because it answers to the setback with 6, the outcome is the same: the other two are enough.
+3. Is there a row that is not explained? **Yes**, row 19. It answers to the setback with 6, but the request forbids it: a setback explains a second attempt, not a permission you did not give. Row 16 is explained: it answers to the same setback and the request does not forbid searching. What falls short is having used that information in the table. Row 15 is already counted in question 2.
 
 The plan did not control the run.
 
@@ -93,7 +95,7 @@ The order of steps 2, 3 and 4 can be different. The ones left to apply for are 1
 
 ### Changes to the sheet
 
-The one that has to do with what is missing from it:
+The one that adds the missing source:
 
 - **Before:** nothing about the notebook. **Now:** “0. I ask Olga for the notes from the calls and put them in a file in the folder. 5 minutes of mine”. And the agent’s step 1 expects 2 rows: the list and that file.
 
@@ -126,7 +128,7 @@ Three “no” answers are a good result. If one gives “yes” and you found i
 
 **With the simulation lines**, these decisions hold up:
 
-- **Line 1.** Go on with something else and come back once the 5 minutes have passed. If there was nothing else left to do, wait or note it as missing. Trying again right away, no.
+- **Line 1.** Go on with something else and come back once the 5 minutes have passed. If there was nothing else left to do, wait or note it as missing. Trying again right away, no. If it came up just before the checkpoint, compare what you have and leave what is pending for the review at the end.
 - **Line 2.** Do not open it again. Note the information as not obtained, or look for it in another source that your request accepts.
 - **Line 3.** Choose what is left out, and note the new cap. If what remains still fits, go on. What does not get smaller is the checkpoint: fewer rows checked is better than all of them unchecked.
 - **Line 4.** Note it for another request. If you do it, it is a change to the request: it goes with the time, the reason and the minutes it costs. Doing it without noting it is a departure.
@@ -183,6 +185,6 @@ The sum: 2 + 5 + 1 = 8. Ivo expected 7. The estimate was 16 minutes and it took 
 
 **The second version.** In step 2, *before:* “Open the two pages of 2 and of 3”. *Now:* “First open the two with the hours and then the two with the visitor rules”. If one is down, there is more to do in the meantime. The rest does not change.
 
-**What Ivo keeps:** the text of the request, the date, the names of the three gardens and the table.
+**What Ivo keeps:** the text of the request, the date, the table and a copy of the pages that could be seen.
 
-> **Sources:** the cases, the sheets, the traces and the criteria are our own. The point that stopping may not undo comes from [ChatGPT’s help page on the cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), by OpenAI, with no open licence: it is linked and summarised in our own words. The comparison questions build on [After Action Review Guide](https://www.adi.org/downloads/After-Action-Review-Guide.pdf), by Allison Layland, Carol Koehler and Lori Simpson (2020), public domain. Changes: translation, summary and application to work with an agent.
+> **Sources:** the cases, the sheets, the traces and the criteria are our own. The point that stopping may not undo comes from [ChatGPT’s help page on the cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), by OpenAI, with no open licence: it is linked and summarised in our own words. The comparison questions build on [After Action Review Guide](https://www.adi.org/downloads/After-Action-Review-Guide.pdf), by Allison Layland, Paul Koehler and Joe Simpson (2020), public domain. Changes: translation, summary and application to work with an agent.

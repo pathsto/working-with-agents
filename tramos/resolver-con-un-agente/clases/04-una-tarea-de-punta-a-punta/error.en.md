@@ -1,5 +1,5 @@
 ---
-original: 6e24bc5cb6b6
+original: 0622727fb15c
 ---
 # The empanada contest
 
@@ -46,6 +46,6 @@ A teammate wrote these notes, very sure of them. **Three of the statements are w
 5. At 9:20, the condition Rita looks at does not require stopping anything, because the chart had been saved since 9:13.
 6. The sockets are already checked. The message was honest about the floor plan, and it also says it checked them.
 7. If a table was wrongly assigned, it can still be corrected before it reaches the participants.
-8. If at 9:11 the floor plan had still shown the same message, opening it again right away was not going to help. It was better to ask who had it open.
+8. If at 9:11 the floor plan had still shown the same message, there was no reason to open it again right away. It was better to ask who had it open.
 
 Before working through each one, note your first verdict: right or wrong. Then use what this class covered: put the sheet next to the trace, tell setback from departure and look for the row that backs each thing. For each wrong statement, write what refutes it and how you would write it. For each right statement, point to the row or the line of the sheet that backs it. Save your verdict before opening the solution.

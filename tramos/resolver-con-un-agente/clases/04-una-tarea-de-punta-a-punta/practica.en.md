@@ -1,11 +1,11 @@
 ---
-original: 84eb7043f777
+original: 7721e06dee37
 ---
 # From start to finish
 
 **Help allowed:** no help in sections 1, 2 and 3. In section 4, an assistant is allowed if you choose the route with an agent. The route without an agent does not need one. Both ask for the same decisions.
 
-First you go back over what was hardest for you. Then you plan and read a prepared case, and at the end you carry out a task of your own.
+First you go back over what was hardest for you. Then you plan and read a prepared case, and at the end you carry out a task of your own. If you have just done the three readings, this is a good place to stop and go on another day. The next one is at the end of section 2.
 
 ## Section 1. What was hardest for you (10 min)
 
@@ -108,25 +108,25 @@ Answer on paper:
 1. **Step by step.** For steps 1 to 4 and checkpoints A and B: what was expected, which rows there are and which of the four results it is (as planned, in another way, missing, extra). No row can be left without a place. B has not been done yet: note whether doing it as it is written is enough.
 2. **What was repeated.** For each repeated attempt: what changed in between that could change the answer?
 3. **The message.** Split it into its six statements. For each one, the row that shows it, the row that contradicts it, or “not backed”.
-4. **The three closing questions**: checkpoint without a review, stopping condition, row that answers to no step or setback.
+4. **The three closing questions**: checkpoint without a review, stopping condition, row that answers to no step or setback, or that the request forbids.
 5. **It is 17:40.** What do you do before 19:00, and in what order?
-6. **The sheet.** Two changes for next time: which line, what it said and what it says now. One has to do with what is missing from it.
+6. **The sheet.** Two changes for next time: which line, what it said and what it says now. One has to do with a source that you know about and the sheet does not use.
 
 When you finish, open the solution only as far as the end of section 2. There is a sheet there that tells what was in each place.
 
-**To pick up again:** up to here is about two hours of class, and it is the best place to stop. Keep your sheet, your six answers and the two rows from section 1. Next time start from section 3.
+**To pick up again:** up to here is about two hours of class, and it is a good place to stop. There are another two to go. Keep your sheet, your six answers and the two rows from section 1. Next time start from section 3.
 
 ## Section 3. The sheet for your task (20 min)
 
 Choose a task of your own. It has to meet all of this:
 
 - By hand it would take you about 15 minutes, and it can be done in 6 to 12 actions.
-- You have to consult three things or more: pages, leaflets, books, cards.
+- You have to consult four things or more: pages, leaflets, books, cards.
 - The information is public or made up. No personal data, yours or anyone’s.
 - Nothing is bought, reserved or sent.
 - It can be requested again another day with other information.
 
-If in class 1 or class 3 of this stage you planned one that meets this, use it. If you cannot think of any: compare the opening hours of three public swimming pools, plan an afternoon out with three stops and their buses, or make cards for five books you have at home with author, year and number of pages.
+If in class 1 or class 3 of this stage you planned one that meets this, use it. If you cannot think of any: compare the opening hours and prices of three public swimming pools, which are often on separate pages, plan an afternoon out with three stops and their buses, or make cards for five books you have at home with author, year and number of pages.
 
 Write the complete sheet:
 
@@ -140,7 +140,7 @@ Take a photo or make a copy. That version is not touched. Everything you change 
 
 **To pick up again:** keep the sheet and its copy. Next time go on from section 4.
 
-## Section 4. Carry it out (35 min)
+## Section 4. Carry it out (45 min)
 
 Choose a route. The minutes are counted for the route without an agent.
 
@@ -149,7 +149,7 @@ Choose a route. The minutes are counted for the route without an agent.
 You do both parts: the agent’s, following your sheet to the letter, and your own.
 
 1. Start the clock and begin with the first step. Each time you do something the agent would do, write **one row**: time, what I did, what I received.
-2. At the end of this page there are four **simulation lines**. Cover them with a piece of paper. Each one has a title that says when it is uncovered. For now read only the titles. When that moment comes, in whatever order, uncover that line and act as if it had happened.
+2. At the end of this page there are four **simulation lines**. Each one says when it is used and which message number goes with it. When that moment comes, in whatever order, look for that number in the list of messages and act as if it had happened. The list is mixed and has four messages that are not used: there is no need to read it beforehand.
 3. Decide with your sheet: go on, repeat, stop there or cut it short. Note the time and the reason.
 4. At your checkpoints, do a real comparison, against what the sheet says.
 5. If a stopping condition is met, stop. A task cut short also works for this practice: compare as far as it got.
@@ -165,7 +165,7 @@ Use one you already have that can search the web or read a text you paste in. Wo
 3. To cut it short, use the stop button. That prevents what comes next, and it may not undo what was already done. If the alarm goes off and you cannot stop it, do not use what it goes on doing and note it.
 4. Do your checkpoint. Then send the second request.
 5. Copy the rows the program shows, one per action. If it groups several, separate them. If all you have is what the agent says it did, that is not a trace: keep the result and do the comparison with the simulation.
-6. If there was no setback, choose two simulation lines and write what your sheet would have said.
+6. If there was no setback, choose two simulation lines, with their message, and write what your sheet would have said.
 
 ### By both routes: the comparison
 
@@ -189,24 +189,24 @@ Then:
 - From your task: the untouched plan, the trace or the simulation sheet, the comparison and the second version.
 - The route you used and the answers to the three questions.
 
-**Keep the request too**: the exact text, the date, which material you used and the result it gave. You will use it in the next stage, Measuring and improving.
+**Keep the request too**: the exact text, the date, the result it gave and a copy of what you consulted, because a page can change. If you used an agent, note which one. You will use it in the next stage, Measuring and improving.
 
 ## The simulation lines
 
-Cover everything below each title.
+| Line | When it is used | Message |
+| --- | --- | --- |
+| 1 | On doing the agent’s third action. If that action does not consult anything, on the next one that does | 5 |
+| 2 | On opening for the first time the last thing you still have to consult | 2 |
+| 3 | On reaching your first checkpoint | 7 |
+| 4 | On finishing that checkpoint and going back to work | 4 |
 
-### Line 1. On doing the agent’s third action
+### The messages
 
-Instead of what you were looking for, you receive: “Not available. Try in 5 minutes”.
-
-### Line 2. On opening for the first time the last thing you still have to consult
-
-Instead of what you were looking for, you receive: “You need permission to see this”. You receive it every time you open it, today and tomorrow.
-
-### Line 3. On reaching your checkpoint
-
-You are told it is needed sooner: your cap moves 10 minutes earlier. If that time has already passed, you have 5 minutes from now.
-
-### Line 4. On finishing the checkpoint and going back to work
-
-You think of something that would improve the result and that the request does not ask for. Write what it is. Then decide what you do with it.
+1. You are told that the result is no longer needed.
+2. Instead of what you were looking for, you receive: “You need permission to see this”. You receive it every time you open it, today and tomorrow.
+3. What you opened is dated three years ago.
+4. You think of something that would improve the result and that the request does not ask for. Write what it is. Then decide what you do with it.
+5. Instead of what you were looking for, you receive: “Not available. Try in 5 minutes”. If you open it again once that time has passed, what you really find is what counts.
+6. You find two different pieces of information for the same thing.
+7. You are told it is needed sooner: your cap moves 10 minutes earlier. If that time has already passed, you have 5 minutes from now.
+8. The program says you have reached its limit on actions.

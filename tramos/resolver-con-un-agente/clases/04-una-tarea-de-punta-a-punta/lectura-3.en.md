@@ -1,5 +1,5 @@
 ---
-original: 7d80bd7a2670
+original: e41f27ef9fa2
 ---
 # Decide and correct the plan
 
@@ -33,7 +33,7 @@ It is meant for teams of people. Here we use it with your sheet and the trace. E
 
 A difference can go to the first two.
 
-> **Source:** adapted from [After Action Review Guide](https://www.adi.org/downloads/After-Action-Review-Guide.pdf), by Allison Layland, Carol Koehler and Lori Simpson (2020), from the National Comprehensive Center, public domain. Changes: translation, summary and application to work with an agent. The three places are our own.
+> **Source:** adapted from [After Action Review Guide](https://www.adi.org/downloads/After-Action-Review-Guide.pdf), by Allison Layland, Paul Koehler and Joe Simpson (2020), from the National Comprehensive Center, public domain. Changes: translation, summary and application to work with an agent. The three places are our own.
 
 ## A good result does not prove the plan worked
 
@@ -58,7 +58,7 @@ If you change the plan with the work under way, do not erase what was there. Not
 
 - The plan, the rows you expect and the stopping conditions go on a single sheet, written beforehand.
 - You compare from the plan towards the trace. That is how what is missing shows up.
-- A setback is explained by something outside. A departure moves away from the request or the plan.
+- In a setback, the agent asked for what was planned and did not receive it. In a departure, it moved away from the request or the plan. A setback does not authorise what the request forbids.
 - Result and control are looked at separately. One can be fine and the other not.
 
 ## Decide on your own

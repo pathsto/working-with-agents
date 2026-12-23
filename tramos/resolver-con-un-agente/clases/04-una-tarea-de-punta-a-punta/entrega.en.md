@@ -1,5 +1,5 @@
 ---
-original: 0f0904159c5b
+original: e9cd6342719a
 ---
 # Your decision, revised
 
@@ -17,10 +17,10 @@ Write out a clean copy, in this order:
 
 1. **The plan**, as it was before starting: steps, expected rows, time, checkpoints, conditions for finished and stopping conditions.
 2. **The comparison** with the trace or the simulation sheet, step by step.
-3. **The three questions:** did a checkpoint go by without a review?, did it keep going after a stopping condition?, is there a row I cannot explain? Each answer, with its row or its time.
+3. **The three questions:** did a checkpoint go by without a review?, did it keep going after a stopping condition?, is there a row that answers to no step or setback, or that the request forbids? Each answer, with its row or its time.
 4. **What changes** in the second version, and why.
 
-Separately, keep the exact request, the date, the material you used and the result. You will use it in the stage Measuring and improving.
+Separately, keep the exact request, the date, the result and a copy of what you consulted. If you used an agent, note which one. You will use it in the stage Measuring and improving.
 
 ## Verification report (5 min)
 

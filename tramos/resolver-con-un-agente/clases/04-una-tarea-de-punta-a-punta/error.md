@@ -43,6 +43,6 @@ Un compañero escribió estas notas, muy seguro. **Tiene tres afirmaciones equiv
 5. A las 9:20, la condición que mira Rita no la obliga a detener nada, porque la grilla estaba guardada desde las 9:13.
 6. Los enchufes ya están comprobados. El mensaje contó con sinceridad lo del plano, y también dice que los revisó.
 7. Si hay una mesa mal asignada, todavía se puede corregir antes de que le llegue a quienes participan.
-8. Si a las 9:11 el plano hubiera seguido con el mismo aviso, abrirlo otra vez enseguida no iba a ayudar. Convenía preguntar quién lo tenía abierto.
+8. Si a las 9:11 el plano hubiera seguido con el mismo aviso, no había motivo para abrirlo otra vez enseguida. Convenía preguntar quién lo tenía abierto.
 
 Antes de razonar cada una, anotá tu primer veredicto: correcta o equivocada. Después usá lo de la clase: poné la hoja al lado de la traza, separá tropiezo de desvío y buscá la fila que respalda cada cosa. Para cada afirmación equivocada, escribí qué la refuta y cómo la escribirías vos. Para cada afirmación correcta, señalá la fila o la línea de la hoja que la respalda. Guardá tu dictamen antes de abrir la solución.
