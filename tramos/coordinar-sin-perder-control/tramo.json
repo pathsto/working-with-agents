@@ -17,6 +17,11 @@
   "objetivo": "Repartir un trabajo entre roles, un coordinador con especialistas o uno que hace y otro que revisa, sin perder quién decide, y saber cuándo no conviene repartir.",
   "proyecto": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
   "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "evaluacion": {
+    "carpeta": "evaluacion",
+    "casos": { "archivo": "casos.md", "pares": [{ "caso": "A", "variante": "A2" }] },
+    "lista": "lista.md"
+  },
   "clases": [
     {
       "numero": 1,
