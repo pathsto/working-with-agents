@@ -164,6 +164,28 @@
       "por_que": "En inglés, con versión en español. Un ejemplo de botón para detener una tarea, con el aviso de que detener puede no deshacer lo hecho. Puede cambiar: es un ejemplo, no una regla.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "halkjelsvik-tiempos",
+      "titulo": "Time Predictions, chapter 7: Time Prediction Methods and Principles",
+      "autor": "Torleif Halkjelsvik y Magne Jørgensen",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-74953-2_7",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un capítulo de un libro abierto de 2018 que reúne estudios sobre cómo se estima cuánto va a llevar un trabajo. No habla de agentes.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "layland-revision",
+      "titulo": "After Action Review Guide",
+      "autor": "Allison Layland, Carol Koehler y Lori Simpson, National Comprehensive Center",
+      "url": "https://www.adi.org/downloads/After-Action-Review-Guide.pdf",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "por_que": "En inglés. Una guía de 2020 con preguntas para comparar lo que se esperaba con lo que pasó, y decidir qué se mejora. Está pensada para equipos de personas, no para agentes.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

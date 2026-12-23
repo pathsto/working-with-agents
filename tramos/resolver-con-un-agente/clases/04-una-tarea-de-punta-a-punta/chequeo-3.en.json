@@ -1,0 +1,32 @@
+{
+  "original": "263bb1483cbe",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The van. The page says: “Enquiries closed until 10:45”. The agent opened it at 10:31 and at 10:38. It is 10:40, your cap is 11:00 and the packing list is still to be done. What do you do?",
+      "opciones": [
+        "Have it put together the packing list now, and open the page once more after 10:45",
+        "Have it open the page now: 9 minutes have passed since the first attempt, and it may have changed",
+        "Have it cut all the work short: two attempts with the same answer are the sign to stop"
+      ],
+      "explicacion": "The message says when the answer can change, and that moment falls before the cap. The most likely mistake is the second option: time has passed, and not the time that matters. Two identical answers are the sign to leave that page for now, not the packing list, which does not depend on it. If it is still closed after 10:45, you look for another way out, such as phoning."
+    },
+    "c3-2": {
+      "enunciado": "The new list. You compared 2 of the 4 venues and they are right. You have 5 minutes and the agent is waiting. What do you do?",
+      "opciones": [
+        "I tell it to go on: if the first two are right, the others most likely are too",
+        "I tell it to go on and to compare the other two with the emails itself, so the checkpoint is complete",
+        "I leave it waiting until I compare the other two. If there is a rush, it goes on only with what does not depend on them"
+      ],
+      "explicacion": "The checkpoint is met with all 4. The most likely mistake is the first option: half came out right and you feel like going on. But last time the problem was in a single venue, and looking at two others would not have shown it. Having the agent compare may add something, and it does not replace the review the plan asks of you."
+    },
+    "c3-3": {
+      "enunciado": "The tour that went well. The agent skipped a checkpoint, you checked the whole sheet before sending it and it had no errors. Someone says: “Let’s leave the plan as it is”. What do you answer?",
+      "opciones": [
+        "Yes: the result was perfect, and that shows that this checkpoint was not needed",
+        "No: this time there were no consequences, and the checkpoint can be skipped again. I split the request there",
+        "No: the route sheet has to be done again, because it was made without going through one of the checkpoints"
+      ],
+      "explicacion": "The sheet is usable, because you checked all of it. The plan has a place that was not carried out, and it is corrected by changing one line. The most likely mistake is the first option: a good result looks like proof. What it shows is that this time there was no wrong information. Redoing a sheet that has already been checked adds nothing."
+    }
+  }
+}

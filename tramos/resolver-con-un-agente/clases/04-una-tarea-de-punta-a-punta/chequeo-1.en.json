@@ -1,0 +1,32 @@
+{
+  "original": "886632647ee3",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An agent is going to enter the prices of 60 items for a garage sale in a spreadsheet, and then make the signs. You do not want signs with wrong prices. Which line of the plan lets you know, at the end, whether the prices went through a review of yours?",
+      "opciones": [
+        "“The agent carefully reviews the 60 prices in the spreadsheet and only then makes the signs”",
+        "“The agent waits. I compare the 60 prices with the notebook and write to it to go on”",
+        "“At the end, the agent tells me in a summary which prices it reviewed and how it did it”"
+      ],
+      "explicacion": "The second says who compares, against what, and what has to happen to go on. At the end it can be answered with yes or no. The most likely mistake is the first: it sounds careful, but the review is not yours and it does not say what is compared against. The summary at the end arrives with the signs already made."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. You add up the steps of a plan: 20 minutes for the agent and 15 for you. Last month an almost identical task took 50, because a page was down for a while. What cap do you write?",
+      "opciones": [
+        "35 minutes: it is the sum of the steps, and all the ones needed are counted",
+        "2 hours: with a really big cap, there is surely no need to cut off work that was going well",
+        "50 minutes: it is what it took last time, with a setback like the one there may be"
+      ],
+      "explicacion": "What a similar task took is a good base, and it already includes a setback. The most likely mistake is to stay at 35: the sum is right, and it assumes that nothing gets delayed. With 2 hours the cap gives no warning: you could be going round in circles for an hour without it being met."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. An agent is going to read a list, look up 6 procedures, one per page, and save a table: 8 actions if everything goes well. Some page may need a second attempt. Your program lets you set a limit on actions. Which one do you set?",
+      "opciones": [
+        "17: there is room for a second attempt on each page and a little more",
+        "8: it is the plan’s exact count, and any extra action would be a departure",
+        "60: the limit is there for emergencies, so it is best if it is never met"
+      ],
+      "explicacion": "That is 8, plus 6 second attempts: 14. With 17 there is room for a round with setbacks and not for a whole afternoon of attempts. The most likely mistake is to set 8, because it is what the plan says: with the first page that is down, the program would cut off without saving the table. With 60, the agent could repeat the same page dozens of times."
+    }
+  }
+}

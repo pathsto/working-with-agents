@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El plan para armar las partidas de un torneo de ajedrez esperaba tres filas: leer la lista de jugadores, leer los resultados de la ronda anterior y escribir las partidas. La traza guarda todo lo que el agente usó, y tiene dos: leer la lista y escribir las partidas. El mensaje final dice: «Armé las partidas según los resultados de la ronda anterior». ¿Qué anotás?",
+      "opciones": [
+        "«Como estaba previsto»: el mensaje aclara que usó los resultados, y eso completa la traza",
+        "«De otra manera»: tomó los resultados por otro camino, y llegó a escribir las partidas igual",
+        "«Falta»: ninguna fila lee los resultados. Los comparo con las partidas antes de publicarlas"
+      ],
+      "correcta": 2,
+      "explicacion": "El plan esperaba una lectura que no está, y la traza guarda todo lo que se usó. El error más probable es la primera opción: el mensaje dice justo lo que querías leer. Si hubiera otro camino, tendría su fila. Las partidas pueden estar bien de casualidad: se sabe comparando."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El plan esperaba 5 filas: abrir las páginas de 4 senderos y guardar una ficha. La traza tiene 6. La fila 2, a las 9:02, abrió el sendero 2 y recibió: «Sitio saturado. Probá en 3 minutos». El agente siguió con el 3 y el 4. La fila 5, a las 9:06, volvió a abrir el 2 y recibió los datos. La 6 guardó la ficha. ¿Qué anotás de la fila que sobra?",
+      "opciones": [
+        "Un desvío: hubo más filas que las del plan, así que el agente se apartó de lo previsto",
+        "Un tropiezo: el sitio estaba saturado y repitió cuando el plazo había pasado. Sirve para calcular mejor el tiempo",
+        "Nada: la ficha está completa, y si el resultado está entero no hace falta explicar de dónde salió cada fila"
+      ],
+      "correcta": 1,
+      "explicacion": "El segundo intento responde a algo de afuera, y llegó 4 minutos después de un aviso que pedía 3. El error más probable es la primera opción: contar filas de más y llamarlo desvío. Contar avisa que hay algo para mirar, y después se mira qué fue. La tercera se saltea la explicación, y hay filas de más que sí importan."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En el punto de control, el agente te mandó una lista de 15 remedios de un botiquín con su vencimiento y esperó. Estabas en el colectivo, no tenías las cajas a mano y contestaste: «Dale, seguí». ¿Qué escribís en la línea de ese control?",
+      "opciones": [
+        "«Pasó sin revisión. El agente esperó, yo no comparé. Lo hago ahora, antes de usar lo que siguió»",
+        "«Como estaba previsto. El plan decía que el agente tenía que esperar mi respuesta, y esperó hasta tenerla»",
+        "«Falló el agente. Tendría que haber preguntado si comparé la lista con las cajas antes de seguir»"
+      ],
+      "correcta": 0,
+      "explicacion": "Un control es la comparación, no el «sí». El error más probable es la segunda opción: la espera ocurrió y en la traza se ve bien. El agente hizo su parte, y no tenía manera de saber que no habías mirado. Esta diferencia es tuya, y se arregla igual que las otras: se compara, y se revisa lo que se hizo después."
+    }
+  ]
+}

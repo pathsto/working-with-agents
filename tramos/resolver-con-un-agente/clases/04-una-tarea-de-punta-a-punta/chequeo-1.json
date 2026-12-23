@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente va a pasar a una planilla los precios de 60 objetos para una venta de garaje, y después va a hacer los carteles. No querés carteles con precios equivocados. ¿Qué línea del plan te permite saber, al terminar, si los precios pasaron por una revisión tuya?",
+      "opciones": [
+        "«El agente revisa con cuidado los 60 precios de la planilla y recién después hace los carteles»",
+        "«El agente espera. Comparo los 60 precios con la libreta y le escribo que siga»",
+        "«Al final, el agente me cuenta en un resumen qué precios revisó y cómo los revisó»"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda dice quién compara, con qué, y qué tiene que pasar para seguir. Al terminar se puede contestar con sí o no. El error más probable es la primera: suena cuidadosa, pero la revisión no es tuya y no dice contra qué se compara. El resumen del final llega con los carteles hechos."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Sumás los pasos de un plan: 20 minutos el agente y 15 vos. El mes pasado una tarea casi igual llevó 50, porque una página estuvo caída un rato. ¿Qué tope escribís?",
+      "opciones": [
+        "35 minutos: es la suma de los pasos, y están contados todos los que hacen falta",
+        "2 horas: con un tope bien grande, seguro que no hay que cortar un trabajo que iba bien",
+        "50 minutos: es lo que llevó la vez pasada, con un tropiezo como el que puede haber"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo que llevó una tarea parecida es una buena base, y ya incluye un tropiezo. El error más probable es quedarse en 35: la suma está bien hecha, y supone que nada se demora. Con 2 horas el tope no avisa nada: podrías estar una hora dando vueltas sin que se cumpla."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente va a leer una lista, consultar 6 trámites, uno por página, y guardar una tabla: 8 acciones si todo sale bien. Alguna página puede necesitar un segundo intento. Tu programa deja poner un límite de acciones. ¿Cuál ponés?",
+      "opciones": [
+        "17: entran un segundo intento en cada página y un poco más",
+        "8: es la cuenta exacta del plan, y cualquier acción de más sería un desvío",
+        "60: el límite está para emergencias, así que conviene que nunca se cumpla"
+      ],
+      "correcta": 0,
+      "explicacion": "Son 8, más 6 segundos intentos: 14. Con 17 entra una vuelta con tropiezos y no una tarde entera de intentos. El error más probable es poner 8, porque es lo que dice el plan: ante la primera página caída, el programa cortaría sin guardar la tabla. Con 60, el agente podría repetir la misma página decenas de veces."
+    }
+  ]
+}

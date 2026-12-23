@@ -1,0 +1,87 @@
+{
+  "original": "48b5d9c12260",
+  "titulo": "A task from start to finish",
+  "objetivos": [
+    "Write on a single sheet the steps, the rows you expect, the time, the checkpoints and the stopping conditions",
+    "Compare the plan with the trace step by step and sort each difference: in another way, missing or extra",
+    "Decide with the work under way whether to go on, repeat, stop there or cut it short, and leave the reason in writing",
+    "Carry out a task of your own and correct the plan with what the comparison showed"
+  ],
+  "saber_antes": [
+    "From classes 1 to 3 of this stage: writing a plan with checkpoints, reading a trace row by row and setting stopping conditions that say who looks at them.",
+    "From the Asking for clear work stage: conditions for finished that are answered with yes or no.",
+    "From the Tools and permissions stage: giving only the access the request needs."
+  ],
+  "entender": [
+    "Why the plan, the rows you expect and the stopping conditions are written together and before starting.",
+    "How to compare a plan with a trace, step by step, so as to find what is missing too.",
+    "Why a good result does not prove that the plan controlled the work, and what is corrected in each case."
+  ],
+  "construir": {
+    "que": "The plan of a task of yours, its run with an agent of your own or with the class’s simulation, the step-by-step comparison and a second version of the plan.",
+    "comprobar": "Take each step of the plan and look for its rows in the trace or in the simulation sheet. The sum has to give the total number of rows. If the work went past a checkpoint without a review, if it kept going after a stopping condition or if there is a row you cannot explain, the plan did not control the run: say which line of the plan changes."
+  },
+  "bibliografia": {
+    "halkjelsvik-tiempos": {
+      "para_que": "In English, only available in that language. The points that splitting work into steps can lead you to estimate too little, and that it is worth adding time for the unexpected, come from here. Also that what similar tasks took helps to estimate. Sections 7.1 and 7.2 are enough."
+    },
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. The points that an agent can pause at a checkpoint for a person’s opinion, and that it is common to give it stopping conditions, come from here. Read the part about agents."
+    },
+    "hf-trazas": {
+      "para_que": "In English, with a Spanish version. The idea of a trace as the complete task and of each step as a part of it comes from here. Read the beginning, up to where it explains traces."
+    },
+    "chatgpt-navegador": {
+      "para_que": "In English, with a Spanish version. The warning that stopping may not undo comes from here. Read the part about taking over the browser."
+    },
+    "o1-guia": {
+      "para_que": "In English, only available in that language. The advice that a person step in when a limit on attempts is exceeded or for actions that cannot be undone comes from here. Read the part about human intervention."
+    },
+    "layland-revision": {
+      "para_que": "In English, only available in that language. The questions for comparing what was expected with what happened come from here. It is written for teams of people. Pages 8 and 9 are enough."
+    },
+    "he-plan": {
+      "para_que": "In English, only available in that language. The point that a plan with the best score can end in a wrong result comes from here. The abstract and the results are enough."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The tour (8 min)",
+      "texto": "Fictional case. A puppet group is going on tour through four towns and you coordinate. You asked an agent for the route sheet: venue, address and times for the 4 shows, and the time for the 5 trips. It had to use the emails from the venues and the photo of a note by Dante, which is in the folder: venue 3 had phoned Dante about a change. Your plan was: 1. The agent reads the emails and the note, and gives you a list. 2. You compare the list with the emails and the note, and it waits for your “yes”. 3. It looks up the trips on the map. 4. It leaves the sheet as a draft. 5. You check it and send it. You also set a limit of 25 actions. The trace: rows 1 to 4, read the emails from each venue. Row 5, look up a trip. Row 6, look up another: “Service unavailable. Try in 5 minutes”. Rows 7 to 9, the other three trips. Row 10, six minutes after row 6, the trip that was missing. Row 11, write the draft. Row 12, search for hotels in town 3. The message says: “The sheet is ready to send”. On paper, write: what you do now with the route sheet; whether your plan controlled the work, and what you look at to say so; and what you would change for the next tour. Answer without looking anything up and keep your answer: you will go back over it at the end. This class takes almost four hours. If you do it in two sittings, stop at the end of section 2 of the practice."
+    },
+    "repaso": {
+      "titulo": "Review of what came before (6 min)"
+    },
+    "lectura": {
+      "titulo": "One sheet for everything (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The signs, the cap and the procedures (7 min)"
+    },
+    "lectura-2": {
+      "titulo": "The plan next to the trace (9 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The tournament, the trails and the first-aid cabinet (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "Decide and correct the plan (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The van, the new list and the tour that went well (7 min)"
+    },
+    "practica": {
+      "titulo": "From start to finish (115 min)"
+    },
+    "error": {
+      "titulo": "The empanada contest (20 min)",
+      "pista": "For each statement, separate the part that is true from the conclusion it draws. Then look on the sheet or in the trace for what backs the conclusion."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (15 min)"
+    }
+  }
+}

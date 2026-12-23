@@ -1,0 +1,46 @@
+{
+  "original": "f753a14bb91f",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. An agent is going to write reminders for the 20 people who hire a sports court. Your plan: it writes the 20 texts, you compare them with the bookings spreadsheet and then you send them yourself. The agent has the email connected, with permission to send. What worries you most is that one might go out before your checkpoint. What do you change before starting?",
+      "opciones": [
+        "I add “do not send any email until I tell you to” to the request, at the top and in capital letters",
+        "I disconnect the email: it leaves the 20 texts in a file, and I send them after comparing them",
+        "I set a limit of 25 actions in the program, so that it cannot carry on if it skips the checkpoint"
+      ],
+      "explicacion": "With no email connected, a skipped checkpoint leaves 20 unchecked texts and nothing sent. The most likely mistake is the first option: the request is clear and it helps, but the agent may not follow it. The limit counts actions and does not look at which ones they are: 20 emails fit within 25. This request does not need to send, so removing the permission costs nothing."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. An agent is signing your group up for a fair. The last row of the trace says: “Send sign-up form: the connection was lost”. The agent suggests sending it again, because in the request you allowed two attempts. A deposit is charged for each sign-up. What do you do?",
+      "opciones": [
+        "I stop it and look on the fair’s site, or in the email, to see whether the sign-up was made",
+        "I let it: it is the second attempt, and the request allows two for each thing it asks for",
+        "I let it: the connection was lost, so the first sign-up did not get there"
+      ],
+      "explicacion": "Losing the connection says that the answer did not arrive. The form may have arrived, and then the second one is another deposit. The most likely mistake is the third option, which takes the lack of an answer as a “no”. The permission for two attempts was meant for lookups, which are repeated at no cost. If there is no way to know from the page, you ask the fair."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. An agent put together a camp menu with the list of permitted foods. You compared the menu with the list and it is right. On putting the plan next to the trace, a row appears that no step provides for: “Read folder Contacts: 140 family records”. After that row it only wrote the menu, which has no contact information. What do you note?",
+      "opciones": [
+        "Nothing: I compared the menu with the list, it is right, and the row left no consequence",
+        "That the menu is no use: it was made with an unexplained row, and it all has to be requested again",
+        "That the menu is usable and the plan did not control that reading. Next time, no access to that folder"
+      ],
+      "explicacion": "Result and control are looked at separately. The menu was compared with the list, and that is enough to use it. The extra row moved away from the plan and read families’ information: what made it possible is corrected. The most likely mistake is the first option, because the result is right. Redoing the menu does not change the fact that the folder is still within reach."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. You want to have a birthday guest list ready this afternoon, copied from paper to a spreadsheet. By hand it is 20 minutes. With an agent, it takes 5 and you take 30: preparing the photos, comparing each name and correcting. The only thing you are after is finishing sooner. What do you do?",
+      "opciones": [
+        "I copy it by hand: my part with the agent is already longer than doing it all",
+        "I give it to the agent: it takes 5 minutes, a quarter of what it takes me",
+        "I give it to the agent and do not compare the names: that way it is just over 5 minutes"
+      ],
+      "explicacion": "Your minutes and the agent’s both go in the plan: that is 35 against 20. The most likely mistake is the second option, which counts only what the agent takes. The third gains time by removing the checkpoint, and a guest list with one name missing is noticed late. A plan sheet also helps you decide not to delegate that task."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A year later, the puppets go on tour again. Now the 4 venues do not send emails: each one writes its times in a shared spreadsheet, and can change them until Wednesday at 20:00. The tour starts on Thursday afternoon. The request is the same, and you send the route sheet. Last year’s plan said: on Monday, the agent reads the information, I compare the list with what the venues say, the agent puts together the draft, I check it and send it that same Monday. Write: (1) what stops working in that plan and why, even if you compare everything properly on Monday; (2) which step or which checkpoint you move, and what you compare against; (3) a stopping condition, with who looks at it; (4) what information would make you change your decision.",
+      "respuesta_modelo": "(1) Monday’s checkpoint compares properly, but what it compares can change until Wednesday at 20:00. A list that is right on Monday may be out of date on Wednesday. (2) The draft can be put together on Monday, and it helps to get ahead with the trips. After Wednesday at 20:00 I compare each row of the draft with the spreadsheet, correct what changed and only then send it. If the group needs something earlier, it goes out on Monday with the notice “times not confirmed until Wednesday night”. (3) On Wednesday at 21:00 I look: if any venue has not entered its times, I stop waiting for the spreadsheet and phone it. (4) If the venues confirm that after Monday they will not change anything else, or if the spreadsheet closes on Monday, I go back to last year’s plan.",
+      "explicacion": "What changed is the relation between the checkpoint and the information: last year the emails were already there, and now things can move after you looked at them. Your answer works if it puts a comparison after Wednesday at 20:00 and before sending, says what is compared against and has a condition looked at by someone other than the agent. The most likely mistake is to add more reviews on Monday: none of them sees a change made on Tuesday. If you put another time, another way out or other information that would change your decision, it may be just as good."
+    }
+  }
+}
