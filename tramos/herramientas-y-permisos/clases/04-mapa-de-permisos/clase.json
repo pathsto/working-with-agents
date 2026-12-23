@@ -1,7 +1,7 @@
 {
   "id": "herramientas-y-permisos/04",
   "titulo": "El mapa de permisos",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De la clase Leer, cambiar, enviar: decir qué es distinto después de una acción y dónde, y darle a un agente solo los permisos que algún paso de la tarea usa.",

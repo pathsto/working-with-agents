@@ -12,7 +12,7 @@
   ],
   "construir": {
     "que": "La ficha de la clase 1, ampliada: para cada parte que se delega, la forma que conviene (pasos fijos, pasos fijos con un paso de IA o un agente), la pregunta que lo decide y, si es un agente, sus cuatro límites.",
-    "comprobar": "Contrastá tu ficha con la solución del caso del centro cultural y con lo que encontraste en el registro de un agente (el guardado o el de tu agente). Si una parte con pasos que podés escribir de antemano quedó para un agente, o si un agente quedó sin tope o con una compra o un envío sin tu aprobación, la ficha falla aunque cada parte esté en la columna correcta."
+    "comprobar": "Contrastá tu ficha con la solución del caso del centro cultural y con lo que encontraste en el log de un agente (el registro de los pasos que dio), sea el guardado o el del tuyo. Si una parte con pasos que podés escribir de antemano quedó para un agente, o si un agente quedó sin tope o con una compra o un envío sin tu aprobación, la ficha falla aunque cada parte esté en la columna correcta."
   },
   "objetivos": [
     "Distinguir una tarea de pasos fijos de una que pide pasos decididos",

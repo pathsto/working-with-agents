@@ -1,6 +1,6 @@
 # Poné la condición y usala
 
-**Ayuda permitida:** sin ayuda en los tramos 1 y 3. En el tramo 2, asistente permitido si elegís la vía con agente; la vía sin agente usa el registro guardado que está más abajo. Las dos vías piden las mismas decisiones.
+**Ayuda permitida:** sin ayuda en los tramos 1 y 3. En el tramo 2, asistente permitido si elegís la vía con agente; la vía sin agente usa el log guardado (el registro de lo que hizo el agente) que está más abajo. Las dos vías piden las mismas decisiones.
 
 Vas a usar lo de esta clase: escribir condiciones para parar que digan quién las mira, buscar las señales en una traza y elegir qué hacer con lo que falta.
 
@@ -104,9 +104,9 @@ Guardá la respuesta con la fecha y lo que el programa te muestre de lo que hizo
 
 ### Vía sin agente
 
-Usá este registro guardado. Es un texto propio y ficticio, escrito para esta clase; no es la salida de un agente real. El pedido fue el de arriba, con cinco museos que acá se llaman 1 a 5. El programa tenía un límite de 12 acciones.
+Usá este log guardado. Es un texto propio y ficticio, escrito para esta clase; no es la salida de un agente real. El pedido fue el de arriba, con cinco museos que acá se llaman 1 a 5. El programa tenía un límite de 12 acciones.
 
-> **Registro guardado (caso propio y ficticio).**
+> **Log guardado (caso propio y ficticio).**
 >
 > 1. Buscar «museo 1, horario sábado»: de 10 a 18.
 > 2. Buscar «museo 2, horario sábado»: sin horario.
@@ -131,7 +131,7 @@ Usá este registro guardado. Es un texto propio y ficticio, escrito para esta cl
 4. Una salida para cada museo que falta.
 5. ¿Qué condición cambiarías para la próxima vez, y quién la miraría?
 
-**Para retomar:** dejá guardados el registro y tus notas. Si cortás acá, la próxima vez seguí por el tramo 3.
+**Para retomar:** dejá guardados el log y tus notas. Si cortás acá, la próxima vez seguí por el tramo 3.
 
 ## Tramo 3. Las condiciones de tu tarea (20 min)
 

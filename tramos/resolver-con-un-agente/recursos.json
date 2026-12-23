@@ -95,7 +95,7 @@
       "url": "https://support.claude.com/en/articles/14477985-monitor-claude-cowork-activity-with-opentelemetry",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés, con versión en español. Dice qué guarda y qué deja afuera el registro de un producto para empresas. Sirve para ver que «quedó registrado» depende de qué se decidió guardar. Es técnico: alcanza con las listas.",
+      "por_que": "En inglés, con versión en español. Dice qué guarda y qué deja afuera el log (registro de actividad) de un producto para empresas. Sirve para ver que «quedó registrado» depende de qué se decidió guardar. Es técnico: alcanza con las listas.",
       "tipo": "documento",
       "revisado": null
     },

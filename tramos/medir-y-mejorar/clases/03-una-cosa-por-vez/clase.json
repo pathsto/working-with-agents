@@ -50,7 +50,7 @@
     {
       "ref": "anthropic-evals",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale el consejo de volver a correr lo que ya salía bien. Está donde separa las capability evals (evaluaciones de capacidad) de las regression evals (evaluaciones de regresión)."
+      "para_que": "En inglés, solo en ese idioma. De acá sale el consejo de volver a correr lo que ya salía bien. Está donde separa dos tipos de eval (un conjunto de casos que se repiten): las capability evals, que miden qué logra hacer el agente, y las regression evals, que comprueban que no se rompió lo que ya salía bien."
     }
   ],
   "decision": {

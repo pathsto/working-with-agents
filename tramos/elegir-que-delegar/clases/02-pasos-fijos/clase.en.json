@@ -1,5 +1,5 @@
 {
-  "original": "24d8e1163058",
+  "original": "7f1070332c9d",
   "titulo": "Fixed steps or decided steps",
   "objetivos": [
     "Tell a task with fixed steps apart from one that needs decided steps",
@@ -16,7 +16,7 @@
   ],
   "construir": {
     "que": "The sheet from class 1, extended: for each part that is delegated, the right form (fixed steps, fixed steps with an AI step, or an agent), the question that decides it and, if it is an agent, its four limits.",
-    "comprobar": "Compare your sheet with the solution to the arts centre case and with what you found in an agent’s log (the saved one or your agent’s). If a part whose steps you can write down in advance ended up with an agent, or if an agent was left without a cap or with a purchase or a send without your approval, the sheet fails even if every part is in the right column."
+    "comprobar": "Compare your sheet with the solution to the arts centre case and with what you found in an agent’s log (the record of the steps it took), either the saved one or your agent’s. If a part whose steps you can write down in advance ended up with an agent, or if an agent was left without a cap or with a purchase or a send without your approval, the sheet fails even if every part is in the right column."
   },
   "bibliografia": {
     "a1-agentes": {

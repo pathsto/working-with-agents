@@ -18,7 +18,7 @@
       "url": "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Una guía para pasar de un framework de agentes (una base de código para programarlos) a otro del mismo proveedor. Sirve para ver que las herramientas cambian: lo que se aprende en este tramo es el criterio, no un framework.",
+      "por_que": "En inglés. Una guía para pasar de un framework de agentes (un conjunto de piezas de software ya hechas para armarlos) a otro del mismo proveedor. Sirve para ver que las herramientas cambian: lo que se aprende en este tramo es el criterio, no un framework.",
       "tipo": "documento",
       "revisado": null
     },
@@ -161,7 +161,7 @@
       "url": "https://arxiv.org/abs/2503.13657",
       "licencia": "CC-BY-NC-ND-4.0",
       "idioma": "en",
-      "por_que": "En inglés. Clasifica en tres grupos las fallas que aparecen en los registros de siete sistemas con varios agentes: cómo están armados, cómo se entienden entre sí y cómo se comprueba el resultado. Son tareas de programación, de matemática y generales.",
+      "por_que": "En inglés. Clasifica en tres grupos las fallas que aparecen en las trazas de siete sistemas con varios agentes: cómo están armados, cómo se entienden entre sí y cómo se comprueba el resultado. Son tareas de programación, de matemática y generales.",
       "tipo": "articulo",
       "revisado": null
     }

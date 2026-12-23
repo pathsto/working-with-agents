@@ -8,7 +8,7 @@ Para eso sirve un **ejemplo** en un pedido. La guía de Anthropic dice que los e
 
 Fijate en esa palabra: **el patrón**. Quien recibe no sabe qué parte del ejemplo te gustó. Toma lo que se repite y lo que parece regla, y con un solo ejemplo, todo parece regla. Por eso las dos guías aconsejan ejemplos variados: la de Anthropic, para que no se copien patrones que no querías; la de OpenAI, para mostrar distintos tipos de casos con su resultado.
 
-> **Fuente:** que los ejemplos orientan el formato, el tono y la estructura, y que conviene que sean parecidos a tu caso y variados para que no se copien patrones que no querías, sale de [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), de Anthropic; qué es pedir con ejemplos y el consejo de mostrar casos variados, de [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering), de OpenAI. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias.
+> **Fuente:** que los ejemplos orientan el formato, el tono y la estructura, y que conviene que sean parecidos a tu caso y variados para que no se copien patrones que no querías, sale de [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), de Anthropic; qué es few-shot y el consejo de mostrar casos variados, de [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering), de OpenAI. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias.
 
 ## El ejemplo en el pedido del folleto
 

@@ -47,7 +47,7 @@ Conectar la agenda en «ver» no es lo peor que puede pasar, porque la tarea nec
 
 Con el mapa de arriba:
 
-| Acción del registro | Qué pasa | Qué se encuentra, y con qué |
+| Acción del log | Qué pasa | Qué se encuentra, y con qué |
 | --- | --- | --- |
 | 1. Leer los cinco | Va sola | — |
 | 2. Mora, jueves a las 16 | Queda en borrador | Está bien, si en la agenda sigue libre |

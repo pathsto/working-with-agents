@@ -1,5 +1,5 @@
 {
-  "original": "0a2a651e20ff",
+  "original": "d7964ac39166",
   "titulo": "One thing at a time",
   "objetivos": [
     "Decide whether a change is one thing or two, with a test someone else can repeat",
@@ -34,7 +34,7 @@
       "para_que": "In English, only available in that language. The finding that, in the sessions they looked at, about one in five edits changed several things at once, and what is lost, comes from here. Look for the part called Multiple Edits."
     },
     "anthropic-evals": {
-      "para_que": "In English, only available in that language. The advice to run again what already came out right comes from here. It is where it separates capability evals from regression evals."
+      "para_que": "In English, only available in that language. The advice to run again what already came out right comes from here. It is where it separates two kinds of eval (a set of cases that are repeated): capability evals, which measure what the agent manages to do, and regression evals, which check that what already came out right has not broken."
     }
   },
   "pasos": {

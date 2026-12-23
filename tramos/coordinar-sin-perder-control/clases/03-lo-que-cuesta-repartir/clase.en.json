@@ -1,5 +1,5 @@
 {
-  "original": "49b609e80111",
+  "original": "9509f2a12a93",
   "titulo": "What splitting costs",
   "objetivos": [
     "Name the work that appears because of splitting and write it down in the right account: your time, the clock or usage",
@@ -35,7 +35,7 @@
       "para_que": "In English, only available in that language. This is where it comes from that, in a group, some people put in less effort, and what helps it not to happen. It is short and does not require knowing psychology. It talks about people, not agents."
     },
     "fallas-multiagente": {
-      "para_que": "In English, only available in that language. It adds a classification of the ways in which systems with several agents fail, made from their records. The abstract is enough."
+      "para_que": "In English, only available in that language. It adds a classification of the ways in which systems with several agents fail, made from their traces. The abstract is enough."
     }
   },
   "pasos": {
