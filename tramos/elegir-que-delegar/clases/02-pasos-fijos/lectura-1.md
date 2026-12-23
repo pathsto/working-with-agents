@@ -4,7 +4,7 @@
 
 En la clase 1 viste que un agente decide él mismo qué pasos dar, y que un programa común sigue pasos que alguien fijó de antemano. Esta clase pregunta otra cosa: cuando una parte del trabajo se puede automatizar, **¿qué forma conviene?**
 
-Anthropic llama **flujo de trabajo** (*workflow*) a un sistema donde el camino está escrito antes: primero esto, después aquello, y si pasa tal cosa, tal otra. Un **agente** (*agent*), en cambio, recibe un objetivo y va eligiendo los pasos a medida que avanza, según lo que encuentra. La guía de OpenAI lo explica con una comparación: un sistema de reglas trabaja como una lista de control, que marca lo que cumple ciertas condiciones; un agente se parece más a alguien que investiga, mira el contexto y saca conclusiones aunque ninguna regla escrita lo diga.
+Anthropic llama **workflow** (flujo de trabajo) a un sistema donde el camino está escrito antes: primero esto, después aquello, y si pasa tal cosa, tal otra. Un **agente** (*agent*), en cambio, recibe un objetivo y va eligiendo los pasos a medida que avanza, según lo que encuentra. La guía de OpenAI lo explica con una comparación: un sistema de reglas trabaja como una lista de chequeo, que marca lo que cumple ciertas condiciones; un agente se parece más a alguien que investiga, mira el contexto y saca conclusiones aunque ninguna regla escrita lo diga.
 
 Ninguna de las dos formas es mejor en general. Cada una sirve para otra cosa:
 
@@ -13,7 +13,7 @@ Ninguna de las dos formas es mejor en general. Cada una sirve para otra cosa:
 
 Por eso Anthropic aconseja empezar por la solución más simple que resuelva la tarea y sumar complejidad solo si hace falta, y aclara que eso puede significar no usar un agente. OpenAI pide algo parecido: antes de armar un agente, comprobar que la tarea de verdad lo necesita.
 
-> **Fuente:** la diferencia entre flujo y agente, que un agente cuesta más y sus errores se pueden encadenar, y el consejo de empezar por lo más simple salen de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic; la comparación entre la lista de control y quien investiga, y comprobar antes que la tarea necesita un agente, salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias.
+> **Fuente:** la diferencia entre workflow y agente, que un agente cuesta más y sus errores se pueden encadenar, y el consejo de empezar por lo más simple salen de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic; la comparación entre la lista de chequeo y quien investiga, y comprobar antes que la tarea necesita un agente, salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias.
 
 ## El caso de esta clase
 

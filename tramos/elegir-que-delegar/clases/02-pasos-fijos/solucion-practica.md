@@ -21,7 +21,7 @@
 
 Una variante válida: si la encuesta tuviera el nombre de cada persona, la parte b pasaría primero por sacar los nombres antes de que la IA lea las respuestas.
 
-## Tramo 3. El registro guardado
+## Tramo 3. El log guardado
 
 1. **Pasos que se podían escribir y pasos decididos.** Descartar por capacidad (paso 2) y por precio (paso 7) son reglas que podrías haber escrito antes. Qué buscar, qué páginas abrir, a quién escribir y qué hacer cuando no contestan (pasos 1, 3, 4 y 6) los decidió el agente según lo que encontraba.
 2. **Lo que tendría que haber esperado tu aprobación.**
@@ -32,6 +32,6 @@ Una variante válida: si la encuesta tuviera el nombre de cada persona, la parte
 4. **Qué faltó en el informe.** Dice «reservé, dentro del presupuesto» y nada más: no dice que la seña no se devuelve, que mandó datos de la presidenta, a quién escribió ni que el Salón C quedó sin contestar. Un dato para comprobar: «dentro del presupuesto» sale del paso 5, donde el precio lo dio el salón por correo; no hay una publicación para compararlo, así que habría que pedírselo por escrito antes de aprobar.
 5. **Los cuatro límites** son los de la parte d, arriba.
 
-Lo que muestra el registro: cada paso, mirado solo, parece razonable, y el informe final suena a buen resultado. Los problemas aparecen cuando se pregunta, paso por paso, qué no se deshace y qué datos salieron.
+Lo que muestra el log: cada paso, mirado solo, parece razonable, y el informe final suena a buen resultado. Los problemas aparecen cuando se pregunta, paso por paso, qué no se deshace y qué datos salieron.
 
 Si usaste tu propio agente, sus pasos van a ser otros. Lo que importa es que cada respuesta a las cinco preguntas tenga su razón y que hayas comprobado al menos un dato contra su fuente.

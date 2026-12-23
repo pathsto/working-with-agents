@@ -1,5 +1,5 @@
 {
-  "original": "76352e09dff6",
+  "original": "4d8bd14f5df3",
   "recursos": {
     "a1-agentes": {
       "titulo": "Building effective agents (2024)",
@@ -7,7 +7,7 @@
     },
     "ms-autogen": {
       "titulo": "AutoGen to Microsoft Agent Framework Migration Guide",
-      "por_que": "A guide for moving from one agent framework to another from the same vendor. It shows that tools change: what this stage teaches is the judgment, not a framework."
+      "por_que": "A guide for moving from one agent framework (a set of ready-made pieces of software for building agents) to another from the same vendor. It shows that tools change: what this stage teaches is the judgment, not a framework."
     },
     "a2-multiagente": {
       "titulo": "How we built our multi-agent research system (2025)",
@@ -59,7 +59,7 @@
     },
     "fallas-multiagente": {
       "titulo": "Why Do Multi-Agent LLM Systems Fail? (2025)",
-      "por_que": "It sorts into three groups the failures that appear in the records of seven systems with several agents: how they are built, how they understand each other and how the result is checked. The tasks are programming, mathematics and general ones."
+      "por_que": "It sorts into three groups the failures that appear in the traces of seven systems with several agents: how they are built, how they understand each other and how the result is checked. The tasks are programming, mathematics and general ones."
     }
   }
 }

@@ -1,6 +1,6 @@
 # Leé lo que pasó
 
-**Ayuda permitida:** sin ayuda en los tramos 1 y 3. En el tramo 2, asistente permitido si elegís la vía con agente; la vía sin agente usa el registro guardado que está más abajo. Las dos vías piden las mismas decisiones.
+**Ayuda permitida:** sin ayuda en los tramos 1 y 3. En el tramo 2, asistente permitido si elegís la vía con agente; la vía sin agente usa el log guardado que está más abajo. Las dos vías piden las mismas decisiones.
 
 Vas a usar lo de esta clase: comparar cada fila con el plan, buscar la fila que apoya cada frase y distinguir lo que no pasó de lo que no quedó registrado.
 
@@ -51,11 +51,11 @@ Al abrir la solución vas a encontrar una hoja que cuenta qué había en cada lu
 
 **Para retomar:** dejá guardadas tu primera impresión, la tabla y tu decisión. Si cortás acá, la próxima vez seguí por el tramo 2.
 
-## Tramo 2. Un registro que muestra poco (25 min)
+## Tramo 2. Un log que muestra poco (25 min)
 
 El pedido es el mismo por las dos vías: qué días abre una biblioteca pública y qué piden para asociarse. Es información pública, y no hace falta dar ningún dato tuyo.
 
-**Antes de seguir, anotá** qué esperás poder comprobar mirando solo el registro, y qué no.
+**Antes de seguir, anotá** qué esperás poder comprobar mirando solo el log, y qué no.
 
 ### Vía con agente propio
 
@@ -71,9 +71,9 @@ Si el programa no busca, no muestra nada de lo que hizo o te pide pagar, no insi
 
 ### Vía sin agente
 
-Usá este registro guardado. Es un texto propio y ficticio, escrito para esta clase; no es la salida de un agente real ni copia la pantalla de un producto.
+Usá este log guardado. Es un texto propio y ficticio, escrito para esta clase; no es la salida de un agente real ni copia la pantalla de un producto.
 
-> **Registro guardado (caso propio y ficticio).** Este registro anota qué herramienta usó y si terminó bien. No guarda qué pidió ni qué recibió.
+> **Log guardado (caso propio y ficticio).** Este log anota qué herramienta usó y si terminó bien. No guarda qué pidió ni qué recibió.
 >
 > - 15:20. Buscar en la web: bien.
 > - 15:20. Abrir página: bien.
@@ -87,13 +87,13 @@ Usá este registro guardado. Es un texto propio y ficticio, escrito para esta cl
 
 ### Lo que anotás, por cualquiera de las dos vías
 
-1. Qué guarda este registro y qué no.
+1. Qué guarda este log y qué no.
 2. Cada frase de la respuesta sobre **lo que hizo**: ¿una fila la muestra, muestra otra cosa o queda sin apoyo? Si queda sin apoyo, ¿tendría que haber una fila?
 3. Cada frase sobre **la biblioteca**: ¿dónde la comprobás?
 4. Con la vía con agente, abrí las fuentes y comprobá los horarios y los requisitos. Con la vía sin agente, anotá qué abrirías, en qué orden y qué harías si una página no abre. La solución trae lo que encontrás.
 5. Una frase de la respuesta que no usarías, y por qué.
 
-**Para retomar:** dejá guardados el registro, la respuesta y tus notas. Si cortás acá, la próxima vez seguí por el tramo 3.
+**Para retomar:** dejá guardados el log, la respuesta y tus notas. Si cortás acá, la próxima vez seguí por el tramo 3.
 
 ## Tramo 3. Tu propia traza (30 min)
 
@@ -109,5 +109,5 @@ Ahora el que trabaja sos vos, sin agente. Elegí una tarea de unos diez minutos 
 ## Qué entregás
 
 - De los plantines: tu primera impresión, la tabla de las siete afirmaciones, la primera fila que se aparta y tu decisión.
-- De la biblioteca: la vía que usaste, qué guardaba el registro y qué frase no usarías.
+- De la biblioteca: la vía que usaste, qué guardaba el log y qué frase no usarías.
 - De tu tarea: el plan, la traza, el mensaje final y lo que no coincidió.

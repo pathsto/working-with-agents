@@ -1,5 +1,5 @@
 ---
-original: ebb4796588d1
+original: 51810344dd25
 ---
 # What an example shows and what gets copied
 

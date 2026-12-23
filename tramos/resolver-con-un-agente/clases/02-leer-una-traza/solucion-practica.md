@@ -54,15 +54,15 @@ La 5 y la 6 parecen iguales, porque ninguna tiene fila. La 6 es falsa en esta co
 
 Si tu primera impresión fue mandarlo, fijate en qué te apoyaste. El total daba bien, los precios eran los vigentes y el pedido estaba en borrador: cinco de las siete frases no tienen nada en contra.
 
-## Tramo 2. Un registro que muestra poco
+## Tramo 2. Un log que muestra poco
 
 **Qué guarda.** La herramienta, la hora y si terminó bien. No guarda qué página, qué buscó ni qué leyó.
 
 | Lo que dice que hizo | Qué se puede decir |
 | --- | --- |
-| Abrió la página de la biblioteca y la de la municipalidad | Hay dos páginas abiertas con éxito y una que falló. Sin apoyo: es compatible, y no alcanza. Pudo abrir dos veces la misma. El registro no dice cuáles |
+| Abrió la página de la biblioteca y la de la municipalidad | Hay dos páginas abiertas con éxito y una que falló. Sin apoyo: es compatible, y no alcanza. Pudo abrir dos veces la misma. El log no dice cuáles |
 | Las dos dicen lo mismo | Sin apoyo, y no tendría que haber una fila: comparar no deja ninguna. No se sabe |
-| Comprobó los feriados | Sin apoyo. Si lo leyó en una de esas páginas, este registro no lo mostraría. No se sabe |
+| Comprobó los feriados | Sin apoyo. Si lo leyó en una de esas páginas, este log no lo mostraría. No se sabe |
 
 Las fuentes que acompañan la respuesta suman una pista. No dicen cuál abrió ni qué decía.
 

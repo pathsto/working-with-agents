@@ -6,7 +6,7 @@
     "Planificar y revisar una tarea con un agente y leer su traza, como en el tramo Resolver con un agente."
   ],
   "entender": [
-    "Qué es una evaluación (en inglés eval): un conjunto de casos que se repiten, cada uno con su resultado esperado.",
+    "Qué es una eval (evaluación): un conjunto de casos que se repiten, cada uno con su resultado esperado.",
     "Por qué conviene probar un caso normal, uno donde falta información y uno donde las fuentes se contradicen.",
     "Por qué cambiar una sola cosa por vez permite saber qué fue distinto entre dos intentos, y por qué hay que repetir."
   ],

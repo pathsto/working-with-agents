@@ -1,6 +1,6 @@
 # Una resolución de referencia
 
-## Tramo 1. Tu lista de control
+## Tramo 1. Tu lista de chequeo
 
 No tiene una solución única. Sirve si cada pregunta se puede contestar mirando la página y nombra el error que ataja. «¿Está bien escrito?» no ataja nada. «¿El ejemplo cumple mis límites?, porque en la clase 2 pasé por alto que la reseña tenía 85 palabras» sí.
 

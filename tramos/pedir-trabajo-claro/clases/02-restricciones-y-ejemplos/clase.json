@@ -1,7 +1,7 @@
 {
   "id": "pedir-trabajo-claro/02",
   "titulo": "Restricciones y ejemplos",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De la clase 1 de este tramo: escribir un pedido con las cuatro cosas que quien recibe no sabe (para qué es, para quién es, qué ya está decidido y lo que en tu lugar «todos saben»), cada instrucción con su porqué, y distinguir si un resultado malo vino del trabajo, de un contexto que faltó o de un contexto equivocado.",
@@ -34,7 +34,7 @@
     {
       "ref": "o2-prompts",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale qué es pedir con ejemplos (*few-shot*): unos pocos ejemplos de entrada y resultado, de los que el modelo toma el patrón, con el consejo de que muestren casos variados. La parte de código no hace falta."
+      "para_que": "En inglés, solo en ese idioma. De acá sale qué es few-shot (pedir con ejemplos): unos pocos ejemplos de entrada y resultado, de los que el modelo toma el patrón, con el consejo de que muestren casos variados. La parte de código no hace falta."
     },
     {
       "ref": "a2-prompts",

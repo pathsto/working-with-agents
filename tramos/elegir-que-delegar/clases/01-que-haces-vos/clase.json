@@ -1,7 +1,7 @@
 {
   "id": "elegir-que-delegar/01",
   "titulo": "Qué hacés vos y qué hace el agente",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "Es la primera clase del camino. Alcanza con leer una tarea cotidiana y escribir en pocas líneas qué hay que hacer, para quién y para cuándo."
@@ -31,7 +31,7 @@
     {
       "ref": "a1-agentes",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale la diferencia entre un flujo de pasos fijos y un agente que decide sus pasos, y la recomendación de empezar por lo más simple."
+      "para_que": "En inglés, solo en ese idioma. De acá sale la diferencia entre un workflow de pasos fijos y un agente que decide sus pasos, y la recomendación de empezar por lo más simple."
     },
     {
       "ref": "metr-2025",

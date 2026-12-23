@@ -22,9 +22,9 @@ Estos son errores frecuentes del tramo. Marcá los que te pasaron y, al lado, d�
 | 3 | Poner condiciones que se pueden contar, pero que no miran lo que importa | |
 | 3 | Dar por comprobado lo que quien recibe dice que comprobó | |
 
-Con lo que marcaste, escribí tu **lista de control**: dos o tres preguntas que te vas a hacer en los tramos 2 y 3, cada una con el error que quiere atajar. Por ejemplo: «¿Alguna condición mira lo que salió mal la otra vez?, porque en la clase 3 dejé las 300 palabras y no comparé con el reglamento».
+Con lo que marcaste, escribí tu **lista de chequeo**: dos o tres preguntas que te vas a hacer en los tramos 2 y 3, cada una con el error que quiere atajar. Por ejemplo: «¿Alguna condición mira lo que salió mal la otra vez?, porque en la clase 3 dejé las 300 palabras y no comparé con el reglamento».
 
-**Para retomar:** dejá guardada tu lista de control. Si cortás acá, la próxima vez seguí por el tramo 2.
+**Para retomar:** dejá guardada tu lista de chequeo. Si cortás acá, la próxima vez seguí por el tramo 2.
 
 ## Tramo 2. El encargo de un caso nuevo (35 min)
 
@@ -61,7 +61,7 @@ Un vecino de la comisión escribió este encargo para un agente:
 
 Antes de nada, anotá en dos o tres líneas qué creés que va a volver si se manda así.
 
-Después corregí el encargo para que se pueda mandar. Anotá cada cosa que cambiaste, sacaste o agregaste, y por qué. Al final, pasalo por tu lista de control.
+Después corregí el encargo para que se pueda mandar. Anotá cada cosa que cambiaste, sacaste o agregaste, y por qué. Al final, pasalo por tu lista de chequeo.
 
 Antes de abrir la solución, anotá qué parte de tu corrección te parece más fácil de haber hecho mal.
 
@@ -76,7 +76,7 @@ Partí del pedido que terminaste en la clase 3. Si no lo tenés, elegí una tare
 3. Hacé la primera lectura cruzada: al lado de cada condición, con qué la cumple quien recibe y con qué la comprobás vos.
 4. Hacé la segunda: al lado de cada línea de las partes 1 a 4, qué condición da no si sale mal. Recorrelas todas.
 5. Buscá datos escritos en dos lugares y dejalos en uno.
-6. Pasalo por tu lista de control del tramo 1.
+6. Pasalo por tu lista de chequeo del tramo 1.
 7. Afuera de la página, escribí la fecha, qué no le das y por qué, y qué resultado esperás.
 
 **Para retomar:** dejá guardado tu encargo, con lo que corregiste en cada lectura. Si cortás acá, la próxima vez seguí por el tramo 4.
@@ -163,7 +163,7 @@ Corregí el encargo y anotá qué cambiaste. Cerrá con una línea: ¿qué encon
 
 ## Qué entregás
 
-- Tu lista de control, con los errores que marcaste y dónde te pasaron.
+- Tu lista de chequeo, con los errores que marcaste y dónde te pasaron.
 - El encargo de los reciclables corregido, con tu predicción y la lista de cambios.
 - Tu encargo de una página, con lo que encontraste en cada lectura cruzada y en la prueba, y cómo se hizo.
 - Lo que encontraste en la grilla del refugio, con la vía que usaste.

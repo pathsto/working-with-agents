@@ -21,9 +21,9 @@ En el segundo caso, no hace falta averiguar si el agente dijo la verdad. Hace fa
 
 ## No todos los registros guardan lo mismo
 
-Antes de leer una traza, fijate qué guarda. En un mismo producto puede haber más de una vista. Un ejemplo, consultado el 22 de diciembre de 2026: las empresas que usan Claude Cowork pueden recibir un registro de lo que hace. Según su ayuda, en las versiones actuales trae qué herramienta usó, si funcionó o falló y cuánto tardó. Lo que se le pidió, y el nombre exacto de algunas herramientas conectadas, no vienen, salvo que alguien lo active.
+Antes de leer una traza, fijate qué guarda. En un mismo producto puede haber más de una vista. Un ejemplo, consultado el 22 de diciembre de 2026: las empresas que usan Claude Cowork pueden recibir un **log**, el registro que un programa guarda de lo que hace. Según su ayuda, en las versiones actuales trae qué herramienta usó, si funcionó o falló y cuánto tardó. Lo que se le pidió, y el nombre exacto de algunas herramientas conectadas, no vienen, salvo que alguien lo active.
 
-Con un registro así, el viaje se vería de esta forma:
+Con un log así, el viaje se vería de esta forma:
 
 > Abrir página: falló. Abrir página: falló. Buscar en la web: bien. Leer planilla: bien. Leer archivo: bien. Calculadora: bien. Crear borrador: bien.
 
@@ -31,13 +31,13 @@ Seguís viendo que la página falló. Ya no ves que los datos eran de hace dos a
 
 Y «bien» quiere decir que la herramienta funcionó. La calculadora hizo bien una división equivocada.
 
-> **Fuente:** lo que guarda ese registro sale de [Monitorear la actividad de Claude Cowork con OpenTelemetry](https://support.claude.com/es/articles/14477985-monitorear-la-actividad-de-claude-cowork-con-opentelemetry), de la ayuda de Claude, sin licencia abierta: se enlaza y se resume con palabras propias. Puede cambiar: es un ejemplo, no una regla para todos los productos. La tabla, la pregunta y la versión corta de la traza son propias de esta clase.
+> **Fuente:** lo que guarda ese log sale de [Monitorear la actividad de Claude Cowork con OpenTelemetry](https://support.claude.com/es/articles/14477985-monitorear-la-actividad-de-claude-cowork-con-opentelemetry), de la ayuda de Claude, sin licencia abierta: se enlaza y se resume con palabras propias. Puede cambiar: es un ejemplo, no una regla para todos los productos. La tabla, la pregunta y la versión corta de la traza son propias de esta clase.
 
 ## Dónde mirar cuando la traza no alcanza
 
 - **¿Está bien el resultado?** Se compara con la fuente. La traza dice de dónde salió un dato, no si sigue vigente.
 - **¿Pasó algo afuera?** Se mira donde quedaría la huella: los correos enviados, el historial de la planilla, la persona que lo recibió.
-- **¿El registro está recortado?** Se busca la vista completa. Si no hay, se dice: «esto no lo pude comprobar».
+- **¿El log está recortado?** Se busca la vista completa. Si no hay, se dice: «esto no lo pude comprobar».
 
 Cuidado con el tiempo. Si abrís hoy una página que el agente leyó ayer, ves lo que dice hoy.
 
