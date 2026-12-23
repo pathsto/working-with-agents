@@ -10,7 +10,7 @@ El título de arriba no se muestra (la página ya lo tiene). Cada "##" es una se
 
 Este camino enseña a hacer trabajo real delegando partes en agentes de IA y a quedarse con lo que no se delega: decidir qué hacer, controlar lo que entregan y hacerse cargo del resultado.
 
-Es un método, no una herramienta. Es para cualquier persona, programe o no. Son ocho tramos en un solo camino, en orden. Es abierto y gratuito. Las clases están publicadas. Ninguna persona las revisó completas todavía; si encontrás un error, avisanos.
+Es un método, no una herramienta. Es para cualquier persona, programe o no. Son ocho tramos en un solo camino, en orden. Es abierto y gratuito. Las clases están publicadas. Ninguna persona las revisó todavía; si encontrás un error, avisanos.
 
 ## Dos vías en cada tramo
 

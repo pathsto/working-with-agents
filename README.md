@@ -15,9 +15,9 @@ Es para cualquier persona, programe o no. Cada tramo se puede hacer por dos vía
 
 Ninguna práctica exige pagar ni crear cuentas.
 
-Las clases están publicadas. Ninguna persona las revisó completas todavía; si encontrás un error, avisanos.
+Las clases están publicadas. Ninguna persona las revisó todavía; si encontrás un error, avisanos.
 
-The classes are published. No one has reviewed them in full yet; if you find a mistake, let us know.
+The classes are published. No one has reviewed them yet; if you find a mistake, let us know.
 
 ## Los tramos
 
