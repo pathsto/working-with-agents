@@ -1,0 +1,28 @@
+{
+  "original": "9cbd8e375372",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case, with made-up numbers. A railway museum’s annual report has to be put together. A single agent can do it, or it can be split between three. Both ways fit in your time, the deadline and the credits. What do you choose?",
+      "opciones": [
+        "I split it between three: if it fits within all the limits, there is no reason not to make use of it",
+        "One alone does it, unless a test shows that it turns out better between three and I need that",
+        "I split it between two, which is the middle ground between the two ways"
+      ],
+      "explicacion": "That a split fits within the limits is not a reason to split. With three there are more briefs, more to join and a whole to look at. I would change if one alone did not make it, or if a test showed an improvement you need. The middle ground sounds prudent and solves nothing: there was no problem. The same idea comes back in this class: being able to do something with an agent is not enough to choose it."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A club has to choose who runs the summer workshop. There are 14 proposals. Someone suggests: “Let the agent give each one a score, and the committee hires the first on the list. That way the committee decides”. Who decides?",
+      "opciones": [
+        "The agent: the score sets the order, and the committee hires whoever came first",
+        "The committee: it is the one that hires and signs",
+        "Both: the agent provides the order and the committee, the signature"
+      ],
+      "explicacion": "If the committee always hires the first one, the choice was made when the score was given. Signing is not deciding. The second is the most tempting because it names who answers for it, and it is true that it does: that is why it should really decide. The agent could put the details of the 14 into a table, with no order or score, and the committee chooses with its own criteria."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An agent read the 9-page rental contract for a warehouse and gave you a list of the 6 things the tenant has to do. Each one has its page number. How do you review the list before using it? Think of two different mistakes.",
+      "respuesta_modelo": "I go through it twice. From the list to the contract: I open each page and see if it says that, in case something is copied wrongly. And from the contract to the list: I read the 9 pages looking for obligations and see if each one is there, in case one is missing. I do it before signing or passing the list on to anyone.",
+      "explicacion": "The first pass is the one that comes naturally, because the list has the pages. It finds what is wrong and never what is missing: an obligation the agent skipped has no line and no page. For that you have to start from the contract. If you only answered “I compare it with the contract”, look at which direction you were going to do it in."
+    }
+  }
+}

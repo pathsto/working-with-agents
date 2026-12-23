@@ -1,0 +1,28 @@
+{
+  "original": "6f82ab6d8503",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The letters. Beto wants to show the spreadsheet with the comments, with a letter where you can tell who it is, and to keep the list of who each letter is himself. What do you answer?",
+      "opciones": [
+        "Yes, if he keeps the list in a safe place and does not show it to anybody",
+        "Yes, if the list is deleted as well: without it there is no longer any way of knowing who is who",
+        "No: the comment still tells who it is about, and counting faults does not need it"
+      ],
+      "explicacion": "“The one who was widowed in January” points to someone with or without a letter. While the list exists, moreover, it is pseudonymised: it can be undone. The second is the most tempting, because deleting the list fixes that problem. The other one stays the same. The question that goes first is whether the work needs it, and the answer is no: the whole column goes."
+    },
+    "c3-2": {
+      "enunciado": "The volunteers. They offer to add a spreadsheet of the 12, without names, with their age, the block where they live and what they can repair. What do you do?",
+      "opciones": [
+        "I add it: it is 12 rows with no name or phone number, and it helps to understand what gets repaired",
+        "I do not add it: Irma’s job does not use it, and among 12 those details point to each one",
+        "I add it changing the age to “adult” and the block to the neighbourhood, so nobody is recognised"
+      ],
+      "explicacion": "There are two reasons and the first is enough: to count faults you do not need to know who repairs them. The third groups well, and grouping is a good tool when the detail is needed. Here it is not. And among 12 people, “repairs watches” may be just one. In the first, “no name or phone number” describes what was taken out, not what was left."
+    },
+    "c3-3": {
+      "enunciado": "The donation. Irma is no longer buying spare parts. You have put an hour and a half into the job. What do you do with the choice, and what do you write on the page?",
+      "respuesta_modelo": "I move to the call for applications. The page already said so: if Irma does not buy, I change. The hour and a half does not come back, whether I finish the sheet or not, so I do not use it to decide. Before changing I ask Irma whether the sheet is useful to her for something else this year. If not, I note on the page the date, what happened and the new job. The call takes about 4 hours and I have 3 and a half left of the 5: I ask whether I can add time, because it is not used until 9 April, or I make it smaller still.",
+      "explicacion": "The most common mistake is to finish it because “it’s nearly half done”. What supported the choice was that somebody was going to use it, and that is gone. Asking Irma is fine too: there may be another decision. What is not valid is inventing one for her. Look at the hours: the 5-hour limit was for the 14th, and the call has more days. If you only answered “I move to the call”, you did not look at whether it fits."
+    }
+  }
+}

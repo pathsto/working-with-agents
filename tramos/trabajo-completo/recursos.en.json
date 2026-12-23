@@ -1,5 +1,5 @@
 {
-  "original": "bb7c5d7939f4",
+  "original": "948d34c58a2f",
   "recursos": {
     "nist-genai": {
       "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
@@ -8,6 +8,26 @@
     "o3-evals": {
       "titulo": "Evaluate agent workflows",
       "por_que": "For the dossier’s tests: repeatable cases that someone else can run again. The code part is optional."
+    },
+    "uk-ai-playbook": {
+      "titulo": "AI Playbook for the UK Government (2025)",
+      "por_que": "For choosing: ten principles for using AI in public offices. It asks you to start from what people need, accepts that sometimes AI is not the best solution and names uses to avoid. It is not written for personal work: take the questions, not the procedures."
+    },
+    "uk-necesidades": {
+      "titulo": "Learning about users and their needs (Service Manual)",
+      "por_que": "How to find out what someone needs and how to write it in one sentence, before thinking about the solution. It is about public services, and the form works for a small request."
+    },
+    "nz-primera-tarea": {
+      "titulo": "How to implement AI in your business",
+      "por_que": "A short guide for small businesses, with a step for choosing the first task: simple, easy to review and with little harm if it fails. It names products and paid plans: they are not needed for this class."
+    },
+    "aepd-anonimizacion": {
+      "titulo": "10 misunderstandings related to anonymisation (2021)",
+      "por_que": "In Spanish, with an edition in English. It explains why taking the name out does not make a detail anonymous, what pseudonymising is and why a risk may be left. It uses European law: the law in your country may say something else."
+    },
+    "rocher-reidentificacion": {
+      "titulo": "Estimating the success of re-identifications in incomplete datasets using generative models (2019)",
+      "por_que": "It calculates how many common details are enough to point to a person. It is a model tested with population data from the United States and other surveys, and it does not say what happens with a small spreadsheet. It is technical: the abstract is enough."
     }
   }
 }

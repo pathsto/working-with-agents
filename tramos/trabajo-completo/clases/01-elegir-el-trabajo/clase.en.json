@@ -1,0 +1,91 @@
+{
+  "original": "189f7078de90",
+  "titulo": "Choosing the work",
+  "objetivos": [
+    "Compare two or three candidates with five questions that are answered with something that can be checked",
+    "Separate the parts of a piece of work and justify which are delegated and which are not",
+    "Decide whether a candidate with a “no” is made smaller or discarded",
+    "Recognise details that point to someone even without their name, and replace them with made-up ones",
+    "Write the choice on one page that says what would change it"
+  ],
+  "saber_antes": [
+    "From the Choosing what to delegate stage: separating what you decide, what you delegate and review, and what is not delegated.",
+    "From the Reviewing and verifying and Tools and permissions stages: comparing a result with its source, and giving only the data a part uses.",
+    "From the class What splitting costs: estimating your time before starting and writing down the limit."
+  ],
+  "entender": [
+    "Why you choose by comparing candidates with the same questions, and not by how exciting one is or how much it saves.",
+    "When a piece of work is made smaller, when it is discarded and why not using an agent for a part is a valid answer.",
+    "Why taking the name out does not make a detail anonymous, and when it is better to make it up."
+  ],
+  "construir": {
+    "que": "One page with your choice: the work, who it is for, how far it goes, what is left out, why not the others and what would make you change. It is about a piece of work of yours or a prepared case, and you use it throughout the stage.",
+    "comprobar": "Give the page to another person, without explaining anything, and ask them to say who uses the result and when, who decides, who would find a mistake and what is not going to be there. If something is not written, it is missing. Then show them the sources and ask whether anyone seems familiar. If they say yes, or are in doubt, that data is made up. Also compare your table for the study room with the solution."
+  },
+  "bibliografia": {
+    "uk-ai-playbook": {
+      "para_que": "In English, only available in that language. This is where starting from the need, accepting that sometimes AI is not the best solution and the uses to avoid come from. Look for principle 6 and the parts “Identifying use cases for AI” and “Use cases to avoid”. It is written for public offices."
+    },
+    "uk-necesidades": {
+      "para_que": "In English, only available in that language. This is where the form “I need… so that…” and the idea of treating what others think about a need as an assumption come from. It is short."
+    },
+    "nz-primera-tarea": {
+      "para_que": "In English, only available in that language. This is where the advice for a first task comes from: simple, easy to review and with little harm if it fails. Look for “Pick a safe starter task”. It names products: they are examples."
+    },
+    "aepd-anonimizacion": {
+      "para_que": "In Spanish, with an edition in English. This is where direct and indirect identifiers and what pseudonymising is come from. Read the introduction and misunderstandings 1, 5 and 6."
+    },
+    "rocher-reidentificacion": {
+      "para_que": "In English, only available in that language. This is where the calculation of the 15 details comes from. The abstract is enough. The rest requires knowing statistics."
+    },
+    "nist-genai": {
+      "para_que": "In English, only available in that language. It adds a list of 12 risks of generative AI. Read only the headings and their definitions, in section 2, and note which ones touch the work you chose."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Three requests at the repair centre (8 min)",
+      "texto": "Fictional case, with made-up numbers. At a repair centre, a group of volunteers fixes the appliances people bring in, one Saturday a month. You have 5 hours to do a piece of work with an agent’s help, and afterwards you are going to show it. You are asked for three things. Irma buys the spare parts for the year on Saturday the 14th and wants to know what breaks most: there is a spreadsheet with 90 repairs. Beto wants the agent to read the messages from the 35 people who ask for a slot each month and say which 20 to see. Hugo wants a report on all the grants there are for a workshop like that one. Write on paper which one you choose and why, and why not the other two. Note what you would ask before starting and which part of the work you would not give to the agent. Answer without looking anything up and keep your answer: you will go back over it at the end. This class takes about four hours. The first reading says where to stop."
+    },
+    "repaso": {
+      "titulo": "Review: the museum, the summer workshop and the warehouse (7 min)"
+    },
+    "lectura": {
+      "titulo": "Five questions, the same for all of them (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The hostel, the surveys and the T-shirts (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "Is it made smaller or discarded? (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The call, the reserve and the job (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "What can be shown, and the page (11 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The letters, the volunteers and the donation (8 min)"
+    },
+    "casos": {
+      "titulo": "The prepared cases (10 min)"
+    },
+    "practica": {
+      "titulo": "The study room: four proposals (60 min)"
+    },
+    "practica-2": {
+      "titulo": "Your choice, on one page (50 min)"
+    },
+    "error": {
+      "titulo": "Damián’s notes (20 min)",
+      "pista": "For each note, look in the case for who uses it, to decide what and on what day. Then see whether the conclusion follows from the reason it gives."
+    },
+    "final": {
+      "titulo": "New cases (22 min)"
+    },
+    "entrega": {
+      "titulo": "Your choice (15 min)"
+    }
+  }
+}

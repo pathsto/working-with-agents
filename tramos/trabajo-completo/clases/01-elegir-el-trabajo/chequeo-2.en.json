@@ -1,0 +1,28 @@
+{
+  "original": "8af216d34e0c",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the repair centre’s call for applications. The agent takes the requirements out of the rules, each with its page number. How do you find out that the page went wrong, before 9 April?",
+      "opciones": [
+        "I ask the agent to check its list against the rules and to mark the doubtful requirements",
+        "I go from each requirement to its page, and then I read the whole rules looking for one that is not on the list",
+        "I pass it to the committee a few days before: there are five of them and, if something is odd, one of them will see it"
+      ],
+      "explicacion": "There are two possible mistakes, and each one is found in its own way. Going from the requirement to its page shows what was copied wrongly. Reading the rules looking for what is missing shows what was skipped. It is 14 pages: it can be done. The first helps and is not enough: if it skipped something once, it may skip it again. The third trusts people who have not read the rules: they will see an odd letter, not a requirement that is not there."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case, with made-up numbers. A nature reserve’s site has 140 pages in Spanish. They ask for it to be translated into English with an agent. You have 4 hours, and Lena, who reads both languages well, has one. At the entrance, tourists always ask the same things: opening times, prices and how to get there. How do you make it smaller?",
+      "opciones": [
+        "I translate only the page with opening times, prices and how to get there, and Lena compares all of it",
+        "I translate all 140, and Lena compares 10 chosen at random to see if they are right",
+        "I translate all 140, with a notice at the top saying that the translation is automatic"
+      ],
+      "explicacion": "The small page is useful to whoever is at the entrance and can be compared in full in Lena’s time. The other two make the review smaller, not the job. Looking at 10 at random gives you an idea of how the rest is going. If there is a wrong price on one of the other 130, you do not know. The notice is honest, and whoever reads it still does not know which part is wrong. When you make something smaller, look at what got smaller."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A sports club received 25 applications for a reception job. The suggestion is: “Let the agent read them and recommend three. We take the names out and that’s it”. Is it made smaller or discarded? Write why, and whether there is a small version that meets both conditions.",
+      "respuesta_modelo": "It is discarded. Without names it is still a decision about people: whoever is not among the three is left out, does not know why and nobody finds out if it was a mistake. Besides, someone’s work history can point to them even if it does not say the name. A version that removes the problem would be for the agent to help write the interview questions, without reading any application. It is a different job: it is only useful if whoever does the interviews needs it.",
+      "explicacion": "“We take the names out” touches one part of the problem, and not the main one. Recommending three is already choosing who is not looked at. If you suggested that the agent only put the details into a table, you improved something: it no longer recommends. It is still data from 25 people who gave it for something else, so it does not work for this stage either. The questions show that sometimes there is something useful nearby. Do not force it: first ask whether anybody needs it."
+    }
+  }
+}

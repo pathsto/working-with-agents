@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Las letras. Beto quiere mostrar la planilla con los comentarios, con una letra donde se sepa quién es, y guardar él la lista de quién es cada letra. ¿Qué le contestás?",
+      "opciones": [
+        "Que sí, si guarda la lista en un lugar seguro y no se la muestra a nadie",
+        "Que sí, si además se borra la lista: sin ella ya no hay manera de saber quién es quién",
+        "Que no: el comentario igual cuenta de quién se trata, y contar fallas no lo necesita"
+      ],
+      "correcta": 2,
+      "explicacion": "«La que enviudó en enero» señala con letra o sin ella. Mientras exista la lista, además, es una seudonimización: se puede volver para atrás. La segunda es la más tentadora, porque borrar la lista arregla ese problema. El otro queda igual. La pregunta que va primero es si el trabajo lo necesita, y la respuesta es no: la columna sale entera."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Los voluntarios. Ofrecen sumar una planilla de los 12, sin nombres, con la edad, la cuadra donde viven y qué saben reparar. ¿Qué hacés?",
+      "opciones": [
+        "La sumo: son 12 filas sin nombre ni teléfono, y ayuda a entender qué se repara",
+        "No la sumo: el trabajo de Irma no la usa, y entre 12 esos datos señalan a cada uno",
+        "La sumo cambiando la edad por «adulto» y la cuadra por el barrio, así no se reconoce a nadie"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay dos razones y alcanza con la primera: para contar fallas no hace falta saber quién las arregla. La tercera agrupa bien, y agrupar es una buena herramienta cuando el dato hace falta. Acá no hace falta. Y entre 12 personas, «repara relojes» puede ser una sola. En la primera, «sin nombre ni teléfono» describe lo que se sacó, no lo que quedó."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "La donación. Irma ya no compra repuestos. Le pusiste una hora y media al trabajo. ¿Qué hacés con la elección, y qué escribís en la página?",
+      "respuesta_modelo": "Paso a la convocatoria. La página ya lo decía: si Irma no compra, cambio. La hora y media no vuelve, terminando la hoja o sin terminarla, así que no la uso para decidir. Antes de cambiar le pregunto a Irma si la hoja le sirve para otra cosa este año. Si no, anoto en la página la fecha, qué pasó y el trabajo nuevo. La convocatoria lleva unas 4 horas y me quedan 3 y media de las 5: pregunto si puedo sumar tiempo, porque se usa recién el 9 de abril, o la achico más.",
+      "explicacion": "El error más común es terminarla porque «ya está casi la mitad». Lo que sostenía la elección era que alguien la iba a usar, y eso ya no está. Preguntarle a Irma también está bien: puede haber otra decisión. Lo que no vale es inventarle una. Fijate en las horas: el plazo de 5 era para el 14, y la convocatoria tiene más días. Si contestaste solo «paso a la convocatoria», faltó mirar si entra."
+    }
+  ]
+}

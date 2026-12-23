@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Volvé a la convocatoria del centro de reparación. El agente saca los requisitos de las bases, cada uno con su número de página. ¿Cómo te enterás de que la página salió mal, antes del 9 de abril?",
+      "opciones": [
+        "Le pido al agente que controle su lista contra las bases y que marque los requisitos dudosos",
+        "Voy de cada requisito a su página, y después leo las bases enteras buscando uno que no esté en la lista",
+        "Se la paso a la comisión unos días antes: son cinco personas y, si hay algo raro, alguna lo va a ver"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay dos errores posibles, y cada uno se encuentra de una manera. Ir del requisito a su página muestra lo mal copiado. Leer las bases buscando lo que falta muestra lo que se salteó. Son 14 páginas: se puede. La primera ayuda y no alcanza: si se salteó algo una vez, puede saltearlo otra. La tercera confía en gente que no leyó las bases: van a ver una letra rara, no un requisito que no está."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. El sitio de una reserva natural tiene 140 páginas en español. Piden traducirlo al inglés con un agente. Tenés 4 horas, y Lena, que lee bien los dos idiomas, tiene una. En la entrada, los turistas preguntan siempre lo mismo: horarios, precios y cómo llegar. ¿Cómo lo achicás?",
+      "opciones": [
+        "Traduzco solo la página de horarios, precios y cómo llegar, y Lena la compara entera",
+        "Traduzco las 140, y Lena compara 10 elegidas al azar para ver si están bien",
+        "Traduzco las 140, con un aviso arriba que diga que la traducción es automática"
+      ],
+      "correcta": 0,
+      "explicacion": "La página chica le sirve a quien está en la puerta y se puede comparar entera en el tiempo de Lena. Las otras dos achican la revisión, no el trabajo. Mirar 10 al azar te da una idea de cómo viene el resto. Si en una de las otras 130 hay un precio mal, no lo sabés. El aviso es honesto, y quien lee sigue sin saber qué parte está mal. Cuando achiques, fijate qué se hizo más chico."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un club deportivo recibió 25 postulaciones para un puesto de recepción. Proponen: «Que el agente las lea y recomiende tres. Les sacamos los nombres y listo». ¿Se achica o se descarta? Escribí por qué, y si hay alguna versión chica que pase las dos condiciones.",
+      "respuesta_modelo": "Se descarta. Sin nombres sigue siendo una decisión sobre personas: quien no esté entre las tres queda afuera, no sabe por qué y nadie se entera si fue un error. Además, el recorrido laboral de alguien puede señalarlo aunque no diga el nombre. Una versión que saque el problema sería que el agente ayude a escribir las preguntas de la entrevista, sin leer ninguna postulación. Es otro trabajo: sirve solo si quien entrevista lo necesita.",
+      "explicacion": "«Les sacamos los nombres» toca una parte del problema, y no la principal. Recomendar tres ya es elegir a quiénes no se mira. Si propusiste que el agente solo pase los datos a una tabla, mejoraste algo: ya no recomienda. Siguen siendo datos de 25 personas que los dieron para otra cosa, así que tampoco sirve para este tramo. Lo de las preguntas muestra que a veces hay algo útil cerca. No lo fuerces: primero preguntá si a alguien le hace falta."
+    }
+  ]
+}

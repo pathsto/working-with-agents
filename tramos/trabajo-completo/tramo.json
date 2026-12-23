@@ -21,6 +21,7 @@
     {
       "numero": 1,
       "titulo": "Elegir el trabajo",
+      "carpeta": "01-elegir-el-trabajo",
       "practica": "Elegís un trabajo real que se pueda compartir y no pida experiencia técnica, como comparar tres presupuestos anonimizados, armar preguntas frecuentes desde un reglamento propio, resumir normativa o bases públicas para un equipo, o clasificar consultas repetidas y redactar borradores de respuesta, sin envío automático."
     },
     {
