@@ -1,0 +1,81 @@
+{
+  "original": "49b609e80111",
+  "titulo": "What splitting costs",
+  "objetivos": [
+    "Name the work that appears because of splitting and write it down in the right account: your time, the clock or usage",
+    "Work out the clock with the wait of the slowest, without confusing it with the sum or the average",
+    "Decide with four questions and three limits whether a split is justified",
+    "Recognise when a figure that changes the decision is missing, and find it out before splitting",
+    "Point out who sees the whole and decides, and whether they have the minutes to do it"
+  ],
+  "saber_antes": [
+    "From classes 1 and 2 of this stage: writing the brief for each part, doing the test of whether it can be split and separating doing a part from answering for the result.",
+    "From the Choosing what to delegate stage: counting what asking, waiting, reviewing and correcting take, and not only what the agent takes."
+  ],
+  "entender": [
+    "What work appears because there are several, and why it is written down in three different accounts: your time, the clock and usage.",
+    "Why working at the same time can shorten the wait, add work for you and even finish later.",
+    "Why a person who sees the whole and decides is needed, even if all the numbers fit."
+  ],
+  "construir": {
+    "que": "The account for a job of yours before splitting it: the limits, the three accounts with one alone and with several, the doubtful figure worked out twice, who looks at the whole and the decision.",
+    "comprobar": "Give another person your table, without your decision, and ask them to apply the four questions. If they reach another answer, look together for the row or the limit you read differently. Then double the minutes for joining: if the decision changes and you had not noted it, the margin had not been looked at. Also compare your sums for the murals with the solution."
+  },
+  "bibliografia": {
+    "a2-multiagente": {
+      "para_que": "In English, only available in that language. This is where how much more an agent and a system with several use, in the company’s data, comes from. Look for the paragraph that starts with the downside: it is at the end of the part on the benefits."
+    },
+    "escala-agentes": {
+      "para_que": "In English, only available in that language. This is where the turns of one alone and of a team, and the results that change with the task, come from. The abstract, figure 2 and table 5 are enough; the rest is technical."
+    },
+    "cc-equipos": {
+      "para_que": "In English, with an edition in Spanish on the same site. This is where it comes from that coordinating has a cost and that a very small task does not pay for it. It is the guide to a product for programming: look for when to use a team and what size to make the tasks."
+    },
+    "esfuerzo-en-grupo": {
+      "para_que": "In English, only available in that language. This is where it comes from that, in a group, some people put in less effort, and what helps it not to happen. It is short and does not require knowing psychology. It talks about people, not agents."
+    },
+    "fallas-multiagente": {
+      "para_que": "In English, only available in that language. It adds a classification of the ways in which systems with several agents fail, made from their records. The abstract is enough."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The firefighters’ exhibition (10 min)",
+      "texto": "Fictional case, with made-up numbers. The volunteer firefighters of a small town are turning 80 and are putting on an exhibition. You are in charge of two things. One is the timeline: about 60 events taken from 320 bulletins, which are in four files. A single agent takes 5 hours to read them, and the printer needs it in 4. The other is a leaflet on one side of paper with four parts: how to get there, the opening times, what there is to see and the thanks. A single agent writes it in 8 minutes. A colleague suggests four agents at once for each thing. On paper, write for each one whether you would split it and why. Then note what new work appears because there are four, who does it and how long you think it takes. Also note who would have to look at everything before printing, and what figure you are missing to be sure. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of what came before (7 min)"
+    },
+    "lectura": {
+      "titulo": "Three accounts, not one (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The talks, the floors and the flat (9 min)"
+    },
+    "lectura-2": {
+      "titulo": "Is it justified? (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The leaflet, the two agents and the trails (9 min)"
+    },
+    "lectura-3": {
+      "titulo": "What does not show up in minutes (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The eight, the photos and the signature (9 min)"
+    },
+    "practica": {
+      "titulo": "The murals guide (95 min)"
+    },
+    "error": {
+      "titulo": "The notes for the next exhibition (20 min)",
+      "pista": "For each note, ask yourself which account it touches, whether it answers what was needed and who saw the whole."
+    },
+    "final": {
+      "titulo": "New cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (20 min)"
+    }
+  }
+}

@@ -120,6 +120,50 @@
       "por_que": "En inglés. Prueba qué pasa cuando un modelo revisa su propia respuesta sin información nueva: en esas pruebas no mejoró, y a veces empeoró. Son modelos de 2023 y problemas de razonamiento.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "escala-agentes",
+      "titulo": "Towards a Science of Scaling Agent Systems (2025, versión 3 de 2026)",
+      "autor": "Yubin Kim y otros",
+      "url": "https://arxiv.org/abs/2512.08296",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Prueba hasta nueve modelos en seis conjuntos de tareas, solos y en cuatro formas de equipo, con el mismo presupuesto. El resultado cambia mucho según la tarea. Mide agentes en pruebas: no cuenta el tiempo de la persona que los coordina.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "cc-equipos",
+      "titulo": "Agent teams (Claude Code)",
+      "autor": "Anthropic",
+      "url": "https://code.claude.com/docs/en/agent-teams",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con edición en español en el mismo sitio. Cuándo usar varios agentes que se coordinan, cuántos y de qué tamaño hacer las tareas. Es la guía de una función experimental de un producto para programar: tomá los criterios, no los comandos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "esfuerzo-en-grupo",
+      "titulo": "Social Loafing (Ringelmann Effect), en Open Social Psychology (2026)",
+      "autor": "Dominik Schimmel y Adira Daniel; Rima-Maria Rahal (ed.)",
+      "url": "https://forrt.org/open-social-psychology/chapter7.html",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un capítulo corto de un manual abierto sobre por qué algunas personas se esfuerzan menos en grupo que solas, y qué lo reduce. Habla de personas: sirve para pensar en quienes rodean a los agentes, no en los agentes.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "fallas-multiagente",
+      "titulo": "Why Do Multi-Agent LLM Systems Fail? (2025)",
+      "autor": "Mert Cemri, Melissa Z. Pan, Shuyi Yang y otros",
+      "url": "https://arxiv.org/abs/2503.13657",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Clasifica en tres grupos las fallas que aparecen en los registros de siete sistemas con varios agentes: cómo están armados, cómo se entienden entre sí y cómo se comprueba el resultado. Son tareas de programación, de matemática y generales.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

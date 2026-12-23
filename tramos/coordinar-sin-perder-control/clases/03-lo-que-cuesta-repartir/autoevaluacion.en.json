@@ -1,0 +1,55 @@
+{
+  "original": "f2db0e8eae54",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case, with made-up numbers. A small publisher has to put the biographies of 24 authors into a new format. One alone: 45 minutes of yours and 40 of waiting. Four at once: 70 of yours and 10 of waiting. You need them for tomorrow, you have two hours of your own and there are enough credits either way. What do you decide?",
+      "opciones": [
+        "I split it between four: the biographies do not depend on each other, and it is the ideal case for working at the same time",
+        "One alone does it: it is ready today, within my two hours, and splitting solves nothing for me",
+        "I split it between two: it is a middle point between waiting 40 minutes and working 70"
+      ],
+      "explicacion": "One alone fits in everything: 45 of the 120 minutes you have, and 85 on the clock with a deadline tomorrow. The account ends there. The first option is right that it can be split, and it does not follow that it needs to be. With four you finish 5 minutes earlier and work 25 more. The middle point sounds balanced, but there is no problem to balance."
+    },
+    "final-2": {
+      "enunciado": "Fictional case, with made-up numbers. At 9:00, 48 recipes for a contest arrive, in three languages: 30 in Portuguese, 12 in English and 6 in Italian. The jury needs them translated by 12:00. An agent takes 5 minutes per recipe. One alone asks you for 50 minutes. Three, one per language, ask you for 75. You have 100 minutes. Four, with the Portuguese ones divided in two, ask you for 85. What do you choose?",
+      "opciones": [
+        "One per language: 80 minutes of waiting plus 75 of mine, 155 in total, and it is the one that uses fewest agents",
+        "One alone: it asks me for less work than the other two, and that way all the translations come out even",
+        "Four: the wait is 75 minutes and the clock comes to 160, within the 180"
+      ],
+      "explicacion": "There are 180 minutes. One alone waits 240, so it does not make it. With one per language, the Portuguese one takes 30 × 5 = 150, and with your 75 that is 225: it does not make it either. The 80 in the first option is the average of the three (150, 60 and 30). When the Portuguese is divided in two, the slowest takes 75, and 75 + 85 = 160. It fits on the clock and in your 100. Notice what changed: it was not having one more agent, it was dividing the part that set the wait."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A colleague read that, according to Anthropic, its systems with several agents use about 15 times more tokens than a chat. They write: “So splitting our inventory between three is going to cost us 15 times more than giving it to one agent”. What do you answer?",
+      "opciones": [
+        "That the figure compares with a chat and is about its product: for the inventory we have to do our own sums",
+        "That they are right about the number, and that this is why splitting is only worth it when the work is very important",
+        "That the figure is no use at all, because a company is always going to speak well of what it sells"
+      ],
+      "explicacion": "The figure compares several agents with an ordinary chat. Your colleague uses it to compare three agents with one, which is something else: the same company says that a single agent already uses about 4 times what a chat does. And they are the figures for its product, in 2025. The second option draws a reasonable conclusion from a sum done wrong. The third discards too much: the figure warns that usage can grow a great deal. It is useful for remembering to look at that account, not for filling it in."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. This time you are not the one splitting. Fictional case, with made-up numbers. You work in a museum’s archive. A colleague writes to you: “The agents are great: I split the entries for the donation between five and it took me 20 minutes. It used to take two hours. I am sending you the five lists so that you can unify them and upload them today, they are already reviewed”. You open the lists: each one names the materials in its own way and two include the same box. Write what you answer. Then predict what your colleague’s account says and what the museum’s says, and what evidence would make you change your mind.",
+      "respuesta_modelo": "I answer that the lists cannot be uploaded yet: there is a repeated box and the materials are named in five ways. I ask who reviewed them and against what, who decides which of the two entries for the box is valid and when they are needed by. I say that unifying them is part of the job and pass on how long I estimate it will take me. I predict that my colleague’s account says 20 minutes, because it includes only their own part. The museum’s is 20 plus whatever it takes me plus whatever is needed to decide on what does not fit together. It may come to less than two hours or more: I do not know yet. I would change my mind about uploading them if I am shown that someone has already looked at the five together. And I would say that the split paid off if the sum of the two of us, with everything unified, fits in the time we had and one alone did not.",
+      "explicacion": "The relationship turned around: before, you did the account, and now you are a row that someone did not write down. Splitting does not only add work: it can pass it to another person, and then it seems to have disappeared. The most common mistake is to unify in silence, because then the next split is decided with the same 20 minutes. The other is to answer that agents are no use: with these details it is not known. “They are already reviewed” may be true of each list and say nothing about the five together."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Three agents prepare the notices for a physiotherapy practice: one, the changes of appointment; another, the renewals; another, the public holidays. Passing on the information each one needs takes you 15 minutes. Someone suggests giving all three the full patient spreadsheet, with phone numbers and diagnoses, “and you save yourself that step”. What do you do?",
+      "opciones": [
+        "I accept and write in the common part that they must not use the diagnoses, and so I save the 15 minutes without risk",
+        "I pass each one only the data its part uses, and leave the 15 minutes in the account",
+        "I give the full spreadsheet to only one, so that it passes the other two what they need"
+      ],
+      "explicacion": "Passing information on costs, and the quickest way to lower that cost is to give everything to everyone. It is an idea from the Tools and permissions stage: each step receives only what it uses. The one preparing the notice of a public holiday does not need any diagnosis. Writing “do not use them” does not take the data out of where it is. The third makes the problem smaller, and still puts the diagnoses in the hands of an agent that does not need them. Sometimes a cost in the account is protecting something. If the 15 minutes do not fit, you look for another way: for example, a spreadsheet that already comes without those columns."
+    },
+    "final-6": {
+      "enunciado": "Fictional case, with made-up numbers. You want to split the answers to 200 paper surveys between four agents. One alone does not make it. With four, everything fits if joining takes 15 minutes, and does not fit if it takes 50, because it depends on all four grouping the answers in the same way. You have never done it and there is nobody to ask. What do you do?",
+      "opciones": [
+        "I split the 200 and see how long joining takes: if it goes over, I know for next time",
+        "I write in the common part that they should all group in the same way, and with that I count 15 minutes",
+        "I first give five surveys to each one, join those twenty and see how much they differ"
+      ],
+      "explicacion": "The decision depends on a figure that is missing, and it can be found out cheaply. With twenty surveys you see whether the four group in a similar way, and along the way what has to be made clear in the common part. It does not give you the exact number: it tells you which side you are on. The second is a good idea and has to be done anyway, but asking for it does not guarantee that it happens, and you counted on it happening. The first learns the same at the price of missing the deadline. Those minutes of testing go in the account too."
+    }
+  }
+}

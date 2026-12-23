@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un grupo de vecinos pide fondos para arreglar una plaza. Hay que escribir qué se va a hacer y cuánto cuesta cada cosa. Alguien propone dos agentes a la vez: uno escribe las obras y otro, el presupuesto. Todavía no se decidió qué obras van. ¿Qué contestás y por qué?",
+      "respuesta_modelo": "Que a la vez no. El presupuesto necesita saber qué obras se van a hacer, así que no puedo escribir ese encargo todavía. Van en orden: primero se definen las obras y después se pasa esa lista a quien hace el presupuesto. Si las obras cambian, el presupuesto se vuelve a mirar.",
+      "explicacion": "La prueba es si podés escribir el encargo de cada parte sin saber qué va a devolver la otra. El de las obras, sí. El del presupuesto, no. El error más probable es ver dos secciones distintas y pensar que son dos trabajos separados: el segundo agente tendría que suponer las obras, y después habría que rehacerlo. Si propusiste que uno solo haga las dos cosas en ese orden, también está bien."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente tradujo la carta de un bar para turistas y otro la revisó con la carta original. Los dos escriben: «Está lista». ¿Qué hacés antes de imprimirla?",
+      "opciones": [
+        "La imprimo: uno la hizo, otro la comparó con el original, y ninguno de los dos encontró nada para corregir",
+        "Les pido a los dos que la miren otra vez y que confirmen por escrito que no falta nada",
+        "Comparo yo con la carta original lo que podría hacerle mal a alguien, como el maní o el gluten"
+      ],
+      "correcta": 2,
+      "explicacion": "Que coincidan dice que se comparó y que nadie marcó nada. No dice que esté bien: los dos pueden haber pasado por alto la misma palabra. Lo que más daño hace si está mal lo abrís vos, porque el que responde por la carta es el bar. La primera opción describe un buen proceso y se queda corta justo ahí. Pedir que confirmen de nuevo suma otra respuesta igual, sin comparar nada nuevo."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Una agrupación tiene 90 entradas de un cuaderno en fotos y las quiere en una planilla. A mano son 2 minutos por entrada. Con un agente hay que buscar cada foto para comprobar su fila, y eso lleva un minuto y medio. Pedirlo lleva 5 minutos. El agente tarda 4. ¿Cuánto trabajo se ahorra la agrupación?",
+      "opciones": [
+        "Casi todo: pasa de 180 minutos a los 9 que llevan el pedido y el agente",
+        "Unos 40 minutos, y menos si hay que corregir: 180 contra 140",
+        "Nada: si hay que comprobar las 90 filas, conviene pasarlas a mano"
+      ],
+      "correcta": 1,
+      "explicacion": "A mano son 90 por 2: 180 minutos. Con el agente, 5 de pedirlo y 135 de comprobar: 140. Los 4 minutos del agente se esperan, no se trabajan. El error más común es contar solo lo que tarda el agente y dejar afuera la revisión. La última se pasa para el otro lado: ahorra poco, pero ahorra. Y ahorraría más si cada fila viniera con el número de foto, en el mismo orden."
+    }
+  ]
+}

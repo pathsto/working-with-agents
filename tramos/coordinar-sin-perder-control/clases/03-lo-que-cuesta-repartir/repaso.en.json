@@ -1,0 +1,28 @@
+{
+  "original": "116216a04edc",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A group of neighbours is applying for funds to repair a square. They have to write what is going to be done and how much each thing costs. Someone suggests two agents at once: one writes the works and the other, the budget. It has not been decided yet which works will go in. What do you answer and why?",
+      "respuesta_modelo": "Not at the same time. The budget needs to know which works are going to be done, so I cannot write that brief yet. They go in order: first the works are settled and then that list is passed to the one doing the budget. If the works change, the budget is looked at again.",
+      "explicacion": "The test is whether you can write the brief for each part without knowing what the other will return. For the works, yes. For the budget, no. The most likely mistake is to see two different sections and think they are two separate jobs: the second agent would have to assume the works, and then it would have to be redone. If you suggested that one alone does both things in that order, that is fine too."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. An agent translated a bar’s menu for tourists and another reviewed it with the original menu. Both write: “It is ready”. What do you do before printing it?",
+      "opciones": [
+        "I print it: one made it, another compared it with the original, and neither of them found anything to correct",
+        "I ask both to look at it again and to confirm in writing that nothing is missing",
+        "I compare with the original menu myself whatever could harm someone, such as peanuts or gluten"
+      ],
+      "explicacion": "That they agree says that it was compared and that nobody flagged anything. It does not say that it is right: both may have missed the same word. Whatever does most harm if it is wrong you open yourself, because the one that answers for the menu is the bar. The first option describes a good process and falls short right there. Asking them to confirm again adds another answer like the first, without comparing anything new."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case, with made-up numbers. An association has 90 entries from a notebook in photos and wants them in a spreadsheet. By hand it is 2 minutes per entry. With an agent, each photo has to be found to check its row, and that takes a minute and a half. Asking for it takes 5 minutes. The agent takes 4. How much work does the association save?",
+      "opciones": [
+        "Almost all of it: it goes from 180 minutes to the 9 that the request and the agent take",
+        "About 40 minutes, and less if there is anything to correct: 180 against 140",
+        "None: if all 90 rows have to be checked, it is better to enter them by hand"
+      ],
+      "explicacion": "By hand it is 90 times 2: 180 minutes. With the agent, 5 for asking and 135 for checking: 140. The agent’s 4 minutes are waited, not worked. The most common mistake is to count only what the agent takes and leave out the review. The last one goes too far the other way: it saves little, but it saves. And it would save more if each row came with the photo number, in the same order."
+    }
+  }
+}

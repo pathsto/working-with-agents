@@ -30,7 +30,8 @@
     },
     {
       "numero": 3,
-      "titulo": "Lo que cuesta repartir"
+      "titulo": "Lo que cuesta repartir",
+      "carpeta": "03-lo-que-cuesta-repartir"
     },
     {
       "numero": 4,

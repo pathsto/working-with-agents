@@ -1,0 +1,28 @@
+{
+  "original": "dce16f783a0f",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case, with made-up numbers. You have to put the notes from three talks in order and you need them within two hours. With a single agent, you wait 60 minutes and work 30. With three at once, you wait 20 and work 75, between briefs, joining and reviewing. What do you choose?",
+      "opciones": [
+        "Three agents: the wait drops from 60 minutes to 20, which is a third",
+        "One agent: I make it anyway, and with three I work 45 minutes more",
+        "Three agents: if I review the talks separately, I find more mistakes"
+      ],
+      "explicacion": "With one it is ready in 90 minutes; with three, in 95. Both make it within two hours. What changes is your work: 30 against 75. The first option is the most tempting, because the figure is true: the wait drops a great deal. But the wait is one part of how long it takes. The third may be true or not, and nothing you were given shows it. If you answered before reading, it is normal to have looked at the wait first."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case, with made-up numbers. An office is moving and splits the inventory of three floors between three agents. They work at the same time and take 50, 35 and 20 minutes. You work 70 minutes in total: briefs, joining, reviewing and deciding. If you get nothing done in advance while you wait, when can you use the inventory?",
+      "opciones": [
+        "After 175 minutes",
+        "After 105 minutes",
+        "After 120 minutes"
+      ],
+      "explicacion": "The clock is your time plus the wait, and the wait is that of the slowest: 70 + 50 = 120. If you got 105, you used the average of the three, which is 35. The average is no use here: when it is up, the first floor still needs 15 minutes. If you got 175, you added up all three, as if they worked one after another. That sum says how much the agents worked. It is closer to the usage account than to the clock."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Your brother is looking for a flat and splits the search between three agents: one looks at listings in the north area, another in the centre and another in the south. He says: “It is free, they do the work”. Name three jobs that appear because there are three, with an example from this case, and say in which of the three accounts each one is written down.",
+      "respuesta_modelo": "Briefs: all three have to be told how much he can pay, how many rooms he needs and what to note from each listing. It is his time. Joining: one brings the price with service charges and another without, and they have to be made the same to compare them. That is his time too. Deciding: the same flat appears in the centre and in the north, with two prices, and he has to see which one is valid. All of that also adds to the clock. And all three read what he needs, so that consumption is in the usage account three times.",
+      "explicacion": "What your brother says is true for the search and leaves out what he does. What is most often forgotten is joining, because it only appears at the end, when the three lists cannot be compared. If you named passing information on, for example telling the other two that what he can pay has gone down, that is valid too. Checking a listing against its page would have to be done anyway with a single agent: it does not appear because there are three, although the whole does have to be looked at."
+    }
+  }
+}
