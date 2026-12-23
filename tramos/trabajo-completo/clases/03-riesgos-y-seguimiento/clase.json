@@ -1,0 +1,169 @@
+{
+  "id": "trabajo-completo/03",
+  "titulo": "Riesgos que quedan y seguimiento",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo Revisar y verificar: comparar un resultado con su fuente y dejar anotado qué se comprobó.",
+    "Del tramo Herramientas y permisos: distinguir lo que se deshace de lo que no, y volver a mirar un permiso cuando cambia la tarea o la herramienta.",
+    "Del tramo Medir y mejorar: probar con casos que se repiten y decir qué muestran y qué no.",
+    "Del tramo Coordinar sin perder control: señalar quién toma la decisión final y dónde se frena el proceso."
+  ],
+  "entender": [
+    "Por qué siempre queda algo sin comprobar, y qué tiene que decir la entrega para que quien la recibe pueda hacer algo.",
+    "Por qué quien hizo el trabajo escribe el riesgo y casi nunca es quien puede aceptarlo.",
+    "Por qué las pruebas de un día no valen para siempre, y cuándo conviene volver atrás o dejar de usar el resultado."
+  ],
+  "construir": {
+    "que": "Dos páginas sobre tu trabajo, o sobre un caso preparado: la tabla de riesgos que quedan, con quién acepta cada uno, y el plan de seguimiento, con señal, dueño, día, disparador y qué se hace. Van en el dossier de la última clase del tramo.",
+    "comprobar": "Dale las dos páginas a otra persona, sin explicarle nada, y contale una noticia: cambió la fuente. Pedile que diga quién se entera, qué día, qué hace y qué se usa mientras tanto. Después señalale un riesgo y pedile que diga quién lo aceptó y si esa persona podía decir que no. Si tiene que preguntarte, falta escribirlo. Contrastá además la nota de Nahuel y los dos puestos de libros con las soluciones."
+  },
+  "objetivos": [
+    "Escribir un riesgo que diga qué no se comprobó, a quién afecta, qué tan grave sería y quién lo acepta",
+    "Separar lo que se comprueba antes de entregar de lo que queda como riesgo",
+    "Justificar quién puede aceptar cada riesgo con tres condiciones",
+    "Diseñar un seguimiento que otra persona pueda hacer sin preguntar",
+    "Decidir, ante un cambio, si se sigue, se corrige, se vuelve atrás o se deja de usar"
+  ],
+  "requiere": [
+    "trabajo-completo/02"
+  ],
+  "minutos": 265,
+  "bibliografia": [
+    {
+      "ref": "nist-ai-rmf",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen el riesgo residual, por qué se deja por escrito y la idea de prever cómo retirar un sistema. Leé la parte 1.2.3 y la tabla MANAGE. Está escrito para organizaciones."
+    },
+    {
+      "ref": "ncsc-metodo-riesgos",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen las salidas ante un riesgo, qué significa aceptarlo y cuándo volver a mirarlo. Leé los pasos 7, 8 y 11. Habla de ciberseguridad."
+    },
+    {
+      "ref": "orange-book",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen conservar un riesgo por una decisión informada y qué anotar en cada medida. Alcanza con la sección D. Está escrita para el gobierno británico."
+    },
+    {
+      "ref": "chen-cambios-modelo",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale el ejemplo de los números primos. Alcanza con el resumen y la figura 1. Son modelos de 2023."
+    },
+    {
+      "ref": "nist-genai",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Agrega acciones sugeridas para la IA generativa. Buscá MANAGE 2.4 y 4.1, y fijate cuáles tendrían sentido en un trabajo de tu tamaño."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "Mañana lo entregás (8 min)",
+      "texto": "Caso propio y ficticio, con números inventados. En una escuela de oficios, hiciste con ayuda de un agente una hoja con los requisitos de una beca municipal. Mabel, de la secretaría, se la va a dar a unas 40 personas hasta el 30 de junio. También va a usar el agente para escribir borradores de respuesta, que lee antes de mandar. Comparaste los 9 requisitos con las bases y probaste el agente con tres preguntas: todo salió bien. Una cosa no la pudiste averiguar: el tope de ingresos para pedir la beca. Mañana se lo entregás a Celia, la directora. Escribí en un papel qué le decís sobre lo que puede salir mal, quién tendría que decir «lo acepto, sigamos», y qué habría que mirar después de entregado: quién, cuándo y qué haría. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final. Esta clase lleva unas cuatro horas y media. La primera lectura dice dónde cortar."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso: el vivero, los avisos y la cartelera (7 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Lo que quedó sin comprobar (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "La ferretería, los teléfonos y la caminata (8 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "¿Quién lo acepta? (10 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La fila vacía, el correo sin respuesta y la murga (8 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Qué se mira después, y quién (11 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "La aclaración, el aviso y el silencio (8 min)"
+    },
+    {
+      "id": "trabajos",
+      "tipo": "lectura",
+      "archivo": "trabajos.md",
+      "titulo": "Los tres trabajos, ya hechos (8 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Tu tabla de riesgos (65 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "titulo": "Tu plan de seguimiento (30 min)"
+    },
+    {
+      "id": "practica-3",
+      "tipo": "practica",
+      "archivo": "practica-3.md",
+      "entrega": true,
+      "solucion": "solucion-practica-3.md",
+      "titulo": "Lo que pasó después (35 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada nota, separá el dato de la conclusión. El dato puede ser cierto y la conclusión no salir de ahí. Después volvé al resumen de la entrega y buscá qué dice sobre eso.",
+      "titulo": "Las notas de Lucio (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (22 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tus dos páginas (15 min)"
+    }
+  ]
+}

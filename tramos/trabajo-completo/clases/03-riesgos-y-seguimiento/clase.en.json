@@ -1,0 +1,92 @@
+{
+  "original": "e904d007ba37",
+  "titulo": "Remaining risks and follow-up",
+  "objetivos": [
+    "Write a risk that says what was not checked, who it affects, how serious it would be and who accepts it",
+    "Separate what is checked before delivering from what is left as a risk",
+    "Justify who can accept each risk with three conditions",
+    "Design a follow-up another person can do without asking",
+    "Decide, when something changes, whether to go on, correct, go back or stop using it"
+  ],
+  "saber_antes": [
+    "From the Reviewing and verifying stage: comparing a result with its source and noting what was checked.",
+    "From the Tools and permissions stage: telling apart what can be undone and what cannot, and looking at a permission again when the task or the tool changes.",
+    "From the Measuring and improving stage: testing with cases that are repeated and saying what they show and what they do not.",
+    "From the Coordinating without losing control stage: pointing out who makes the final decision and where the process stops."
+  ],
+  "entender": [
+    "Why something is always left unchecked, and what the delivery has to say so that the person receiving it can do something.",
+    "Why the person who did the work writes the risk and is hardly ever the one who can accept it.",
+    "Why one day’s tests are not valid for ever, and when it is better to go back or stop using the result."
+  ],
+  "construir": {
+    "que": "Two pages about your work, or about a prepared case: the table of remaining risks, with who accepts each one, and the follow-up plan, with signal, owner, day, trigger and what is done. They go in the dossier of the last class of the stage.",
+    "comprobar": "Give the two pages to another person, without explaining anything, and tell them a piece of news: the source changed. Ask them to say who finds out, on what day, what they do and what is used in the meantime. Then point to a risk and ask them to say who accepted it and whether that person could say no. If they have to ask you, it still has to be written. Also compare Nahuel’s note and the two book stalls with the solutions."
+  },
+  "bibliografia": {
+    "nist-ai-rmf": {
+      "para_que": "In English, only available in that language. This is where residual risk, why it is put in writing and the idea of planning how to withdraw a system come from. Read part 1.2.3 and the MANAGE table. It is written for organisations."
+    },
+    "ncsc-metodo-riesgos": {
+      "para_que": "In English, only available in that language. This is where the ways out of a risk, what accepting it means and when to look at it again come from. Read steps 7, 8 and 11. It is about cyber security."
+    },
+    "orange-book": {
+      "para_que": "In English, only available in that language. This is where keeping a risk by an informed decision and what to note for each measure come from. Section D is enough. It is written for the British government."
+    },
+    "chen-cambios-modelo": {
+      "para_que": "In English, only available in that language. This is where the example of the prime numbers comes from. The abstract and figure 1 are enough. They are models from 2023."
+    },
+    "nist-genai": {
+      "para_que": "In English, only available in that language. It adds suggested actions for generative AI. Look for MANAGE 2.4 and 4.1, and see which ones would make sense in a piece of work the size of yours."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Tomorrow you deliver it (8 min)",
+      "texto": "Fictional case, with made-up numbers. At a trade school, with an agent’s help you made a sheet with the requirements for a municipal grant. Mabel, from the front office, is going to give it to about 40 people until 30 June. She is also going to use the agent to write draft answers, which she reads before sending. You compared the 9 requirements with the grant rules and tested the agent with three questions: everything came out right. There is one thing you could not find out: the income limit for applying for the grant. Tomorrow you deliver it to Celia, the head of the school. Write on paper what you tell her about what may go wrong, who should say “I accept it, let’s go on”, and what should be looked at after the delivery: who, when and what they would do. Answer without looking anything up and keep your answer: you will go back over it at the end. This class takes about four and a half hours. The first reading says where to stop."
+    },
+    "repaso": {
+      "titulo": "Review: the plant nursery, the notices and the film listings (7 min)"
+    },
+    "lectura": {
+      "titulo": "What was left unchecked (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The hardware shop, the phone numbers and the walk (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "Who accepts it? (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The empty row, the unanswered email and the carnival troupe (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "What is looked at afterwards, and by whom (11 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The clarification, the announcement and the silence (8 min)"
+    },
+    "trabajos": {
+      "titulo": "The three pieces of work, already done (8 min)"
+    },
+    "practica": {
+      "titulo": "Your table of risks (65 min)"
+    },
+    "practica-2": {
+      "titulo": "Your follow-up plan (30 min)"
+    },
+    "practica-3": {
+      "titulo": "What happened afterwards (35 min)"
+    },
+    "error": {
+      "titulo": "Lucio’s notes (20 min)",
+      "pista": "For each note, separate the fact from the conclusion. The fact may be true and the conclusion may not follow from it. Then go back to the summary of the delivery and look for what it says about that."
+    },
+    "final": {
+      "titulo": "New cases (22 min)"
+    },
+    "entrega": {
+      "titulo": "Your two pages (15 min)"
+    }
+  }
+}

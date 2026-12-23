@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "La aclaración. El municipio cambió el requisito 4 el viernes, y hay 14 personas que ya se llevaron la hoja. Es lunes 11 de mayo a la mañana. ¿Qué hacen?",
+      "opciones": [
+        "Sacan la hoja, dan las bases con la aclaración y avisan en los cursos que el requisito 4 cambió",
+        "Vuelven a la versión de marzo, que estaba comparada entera con las bases, hasta tener la nueva",
+        "Le pasan la aclaración al agente, reparten la hoja nueva en el momento y la comparan a la tarde"
+      ],
+      "correcta": 0,
+      "explicacion": "La versión de marzo se comparó con las bases de marzo, y también trae el requisito 4 viejo. Volver atrás sirve cuando la versión anterior todavía vale. La tercera es la más tentadora, porque a la tarde ya estaría comparada. Todo lo que se reparta a la mañana sale sin comprobar, y no hace falta: las bases y la aclaración ya se pueden dar. La única que se acuerda de las 14 personas es la primera. Cambiar la hoja de la mesa no cambia la que está en una mochila. También se frenan los borradores, porque Mabel los compara con esa hoja, y se revisan los que ya mandó sobre el requisito 4."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "El aviso. La herramienta anuncia que desde hoy usa un modelo nuevo. Nadie tocó el prompt. ¿Qué hacés?",
+      "opciones": [
+        "Nada por ahora: el prompt es el mismo, y las seis respuestas de la eval habían salido bien",
+        "Repito las tres preguntas de la eval hoy. Hasta ver qué sale, Mabel contesta sin borradores",
+        "Vuelvo al prompt anterior, que ya estaba probado, y reviso los borradores de la semana"
+      ],
+      "correcta": 1,
+      "explicacion": "Las seis respuestas eran de otro modelo. No quiere decir que ahora vaya a salir mal: quiere decir que no lo sabés, y averiguarlo lleva un rato. La tercera suena a plan, y vuelve atrás lo que no cambió. El prompt es el mismo; lo que es otro es quien lo lee. Fijate en la segunda mitad de la respuesta correcta: dice qué se hace mientras tanto. Otro día, Mabel contestaría con la hoja. Hoy la hoja salió de uso, así que contesta con las bases y la aclaración. Antes de repetir la eval, mirá si el requisito 4 cambia alguna de las tres respuestas esperadas. Si las tres salen bien, tampoco es para siempre. Vale para esas tres, desde hoy."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "El silencio. Mabel dice: «En cinco semanas no se quejó nadie. Dejemos de anotar las correcciones». ¿Qué le contestás? Decí qué muestra que nadie se haya quejado, qué no muestra, y qué mirarías para saberlo.",
+      "respuesta_modelo": "Muestra que nadie se quejó. No muestra que no hubo errores: quien no se anotó porque la hoja le dio a entender que no podía, no sabe que fue un error y no va a venir a quejarse. Además, si dejamos de anotar, dejamos de tener la única señal que avisa antes. Miraría el log: cuántas correcciones hubo y en qué. Y abriría algunos borradores que mandó sin corregir, para compararlos con las bases. Si anotar le lleva mucho, lo achicamos: solo la fecha, el tema y qué cambió.",
+      "explicacion": "El peor error de este trabajo es justo el que no hace ruido. Esperar quejas es una señal que depende de que la persona afectada se dé cuenta, y acá no puede. Lo más común es contestar «hay que seguir por las dudas», que es cierto y no convence a nadie. Decirle qué se pierde sí. Y escuchala: si anotar es pesado, va a dejar de hacerlo aunque digas que no. Un plan que nadie cumple no es un plan."
+    }
+  ]
+}

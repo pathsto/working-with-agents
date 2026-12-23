@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Volvé a la fila que quedó vacía. No se sabe cómo contesta el agente las preguntas distintas de las tres que probaste. ¿Quién acepta ese riesgo?",
+      "opciones": [
+        "Vos: hiciste las pruebas y sos quien mejor sabe qué quedó afuera",
+        "Celia: responde por la secretaría y puede decidir que no se usen los borradores",
+        "Mabel: lee cada borrador y es la última persona que lo ve antes de mandarlo"
+      ],
+      "correcta": 1,
+      "explicacion": "Pasá a cada uno por las tres condiciones. Vos lo conocés, y ni podés frenar la secretaría ni respondés por ella. Mabel es la más tentadora: su lectura es lo que más achica el riesgo, y puede no mandar un borrador. Pero quien responde por lo que entrega la secretaría es Celia, y es quien puede decidir que esa parte no se haga. Achicar un riesgo y aceptarlo son dos trabajos distintos. A Mabel hay que contárselo igual, porque de ella depende encontrar el error. En otro lugar podría ser Mabel, si la secretaría estuviera a su cargo: lo que decide es la condición, no el puesto."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le mandaste la tabla de riesgos a quien tiene que aceptarla, con esta frase: «Si para el viernes no me decís nada, lo tomo como aceptado». Es viernes y no contestó. El lunes se empieza a usar. ¿Qué hacés?",
+      "opciones": [
+        "Pongo su nombre y la fecha: tuvo la tabla, el plazo y la oportunidad de decir que no",
+        "Lo acepto yo por ahora, para no frenar, y lo cambio cuando conteste",
+        "Pongo «sin aceptar», la busco, y lo que depende de eso no arranca hasta que conteste"
+      ],
+      "correcta": 2,
+      "explicacion": "No sabés si la leyó, y la primera condición es que conozca el riesgo. La primera opción es la que más se usa, porque deja un nombre escrito. El día que pase algo, esa persona va a decir que nunca lo vio, y va a tener razón. En la segunda ponés tu nombre donde no podés responder. Quizá no haga falta frenar todo: si el riesgo toca una parte, el resto puede empezar."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una murga sale de gira. Con ayuda de un agente, Teo armó la lista de lo que lleva cada uno y el cálculo de lo que gasta el micro en combustible. Quedan dos cosas sin comprobar. Una: el cálculo usa un consumo que dio el dueño del micro, de memoria; si es más, faltan unos pesos de la caja común, que maneja Sonia. Dos: no sabe si va a tener tiempo de actualizar la lista cuando cambie alguien; si no llega, se queda una noche sin dormir. ¿Quién acepta cada una, y por qué? Agregá qué harías antes de pedir que acepten la primera.",
+      "respuesta_modelo": "La primera la acepta Sonia: la plata es de la caja que maneja, puede decir que no y es quien va a tener que resolverlo si falta. Antes, trataría de comprobarla: preguntar cuánto cargaron en el último viaje parecido. O achicarla, con un margen en la caja. Si queda algo, se lo muestro. La segunda la acepta Teo: el tiempo y la noche son suyos. Igual se lo aviso al grupo, porque si no llega van a tener una lista vieja.",
+      "explicacion": "Las dos las conoce mejor Teo, y solo una es suya. El error más común es ponerlo en las dos porque hizo el trabajo, o poner a Sonia en las dos porque maneja la plata. La pregunta es quién puede decir que no y quién responde. Lo del último viaje es el paso que más se olvida: antes de buscar quién acepta, fijate si se puede averiguar. Si dijiste que la segunda no es solo de Teo, porque una lista vieja afecta a los demás, encontraste otro riesgo: tiene su propia fila, y ese no lo acepta él."
+    }
+  ]
+}

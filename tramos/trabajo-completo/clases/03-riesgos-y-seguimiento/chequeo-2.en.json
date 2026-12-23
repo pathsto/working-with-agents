@@ -1,0 +1,28 @@
+{
+  "original": "a7688bda865d",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the row that was left empty. It is not known how the agent answers questions different from the three you tested. Who accepts that risk?",
+      "opciones": [
+        "You: you did the tests and know better than anyone what was left out",
+        "Celia: she answers for the front office and can decide that the drafts are not used",
+        "Mabel: she reads each draft and is the last person to see it before it is sent"
+      ],
+      "explicacion": "Take each one through the three conditions. You know about it, and you can neither stop the front office nor answer for it. Mabel is the most tempting: her reading is what makes the risk smaller, and she can choose not to send a draft. But the one who answers for what the office hands out is Celia, and she is the one who can decide that that part is not done. Making a risk smaller and accepting it are two different jobs. Mabel has to be told all the same, because finding the mistake depends on her. Somewhere else it could be Mabel, if the office were in her charge: what decides is the condition, not the job title."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. You sent the table of risks to the person who has to accept it, with this sentence: “If you don’t say anything by Friday, I’ll take it as accepted”. It is Friday and she has not answered. On Monday it starts being used. What do you do?",
+      "opciones": [
+        "I put her name and the date: she had the table, the deadline and the chance to say no",
+        "I accept it myself for now, so as not to stop, and I change it when she answers",
+        "I put “not accepted”, I go and find her, and what depends on it does not start until she answers"
+      ],
+      "explicacion": "You do not know whether she read it, and the first condition is that she knows about the risk. The first option is the one most often used, because it leaves a name in writing. The day something happens, that person is going to say she never saw it, and she will be right. In the second you put your name where you cannot answer for it. Perhaps not everything has to stop: if the risk touches one part, the rest can start."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A carnival troupe is going on tour. With an agent’s help, Teo put together the list of what each person takes and the calculation of what the coach spends on fuel. Two things are left unchecked. One: the calculation uses a consumption figure the coach’s owner gave from memory; if it is higher, the shared kitty, which Sonia manages, will be a few pesos short. Two: he does not know whether he will have time to update the list when someone changes; if he does not make it, he loses a night’s sleep. Who accepts each one, and why? Add what you would do before asking for the first to be accepted.",
+      "respuesta_modelo": "Sonia accepts the first: the money belongs to the kitty she manages, she can say no and she is the one who will have to sort it out if it falls short. Before that, I would try to check it: ask how much they filled up on the last similar trip. Or make it smaller, with a margin in the kitty. If something is left, I show it to her. Teo accepts the second: the time and the night are his. I tell the group all the same, because if he does not make it they will have an old list.",
+      "explicacion": "Teo knows both of them best, and only one is his. The most common mistake is to put him for both because he did the work, or to put Sonia for both because she manages the money. The question is who can say no and who answers for it. The part about the last trip is the step most often forgotten: before looking for who accepts, see whether it can be found out. If you said that the second is not only Teo’s, because an old list affects the others, you found another risk: it has its own row, and he is not the one who accepts that one."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un vivero quería que un agente contestara por su cuenta, sin que nadie mirara, qué remedio ponerle a cada planta. Para hacerlo más chico, proponen que siga contestando por su cuenta, pero solo sobre rosales. ¿Qué te parece?",
+      "opciones": [
+        "Sirve: con una sola planta hay menos para equivocarse, y se puede ampliar después",
+        "No sirve así: la respuesta sigue saliendo sin que nadie la mire",
+        "Sirve si antes se prueba con diez preguntas sobre rosales y salen todas bien"
+      ],
+      "correcta": 1,
+      "explicacion": "Se achicó la cantidad de plantas y el problema quedó igual: si se equivoca, alguien ya puso el remedio. La tercera es la más tentadora, porque probar siempre suma. Diez respuestas buenas dicen qué pasó con esas diez, y nadie se enteraría de la que salga mal después. Serviría un borrador que una persona del vivero compara antes de mandar, si a esa persona le hace falta. Achicar vale cuando el problema desaparece y alguien sigue necesitando lo que queda."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En una biblioteca, un agente escribe los avisos de vencimiento y otro los revisa. El proceso dice: «Decide la encargada». Los avisos salen solos cuando quien revisa no marca nada, y a ella le llegan nada más que los marcados. ¿Quién decide que salga un aviso sin marcas?",
+      "opciones": [
+        "Quien revisa: si no marca nada, el aviso sale sin que nadie más lo mire",
+        "La encargada: el proceso la nombra, y puede pedir que le muestren cualquier aviso",
+        "Nadie: si no había nada que marcar, no había nada que decidir"
+      ],
+      "correcta": 0,
+      "explicacion": "La decisión está donde el proceso se frena y alguien puede decir que no. En esos avisos no se frena nunca, así que la toma quien no marcó. La segunda es tentadora porque su nombre está escrito, y podría pedirlos. Pero no los ve, y no se puede decidir sobre lo que no se ve. En la tercera, dejar salir un aviso también es una decisión. En esta clase vas a buscar algo parecido: no quién figura, sino quién puede decir que no."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente armó el programa de un cine de barrio. El encargo pedía que cada horario saliera de la cartelera. La prueba dice: «Todas las películas tienen horario», y dio «sí». Alguien entrega el programa con una nota: «Horarios comprobados». ¿Qué se sabe de los horarios, y qué harías antes de entregarlo?",
+      "respuesta_modelo": "Se sabe que no falta ninguno. No se sabe si son los de la cartelera: un horario inventado también pasa esa prueba. Antes de entregarlo abro la cartelera y comparo cada película con su día y su hora, y después miro si hay alguna función en la cartelera que no esté en el programa. Si no llego, la nota dice eso: «Están todos los horarios; no los comparé con la cartelera».",
+      "explicacion": "Una prueba comprueba solo lo que mira, y esta mira que haya algo escrito. El error más común es contestar que hay que probar más veces: la misma prueba va a volver a dar «sí». La nota es el otro problema. «Comprobados» hace que quien lo recibe deje de mirar justo lo que nadie miró. En esta clase vas a escribir esa parte: lo que quedó sin comprobar, dicho de una manera que sirva."
+    }
+  ]
+}

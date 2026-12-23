@@ -1,6 +1,50 @@
 {
   "recursos": [
     {
+      "id": "nist-ai-rmf",
+      "titulo": "Artificial Intelligence Risk Management Framework (AI RMF 1.0) (NIST AI 100-1, 2023)",
+      "autor": "NIST",
+      "url": "https://doi.org/10.6028/NIST.AI.100-1",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. El marco general de riesgos de IA del NIST: qué es el riesgo residual, por qué se deja por escrito y qué prever para después de poner algo en uso. Es voluntario y está escrito para organizaciones: tomá las preguntas, no los trámites.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "ncsc-metodo-riesgos",
+      "titulo": "A basic risk assessment and management method (2023)",
+      "autor": "National Cyber Security Centre",
+      "url": "https://www.ncsc.gov.uk/collection/risk-management/a-basic-risk-assessment-and-management-method",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un método paso a paso: cómo contarle un riesgo a quien decide, qué salidas hay, qué significa aceptarlo y cuándo volver a mirarlo. Habla de ciberseguridad, y las preguntas sirven para otros trabajos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "orange-book",
+      "titulo": "The Orange Book: Management of Risk – Principles and Concepts",
+      "autor": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "por_que": "En inglés. La guía de riesgos del gobierno británico. La sección D dice qué opciones hay ante un riesgo y qué anotar en cada medida: quién responde, con qué indicadores y cuándo. Es larga: para esta clase alcanza con esa sección.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "chen-cambios-modelo",
+      "titulo": "How is ChatGPT's behavior changing over time? (2023)",
+      "autor": "Lingjiao Chen, Matei Zaharia y James Zou",
+      "url": "https://arxiv.org/abs/2307.09009",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Compara las respuestas de dos modelos de OpenAI a las mismas preguntas en marzo y en junio de 2023: en unas tareas empeoraron y en otras mejoraron. No dice cómo son los modelos de hoy. Alcanza con el resumen.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "nasa-matriz",
       "titulo": "Appendix D: Requirements Verification Matrix (NASA Systems Engineering Handbook)",
       "autor": "NASA",

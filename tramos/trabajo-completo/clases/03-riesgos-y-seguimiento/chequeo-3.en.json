@@ -1,0 +1,28 @@
+{
+  "original": "881bb52aa50d",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The clarification. The municipality changed requirement 4 on Friday, and there are 14 people who have already taken the sheet. It is the morning of Monday 11 May. What do they do?",
+      "opciones": [
+        "They take the sheet away, give out the grant rules with the clarification and tell the classes that requirement 4 changed",
+        "They go back to the March version, which was compared in full with the grant rules, until they have the new one",
+        "They give the clarification to the agent, hand out the new sheet straight away and compare it in the afternoon"
+      ],
+      "explicacion": "The March version was compared with the March grant rules, and it also has the old requirement 4. Going back works when the previous version is still valid. The third is the most tempting, because by the afternoon it would be compared. Everything handed out in the morning goes out unchecked, and there is no need: the grant rules and the clarification can already be given out. The only one that remembers the 14 people is the first. Changing the sheet on the desk does not change the one in a backpack. The drafts are stopped too, because Mabel compares them with that sheet, and the ones she already sent about requirement 4 are reviewed."
+    },
+    "c3-2": {
+      "enunciado": "The announcement. The tool announces that from today it uses a new model. Nobody touched the prompt. What do you do?",
+      "opciones": [
+        "Nothing for now: the prompt is the same, and the six answers in the eval had come out right",
+        "I repeat the three eval questions today. Until we see what comes out, Mabel answers without drafts",
+        "I go back to the previous prompt, which was already tested, and review the week’s drafts"
+      ],
+      "explicacion": "The six answers came from another model. It does not mean that it is going to come out wrong now: it means that you do not know, and finding out takes a short while. The third sounds like a plan, and it takes back what did not change. The prompt is the same; what is different is who reads it. Look at the second half of the right answer: it says what is done in the meantime. On another day, Mabel would answer with the sheet. Today the sheet is out of use, so she answers with the grant rules and the clarification. Before repeating the eval, see whether requirement 4 changes any of the three expected answers. If all three come out right, that is not for ever either. It is valid for those three, from today."
+    },
+    "c3-3": {
+      "enunciado": "The silence. Mabel says: “In five weeks nobody has complained. Let’s stop noting the corrections”. What do you answer? Say what it shows that nobody has complained, what it does not show, and what you would look at to find out.",
+      "respuesta_modelo": "It shows that nobody complained. It does not show that there were no mistakes: someone who did not apply because the sheet gave them to understand they could not does not know it was a mistake and is not going to come and complain. Besides, if we stop noting, we no longer have the only signal that warns us earlier. I would look at the log: how many corrections there were and in what. And I would open some of the drafts she sent without correcting, to compare them with the grant rules. If noting takes her a long time, we make it smaller: only the date, the topic and what changed.",
+      "explicacion": "The worst mistake in this work is exactly the one that makes no noise. Waiting for complaints is a signal that depends on the person affected noticing, and here they cannot. The most common thing is to answer “we have to go on just in case”, which is true and convinces nobody. Telling her what is lost does. And listen to her: if noting is a burden, she will stop doing it even if you say no. A plan nobody carries out is not a plan."
+    }
+  }
+}
