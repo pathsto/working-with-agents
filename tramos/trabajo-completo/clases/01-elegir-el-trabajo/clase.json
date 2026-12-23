@@ -6,7 +6,7 @@
   "saber_antes": [
     "Del tramo Elegir qué delegar: separar lo que decidís vos, lo que delegás y revisás y lo que no se delega.",
     "De los tramos Revisar y verificar y Herramientas y permisos: comparar un resultado con su fuente, y dar solo los datos que una parte usa.",
-    "De la clase Lo que cuesta repartir: estimar tu tiempo antes de empezar y dejar escrito el tope."
+    "Del tramo Coordinar sin perder control: estimar tu tiempo antes de empezar, dejar escrito el tope y, al comparar, cambiar una sola cosa."
   ],
   "entender": [
     "Por qué se elige comparando candidatos con las mismas preguntas, y no por cuánto entusiasma o cuánto ahorra uno.",
@@ -25,7 +25,7 @@
     "Escribir la elección en una página que diga qué la haría cambiar"
   ],
   "requiere": [
-    "coordinar-sin-perder-control/03"
+    "coordinar-sin-perder-control/04"
   ],
   "minutos": 247,
   "bibliografia": [

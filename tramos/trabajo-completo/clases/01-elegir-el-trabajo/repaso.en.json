@@ -2,13 +2,13 @@
   "original": "9cbd8e375372",
   "preguntas": {
     "rep-1": {
-      "enunciado": "Fictional case, with made-up numbers. A railway museum’s annual report has to be put together. A single agent can do it, or it can be split between three. Both ways fit in your time, the deadline and the credits. What do you choose?",
+      "enunciado": "Fictional case, with made-up numbers. A library is testing how to write its due-date notices. With a single agent, 4 out of 5 came out right. Then it split the work between two, one that writes and one that reviews, and improved the brief while it was at it: 5 out of 5 came out right. What does the library know?",
       "opciones": [
-        "I split it between three: if it fits within all the limits, there is no reason not to make use of it",
-        "One alone does it, unless a test shows that it turns out better between three and I need that",
-        "I split it between two, which is the middle ground between the two ways"
+        "That splitting it between two improves the notices: they went from 4 to 5, and with the same tests",
+        "That the second way came out right that time, and not which of the two changes did it",
+        "That the new brief was what was missing, because the one that reviews does not write the notices"
       ],
-      "explicacion": "That a split fits within the limits is not a reason to split. With three there are more briefs, more to join and a whole to look at. I would change if one alone did not make it, or if a test showed an improvement you need. The middle ground sounds prudent and solves nothing: there was no problem. The same idea comes back in this class: being able to do something with an agent is not enough to choose it."
+      "explicacion": "Two things changed at once: the split and the brief. The improvement may come from either of them, or from luck that time. What is missing is testing one alone with the new brief. The first is tempting because the numbers are true, but the cause is an assumption. In this class you will not compare tests, and the same idea is useful: to compare candidates, the questions have to be the same for all of them."
     },
     "rep-2": {
       "enunciado": "Fictional case. A club has to choose who runs the summer workshop. There are 14 proposals. Someone suggests: “Let the agent give each one a score, and the committee hires the first on the list. That way the committee decides”. Who decides?",

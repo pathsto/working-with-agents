@@ -3,14 +3,14 @@
     {
       "id": "rep-1",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio, con números inventados. Hay que armar el informe anual de un museo de trenes. Lo puede hacer un agente solo o se puede repartir entre tres. Las dos maneras entran en tu tiempo, en el plazo y en los créditos. ¿Qué elegís?",
+      "enunciado": "Caso propio y ficticio, con números inventados. Una biblioteca prueba cómo escribir los avisos de vencimiento. Con un agente solo salieron bien 4 de 5. Después lo repartió entre dos, uno que escribe y otro que revisa, y de paso mejoró el encargo: salieron bien 5 de 5. ¿Qué sabe la biblioteca?",
       "opciones": [
-        "Lo reparto entre tres: si entra en todos los topes, no hay ninguna razón para no aprovecharlo",
-        "Lo hace uno solo, salvo que una prueba muestre que entre tres sale mejor y me haga falta",
-        "Lo reparto entre dos, que es el punto medio entre las dos maneras"
+        "Que repartir entre dos mejora los avisos: pasaron de 4 a 5, y con las mismas pruebas",
+        "Que la segunda manera salió bien esa vez, y no por cuál de los dos cambios",
+        "Que el encargo nuevo era lo que faltaba, porque quien revisa no escribe los avisos"
       ],
       "correcta": 1,
-      "explicacion": "Que un reparto entre en los topes no es una razón para repartir. Con tres hay más encargos, más para juntar y un conjunto que mirar. Cambiaría si uno solo no llegara, o si una prueba mostrara una mejora que necesitás. El punto medio suena prudente y no resuelve nada: no había ningún problema. En esta clase vuelve la misma idea: poder hacer algo con un agente no alcanza para elegirlo."
+      "explicacion": "Cambiaron dos cosas a la vez: el reparto y el encargo. La mejora puede venir de cualquiera de las dos, o de la suerte de esa vez. Falta probar uno solo con el encargo nuevo. La primera es tentadora porque los números son ciertos, pero la causa es una suposición. En esta clase no vas a comparar pruebas, y sirve la misma idea: para comparar candidatos, las preguntas tienen que ser las mismas para todos."
     },
     {
       "id": "rep-2",
