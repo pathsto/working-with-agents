@@ -15,7 +15,7 @@
     {
       "id": "final-2",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Para mostrar cómo clasificás pedidos de una mercería, necesitás un ejemplo. El pedido real dice: «Soy la maestra jardinera que está de licencia. Necesito 6 metros de cinta roja para el acto del 25, ¿llegan el 20?». ¿Cuál mostrás?",
+      "enunciado": "Caso propio y ficticio. Para mostrar cómo clasificás pedidos de una mercería, necesitás un ejemplo. En la mercería, cada cliente tiene un número en una lista. El pedido real dice: «Soy la maestra jardinera que está de licencia. Necesito 6 metros de cinta roja para el acto del 25, ¿llegan el 20?». ¿Cuál mostrás?",
       "opciones": [
         "«Soy una maestra de licencia. Necesito 6 metros de cinta roja para un acto, ¿llegan el 20?»",
         "«Cliente 14: 6 metros de cinta roja para el acto del 25, ¿llegan el 20?»",
@@ -27,11 +27,11 @@
     {
       "id": "final-3",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Una veterinaria quería que un agente contestara solo las consultas de quienes escriben porque su perro comió algo raro. Para achicarlo, proponen tres versiones. ¿Cuál deja de tener el problema y le sigue sirviendo a alguien?",
+      "enunciado": "Caso propio y ficticio. Una veterinaria quería que un agente contestara por su cuenta, sin que nadie mirara, las consultas de quienes escriben porque su perro comió algo raro. Para achicarlo, proponen tres versiones. ¿Cuál deja de tener el problema y le sigue sirviendo a alguien?",
       "opciones": [
-        "Que conteste solo de noche, cuando no hay nadie, y que a la mañana una veterinaria revise lo que contestó",
+        "Que conteste por su cuenta solamente de noche, cuando no hay nadie, y que a la mañana una veterinaria revise lo que contestó",
         "Una lista de preguntas para la recepcionista, sacada del protocolo, y que la veterinaria decida",
-        "Que conteste solo las consultas más comunes, y las demás se las deje a la veterinaria"
+        "Que conteste por su cuenta solamente las consultas más comunes, y las demás se las deje a la veterinaria"
       ],
       "correcta": 1,
       "explicacion": "El problema es que alguien puede hacer algo malo con un perro enfermo antes de que nadie mire. En la segunda, el agente trabaja sobre un papel propio, una persona compara la lista antes de usarla y quien decide es la veterinaria. La primera agrega una revisión que llega tarde. La tercera achica la cantidad y deja el daño igual: una consulta común también puede ser grave. Achicar no es hacer menos de lo mismo."

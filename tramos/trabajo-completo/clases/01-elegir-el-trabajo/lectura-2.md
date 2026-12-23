@@ -63,7 +63,7 @@ Los repuestos lleva unas 3 horas y la convocatoria, unas 4. Tenés 5: entra uno 
 2. **Cuál podés empezar hoy,** con las fuentes abiertas y el permiso dado.
 3. **Cuál le podés explicar a alguien de afuera** sin darle un curso antes.
 
-La primera ya decide: los repuestos. La convocatoria no se descarta, queda para después. Son dos respuestas distintas, y en la página se escriben distinto.
+La primera ya decide: los repuestos. La convocatoria no se descarta, queda para después. Son dos respuestas distintas, y en la página se escriben distinto. Si tenés una razón para usar otro orden, también va en la página.
 
 Si es tu primer trabajo de este tipo, sumá un consejo de una guía de Nueva Zelanda para empresas chicas: empezar por una tarea simple, con un resultado fácil de revisar y en la que un error haga poco daño.
 

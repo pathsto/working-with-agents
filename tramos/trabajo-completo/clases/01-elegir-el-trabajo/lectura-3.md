@@ -20,7 +20,7 @@ Un nombre o un documento es un **identificador directo**: señala solo. Un **ide
 
 La misma guía corrige otra confusión. Si cambiás cada nombre por «Persona 1» y existe otra lista que dice quién es, eso se llama **seudonimizar**. Se puede volver para atrás, así que siguen siendo datos personales.
 
-¿Cuántos datos hacen falta para señalar a alguien? En 2019, un estudio calculó con un modelo que 15 datos demográficos, como el código postal o la fecha de nacimiento, alcanzarían para reconocer al 99,98 % de las personas de Estados Unidos. Quince son muchos, y es una estimación de ese país. No te dice qué pasa con tu planilla. Muestra que muchos datos comunes, juntos, dejan de ser comunes.
+¿Cuántos datos hacen falta para señalar a alguien? En 2019, un estudio calculó con un modelo que 15 datos demográficos, como el código postal o la fecha de nacimiento, alcanzarían para reconocer al 99,98 % de las personas de Estados Unidos. Quince son muchos, y es una estimación: el resumen habla de todo el país, y el cálculo que muestra el artículo es de un estado, Massachusetts. No te dice qué pasa con tu planilla. Muestra que muchos datos comunes, juntos, dejan de ser comunes.
 
 > **Fuente:** los identificadores directos e indirectos y la seudonimización salen, resumidos con palabras propias, de [10 malentendidos relacionados con la anonimización](https://www.aepd.es/guias/10-malentendidos-anonimizacion.pdf), de la Agencia Española de Protección de Datos y el Supervisor Europeo de Protección de Datos, sin licencia abierta. El cálculo, de [Estimating the success of re-identifications in incomplete datasets using generative models](https://www.nature.com/articles/s41467-019-10933-3), de Luc Rocher, Julien Hendrickx e Yves-Alexandre de Montjoye (2019), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: traducción, resumen y la aclaración sobre lo que no dice. La planilla es propia de esta clase.
 
@@ -45,7 +45,7 @@ Esta es la elección, terminada. Entra en una hoja:
 >
 > **Para quién.** Irma, que el sábado 14 de marzo decide qué repuestos comprar. Lo pidió ella.
 >
-> **Hasta dónde llega.** Las 90 reparaciones del último año. Yo saco los comentarios. El agente agrupa las fallas. La planilla cuenta. Yo comparo las 90 filas antes del 14. Irma decide. Son unas 3 horas de 5, estimadas. Se pueden mostrar la planilla ya limpia y la hoja.
+> **Hasta dónde llega.** Las 90 reparaciones del último año. Yo saco los comentarios y paso a «otros objetos» lo que señala a alguien, como la silla de ruedas. El agente agrupa las fallas. La planilla cuenta. Yo comparo las 90 filas antes del 14. Irma decide. Son unas 3 horas de 5, estimadas. Se pueden mostrar la planilla ya limpia y la hoja.
 >
 > **Qué queda afuera.** Los precios, las marcas y las reparaciones de otros años.
 >

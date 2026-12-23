@@ -1,5 +1,5 @@
 {
-  "original": "a76cce0fbaf3",
+  "original": "eac214801787",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case, with made-up numbers. At a neighbourhood print shop you have 4 hours and three candidates. A table with what each of the 5 invoice templates they use asks for, so that Aldo can choose on Thursday which one stays: 3 hours. A reply to each customer who owes money, sent by the agent: 2 hours. A complete manual for all the machines: 25 hours, and the owner asked for it “for when it’s needed”. Which do you choose?",
@@ -11,7 +11,7 @@
       "explicacion": "Aldo decides something on Thursday, there are five templates to compare and it fits in 4 hours. In the second, getting paid matters, and for that very reason one message too many to someone who does not owe does harm and does not come back. The third is the most debatable: making it smaller is well thought out and it may fit. But “the first on the list” cuts the hours and does not say who needs it. If someone were going to use that machine on Monday without knowing it, it would be a good candidate."
     },
     "final-2": {
-      "enunciado": "Fictional case. To show how you sort orders at a haberdashery, you need an example. The real order says: “I’m the nursery teacher who’s on leave. I need 6 metres of red ribbon for the event on the 25th, will it arrive on the 20th?”. Which do you show?",
+      "enunciado": "Fictional case. To show how you sort orders at a haberdashery, you need an example. At the haberdashery, each customer has a number on a list. The real order says: “I’m the nursery teacher who’s on leave. I need 6 metres of red ribbon for the event on the 25th, will it arrive on the 20th?”. Which do you show?",
       "opciones": [
         "“I’m a teacher on leave. I need 6 metres of red ribbon for an event, will it arrive on the 20th?”",
         "“Customer 14: 6 metres of red ribbon for the event on the 25th, will it arrive on the 20th?”",
@@ -20,7 +20,7 @@
       "explicacion": "The third asks the same thing, is written from scratch and does not talk about anyone. The first touches up the original: it takes out “nursery” and leaves the leave, which is enough in the neighbourhood. The second is the tidiest. It took out the part about the leave, and leaves a number that someone can look up in the customer list, as well as the event and the date. If the date of the event were needed for sorting, it is made up all the same."
     },
     "final-3": {
-      "enunciado": "Fictional case. A vet’s practice wanted an agent to answer on its own the enquiries from people who write because their dog ate something odd. To make it smaller, three versions are suggested. Which one no longer has the problem and is still useful to somebody?",
+      "enunciado": "Fictional case. A vet’s practice wanted an agent to answer on its own, without anyone looking, the enquiries from people who write because their dog ate something odd. To make it smaller, three versions are suggested. Which one no longer has the problem and is still useful to somebody?",
       "opciones": [
         "It answers on its own only at night, when nobody is there, and in the morning a vet reviews what it answered",
         "A list of questions for the receptionist, taken from the protocol, with the vet deciding",

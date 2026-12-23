@@ -1,5 +1,5 @@
 ---
-original: 2babeb83a238
+original: b5e1d84a3872
 ---
 # Five questions, the same for all of them
 
@@ -49,7 +49,7 @@ The first one goes first for a reason. A British government guide for its office
 
 | Part | Who | Why |
 | --- | --- | --- |
-| Removing the comments column | You, beforehand | The agent does not have to see it |
+| Removing the comments and anything that points to someone | You, beforehand | The agent does not have to see it |
 | Grouping the 90 faults | The agent | Each volunteer wrote in their own way: “won’t turn on”, “dead”, “not even a light” |
 | Counting how many there are in each group, and how many say “no spare part” | The spreadsheet | A filter always counts the same way and there is nothing to interpret |
 | Comparing each row with its group | You | Someone has to look at the source |
@@ -59,6 +59,6 @@ The agent does **one** part out of five. That is fine. The same British guide sa
 
 **4. And if it goes wrong?** Irma spends money on spare parts that are not needed. It shows if, before the 14th, you compare the 90 rows with the group each was given. **Yes.**
 
-**5. Does it fit, and what is shown?** Preparing, 30 minutes; asking, 20; comparing, 60; correcting and writing the sheet, 40; going over it with Irma, 20. That is 170 estimated minutes, under 3 hours out of the 5. The spreadsheet without comments, the groups and the sheet can be shown. **Yes.**
+**5. Does it fit, and what is shown?** Preparing, 30 minutes; asking, 20; comparing, 60; correcting and writing the sheet, 40; going over it with Irma, 20. That is 170 estimated minutes, under 3 hours out of the 5. The spreadsheet, once prepared, the groups and the sheet can be shown. **Yes.**
 
 The spare parts pass all five. They are not chosen yet: the other two are still to come.

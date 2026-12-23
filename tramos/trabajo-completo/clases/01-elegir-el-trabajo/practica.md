@@ -32,17 +32,19 @@ Después leé los que escribiste como si fueras alguien que va a la sala todos l
 
 **Antes de empezar,** anotá cuál de las cuatro propuestas elegirías ahora mismo.
 
-1. Armá una tabla con las cuatro propuestas y las cinco preguntas. En cada casillero va **sí**, **no** o **todavía no sé**, y en pocas palabras de dónde lo sacaste.
-2. Para la pregunta 3, hacé una lista de las partes de cada propuesta y de quién hace cada una: el agente, una planilla, vos u otra persona. En al menos una propuesta, señalá una parte que harías sin agente y por qué.
-3. Para cada «no», probá las tres maneras de achicar: menos cantidad, sin una parte o con otra fuente. Volvé a hacerle las cinco preguntas a la versión chica.
-4. Escribí qué hacés con cada propuesta: **sigue**, **sigue achicada** o **se descarta**. Al lado, la pregunta que lo decidió.
-5. Compará con lo que habías anotado antes de empezar.
+1. Antes de contestar la pregunta 2, abrí los materiales A, B y C, y anotá de cada uno una cosa que falte, que no coincida o que venza. Todavía no la resuelvas.
+2. Armá una tabla con las cuatro propuestas y las cinco preguntas. En cada casillero va **sí**, **no** o **todavía no sé**, y en pocas palabras de dónde lo sacaste.
+3. Para la pregunta 3, hacé una lista de las partes de cada propuesta y de quién hace cada una: el agente, una planilla, vos u otra persona. En al menos una propuesta, señalá una parte que harías sin agente y por qué.
+4. Para cada «no», probá las tres maneras de achicar: menos cantidad, sin una parte o con otra fuente. Volvé a hacerle las cinco preguntas a la versión chica.
+5. Escribí qué hacés con cada propuesta: **sigue**, **sigue achicada** o **se descarta**. Al lado, la pregunta que lo decidió.
+6. Compará con lo que habías anotado antes de empezar.
 
-No hace falta que resuelvas los trabajos. Si abriendo los materiales encontrás algo raro, anotalo: sirve para el paso que sigue.
+No hace falta que resuelvas los trabajos. Lo que anotaste de los materiales sirve para el paso que sigue.
 
 ## Qué entregás
 
 - Los cuatro mensajes, con lo que señala a alguien y tu versión inventada.
+- Una cosa anotada de cada material.
 - La tabla de las cuatro propuestas, con las partes y quién hace cada una.
 - La versión achicada, si la hay, y lo que decidiste en cada caso.
 - Qué cambió entre lo que habías anotado antes y lo que decidiste.

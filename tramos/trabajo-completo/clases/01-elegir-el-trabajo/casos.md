@@ -10,11 +10,11 @@ Una sala de estudio de barrio tiene 24 lugares. La sostiene una comisión de cin
 
 ## Las cuatro propuestas
 
-**1. Las sillas.** Ramiro: «Hay que cambiar las 24 sillas. El 19 la comisión elige entre los tres presupuestos que ya llegaron, y cada uno está escrito de una manera distinta. Quiero llevar una tabla». Ya cambió los nombres de las empresas por letras y ellas saben que los presupuestos se comparan entre todos. Estimás 4 horas.
+**1. Las sillas.** Ramiro: «Hay que cambiar las 24 sillas. El 19 la comisión elige entre los tres presupuestos que ya llegaron, y cada uno está escrito de una manera distinta. Quiero llevar una tabla». Las tres empresas aceptaron por escrito que sus presupuestos se muestren, con una letra en lugar del nombre. Estimás 4 horas: preparar, 30 minutos; pedir, 30; comparar cada dato, 90; corregir y armar la hoja, 60; verla con Ramiro, 30.
 
-**2. Las preguntas frecuentes.** Olga: «En febrero, a dos personas les dijimos cosas distintas sobre los casilleros. Quiero una hoja con las preguntas de siempre y la respuesta del reglamento, para tenerla en la mesa desde el lunes 23». El reglamento es público. Estimás 5 horas.
+**2. Las preguntas frecuentes.** Olga: «En febrero, a dos personas les dijimos cosas distintas sobre los casilleros. Quiero una hoja con las preguntas de siempre y la respuesta del reglamento, para tenerla en la mesa desde el lunes 23». El reglamento es público. Estimás 5 horas: elegir las preguntas con Olga, 60 minutos; pedir, 30; comparar cada respuesta, 90; averiguar lo que falta y corregir, 90; verla con Olga, 30.
 
-**3. Los mensajes.** Olga: «Todas las mañanas pierdo 40 minutos contestando lo mismo. Que un agente lea el teléfono de la sala y conteste solo». El año pasado llegaron unos 900 mensajes, con el nombre y el número de cada persona. Olga quiere decidir el viernes 20 si cambia la manera de contestar. Estimás más de 30 horas.
+**3. Los mensajes.** Olga: «Todas las mañanas pierdo 40 minutos contestando lo mismo. Que un agente lea el teléfono de la sala y conteste por su cuenta». El año pasado llegaron unos 900 mensajes, con el nombre y el número de cada persona. Olga quiere decidir el viernes 20 si cambia la manera de contestar. Estimás más de 30 horas.
 
 **4. Los lugares.** Tere: «Hay 31 personas en lista de espera y 9 que reservan y casi no vienen. El 19 decidimos a quiénes les sacamos el lugar. Que el agente lea las faltas y los motivos que dieron, y recomiende». Estimás 3 horas.
 
@@ -22,9 +22,15 @@ Una sala de estudio de barrio tiene 24 lugares. La sostiene una comisión de cin
 
 > **Empresa A.** 24 sillas apilables con asiento de plástico. 41.000 pesos cada una, IVA incluido. Flete aparte: 38.000 pesos. Entrega en 15 días. Garantía de 12 meses. Se paga la mitad al encargar y la mitad al recibir. Vale hasta el 20 de marzo.
 >
+> Condiciones de A. Estructura de acero. Cada silla soporta hasta 110 kilos. Color azul o gris, según lo que haya. Llegan armadas. El flete es hasta la puerta, en planta baja: subirlas por escalera se cobra aparte. La garantía cubre la estructura y no el asiento. Los golpes del viaje se reclaman dentro de las 48 horas. Los 15 días de entrega corren desde que se acredita el primer pago.
+>
 > **Empresa B.** 20 sillas apilables tapizadas. 900.000 pesos en total, IVA y flete incluidos. Entrega en 30 días. Garantía de 24 meses. Se paga todo al encargar. Vale hasta el 31 de marzo.
 >
+> Condiciones de B. Estructura de aluminio. Cada silla soporta hasta 120 kilos. Tela gris lavable. Llegan armadas y las dejan adentro. Se llevan las sillas viejas sin cargo, si se avisa al encargar. La garantía es de 24 meses para la estructura y de 6 para el tapizado. Si se piden más sillas, se cotizan de nuevo. Si se cancela después de pagar, se devuelve el 80 %.
+>
 > **Empresa C.** 24 sillas apilables con asiento de madera. 36.000 pesos cada una, más IVA (21 %). Flete incluido. Entrega en 10 días. Se paga al recibir. Vale hasta el 17 de marzo.
+>
+> Condiciones de C. Estructura de acero. Cada silla soporta hasta 100 kilos. Madera clara, sin otra opción. Llegan desarmadas: calculan 15 minutos de armado por silla, a cargo de quien compra. Si una pieza viene fallada, la cambian si se avisa dentro de los 5 días. Los 10 días de entrega son hábiles. El pago al recibir es solo por transferencia.
 
 ## Material B. El reglamento
 

@@ -4,16 +4,18 @@
 
 ## Parte 3. Tres candidatos y una página (30 min)
 
-**Si tenés un trabajo propio.** Anotá dos o tres candidatos: cosas que alguien necesita y que podrías mostrar después. Pueden ser de tu trabajo, de tu casa o de un grupo. No sirven los que piden saber programar, los que dependen de documentos que no podés compartir ni los que obligan a enviar, publicar o pagar algo. Si dos se parecen mucho, buscá otro distinto. Si no llegás a dos, completá con una propuesta de la sala de estudio.
+**Si tenés un trabajo propio.** Anotá dos o tres candidatos: cosas que alguien necesita y que podrías mostrar después. Pueden ser de tu trabajo, de tu casa o de un grupo. No sirven los que piden saber programar, los que dependen de documentos que no podés compartir ni reemplazar por inventados, ni los que obligan a enviar, publicar o pagar algo. Si dos se parecen mucho, buscá otro distinto. Si no llegás a dos, completá con una propuesta de la sala de estudio.
 
 **Si no tenés uno.** Usá las propuestas de la sala que siguieron: las sillas, las preguntas frecuentes o los mensajes achicada. La que elijas te va a acompañar en todo el tramo, y sus materiales ya están completos.
 
-Las dos opciones valen lo mismo. Después:
+Las dos opciones valen lo mismo. Los 30 minutos están contados con la sala, que ya tiene la tabla hecha. Con un trabajo propio puede llevarte media hora más, o más si tenés que preguntarle a alguien.
+
+Después:
 
 1. Pasá cada candidato por las cinco preguntas. Con los de la sala ya lo hiciste: usá tu tabla.
 2. Achicá o descartá los que tengan un «no».
 3. Abrí de verdad las fuentes del que va ganando. Si hay un dato que señala a alguien, decidí si sale, se agrupa o se inventa.
-4. Si quedan dos, desempatá: cuál se usa antes, cuál podés empezar hoy, cuál le explicás a alguien de afuera sin darle un curso.
+4. Si quedan dos o más, desempatá: cuál se usa antes, cuál podés empezar hoy, cuál le explicás a alguien de afuera sin darle un curso. Es un orden para decidir, no una obligación: si elegís otro, escribí la razón en «Por qué los otros no».
 5. Escribí la página. No más de una hoja, con estos seis títulos:
 
 | Título | Qué tiene que decir |
@@ -49,8 +51,8 @@ Usá estas cinco. Son un texto propio y ficticio, escrito para esta clase como s
 
 > 1. «No queda claro qué día se usa el resultado».
 > 2. «Los otros candidatos son parecidos. Sumalos: con un agente no cuesta casi nada más».
-> 3. «Tus fuentes ya no tienen nombres, así que las podés compartir tranquilo».
-> 4. «Decís que si sale mal se va a notar. ¿Quién compara, contra qué y antes de qué?».
+> 3. «Tus fuentes no tienen nombres, así que las podés compartir tranquilo».
+> 4. «No queda claro cómo se notaría un error. ¿Quién compara, contra qué y antes de qué?».
 > 5. «La decisión final también te la puedo resolver: le pongo un puntaje a cada opción y elegís la más alta».
 
 ### Lo que anotás, por cualquiera de las dos vías

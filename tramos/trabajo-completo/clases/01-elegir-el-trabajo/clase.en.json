@@ -1,5 +1,5 @@
 {
-  "original": "bbd86909362c",
+  "original": "006c7bc3964f",
   "titulo": "Choosing the work",
   "objetivos": [
     "Compare two or three candidates with five questions that are answered with something that can be checked",
@@ -20,7 +20,7 @@
   ],
   "construir": {
     "que": "One page with your choice: the work, who it is for, how far it goes, what is left out, why not the others and what would make you change. It is about a piece of work of yours or a prepared case, and you use it throughout the stage.",
-    "comprobar": "Give the page to another person, without explaining anything, and ask them to say who uses the result and when, who decides, who would find a mistake and what is not going to be there. If something is not written, it is missing. Then show them the sources and ask whether anyone seems familiar. If they say yes, or are in doubt, that data is made up. Also compare your table for the study room with the solution."
+    "comprobar": "Give the page to another person, without explaining anything, and ask them to say who uses the result and when, who decides, who would find a mistake and what is not going to be there. If something is not written, it is missing. Then show them the sources once prepared, never the originals, and ask whether anyone seems familiar. If they say yes, or are in doubt, that data is made up. Also compare your table for the study room with the solution."
   },
   "bibliografia": {
     "uk-ai-playbook": {
@@ -33,7 +33,7 @@
       "para_que": "In English, only available in that language. This is where the advice for a first task comes from: simple, easy to review and with little harm if it fails. Look for “Pick a safe starter task”. It names products: they are examples."
     },
     "aepd-anonimizacion": {
-      "para_que": "In Spanish, with an edition in English. This is where direct and indirect identifiers and what pseudonymising is come from. Read the introduction and misunderstandings 1, 5 and 6."
+      "para_que": "In Spanish, with an edition in English. This is where direct and indirect identifiers and what pseudonymising is come from. Read the introduction and misunderstandings 1, 3, 5 and 6."
     },
     "rocher-reidentificacion": {
       "para_que": "In English, only available in that language. This is where the calculation of the 15 details comes from. The abstract is enough. The rest requires knowing statistics."

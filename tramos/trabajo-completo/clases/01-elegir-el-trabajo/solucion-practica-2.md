@@ -21,7 +21,7 @@ Si elegiste un caso preparado, compará con la que corresponda. Son ejemplos: la
 >
 > **Para quién.** La comisión, que el jueves 19 elige a quién comprarle. La lleva Ramiro.
 >
-> **Hasta dónde llega.** Los tres presupuestos del material A, que se pueden mostrar. El agente pasa los datos a la tabla. Una planilla saca los totales. Yo comparo cada casillero con su presupuesto antes del 19. La comisión elige. Unas 4 horas de 6, estimadas.
+> **Hasta dónde llega.** Los tres presupuestos del material A, que las empresas aceptaron mostrar. El agente pasa los datos a la tabla. Una planilla saca los totales. Yo comparo cada casillero con su presupuesto antes del 19. La comisión elige. Unas 4 horas de 6, estimadas.
 >
 > **Qué queda afuera.** Cuál conviene, si las sillas son cómodas y otras empresas.
 >
@@ -29,7 +29,7 @@ Si elegiste un caso preparado, compará con la que corresponda. Son ejemplos: la
 >
 > **Qué me haría cambiar.** Si la comisión posterga la compra, paso a las preguntas. Si un presupuesto deja de valer antes del 19, le aviso a Ramiro y no lo comparo como si valiera.
 
-Si abriste los presupuestos, viste que el de la empresa C vale hasta el 17, dos días antes de la reunión. No cambia la elección. Conviene avisarlo ya.
+En los presupuestos hay dos cosas que conviene avisarle ya a Ramiro: el de la empresa C vale hasta el 17, dos días antes de la reunión, y el de la B es por 20 sillas. No cambian la elección.
 
 ### Si elegiste las preguntas frecuentes
 
@@ -37,15 +37,15 @@ Si abriste los presupuestos, viste que el de la empresa C vale hasta el 17, dos 
 >
 > **Para quién.** Olga y quienes atienden, que la usan en la mesa desde el lunes 23 para contestar todos igual.
 >
-> **Hasta dónde llega.** El reglamento, que es público. Olga elige las preguntas. El agente escribe cada respuesta con su artículo. Yo las comparo antes del 23. Lo que el reglamento no contesta va a la comisión. Unas 5 horas de 6, estimadas.
+> **Hasta dónde llega.** El reglamento, que es público. Olga elige las preguntas. El agente escribe cada respuesta con su artículo. Yo las comparo con el reglamento entero antes del 23. Lo que no contesta, o contesta de dos maneras, lo decide la comisión el 19. Unas 5 horas de 6, estimadas.
 >
 > **Qué queda afuera.** Cambiar el reglamento, los casos particulares y publicar la hoja.
 >
-> **Por qué los otros no.** Las sillas y los mensajes sirven, y no entran con este en 6 horas. Olga lo pidió por algo que ya pasó. Los lugares se descarta, porque decide sobre personas.
+> **Por qué los otros no.** Las sillas y los mensajes sirven, y no entran con este en 6 horas. Las sillas se usan antes, y elegí esta igual: ya hubo dos respuestas distintas, y la hoja se va a usar todos los días. Los lugares se descarta, porque decide sobre personas.
 >
-> **Qué me haría cambiar.** Si la comisión anuncia que va a cambiar el reglamento este mes, espero y paso a las sillas.
+> **Qué me haría cambiar.** Si la comisión anuncia que este mes va a cambiar más cosas que los casilleros, espero y paso a las sillas.
 
-Con el desempate de la clase irían primero las sillas, que se usan el 19. Elegir las preguntas también se puede defender, si la página dice por qué.
+Con el orden de la clase irían primero las sillas, que se usan el 19. Esta página usa otro y dice por qué. La de los mensajes, también.
 
 ### Si elegiste los mensajes
 
@@ -57,9 +57,9 @@ Con el desempate de la clase irían primero las sillas, que se usan el 19. Elegi
 >
 > **Qué queda afuera.** El teléfono de la sala, enviar, y saber cuánto tiempo se ahorraría.
 >
-> **Por qué los otros no.** Las sillas y las preguntas sirven, y no entran con este en 6 horas. Los lugares se descarta, porque decide sobre personas.
+> **Por qué los otros no.** Las sillas y las preguntas sirven, y no entran con este en 6 horas. Las sillas se usan un día antes, y elegí este igual: Olga pierde 40 minutos todas las mañanas, y la compra de las sillas se hace una sola vez. Los lugares se descarta, porque decide sobre personas.
 >
-> **Qué me haría cambiar.** Si Olga dice que solo le sirve algo que conteste solo, este trabajo no le resuelve nada: paso a las preguntas.
+> **Qué me haría cambiar.** Si Olga dice que solo le sirve algo que conteste por su cuenta, este trabajo no le resuelve nada: paso a las preguntas.
 
 ## Parte 4. Las cinco objeciones guardadas
 

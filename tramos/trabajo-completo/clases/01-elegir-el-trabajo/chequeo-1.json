@@ -5,12 +5,12 @@
       "tipo": "opcion",
       "enunciado": "Caso propio y ficticio. Un hostel te pide un trabajo hecho con ayuda de un agente. Tenés 5 horas, y después lo vas a mostrar. ¿Por cuál empezás?",
       "opciones": [
-        "Contestar solo los mensajes de los huéspedes: llegan 40 por día y es lo que más tiempo les lleva",
+        "Que el agente conteste por su cuenta los mensajes de los huéspedes: llegan 40 por día y es lo que más tiempo les lleva",
         "Un informe sobre el turismo en la zona: hay muchísima información y va a quedar muy completo",
         "Comparar tres presupuestos de colchones: el viernes la dueña elige uno"
       ],
       "correcta": 2,
-      "explicacion": "Los colchones tiene a alguien que lo necesita, una decisión, un día y tres papeles contra los que comparar. La primera es la más tentadora, porque el problema es real y grande. Pero contesta sin que nadie mire, con datos de huéspedes, y un error ya le llegó a alguien. Se podría achicar, y así como está no. La segunda es linda de mostrar, y nadie dijo para qué la quiere. Si contestaste antes de leer, es normal haber mirado primero cuánto tiempo ahorra."
+      "explicacion": "Los colchones tiene a alguien que lo necesita, una decisión, un día y tres papeles contra los que comparar. Falta preguntar si se pueden mostrar: es un «todavía no sé», no un «no». La primera es la más tentadora, porque el problema es real y grande. Pero contesta sin que nadie mire, con datos de huéspedes, y un error ya le llegó a alguien. Se podría achicar, y así como está no. La segunda es linda de mostrar, y nadie dijo para qué la quiere. Si contestaste antes de leer, es normal haber mirado primero cuánto tiempo ahorra."
     },
     {
       "id": "c1-2",

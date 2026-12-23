@@ -1,5 +1,5 @@
 ---
-original: 7fd8dea93eff
+original: b8e9f599178f
 ---
 # The study room: four proposals
 
@@ -35,17 +35,19 @@ Then read the ones you wrote as if you were someone who goes to the room every d
 
 **Before starting,** note which of the four proposals you would choose right now.
 
-1. Draw up a table with the four proposals and the five questions. In each box goes **yes**, **no** or **I do not know yet**, and in a few words where you got it from.
-2. For question 3, make a list of the parts of each proposal and who does each one: the agent, a spreadsheet, you or another person. In at least one proposal, point out a part you would do without an agent and why.
-3. For each “no”, try the three ways of making it smaller: less of it, without one part or with another source. Ask the small version the five questions again.
-4. Write what you do with each proposal: **it goes on**, **it goes on, made smaller** or **it is discarded**. Next to it, the question that decided it.
-5. Compare with what you had noted before starting.
+1. Before answering question 2, open materials A, B and C, and for each one note something that is missing, does not match or expires. Do not solve it yet.
+2. Draw up a table with the four proposals and the five questions. In each box goes **yes**, **no** or **I do not know yet**, and in a few words where you got it from.
+3. For question 3, make a list of the parts of each proposal and who does each one: the agent, a spreadsheet, you or another person. In at least one proposal, point out a part you would do without an agent and why.
+4. For each “no”, try the three ways of making it smaller: less of it, without one part or with another source. Ask the small version the five questions again.
+5. Write what you do with each proposal: **it goes on**, **it goes on, made smaller** or **it is discarded**. Next to it, the question that decided it.
+6. Compare with what you had noted before starting.
 
-You do not have to solve the jobs. If you find something odd when opening the materials, note it: it is useful for the next step.
+You do not have to solve the jobs. What you noted from the materials is useful for the next step.
 
 ## What you hand in
 
 - The four messages, with what points to someone and your made-up version.
+- One thing noted from each material.
 - The table of the four proposals, with the parts and who does each one.
 - The smaller version, if there is one, and what you decided in each case.
 - What changed between what you had noted before and what you decided.

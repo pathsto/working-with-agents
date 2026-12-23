@@ -1,5 +1,5 @@
 ---
-original: 3a7c2f38939e
+original: b46451cd0e9a
 ---
 # A reference solution
 
@@ -24,7 +24,7 @@ If you chose a prepared case, compare with the matching one. They are examples: 
 >
 > **Who it is for.** The committee, which on Thursday the 19th chooses who to buy from. Ramiro brings it.
 >
-> **How far it goes.** The three quotes in material A, which can be shown. The agent puts the details into the table. A spreadsheet works out the totals. I compare each box with its quote before the 19th. The committee chooses. About 4 hours out of 6, estimated.
+> **How far it goes.** The three quotes in material A, which the companies agreed to have shown. The agent puts the details into the table. A spreadsheet works out the totals. I compare each box with its quote before the 19th. The committee chooses. About 4 hours out of 6, estimated.
 >
 > **What is left out.** Which one is the best buy, whether the chairs are comfortable and other companies.
 >
@@ -32,7 +32,7 @@ If you chose a prepared case, compare with the matching one. They are examples: 
 >
 > **What would make me change.** If the committee puts off the purchase, I move to the questions. If a quote stops being valid before the 19th, I tell Ramiro and do not compare it as if it were valid.
 
-If you opened the quotes, you saw that the one from company C is valid until the 17th, two days before the meeting. It does not change the choice. It is worth saying so now.
+There are two things in the quotes that Ramiro should be told now: the one from company C is valid until the 17th, two days before the meeting, and the one from B is for 20 chairs. They do not change the choice.
 
 ### If you chose the frequently asked questions
 
@@ -40,15 +40,15 @@ If you opened the quotes, you saw that the one from company C is valid until the
 >
 > **Who it is for.** Olga and the others on duty, who use it at the desk from Monday the 23rd so that they all answer the same.
 >
-> **How far it goes.** The rules, which are public. Olga chooses the questions. The agent writes each answer with its rule. I compare them before the 23rd. What the rules do not answer goes to the committee. About 5 hours out of 6, estimated.
+> **How far it goes.** The rules, which are public. Olga chooses the questions. The agent writes each answer with its rule. I compare them with the full set of rules before the 23rd. What the rules do not answer, or answer in two ways, the committee decides on the 19th. About 5 hours out of 6, estimated.
 >
 > **What is left out.** Changing the rules, individual cases and publishing the sheet.
 >
-> **Why not the others.** The chairs and the messages are useful, and do not fit with this one in 6 hours. Olga asked for it because of something that has already happened. The places is discarded, because it decides about people.
+> **Why not the others.** The chairs and the messages are useful, and do not fit with this one in 6 hours. The chairs are used first, and I chose this one anyway: two different answers have already been given, and the sheet will be used every day. The places is discarded, because it decides about people.
 >
-> **What would make me change.** If the committee announces that it is going to change the rules this month, I wait and move to the chairs.
+> **What would make me change.** If the committee announces that this month it is going to change more than the lockers, I wait and move to the chairs.
 
-With the class’s way of breaking a tie, the chairs would go first, as they are used on the 19th. Choosing the questions can also be defended, if the page says why.
+With the class’s order, the chairs would go first, as they are used on the 19th. This page uses another one and says why. So does the one for the messages.
 
 ### If you chose the messages
 
@@ -60,7 +60,7 @@ With the class’s way of breaking a tie, the chairs would go first, as they are
 >
 > **What is left out.** The room’s phone, sending, and knowing how much time would be saved.
 >
-> **Why not the others.** The chairs and the questions are useful, and do not fit with this one in 6 hours. The places is discarded, because it decides about people.
+> **Why not the others.** The chairs and the questions are useful, and do not fit with this one in 6 hours. The chairs are used one day earlier, and I chose this one anyway: Olga loses 40 minutes every morning, and the chairs are bought only once. The places is discarded, because it decides about people.
 >
 > **What would make me change.** If Olga says that only something that answers on its own is useful to her, this job does not solve anything for her: I move to the questions.
 

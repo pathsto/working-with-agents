@@ -1,5 +1,5 @@
 ---
-original: c6d14bdf4f1b
+original: 9e3aa55f9d71
 ---
 # A “no”: is it made smaller or discarded?
 
@@ -66,7 +66,7 @@ The spare parts take about 3 hours and the call, about 4. You have 5: only one f
 2. **Which you can start today,** with the sources open and permission given.
 3. **Which you can explain to an outsider** without giving them a course first.
 
-The first already decides: the spare parts. The call is not discarded, it is left for later. Those are two different answers, and on the page they are written differently.
+The first already decides: the spare parts. The call is not discarded, it is left for later. Those are two different answers, and on the page they are written differently. If you have a reason to use another order, that goes on the page too.
 
 If this is your first job of this kind, add a piece of advice from a New Zealand guide for small businesses: start with a simple task, with a result that is easy to review and where a mistake does little harm.
 

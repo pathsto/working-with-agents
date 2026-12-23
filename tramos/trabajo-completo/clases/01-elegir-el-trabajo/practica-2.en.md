@@ -1,5 +1,5 @@
 ---
-original: eae3d019c790
+original: 8e7bb4edb5b6
 ---
 # Your choice, on one page
 
@@ -7,16 +7,18 @@ original: eae3d019c790
 
 ## Part 3. Three candidates and one page (30 min)
 
-**If you have a piece of work of your own.** Note two or three candidates: things that somebody needs and that you could show afterwards. They can be from your work, your home or a group. The ones that require knowing how to program, that depend on documents you cannot share or that make you send, publish or pay for something are no use. If two are very alike, look for a different one. If you do not get to two, make up the number with a proposal from the study room.
+**If you have a piece of work of your own.** Note two or three candidates: things that somebody needs and that you could show afterwards. They can be from your work, your home or a group. The ones that require knowing how to program, that depend on documents you can neither share nor replace with made-up ones, or that make you send, publish or pay for something are no use. If two are very alike, look for a different one. If you do not get to two, make up the number with a proposal from the study room.
 
 **If you do not have one.** Use the study room proposals that went on: the chairs, the frequently asked questions or the messages, made smaller. The one you choose will go with you throughout the stage, and its materials are already complete.
 
-Both options are worth the same. Then:
+Both options are worth the same. The 30 minutes are counted for the study room, whose table is already done. With your own work it may take you half an hour more, or longer if you have to ask someone.
+
+Then:
 
 1. Take each candidate through the five questions. With the study room ones you have already done it: use your table.
 2. Make smaller or discard the ones that have a “no”.
 3. Really open the sources of the one in the lead. If a detail points to someone, decide whether it goes, is grouped or is made up.
-4. If two are left, break the tie: which is used first, which you can start today, which you can explain to an outsider without giving them a course.
+4. If two or more are left, break the tie: which is used first, which you can start today, which you can explain to an outsider without giving them a course. It is an order for deciding, not an obligation: if you choose another one, write the reason under “Why not the others”.
 5. Write the page. No more than one sheet, with these six headings:
 
 | Heading | What it has to say |
@@ -52,8 +54,8 @@ Use these five. They are a fictional text, written for this class as if it came 
 
 > 1. “It is not clear on what day the result is used”.
 > 2. “The other candidates are similar. Add them: with an agent it costs hardly anything more”.
-> 3. “Your sources no longer have names, so you can share them without worrying”.
-> 4. “You say that if it goes wrong it will show. Who compares, with what and before what?”.
+> 3. “Your sources have no names, so you can share them without worrying”.
+> 4. “It is not clear how a mistake would show. Who compares, with what and before what?”.
 > 5. “I can sort out the final decision for you too: I give each option a score and you choose the highest”.
 
 ### What you note, by either of the two routes

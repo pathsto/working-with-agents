@@ -1,5 +1,5 @@
 ---
-original: 08fe138edc61
+original: 740276578000
 ---
 # What can be shown, and the page
 
@@ -23,7 +23,7 @@ A name or an identity number is a **direct identifier**: it points on its own. A
 
 The same guide corrects another confusion. If you change each name for “Person 1” and there is another list that says who is who, that is called **pseudonymising**. It can be undone, so it is still personal data.
 
-How many details does it take to point to someone? In 2019, a study used a model to calculate that 15 demographic details, such as the postcode or the date of birth, would be enough to recognise 99.98% of people in the United States. Fifteen is a lot, and it is an estimate for that country. It does not tell you what happens with your spreadsheet. It shows that many common details, put together, stop being common.
+How many details does it take to point to someone? In 2019, a study used a model to calculate that 15 demographic details, such as the postcode or the date of birth, would be enough to recognise 99.98% of people in the United States. Fifteen is a lot, and it is an estimate: the abstract speaks of the whole country, and the calculation shown in the article is for one state, Massachusetts. It does not tell you what happens with your spreadsheet. It shows that many common details, put together, stop being common.
 
 > **Source:** direct and indirect identifiers and pseudonymising come, summarised in our own words, from [10 misunderstandings related to anonymisation](https://www.aepd.es/guides/10-anonymisation-misunderstandings.pdf), by the Spanish Data Protection Agency and the European Data Protection Supervisor, with no open licence. The calculation, from [Estimating the success of re-identifications in incomplete datasets using generative models](https://www.nature.com/articles/s41467-019-10933-3), by Luc Rocher, Julien Hendrickx and Yves-Alexandre de Montjoye (2019), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translation, summary and the note on what it does not say. The spreadsheet was written for this class.
 
@@ -48,7 +48,7 @@ This is the choice, finished. It fits on one sheet:
 >
 > **Who it is for.** Irma, who on Saturday 14 March decides which spare parts to buy. She asked for it.
 >
-> **How far it goes.** The 90 repairs from the last year. I remove the comments. The agent groups the faults. The spreadsheet counts. I compare the 90 rows before the 14th. Irma decides. It is about 3 hours out of 5, estimated. The cleaned spreadsheet and the sheet can be shown.
+> **How far it goes.** The 90 repairs from the last year. I remove the comments and move anything that points to someone, such as the wheelchair, to “other objects”. The agent groups the faults. The spreadsheet counts. I compare the 90 rows before the 14th. Irma decides. It is about 3 hours out of 5, estimated. The cleaned spreadsheet and the sheet can be shown.
 >
 > **What is left out.** Prices, brands and repairs from other years.
 >

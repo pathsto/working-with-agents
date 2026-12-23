@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Una página con tu elección: el trabajo, para quién, hasta dónde llega, qué queda afuera, por qué los otros no y qué te haría cambiar. Es de un trabajo tuyo o de un caso preparado, y la usás en todo el tramo.",
-    "comprobar": "Dale la página a otra persona, sin explicarle nada, y pedile que diga quién usa el resultado y cuándo, quién decide, quién encontraría un error y qué no va a estar. Si algo no está escrito, falta. Después mostrale las fuentes y preguntale si alguien le resulta conocido. Si dice que sí, o si duda, esos datos se inventan. Contrastá además tu tabla de la sala de estudio con la solución."
+    "comprobar": "Dale la página a otra persona, sin explicarle nada, y pedile que diga quién usa el resultado y cuándo, quién decide, quién encontraría un error y qué no va a estar. Si algo no está escrito, falta. Después mostrale las fuentes ya preparadas, nunca las originales, y preguntale si alguien le resulta conocido. Si dice que sí, o si duda, esos datos se inventan. Contrastá además tu tabla de la sala de estudio con la solución."
   },
   "objetivos": [
     "Comparar dos o tres candidatos con cinco preguntas que se contestan con algo comprobable",
@@ -47,7 +47,7 @@
     {
       "ref": "aepd-anonimizacion",
       "grupo": "base",
-      "para_que": "En español, con edición en inglés. De acá salen los identificadores directos e indirectos y qué es seudonimizar. Leé la introducción y los equívocos 1, 5 y 6."
+      "para_que": "En español, con edición en inglés. De acá salen los identificadores directos e indirectos y qué es seudonimizar. Leé la introducción y los equívocos 1, 3, 5 y 6."
     },
     {
       "ref": "rocher-reidentificacion",

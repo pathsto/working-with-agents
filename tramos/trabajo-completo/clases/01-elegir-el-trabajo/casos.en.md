@@ -1,5 +1,5 @@
 ---
-original: df2453ed3297
+original: f57348dcbf59
 ---
 # The prepared cases
 
@@ -13,9 +13,9 @@ A neighbourhood study room has 24 places. It is run by a committee of five peopl
 
 ## The four proposals
 
-**1. The chairs.** Ramiro: “The 24 chairs have to be replaced. On the 19th the committee chooses between the three quotes that have already come in, and each one is written in a different way. I want to bring a table”. He has already changed the companies’ names for letters, and they know that the quotes are compared by everyone. You estimate 4 hours.
+**1. The chairs.** Ramiro: “The 24 chairs have to be replaced. On the 19th the committee chooses between the three quotes that have already come in, and each one is written in a different way. I want to bring a table”. All three companies agreed in writing to their quotes being shown, with a letter in place of the name. You estimate 4 hours: preparing, 30 minutes; asking, 30; comparing each detail, 90; correcting and putting the sheet together, 60; going over it with Ramiro, 30.
 
-**2. The frequently asked questions.** Olga: “In February we told two people different things about the lockers. I want a sheet with the usual questions and the answer from the rules, to have on the desk from Monday the 23rd”. The rules are public. You estimate 5 hours.
+**2. The frequently asked questions.** Olga: “In February we told two people different things about the lockers. I want a sheet with the usual questions and the answer from the rules, to have on the desk from Monday the 23rd”. The rules are public. You estimate 5 hours: choosing the questions with Olga, 60 minutes; asking, 30; comparing each answer, 90; finding out what is missing and correcting, 90; going over it with Olga, 30.
 
 **3. The messages.** Olga: “Every morning I lose 40 minutes answering the same things. Let an agent read the room’s phone and answer on its own”. Last year about 900 messages came in, with each person’s name and number. Olga wants to decide on Friday the 20th whether to change the way of answering. You estimate more than 30 hours.
 
@@ -25,9 +25,15 @@ A neighbourhood study room has 24 places. It is run by a committee of five peopl
 
 > **Company A.** 24 stackable chairs with a plastic seat. 41,000 pesos each, VAT included. Delivery charged separately: 38,000 pesos. Delivered in 15 days. 12-month guarantee. Half is paid when ordering and half on receipt. Valid until 20 March.
 >
+> Company A’s terms. Steel frame. Each chair holds up to 110 kilos. Blue or grey, depending on what is in stock. They arrive assembled. Delivery is to the door, on the ground floor: carrying them upstairs is charged separately. The guarantee covers the frame and not the seat. Damage in transit has to be reported within 48 hours. The 15 days for delivery run from when the first payment clears.
+>
 > **Company B.** 20 upholstered stackable chairs. 900,000 pesos in total, VAT and delivery included. Delivered in 30 days. 24-month guarantee. Everything is paid when ordering. Valid until 31 March.
 >
+> Company B’s terms. Aluminium frame. Each chair holds up to 120 kilos. Washable grey fabric. They arrive assembled and are left inside. The old chairs are taken away at no charge, if requested when ordering. The guarantee is 24 months for the frame and 6 for the upholstery. If more chairs are ordered, a new quote is given. If the order is cancelled after payment, 80% is returned.
+>
 > **Company C.** 24 stackable chairs with a wooden seat. 36,000 pesos each, plus VAT (21%). Delivery included. Delivered in 10 days. Paid on receipt. Valid until 17 March.
+>
+> Company C’s terms. Steel frame. Each chair holds up to 100 kilos. Light wood, with no other option. They arrive unassembled: they allow 15 minutes of assembly per chair, to be done by the buyer. If a part is faulty, they replace it if told within 5 days. The 10 days for delivery are working days. Payment on receipt is by bank transfer only.
 
 ## Material B. The rules
 

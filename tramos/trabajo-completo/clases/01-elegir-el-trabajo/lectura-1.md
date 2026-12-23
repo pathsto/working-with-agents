@@ -46,7 +46,7 @@ La primera va adelante por una razón. Una guía del gobierno británico para su
 
 | Parte | Quién | Por qué |
 | --- | --- | --- |
-| Sacar la columna de comentarios | Vos, antes | El agente no la tiene que ver |
+| Sacar los comentarios y lo que señale a alguien | Vos, antes | El agente no lo tiene que ver |
 | Agrupar las 90 fallas | El agente | Cada voluntario escribió a su manera: «no prende», «muerta», «ni una luz» |
 | Contar cuántas hay de cada grupo, y cuántas dicen «sin repuesto» | La planilla | Un filtro cuenta siempre igual y no hay nada que interpretar |
 | Comparar cada fila con su grupo | Vos | Alguien tiene que mirar la fuente |
@@ -56,6 +56,6 @@ El agente hace **una** parte de cinco. Está bien. La misma guía británica dic
 
 **4. ¿Y si sale mal?** Irma gasta en repuestos que no hacen falta. Se nota si, antes del 14, comparás las 90 filas con el grupo que les tocó. **Sí.**
 
-**5. ¿Entra, y qué se muestra?** Preparar, 30 minutos; pedir, 20; comparar, 60; corregir y escribir la hoja, 40; verla con Irma, 20. Son 170 minutos estimados, menos de 3 horas de las 5. Se pueden mostrar la planilla sin comentarios, los grupos y la hoja. **Sí.**
+**5. ¿Entra, y qué se muestra?** Preparar, 30 minutos; pedir, 20; comparar, 60; corregir y escribir la hoja, 40; verla con Irma, 20. Son 170 minutos estimados, menos de 3 horas de las 5. Se pueden mostrar la planilla ya preparada, los grupos y la hoja. **Sí.**
 
 Los repuestos pasa las cinco. Todavía no está elegido: faltan los otros dos.
