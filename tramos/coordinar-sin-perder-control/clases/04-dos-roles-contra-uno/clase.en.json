@@ -1,0 +1,82 @@
+{
+  "original": "b41b75859d33",
+  "titulo": "Two roles against one",
+  "objetivos": [
+    "Decide whether it is worth dividing a job, with the clock counted in two ways",
+    "Prepare a comparison in which only the split changes",
+    "Compare test by test and work out how much the difference cost",
+    "Decide with four questions whether two roles are justified, and accept that they are not",
+    "Point out where the final decision is made and say what a single comparison does not show"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: doing the test of whether a job can be divided and seeing what appears only when the parts are joined.",
+    "From class 2: writing the reviewer’s brief and deciding whether an observation is a fault, does not hold or is a suggestion.",
+    "From class 3: setting limits before counting, and separating your time, the clock and usage. If you built a test table in Measuring and improving, have it to hand; if not, the class brings a complete one."
+  ],
+  "entender": [
+    "What has to stay the same for a comparison between one alone and two roles to say something.",
+    "Why a test that improves may not be enough, and why staying with one alone is a good result.",
+    "How the final decision shifts to one of the roles without anyone saying so, and what a single comparison does not prove."
+  ],
+  "construir": {
+    "que": "A fictional process with two roles and a final human decision, compared with a single run of the same task: the tests, the account for each version, the decision and its reason.",
+    "comprobar": "Give another person your process and your table, without your decision. Ask them to point out where it stops and who decides, and to apply the four questions. If they place the decision with one of the roles, or reach another answer, look together for the row, the limit or the step you read differently. If no test that you need improved and one alone fits within your limits, the split is not justified: check that your decision says so. Also compare your account for the framing workshop with the solution."
+  },
+  "bibliografia": {
+    "uno-o-varios": {
+      "para_que": "In English, only available in that language. This is where the ties between one alone and several, and the cases in which each one wins, come from. The abstract, section 3.2 and figure 2 are enough; the rest is technical."
+    },
+    "ley-ia-ue": {
+      "para_que": "In Spanish, with an official edition in English. This is where it comes from that whoever oversees can disregard a result and should remain aware of the tendency to rely too much. Read only article 14. It is a law for high-risk systems, not for a trip sheet."
+    },
+    "anthropic-evals": {
+      "para_que": "In English, only available in that language. This is where it comes from that a test that came out right once can fail the next time. Look for the part on behaviour that varies between runs."
+    },
+    "personas-con-ia": {
+      "para_que": "In English, only available in that language. It adds another comparison that the class does not make: a person alone, a system alone and the two together, in 106 studies. The abstract is enough. It measures other tasks, so it is useful for asking the question, not for answering yours."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The trip sheet (10 min)",
+      "texto": "Fictional case. A puppet company puts on four shows a week in schools, and you are in charge of the trips. For each show, an agent writes a trip sheet from the messages the school sent: the day, the arrival time, the address, how many children there are and whether there is a socket for the lights. You look at it and send it. Sometimes it goes out with a wrong detail. A colleague suggests adding another agent to review each sheet before it reaches you. On paper, write how you would find out whether it is worth it: what you would compare with what, what you would keep the same and what you would note down. Then write what result would make you say no, and who should decide that a sheet goes out. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review: the herbarium, the museum and the kites (7 min)"
+    },
+    "lectura": {
+      "titulo": "A fair comparison (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The hostel, the table and the show (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "What you gained and what it cost you (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The loading list, the notices and the cards (9 min)"
+    },
+    "lectura-3": {
+      "titulo": "Who decides, and what a comparison does not say (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The sending, the second time and the tour (9 min)"
+    },
+    "practica": {
+      "titulo": "The framing workshop: before comparing (50 min)"
+    },
+    "practica-2": {
+      "titulo": "The framing workshop: the two versions (70 min)"
+    },
+    "error": {
+      "titulo": "The colleague’s notes (20 min)",
+      "pista": "For each note, ask yourself which test changed and whether what it concludes goes further than that."
+    },
+    "final": {
+      "titulo": "New cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "What you hand in for the stage (25 min)"
+    }
+  }
+}

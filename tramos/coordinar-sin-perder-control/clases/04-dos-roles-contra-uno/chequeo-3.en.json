@@ -1,0 +1,28 @@
+{
+  "original": "bf84c6a553c7",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The puppets case, the sending. The suggestion is that the reviewer sends the sheet straight to the van when it finds nothing, and saves you the 12 minutes of the final look. What do you answer?",
+      "opciones": [
+        "Yes: in three weeks there were hardly any observations, and I still see the sheets where it flags something",
+        "No: the sheet would go out with nobody deciding. I go over the account, not the place where it stops",
+        "Yes, but only with the schools we already know, which are the ones with the least risk"
+      ],
+      "explicacion": "When it finds nothing is precisely when the look is needed most: if the reviewer missed a time, the sheet goes out with the wrong time and you never find out. The first option sounds reasonable and leaves the decision with one of the roles. With the schools you know the same thing happens, and a school you know also changes a time. That there are few observations does not say that there are no faults. If 12 minutes is a lot, you can shrink what you look at or go back to one alone: those are things that are worked out and tested."
+    },
+    "c3-2": {
+      "enunciado": "The puppets case, the second time. With new sheets, one alone fails T2 and T3. With two roles T2 comes out right and T3 fails, because the reviewer did not flag the time. The time is in your final look. What do you do?",
+      "opciones": [
+        "I carry on with two and note: T2, 2 out of 2; T3, 1 out of 2. I look closely at the time and try a change in the brief",
+        "I go back to one alone: if the reviewer let a wrong time through, it is no longer any use for reviewing",
+        "I run the test again until T3 comes out right, because the first time it had come out right"
+      ],
+      "explicacion": "The reason for having two roles was T2, and it was repeated. T3 failed both ways: it does not speak against the two roles compared with one alone, it says that neither is enough for the time. That is why it stays in your final look, and you can try a line such as “if there is more than one message, the last one counts”. The second option asks the reviewer never to make a mistake. The third wipes out the data: that it comes out right one time and not another is just what you wanted to know."
+    },
+    "c3-3": {
+      "enunciado": "The puppets case, the tour. There are twelve sheets. The briefs take the same as before (8 minutes with one alone and 15 with two roles), and everything else is multiplied by three. The limits are 60 minutes of yours, 180 on the clock and 60 credits. What do you decide? Show the sums, with the clock both ways.",
+      "respuesta_modelo": "One alone: 8 + 36 + 12 = 56 minutes of mine; wait, 36; clock, 92; 24 credits. It fits. Two roles: 15 + 24 + 36 + 12 = 87 of mine. It does not fit, and it is the same whether the review is at the end or while the maker carries on. The clock comes to 87 + 36 + 24 = 147 at the end, and 87 + 38 = 125 if they overlap: it fits both ways. Usage, 48, does too. What goes over is my time. That week I do not use the two roles like that. One alone does it and I ask the schools about the socket myself, if the 4 minutes left are enough, or someone else takes on a part of mine and I decide.",
+      "explicacion": "The process that was justified with four sheets does not fit with twelve. What is gained did not change: what you have did. The most common mistake is looking for the solution on the clock, because that is where the difference between the two ways of reviewing shows. Your time does not go down by overlapping. Any way out will do if you work it out and it leaves the decision with a person: having the reviewer look only at the socket, adding someone, asking the school for the complete details. With one alone you already know what can slip through, so “one alone does it and that’s that” falls short."
+    }
+  }
+}

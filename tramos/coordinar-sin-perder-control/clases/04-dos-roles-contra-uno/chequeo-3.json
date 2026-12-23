@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de los títeres, el envío. Proponen que quien revisa mande la hoja directo a la camioneta cuando no encuentra nada, y ahorrarte los 12 minutos de la mirada final. ¿Qué contestás?",
+      "opciones": [
+        "Que sí: en tres semanas casi no hubo observaciones, y yo sigo viendo las hojas en las que marca algo",
+        "Que no: ahí la hoja saldría sin que nadie decida. Reviso la cuenta, no el lugar donde se frena",
+        "Que sí, pero solo con las escuelas que ya conocemos, que son las que tienen menos riesgo"
+      ],
+      "correcta": 1,
+      "explicacion": "Cuando no encuentra nada es justo cuando más falta hace la mirada: si a quien revisa se le pasó una hora, la hoja sale con la hora mal y vos no te enterás. La primera opción suena razonable y deja la decisión en uno de los roles. Con las escuelas conocidas pasa lo mismo, y una escuela conocida también cambia un horario. Que haya pocas observaciones no dice que no haya fallas. Si 12 minutos son mucho, se puede achicar lo que mirás o volver a uno solo: son cosas que se calculan y se prueban."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de los títeres, la segunda vez. Con hojas nuevas, uno solo falla la T2 y la T3. Con dos roles sale la T2 y falla la T3, porque quien revisa no marcó la hora. La hora está en tu mirada final. ¿Qué hacés?",
+      "opciones": [
+        "Sigo con dos y anoto: la T2, 2 de 2; la T3, 1 de 2. Miro bien la hora y pruebo un cambio en el encargo",
+        "Vuelvo a uno solo: si quien revisa dejó pasar una hora equivocada, ya no sirve para revisar",
+        "Paso la prueba otra vez hasta que salga la T3, porque la primera vez había salido bien"
+      ],
+      "correcta": 0,
+      "explicacion": "La razón para tener dos roles era la T2, y se repitió. La T3 falló de las dos maneras: no habla en contra de los dos roles frente a uno solo, dice que ninguno alcanza para la hora. Por eso sigue en tu mirada final, y se puede probar una línea como «si hay más de un mensaje, vale el último». La segunda opción le pide a quien revisa que no se equivoque nunca. La tercera borra el dato: que una vez salga y otra no es justo lo que querías saber."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de los títeres, la gira. Son doce hojas. Los encargos llevan lo mismo que antes (8 minutos con uno solo y 15 con dos roles), y todo lo demás se multiplica por tres. Los topes son 60 minutos tuyos, 180 de reloj y 60 créditos. ¿Qué decidís? Mostrá la cuenta, con el reloj de las dos maneras.",
+      "respuesta_modelo": "Uno solo: 8 + 36 + 12 = 56 minutos míos; espera, 36; reloj, 92; 24 créditos. Entra. Dos roles: 15 + 24 + 36 + 12 = 87 míos. No entra, y es lo mismo si se revisa al final o mientras el otro sigue. El reloj da 87 + 36 + 24 = 147 al final, y 87 + 38 = 125 si se superponen: entra de las dos maneras. El uso, 48, también. Lo que se pasa es mi tiempo. Esa semana no uso los dos roles así. Lo hace uno solo y les pregunto yo a las escuelas por el enchufe, si me alcanzan los 4 minutos que quedan, o alguien más toma una parte de lo mío y yo decido.",
+      "explicacion": "El proceso que se justificaba con cuatro hojas no entra con doce. No cambió lo que se gana: cambió lo que tenés. El error más común es buscar la solución en el reloj, porque ahí se nota la diferencia entre las dos maneras de revisar. Tu tiempo no baja por superponer. Cualquier salida sirve si la calculás y deja la decisión en una persona: que quien revisa mire solo el enchufe, sumar a alguien, pedirle los datos completos a la escuela. Con uno solo ya sabés qué se puede escapar, así que «lo hace uno solo y listo» queda a medias."
+    }
+  ]
+}

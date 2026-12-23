@@ -1,0 +1,28 @@
+{
+  "original": "3c2bc66ae595",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case, with made-up numbers. Four agents put the record cards of a herbarium into a spreadsheet. They work at the same time: three take 20 minutes and one, 60. You work 50 in total and get nothing done in advance while you wait. You want to have it sooner. Which change helps?",
+      "opciones": [
+        "Adding a fifth agent to help the three that take 20 minutes",
+        "None: the average is 30 minutes, so the work is already well divided",
+        "Dividing in two the part that takes 60: it is the only one being waited for"
+      ],
+      "explicacion": "Today it is ready after 110 minutes: your 50 plus the 60 of the slowest. The other three finished long before, so helping them shortens nothing. If the long part is divided into two of 30, the wait drops to 30 and the clock, to 80, plus whatever one more brief takes. The most common mistake is looking at the average: nobody waits for the average."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. An agent made a museum’s leaflet with the price list you gave it. Another reviewed it and flagged: “The price for students is missing”. Your brief did not ask for it, and the list does not have one. What is that observation?",
+      "opciones": [
+        "A suggestion: you can ask the museum, and the leaflet is not filled in just in case",
+        "A fault: a student is going to ask, so the leaflet is incomplete",
+        "It does not hold: if the list does not have that price, the reviewer was wrong to name it"
+      ],
+      "explicacion": "A fault is departing from the brief or the source, and the leaflet does not depart from either. The second option confuses useful with asked for: it may be a good idea and that does not make the work wrong. The last one discards too much. The reviewer did not say that something was copied wrongly: it suggested adding something that both documents leave open."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. For a kite festival, one agent put together the schedule and another, the site map. Each part matches its document. At 16:00 there is a kite race in the same area where the map puts the food stalls. Who made a mistake, who can see it and who resolves it?",
+      "respuesta_modelo": "Neither of them made a mistake: each one copied its document correctly. Whoever has both parts in view can see it, which is whoever joins them. They do not resolve it silently: they show both facts with where they come from, and whoever organises the festival decides.",
+      "explicacion": "The parts can be right and the whole wrong. The most common mistake is sending the work back to one of the two so that it “pays more attention”: with what it received it could not see it. The other is for whoever joins them to move the race or the stalls without saying so. If you said that the organiser decides and also suggested a solution, that is fine."
+    }
+  }
+}

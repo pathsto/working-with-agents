@@ -1,0 +1,28 @@
+{
+  "original": "80375b00ca97",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A hostel answers its guests’ reviews. On Monday, a single agent wrote five answers, and three came out right. On Thursday, with five other reviews, one wrote and another reviewed, and all five came out right. The brief was the same. What do you know?",
+      "opciones": [
+        "That it turns out better with two: they went from three good answers to five, with the same brief",
+        "That it cannot be compared yet: Thursday’s guest reviews may have been easier",
+        "That one alone is better: two cost more, and three out of five is already over half"
+      ],
+      "explicacion": "Two things changed at once: the split and the guest reviews. Reviewing may have helped, and this does not tell you. The first option is the most tempting, because the brief was the same and the result went up. It is easy to fix: the two roles are given Monday’s five reviews or, better, the same five answers that were already written. The third decides by cost without knowing yet what is gained. If you answered before reading, it is normal to have looked at the numbers first."
+    },
+    "c1-2": {
+      "enunciado": "The puppets case. Your colleague suggests giving the reviewer the complete test table, with the column of what is expected, “so that it reviews better”. What do you answer?",
+      "opciones": [
+        "Yes: the more information the reviewer has, the better the review of each sheet will be",
+        "Yes, if we also give it to the maker: that way the two versions are on equal terms",
+        "No: with the answer in view, the test stops showing what it finds on its own"
+      ],
+      "explicacion": "The table is for knowing how it will work next week, when nobody has the answer written down. If it sees it, it flags T2 because it read it there. The first option sounds good because it is true of something else: the reviewer does need the brief, the messages and the company’s sheet. Giving it to both evens out the conditions and spoils both versions."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A skating school puts together the programme for its show. Today a single agent does it, with three folders: the acts, the music and the schedule. You want to compare it with two specialists and a coordinator. This time nobody reviews: the work is divided. Write what you keep the same in both versions, what changes and why you cannot start from the same finished programme.",
+      "respuesta_modelo": "I keep the same the three folders, what is asked of the programme, the tests with what is expected written beforehand, the moment I run them (the joined programme, before my decision) and what I look at in the end. What changes is who does what: one alone with everything, or two with a part each and someone who joins them. I cannot start from the finished programme because here the second role does not work on a result: it does a part. It has to be done both times, in new conversations.",
+      "explicacion": "What is most often forgotten is the moment: if the tests are run on the separate parts, they come out right and do not show whether the whole fits together. Using the same starting sheet is a shortcut that works when one does and another reviews. When dividing, the specialists’ briefs are necessarily new: what is kept is what is asked of the programme. If you noted that it is worth repeating each version because they may come out differently, even better."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "4df8c1cffd2f",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The puppets case, the loading list. The limits are 40 minutes of yours, 60 on the clock and 20 credits. What did you decide?",
+      "opciones": [
+        "One alone: no test improved, and with two I work 15 minutes more. I fix L3 separately",
+        "Two roles: all three numbers fit within the limits, and the five observations show that the review was thorough",
+        "Neither way: if L3 fails with one and with two, I have to make the list myself by hand"
+      ],
+      "explicacion": "With one alone it is 13 minutes of yours and 19 on the clock; with two, 28 and 40. If the reviewer works while the maker carries on, the clock comes to 36, and nothing changes: the decision is made at the third question. L1 and L2 already came out right, and L3 fails both ways. The second option counts observations instead of tests, and none was a fault. The third goes too far: with the plays that are in the inventory, one alone works well. For L3, the new play has to be added to the inventory or you have to check whether the play is there."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A cooperative compares two ways of writing the power cut notices for its members. With one alone, 4 out of 5 tests come out right. With one that does and another that reviews, also 4 out of 5: a missing neighbourhood was fixed, and a time that was right was broken. The reviewer had flagged that time as a mistake, and it was applied without checking. What do you do?",
+      "opciones": [
+        "I stay with one alone: both ways give 4 out of 5, and two roles cost more",
+        "I stay with two roles: a missing neighbourhood is more serious than a wrong time",
+        "I check each observation before applying it and run the five tests again"
+      ],
+      "explicacion": "The total is the same and hides two changes. The neighbourhood was brought by the review. The time was broken by applying without opening the source, and that can be fixed: that observation did not hold. Only with the corrected process do you know what two roles give. The first option subtracts one minus one, and does not look at what happened. The second may be right about what is more serious, and accepts sending a false time that could be avoided. In the meantime, if a notice has to go out today, both things are corrected by hand."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case, with made-up numbers. A florist’s prepares the cards for ten orders. With one alone, one name was wrong; with one that does and another that reviews, all ten came out right. You decide in both versions, and the comparison was fair. With two roles you work 35 minutes: 12 on briefs, 10 on checking, 10 on looking and 3 on deciding. The maker takes 2 minutes per card and the reviewer, 1. The limits are 50 minutes of yours and 60 on the clock. There are enough credits. Work out the clock both ways: everything at the end, and reviewing each card while the maker does the next one. You do not get your own part done in advance in either. What do you decide?",
+      "respuesta_modelo": "Everything at the end: the wait is 20 + 10 = 30, and the clock, 35 + 30 = 65. It does not fit. Reviewing while the maker carries on: the last card comes out at 20 and is reviewed by 21, so the clock is 35 + 21 = 56. It fits. My time is 35 both ways. It is justified if the reviewer receives each card as soon as it comes out. If the cards all arrive together, it does not fit, and I have to find 5 minutes or change something.",
+      "explicacion": "Here the assumption decides, and that is why it has to be said. The most common mistake is always adding 20 and 10, as if one had to wait for the other to finish everything. The opposite is counting 20 and forgetting the last card. Notice what did not change: your 35 minutes. Overlapping the work shortens the clock, not what you do. If you answered only “it fits” or “it does not fit”, you still had to say in which of the two cases."
+    }
+  }
+}
