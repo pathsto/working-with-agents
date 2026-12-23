@@ -20,7 +20,7 @@ Los cuatro criterios son esenciales. La regla completa está en la [página de l
 
 Logrado:
 
-- [ ] En cada permiso que di, escribí la acción, sobre qué y qué paso de la tarea lo usa.
+- [ ] En cada permiso que di, escribí la acción, sobre qué y qué paso de la tarea lo usa. Si un paso lo hace una persona, dije quién y qué dato del caso lo pide.
 - [ ] Dejé afuera lo que ningún paso usa, y nombré los datos de personas o reservados que el agente no va a leer.
 - [ ] De un permiso de solo leer que la propuesta prende y yo no doy así, dije qué podría pasar y a quién.
 
@@ -30,7 +30,7 @@ Logrado:
 
 - [ ] De cada una de las tres acciones dije qué queda distinto y, si algo cambia, si se puede volver atrás y hasta cuándo.
 - [ ] Lo que tiene efecto afuera y no se puede volver atrás espera a una persona, o no lo hace el agente. Si hay un plazo para anularlo, también vale que salga solo y que alguien lo mire antes de que venza. Dije quién y a qué hora.
-- [ ] Dije con qué compara esa persona antes de decir que sí, y no es solo lo que escribió el agente.
+- [ ] Dije con qué compara esa persona antes de decir que sí, y no es solo algo que escribió o marcó el agente.
 
 Destacado:
 
@@ -52,7 +52,7 @@ Destacado:
 
 Logrado:
 
-- [ ] Nombré qué queda sin ver en lo que decidió la oficina, dije quién lo puede ver y con qué, y cambié algo para verlo o evitarlo a tiempo.
+- [ ] Nombré qué queda sin ver en lo que prueba la oficina, dije quién lo puede ver y con qué, y cambié algo para evitarlo, o para que alguien lo vea cuando todavía se puede frenar.
 - [ ] Escribí la predicción, con su razón, **antes** de leer el dato nuevo.
 - [ ] Con el dato nuevo, dije en qué acerté, en qué no y qué frenó o mostró el problema, sin dar por segura una causa que el dato no muestra.
 

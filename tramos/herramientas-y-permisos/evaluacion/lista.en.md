@@ -1,5 +1,5 @@
 ---
-original: a620b225a17d
+original: 4423438a3b5b
 ---
 
 # Checklist for Tools and permissions
@@ -24,7 +24,7 @@ All four criteria are essential. The full rule is on the [assessment page](READM
 
 Achieved:
 
-- [ ] For each permission I gave, I wrote the action, on what, and which step of the task uses it.
+- [ ] For each permission I gave, I wrote the action, on what, and which step of the task uses it. If a person does a step, I said who and which fact of the case calls for it.
 - [ ] I left out what no step uses, and named the personal or private data the agent isn't going to read.
 - [ ] For a read-only permission that the proposal turns on and I don't give that way, I said what could happen and to whom.
 
@@ -34,7 +34,7 @@ Achieved:
 
 - [ ] For each of the three actions, I said what is different afterwards and, if something changes, whether it can be taken back and until when.
 - [ ] Whatever has an effect outside and can't be taken back waits for a person, or the agent doesn't do it. If there's a deadline for cancelling it, it also counts to let it go out on its own and have someone look at it before the deadline. I said who and at what time.
-- [ ] I said what that person compares it with before saying yes, and it isn't only what the agent wrote.
+- [ ] I said what that person compares it with before saying yes, and it isn't only something the agent wrote or marked.
 
 Outstanding:
 
@@ -56,7 +56,7 @@ Outstanding:
 
 Achieved:
 
-- [ ] I named what goes unseen in what the office decided, said who can see it and with what, and changed something to see it or avoid it in time.
+- [ ] I named what goes unseen in what the office tries out, said who can see it and with what, and changed something to avoid it, or so that someone sees it while it can still be stopped.
 - [ ] I wrote the prediction, with its reason, **before** reading the new data.
 - [ ] With the new data, I said what I got right, what I didn't and what stopped or revealed the problem, without treating as certain a cause the data doesn't show.
 
