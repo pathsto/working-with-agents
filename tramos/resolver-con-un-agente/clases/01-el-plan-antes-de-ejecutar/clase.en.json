@@ -1,0 +1,75 @@
+{
+  "original": "66379cd6a1c0",
+  "titulo": "The plan before running",
+  "objetivos": [
+    "Review each step of a plan with three questions, and split or make more precise the ones that cannot be reviewed",
+    "Find what a plan is missing by going through the conditions for being finished and the sources",
+    "Place checkpoints before what cannot be undone and before a mistake is copied, and write what is compared with what",
+    "Correct a plan only with changes that have a reason you can name, and estimate how many minutes of yours it takes"
+  ],
+  "saber_antes": [
+    "From the Tools and permissions stage: telling apart what can be undone from what cannot, and putting the pause where a mistake has no way back.",
+    "From the Asking for clear work stage: writing conditions for being finished that are answered with yes or no.",
+    "From the Reviewing and verifying stage: comparing a statement with its source before accepting it."
+  ],
+  "entender": [
+    "What each step of a plan has to say so that it can be reviewed: what it does, where it gets what it uses and what it leaves.",
+    "Why a tidy plan can be incomplete, and why you look for what is missing from the conditions and the sources and not by rereading.",
+    "Where a checkpoint goes, how many minutes of yours the plan asks for and why approving it does not replace reviewing what was done."
+  ],
+  "construir": {
+    "que": "The plan for a task of yours, written before starting: the steps with who does them, where they get what they use and what they leave; the checks; what cannot be undone, and your minutes.",
+    "comprobar": "Take out a step on purpose and give the plan to another person with the conditions for being finished and the sources, to see whether they find what is missing. Also compare your plan for the shirts with the solution. If a condition or a source has no step, if a check does not say what is compared with what, or if the check of something that cannot be undone comes afterwards, the plan is badly made even if the task goes well."
+  },
+  "bibliografia": {
+    "he-plan": {
+      "para_que": "In English, only available in that language. The step that joined two operations, the trust in plans that looked fine and the numbers on good plans with wrong results come from here. The abstract and sections 5.2.2, 5.3.3 and 6.1 are enough."
+    },
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. How an agent works comes from here: it plans, acts and can stop at checkpoints so that a person gives their opinion. Read the part titled “Agents”."
+    },
+    "o1-guia": {
+      "para_que": "In English, only available in that language. The advice that a person should step in on sensitive, irreversible or high-stakes actions comes from here. Read the part on human intervention."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The choirs’ plan (10 min)",
+      "texto": "Fictional case. You are organising a gathering of 8 choirs, on a Saturday from 16:00 to 20:00. You hand the programme to an agent: it has to put it together, have 300 printed and publish it on the page. Each choir has to appear once, with its name spelled correctly and at a time when it can sing. The choirs signed up in a spreadsheet, which the agent can read. The changes they report by phone are written down by Elsa in a paper notebook, which the agent does not see. The print shop starts as soon as it receives the order, charges and gives no refunds. You asked for the steps before it started, and it answered: 1. I read the spreadsheet and make the list of choirs, with how long each one sings and its possible times. 2. I put the choirs in order and give each one a time, with 5 minutes in between. 3. I write the programme, with an attractive design. 4. I send 300 copies to the print shop and publish it on the page. 5. I check that there are no mistakes. On paper, write what you answer: whether it can start like this or what you would change, and why. Also note which step gives you the most confidence and which the least. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of what came before (6 min)"
+    },
+    "lectura": {
+      "titulo": "A plan you can review (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The lunch, the menu and the invitations (7 min)"
+    },
+    "lectura-2": {
+      "titulo": "What the plan does not say (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The notebook, the leaflet and the pieces (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "Where you check (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The shortcut, the approved plan and the 35 minutes (7 min)"
+    },
+    "practica": {
+      "titulo": "Review the plan before it starts (85 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s notes (20 min)",
+      "pista": "For each statement, ask yourself what would be left without being looked at if someone followed it to the letter, and whether it could still be fixed."
+    },
+    "final": {
+      "titulo": "New cases (22 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (20 min)"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un centro de jubilados quiere que un agente organice un almuerzo para 45 personas: comparar seis restaurantes, elegir uno, pagar una seña que no se devuelve y avisarles a todos. Es la primera vez que le encargan algo así. ¿Qué le pedís primero?",
+      "opciones": [
+        "Que haga todo y te lo muestre al final: con el trabajo completo se ve mejor si algo quedó mal",
+        "Que te escriba los pasos y de dónde saca cada dato, y que no empiece hasta que los mires",
+        "Que empiece y te pida permiso en cada acción: así no pasa nada sin que lo sepas"
+      ],
+      "correcta": 1,
+      "explicacion": "Con los pasos a la vista podés notar, por ejemplo, que nadie pregunta quién no puede comer con sal, y corregirlo cuesta un renglón. Mirar al final llega tarde para la seña. La tercera opción es la que mejor suena: evita que pague sin tu sí, pero te muestra cada acción suelta. Vas a ver lo que está por hacer, no lo que nunca va a hacer. El plan y las pausas se pueden combinar; el plan va primero."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente va a preparar el menú semanal de un jardín de infantes. Tiene las fichas con las alergias de los chicos. ¿Cuál de estos pasos vas a poder revisar mejor?",
+      "opciones": [
+        "Analizar a fondo las alergias de todos los chicos y tenerlas muy presentes al elegir cada plato",
+        "Elegir los platos según las fichas de los chicos y hacerle el pedido de comida al proveedor",
+        "Hacer una tabla con cada plato, sus ingredientes y qué chicos no pueden comerlo según su ficha"
+      ],
+      "correcta": 2,
+      "explicacion": "La tabla se puede poner al lado de las fichas y comparar. El primer paso promete cuidado y no deja nada para mirar: si se olvidó de un chico, no te enterás. El segundo nombra la fuente, que está bien, pero junta la elección con un pedido, y cuando veas los platos la comida ya está encargada. El error más probable es elegir el paso que suena más responsable. Había que preguntar qué queda hecho al terminarlo."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente presenta este paso para una muestra de fotos: «3. Preparo las invitaciones, las mando y controlo que esté todo bien». Hay una lista de 60 invitados y una nota con la fecha, la hora y la dirección. Reescribilo para que se pueda revisar.",
+      "respuesta_modelo": "3. Escribo el texto de la invitación con la fecha, la hora y la dirección copiadas de la nota. Queda un borrador. 4. Armo la lista de envío a partir de la lista de invitados. Quedan 60 renglones. 5. Control: una persona compara el borrador con la nota, y los renglones con la lista de invitados. 6. Con su sí, mando las 60. No se deshace.",
+      "explicacion": "Eran tres acciones en un renglón, y el control venía después de mandar. Tu versión sirve si cada paso deja algo para mirar, si dice de dónde salen los datos y si la comparación va antes del envío. Si juntaste el texto y la lista en un solo paso, también vale: las dos cosas se deshacen y se miran juntas. El error más común es partir el paso en tres y dejar «controlo que esté todo bien» tal como estaba."
+    }
+  ]
+}

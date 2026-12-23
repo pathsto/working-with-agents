@@ -1,0 +1,28 @@
+{
+  "original": "b1fb1da5a9ef",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A pensioners’ club wants an agent to organise a lunch for 45 people: compare six restaurants, choose one, pay a non-refundable deposit and tell everyone. It is the first time they have handed it something like this. What do you ask it for first?",
+      "opciones": [
+        "To do everything and show you at the end: with the work complete it is easier to see if something is wrong",
+        "To write you the steps and where it gets each piece of information, and not to start until you look at them",
+        "To start and ask your permission for each action: that way nothing happens without you knowing"
+      ],
+      "explicacion": "With the steps in front of you, you can notice, for example, that nobody asks who cannot eat salt, and correcting that costs one line. Looking at the end comes too late for the deposit. The third option is the one that sounds best: it stops the agent paying without your yes, but it shows you each action on its own. You are going to see what it is about to do, not what it is never going to do. The plan and the pauses can be combined; the plan goes first."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. An agent is going to prepare the weekly menu for a nursery school. It has the forms with the children’s allergies. Which of these steps will you be able to review best?",
+      "opciones": [
+        "Analyse all the children’s allergies in depth and keep them very much in mind when choosing each dish",
+        "Choose the dishes according to the children’s forms and place the food order with the supplier",
+        "Make a table with each dish, its ingredients and which children cannot eat it according to their form"
+      ],
+      "explicacion": "The table can be put next to the forms and compared. The first step promises care and leaves nothing to look at: if it forgot a child, you do not find out. The second names the source, which is good, but it joins the choice with an order, and by the time you see the dishes the food has already been ordered. The most likely mistake is choosing the step that sounds most responsible. You had to ask what is done when it ends."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. An agent presents this step for a photo exhibition: “3. I prepare the invitations, send them and check that everything is fine”. There is a list of 60 guests and a note with the date, the time and the address. Rewrite it so that it can be reviewed.",
+      "respuesta_modelo": "3. I write the text of the invitation with the date, the time and the address copied from the note. It leaves a draft. 4. I put together the mailing list from the guest list. It leaves 60 lines. 5. Check: a person compares the draft with the note, and the lines with the guest list. 6. With their yes, I send the 60. It cannot be undone.",
+      "explicacion": "There were three actions on one line, and the check came after sending. Your version works if each step leaves something to look at, if it says where the information comes from and if the comparison goes before the sending. If you joined the text and the list in a single step, that works too: both can be undone and they are looked at together. The most common mistake is splitting the step in three and leaving “I check that everything is fine” just as it was."
+    }
+  }
+}

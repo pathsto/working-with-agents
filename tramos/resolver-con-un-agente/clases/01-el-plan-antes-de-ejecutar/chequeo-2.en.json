@@ -1,0 +1,28 @@
+{
+  "original": "9dd8fa0699f3",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The choirs’ case, the row for the notes notebook. Which step takes care of it and what did you change?",
+      "opciones": [
+        "None. I add one at the beginning, in my name: I copy the notebook’s changes into the spreadsheet before it is read",
+        "None, and there is no need: if the agent is missing something it needs to set the times, it will ask me",
+        "None. I add one at the end: with the programme printed and published, I compare it with the notebook"
+      ],
+      "explicacion": "The agent does not know that the notebook exists. The spreadsheet has a time for each choir, so it does not notice that anything is missing and has nothing to ask. That is the most likely mistake: trusting that what is missing will be noticed. The step at the end finds the problem, but with the 300 programmes paid for. If you noted that you ask Elsa to do it, or that you dictate the changes to the agent before the timetable, that works too."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. An agent presents the plan for translating a museum’s leaflet. You reviewed it: each step leaves something that can be looked at, each condition and each source has its step, and there is a check before printing that says what is compared. A colleague says: “Add two more reviews and an analysis step, so it’s more complete”. What do you do?",
+      "opciones": [
+        "I ask the agent to improve the plan and use the new version: something we missed can always turn up",
+        "I add the two reviews: at worst they find nothing, and reviewing more than needed does no harm",
+        "I leave it as it is, and ask her which condition or which source was left uncovered"
+      ],
+      "explicacion": "Each change names what asks for it. If she finds a condition without a step, it is added; if not, the plan is ready. Reviewing more than needed does have a cost: it is your minutes, and without saying what is compared, those reviews do not find anything in particular. The first option sounds open-minded, but it swaps a plan you have already gone through for one you would have to go through again. The most likely mistake is believing that a review that changes nothing was no use."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A pottery workshop hands an agent the posts for its pieces. Conditions: (a) each post has a photo, a price and measurements in centimetres; (b) no piece that has already been sold appears; (c) they are left as drafts. Sources: the spreadsheet of pieces, with price and measurements; the photo folder; and the sales notebook, on paper. The plan: 1. I read the spreadsheet and note the name and price of each piece. 2. I look for the photo of each one in the folder. 3. I write the posts. 4. I leave them as drafts. What is missing and how would you add it?",
+      "respuesta_modelo": "Two things are missing. The measurements, from condition (a): step 1 notes name and price, and nothing else. It is fixed right there: “name, price and measurements in centimetres”. And the pieces already sold, from condition (b): no step looks at the notebook, and the agent does not see it. I add a step of mine at the beginning: I mark in the spreadsheet the pieces sold according to the notebook. And in step 1 I add that it leaves out the marked ones. (c) is covered by step 4.",
+      "explicacion": "You see the measurements by comparing step 1 with the condition. You see the sold pieces by asking who looks at the notebook. The most common mistake is finding only one and taking the job as finished. The other is adding “check that there are no sold pieces” as a step for the agent: it cannot do that without the notebook. If you also put in a check of the drafts before publishing them, that is fine, although publishing is not part of this request."
+    }
+  }
+}
