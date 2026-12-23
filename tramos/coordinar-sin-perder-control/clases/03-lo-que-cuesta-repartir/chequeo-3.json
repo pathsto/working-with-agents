@@ -15,7 +15,7 @@
     {
       "id": "c3-2",
       "tipo": "opcion",
-      "enunciado": "Caso de la muestra, las fotos. Uno solo: 40 minutos tuyos y 90 de espera. Tres: 55 minutos tuyos sin juntar y 30 de espera. Juntar lleva 5 o 60, según si las mismas personas aparecen en varias cajas. Los topes son 120 de tu tiempo y 120 de reloj. ¿Qué hacés?",
+      "enunciado": "Caso de la muestra, las fotos. Uno solo: 40 minutos tuyos y 90 de espera. Tres: 55 minutos tuyos sin juntar y 30 de espera. Juntar lleva 5 o 60, según si las mismas personas aparecen en varias cajas. Los topes son 120 de tu tiempo y 120 de reloj. No podés adelantar nada mientras esperás. ¿Qué hacés?",
       "opciones": [
         "Le pregunto a Nelly si hay gente repetida entre las cajas: con 5 entra y con 60 no",
         "Pongo 30 minutos para juntar, que está en el medio: da 115 de reloj, así que reparto",

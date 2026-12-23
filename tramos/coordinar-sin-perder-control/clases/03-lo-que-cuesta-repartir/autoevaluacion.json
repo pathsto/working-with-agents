@@ -15,7 +15,7 @@
     {
       "id": "final-2",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio, con números inventados. A las 9 llegan 48 recetas de un concurso, en tres idiomas: 30 en portugués, 12 en inglés y 6 en italiano. El jurado las necesita traducidas a las 12. Un agente tarda 5 minutos por receta. Uno solo te pide 50 minutos. Tres, uno por idioma, te piden 75. Tenés 100 minutos. Cuatro, con las de portugués divididas en dos, te piden 85. ¿Qué elegís?",
+      "enunciado": "Caso propio y ficticio, con números inventados. A las 9 llegan 48 recetas de un concurso, en tres idiomas: 30 en portugués, 12 en inglés y 6 en italiano. El jurado las necesita traducidas a las 12. Un agente tarda 5 minutos por receta. Uno solo te pide 50 minutos. Tres, uno por idioma, te piden 75. Tenés 100 minutos. Cuatro, con las de portugués divididas en dos, te piden 85. No podés adelantar nada mientras esperás. ¿Qué elegís?",
       "opciones": [
         "Uno por idioma: 80 minutos de espera más 75 míos, 155 en total, y es el que usa menos agentes",
         "Uno solo: me pide menos trabajo que los otros dos, y así todas las traducciones salen parejas",
@@ -46,7 +46,7 @@
     {
       "id": "final-5",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Tres agentes preparan los avisos de un consultorio de kinesiología: uno, los cambios de horario; otro, las renovaciones; otro, los feriados. Pasarles la información que cada uno necesita te lleva 15 minutos. Alguien propone darles a los tres la planilla completa de pacientes, con teléfonos y diagnósticos, «y te ahorrás ese paso». ¿Qué hacés?",
+      "enunciado": "Caso propio y ficticio, con números inventados. Tres agentes preparan los avisos de un consultorio de kinesiología: uno, los cambios de horario; otro, las renovaciones; otro, los feriados. Pasarles la información que cada uno necesita te lleva 15 minutos. Alguien propone darles a los tres la planilla completa de pacientes, con teléfonos y diagnósticos, «y te ahorrás ese paso». ¿Qué hacés?",
       "opciones": [
         "Acepto y escribo en lo común que no usen los diagnósticos, así ahorro los 15 minutos sin riesgo",
         "Le paso a cada uno solo los datos que usa su parte, y dejo los 15 minutos en la cuenta",

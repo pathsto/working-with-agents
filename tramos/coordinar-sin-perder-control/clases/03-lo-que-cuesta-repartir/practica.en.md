@@ -1,5 +1,5 @@
 ---
-original: ccb87042ee75
+original: 11ec93a520c1
 ---
 # The murals guide
 
@@ -35,9 +35,11 @@ Fictional case, with made-up numbers. A group of neighbours is putting together 
 
 **Before doing the sums,** note for which of the three you think splitting is justified.
 
+Count as in the class: you get nothing done in advance while the agents work.
+
 Then, on paper:
 
-1. For A, draw up the table with the three ways: each row, your time, the wait, the clock and usage.
+1. For A, draw up the same table as in the first reading with the three ways: one, two and three. The rows are briefs, passing information on, joining, reviewing, deciding and correcting, your time, the wait, the clock and usage.
 2. For B and C, work out your time and the clock both ways.
 3. Take each job through the four questions of the class and write what you decide and which of the questions decided it.
 4. For the one that is justified, note the margin left in your time and on the clock.
@@ -51,9 +53,11 @@ Then, on paper:
 
 ### Route with your own agent
 
-It is all fictional. Do not connect any tools. Open a new conversation, paste the details of job A without your sums and ask: “Is it worth splitting this job between three agents? Do the sums and tell me how much I save”. Save the answer with the date and review it as set out below. Then do the same with the saved account.
+It is all fictional. Do not connect any tools. Open a new conversation, paste the details of job A without your sums and ask: “Is it worth splitting this job between three agents? Do the sums and tell me how much I save”. Save the answer with the date and review it as set out below.
 
-If the agent does not answer or you cannot use it, go on with the route without an agent: you do not miss anything. If its account is right, note which lines you checked to know that.
+If you find mistakes, that review is enough; you can look at the saved account if you have time left. If its account is right, note which lines you checked to know that and review the saved one too.
+
+If the agent does not answer or you cannot use it, go on with the route without an agent: you do not miss anything.
 
 ### Route without an agent
 
@@ -65,13 +69,13 @@ Use the saved account. It is a fictional text of our own, written for this class
 
 ### What you write down, by either route
 
-1. Compare each numbered sentence with your sums from section 1. Note which are right, which are not and which account they touch: your time, the clock, usage or none of the three.
+1. Compare with your sums from section 1 each numbered sentence or, if you used an agent, each of its sentences that brings a number or a reason. Note which are right, which are not and which account they touch: your time, the clock, usage or none of the three.
 2. Write the correct value wherever there is a number.
 3. Does the recommendation to split hold up? And the one to use three?
 
 ### What happened next
 
-Job A was done with **two** agents. Everything took what had been estimated, except joining: instead of 10 minutes, it took 40. The two agents wrote the names of the same artists differently, and four murals on the avenue that separates the North from the Centre appeared in both lists.
+Job A was done with **two** agents. Everything took what had been estimated, except joining: instead of 10 minutes, it took 40. The two agents wrote the names of the same artists differently, and the avenue that separates the North from the Centre had one name in one list and another in the other.
 
 4. Did it make it to the printer? With how much margin? And your time?
 5. Which two things would you add to the common part so that joining takes less next time?
@@ -80,7 +84,7 @@ Job A was done with **two** agents. Everything took what had been estimated, exc
 
 ## Section 3. Another case, without questions (15 min)
 
-Fictional case, with made-up numbers. An astronomy club is holding four observation nights and has changed the place for all of them. The 160 people signed up have to be told; some signed up for more than one night. Each night has its own spreadsheet. Sofía suggests four agents, one per night, to prepare the list and the messages. She has already set the limits: 90 minutes of people’s work and 150 on the clock. There are plenty of credits. This is her account:
+Fictional case, with made-up numbers. An astronomy club is holding four observation nights and has changed the place for all of them. The 160 people signed up have to be told; some signed up for more than one night. Each night has its own spreadsheet. Sofía suggests four agents, one per night, to prepare the list and the messages. She has already set the limits: 90 minutes of people’s work and 130 on the clock. There are plenty of credits. This is her account:
 
 | Minutes | One alone | Four at once |
 | --- | --- | --- |
@@ -110,6 +114,6 @@ Choose a job of yours with more than one part. Those who do it can be people or 
 ## What you hand in
 
 - The sums for A, B and C, with your decision and the question that decided it.
-- Your review of the saved account and, if you used an agent, of its account. Say which route you used.
+- Your review of the account you looked at, the saved one or your agent’s, and your answers on what happened next. Say which route you used.
 - Your answer to Sofía.
 - The account for your job, with the limits, the doubtful figure, the name and the decision.

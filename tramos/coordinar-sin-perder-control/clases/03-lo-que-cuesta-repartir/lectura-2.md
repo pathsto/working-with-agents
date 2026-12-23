@@ -12,7 +12,7 @@ Cuatro preguntas, en orden:
 
 1. **¿Se puede repartir?** Es la prueba de la clase 1: ¿podés escribir el encargo de cada parte sin saber qué van a devolver las otras? Si no, no se reparte así, aunque los números den bien.
 2. **¿Quién mira el conjunto y decide?** Una persona, con nombre, y con sus minutos dentro de la cuenta. Este punto se ve en el bloque que viene.
-3. **¿Uno solo entra en los tres topes?** Si entra, lo hace uno solo.
+3. **¿Uno solo entra en los tres topes?** Si entra, lo hace uno solo, salvo que ya hayas comprobado que repartido sale mejor y esa mejora te haga falta.
 4. **¿El reparto entra en los tres?** Si entra, se justifica. Si hay más de una manera de repartir que entra, elegí la que usa menos agentes. Si ninguna entra, no lo fuerces: pedí más plazo, achicá el trabajo o conseguí más de lo que falta.
 
 La tercera pregunta va antes que la cuarta a propósito. Repartir agrega trabajo y lugares donde algo se puede perder. Necesita una razón, y «también entra» no lo es. Si te gustaría tenerlo antes, bajá el tope del reloj antes de contar.
@@ -26,6 +26,8 @@ La tercera pregunta va antes que la cuarta a propósito. Repartir agrega trabajo
 | **El uso** | 100 | 43, entra | 52, entra |
 
 Se puede repartir. El conjunto lo mirás vos. Uno solo no llega a la imprenta y cuatro sí. **Se justifica**, y sabés por qué: por el reloj.
+
+La cuenta supone que no adelantás nada mientras los agentes leen. Acá no cambia la decisión: si revisaras cada hecho a medida que sale, uno solo igual tardaría unos 326 minutos (15 + 300 + 1 del último hecho + 10).
 
 Mirá también el **margen**, que es lo que sobra hasta el tope. En el reloj son 25 minutos. Si juntar lleva 45 en vez de 20, llegás justo. Si lleva una hora, no llegás. Con un margen chico, conviene mirar antes el dato del que menos seguro estás.
 

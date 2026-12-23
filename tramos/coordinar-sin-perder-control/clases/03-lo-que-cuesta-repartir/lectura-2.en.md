@@ -1,5 +1,5 @@
 ---
-original: 2c886a891681
+original: cbdbecbde079
 ---
 # Is it justified?
 
@@ -15,7 +15,7 @@ Four questions, in order:
 
 1. **Can it be split?** This is the test from class 1: can you write the brief for each part without knowing what the others will return? If not, it is not split that way, even if the numbers work out.
 2. **Who looks at the whole and decides?** One person, with a name, and with their minutes included in the account. This point is covered in the next block.
-3. **Does one alone fit within the three limits?** If it does, one alone does it.
+3. **Does one alone fit within the three limits?** If it does, one alone does it, unless you have already checked that it turns out better when split and you need that improvement.
 4. **Does the split fit within all three?** If it does, it is justified. If more than one way of splitting fits, choose the one that uses fewest agents. If none fits, do not force it: ask for more time, make the work smaller or get more of what is short.
 
 The third question comes before the fourth on purpose. Splitting adds work and places where something can get lost. It needs a reason, and “it also fits” is not one. If you would like to have it sooner, lower the clock limit before you count.
@@ -29,6 +29,8 @@ The third question comes before the fourth on purpose. Splitting adds work and p
 | **Usage** | 100 | 43, fits | 52, fits |
 
 It can be split. You look at the whole. One alone does not make it to the printer and four do. **It is justified**, and you know why: because of the clock.
+
+The sums assume that you get nothing done in advance while the agents read. Here it does not change the decision: if you reviewed each event as it came out, one alone would still take about 326 minutes (15 + 300 + 1 for the last event + 10).
 
 Look at the **margin** too, which is what is left before the limit. On the clock it is 25 minutes. If joining takes 45 instead of 20, you just make it. If it takes an hour, you do not. With a small margin, it is worth looking first at the figure you are least sure of.
 

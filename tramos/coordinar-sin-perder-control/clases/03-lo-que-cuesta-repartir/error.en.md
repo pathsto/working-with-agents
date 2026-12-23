@@ -1,5 +1,5 @@
 ---
-original: 0b11b990f81a
+original: a167670ce706
 ---
 # The notes for the next exhibition
 
@@ -19,6 +19,8 @@ Fictional case, with the firefighters’ details used throughout the class. Made
 | The wait | 300 | 75 | 8 | 3 |
 | **The clock** | **385** | **215** | **38** | **69** |
 | **Usage** | **43** | **52** | **5** | **8** |
+
+The sums are done as in the class: you get nothing done in advance while the agents work.
 
 A colleague wrote these notes for next time and presented them with confidence. **Three of the statements are wrong.**
 

@@ -13,7 +13,7 @@ Qué la refuta: la autobomba nueva está en la tabla 1, con el boletín 79, y en
 Cómo la escribiría: «Cuando las cuatro tablas coinciden con sus boletines, alguien las mira juntas, decide lo que no encaja y recién ahí se imprime».
 
 **8. «Igual llegaríamos».** Trabajar a la vez no reparte la demora: se espera al más lento.
-Qué la refuta: la espera pasa de 75 a 120. El reloj da 140 + 120 = 260, y el tope es 240. Con el promedio de los cuatro, unos 86 minutos, la cuenta daría 226 y parecería que entra.
+Qué la refuta: la espera pasa de 75 a 120. El reloj da 140 + 120 = 260, y el tope es 240. Con el promedio de los cuatro, unos 86 minutos, la cuenta daría 226 y parecería que entra. Si revisaras mientras los agentes leen, podrías llegar; la nota no dice eso, y las cuentas de la consigna no adelantan nada.
 Cómo la escribiría: «Si un archivo lleva 120 minutos, no llegamos: hay que partir ese archivo, conseguir más plazo o ajustar otra cosa».
 
 ## Las cinco correctas, y qué las respalda

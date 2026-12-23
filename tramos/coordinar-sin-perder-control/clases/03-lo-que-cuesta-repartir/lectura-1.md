@@ -26,7 +26,7 @@ En el tramo Elegir qué delegar está [la cuenta de delegar en uno](https://path
 | **Más encargos** | Uno por parte, además de lo común | Qué cuenta como «hecho», para los cuatro, y qué archivo le toca a cada uno |
 | **Pasar información** | Lo que uno sabe y otro necesita | El archivo 1 explica qué era «el galpón». El 2 lo nombra sin explicarlo |
 | **Juntar** | Unir las partes y hacer que hablen igual | Una tabla dice «autobomba» y otra «camión 1» |
-| **Revisar** | Cada parte y también el conjunto | Los 60 hechos contra su boletín, y las cuatro tablas juntas |
+| **Mirar el conjunto** | Las partes juntas. Revisar cada una contra su fuente ya hacía falta con uno solo | Las cuatro tablas juntas |
 | **Decidir** | Elegir cuando dos partes no encajan | Dos tablas ponen el mismo hecho en años distintos |
 
 Alguien hace ese trabajo. Si lo hace un agente que coordina, gasta uso y también hay que mirarlo. Lo demás lo hacés vos.
@@ -36,10 +36,10 @@ Alguien hace ese trabajo. Si lo hace un agente que coordina, gasta uso y tambié
 «Cuesta más» o «es más rápido» no dice qué se está contando. Son tres cuentas distintas:
 
 - **Tu tiempo.** Los minutos en que una persona trabaja: encargar, pasar información, juntar, revisar y decidir.
-- **El reloj.** Lo que pasa desde que empezás hasta que podés usar el resultado. Es tu tiempo **más la espera**. Si varios agentes trabajan a la vez, la espera es la del **más lento**. No es la suma ni el promedio.
+- **El reloj.** Lo que pasa desde que empezás hasta que podés usar el resultado. Es tu tiempo **más la espera**. Si varios agentes trabajan a la vez, la espera es la del **más lento**. No es la suma ni el promedio. Si varias personas trabajan a la vez, pasa lo mismo: en el trabajo se suman todas, y en el reloj cuenta la que más tarda.
 - **El uso.** Lo que gastan los agentes. Según la herramienta se cuenta en mensajes, en tokens (los pedacitos de texto que lee y escribe un modelo) o en créditos. Acá trabajan todos, así que **se suma todo**.
 
-Para no quedarnos cortos, contamos como si no adelantaras nada mientras los agentes trabajan. Si adelantás algo, llegás antes.
+Para no quedarnos cortos, contamos como si no adelantaras nada mientras los agentes trabajan. Si adelantás algo, llegás antes, y a veces eso cambia la decisión: ahí hay que rehacer la cuenta.
 
 ## La cronología, resuelta
 

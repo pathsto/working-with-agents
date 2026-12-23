@@ -1,5 +1,5 @@
 {
-  "original": "a3a86504377a",
+  "original": "45ca6461a217",
   "preguntas": {
     "c3-1": {
       "enunciado": "The exhibition case, the eight. What do you answer your colleague?",
@@ -11,7 +11,7 @@
       "explicacion": "Your time is 55 + 20 + 40 + 60 + 20 = 195, and the limit is 180. The clock comes to 195 + 38 = 233: it fits, and it is 18 minutes more than with four. The wait dropped by half and your part went up by more than that. The first option looks at two true figures and leaves out your time. The second reaches the same decision with a reason that does not hold up: they use 64 credits and there are 100, and eight is not always too many. If you wrote no because of the credits, look again at which limit is exceeded."
     },
     "c3-2": {
-      "enunciado": "The exhibition case, the photos. One alone: 40 minutes of yours and 90 of waiting. Three: 55 minutes of yours without joining and 30 of waiting. Joining takes 5 or 60, depending on whether the same people appear in several boxes. The limits are 120 of your time and 120 on the clock. What do you do?",
+      "enunciado": "The exhibition case, the photos. One alone: 40 minutes of yours and 90 of waiting. Three: 55 minutes of yours without joining and 30 of waiting. Joining takes 5 or 60, depending on whether the same people appear in several boxes. The limits are 120 of your time and 120 on the clock. You cannot get anything done in advance while you wait. What do you do?",
       "opciones": [
         "I ask Nelly whether there are people repeated across the boxes: with 5 it fits and with 60 it does not",
         "I put 30 minutes for joining, which is in the middle: it comes to 115 on the clock, so I split",

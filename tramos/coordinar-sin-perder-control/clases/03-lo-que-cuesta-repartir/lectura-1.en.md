@@ -1,5 +1,5 @@
 ---
-original: 6cd0d54fb743
+original: 09a1d99c36ee
 ---
 # Three accounts, not one
 
@@ -29,7 +29,7 @@ The Choosing what to delegate stage has [the account of delegating to one](https
 | **More briefs** | One per part, on top of what is common to all | What counts as an “event”, for all four, and which file each one gets |
 | **Passing information on** | What one knows and another needs | File 1 explains what “the shed” was. File 2 mentions it without explaining it |
 | **Joining** | Putting the parts together and making them speak the same way | One table says “fire engine” and another “truck 1” |
-| **Reviewing** | Each part and also the whole | The 60 events against their bulletin, and the four tables together |
+| **Looking at the whole** | The parts together. Reviewing each one against its source was already needed with one alone | The four tables together |
 | **Deciding** | Choosing when two parts do not fit together | Two tables put the same event in different years |
 
 Someone does that work. If a coordinating agent does it, it adds to the usage and also has to be looked at. The rest is done by you.
@@ -39,10 +39,10 @@ Someone does that work. If a coordinating agent does it, it adds to the usage an
 “It costs more” or “it is faster” does not say what is being counted. There are three different accounts:
 
 - **Your time.** The minutes in which a person works: briefing, passing information on, joining, reviewing and deciding.
-- **The clock.** What goes by from when you start until you can use the result. It is your time **plus the wait**. If several agents work at the same time, the wait is that of the **slowest one**. It is not the sum or the average.
+- **The clock.** What goes by from when you start until you can use the result. It is your time **plus the wait**. If several agents work at the same time, the wait is that of the **slowest one**. It is not the sum or the average. If several people work at the same time, the same applies: all of them are added up in the work, and on the clock the one who takes longest counts.
 - **Usage.** What the agents consume. Depending on the tool it is counted in messages, in tokens (the small pieces of text a model reads and writes) or in credits. Here all of them work, so **everything is added up**.
 
-To avoid falling short, we count as if you got nothing done in advance while the agents work. If you do get something done, you finish earlier.
+To avoid falling short, we count as if you got nothing done in advance while the agents work. If you do get something done, you finish earlier, and sometimes that changes the decision: then the sums have to be redone.
 
 ## The timeline, solved
 

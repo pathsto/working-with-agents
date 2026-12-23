@@ -32,9 +32,11 @@ Caso propio y ficticio, con números inventados. Un grupo de vecinos arma una gu
 
 **Antes de calcular,** anotá para cuál de los tres te parece que se justifica repartir.
 
+Contá como en la clase: no adelantás nada mientras los agentes trabajan.
+
 Después, en un papel:
 
-1. Para A, armá la tabla con las tres maneras: cada fila, tu tiempo, la espera, el reloj y el uso.
+1. Para A, armá la misma tabla de la primera lectura con las tres maneras: uno, dos y tres. Las filas son encargos, pasar información, juntar, revisar, decidir y corregir, tu tiempo, la espera, el reloj y el uso.
 2. Para B y C, sacá tu tiempo y el reloj de las dos maneras.
 3. Pasá cada trabajo por las cuatro preguntas de la clase y escribí qué decidís y cuál de las preguntas lo decidió.
 4. En el que se justifica, anotá el margen que queda en tu tiempo y en el reloj.
@@ -48,9 +50,11 @@ Después, en un papel:
 
 ### Vía con agente propio
 
-Todo es ficticio. No conectes ninguna herramienta. Abrí una conversación nueva, pegá los datos del trabajo A sin tu cuenta y pedí: «¿Conviene repartir este trabajo entre tres agentes? Hacé la cuenta y decime cuánto ahorro». Guardá la respuesta con la fecha y revisala como se indica abajo. Después hacé lo mismo con la cuenta guardada.
+Todo es ficticio. No conectes ninguna herramienta. Abrí una conversación nueva, pegá los datos del trabajo A sin tu cuenta y pedí: «¿Conviene repartir este trabajo entre tres agentes? Hacé la cuenta y decime cuánto ahorro». Guardá la respuesta con la fecha y revisala como se indica abajo.
 
-Si el agente no contesta o no lo podés usar, seguí con la vía sin agente: no perdés nada. Si su cuenta está bien, anotá qué líneas comprobaste para saberlo.
+Si encontrás errores, con esa revisión alcanza; la cuenta guardada podés mirarla si te queda tiempo. Si su cuenta está bien, anotá qué líneas comprobaste para saberlo y revisá también la guardada.
+
+Si el agente no contesta o no lo podés usar, seguí con la vía sin agente: no perdés nada.
 
 ### Vía sin agente
 
@@ -62,13 +66,13 @@ Usá la cuenta guardada. Es un texto propio y ficticio, escrito para esta clase 
 
 ### Lo que anotás, por cualquiera de las dos vías
 
-1. Compará cada frase numerada con tu cuenta del tramo 1. Anotá cuáles están bien, cuáles no y qué cuenta tocan: tu tiempo, el reloj, el uso o ninguna de las tres.
+1. Compará con tu cuenta del tramo 1 cada frase numerada o, si usaste un agente, cada frase suya que traiga un número o una razón. Anotá cuáles están bien, cuáles no y qué cuenta tocan: tu tiempo, el reloj, el uso o ninguna de las tres.
 2. Escribí el valor correcto donde haya un número.
 3. ¿La recomendación de repartir se sostiene? ¿Y la de usar tres?
 
 ### Lo que pasó después
 
-El trabajo A se hizo con **dos** agentes. Todo llevó lo que se había estimado, salvo juntar: en vez de 10 minutos, llevó 40. Los dos agentes escribieron distinto el nombre de los mismos artistas, y cuatro murales de la avenida que separa el Norte del Centro aparecieron en las dos listas.
+El trabajo A se hizo con **dos** agentes. Todo llevó lo que se había estimado, salvo juntar: en vez de 10 minutos, llevó 40. Los dos agentes escribieron distinto el nombre de los mismos artistas, y la avenida que separa el Norte del Centro aparecía con un nombre en una lista y con otro en la otra.
 
 4. ¿Se llegó a la imprenta? ¿Con cuánto margen? ¿Y tu tiempo?
 5. ¿Qué dos cosas agregarías a lo común para que la próxima vez juntar lleve menos?
@@ -77,7 +81,7 @@ El trabajo A se hizo con **dos** agentes. Todo llevó lo que se había estimado,
 
 ## Tramo 3. Otro caso, sin preguntas (15 min)
 
-Caso propio y ficticio, con números inventados. Un club de astronomía hace cuatro noches de observación y cambió el lugar de todas. Hay que avisarles a las 160 personas anotadas; algunas se anotaron en más de una noche. Cada noche tiene su planilla. Sofía propone cuatro agentes, uno por noche, que preparen la lista y los mensajes. Ya puso los topes: 90 minutos de trabajo de las personas y 150 de reloj. Los créditos sobran. Esta es su cuenta:
+Caso propio y ficticio, con números inventados. Un club de astronomía hace cuatro noches de observación y cambió el lugar de todas. Hay que avisarles a las 160 personas anotadas; algunas se anotaron en más de una noche. Cada noche tiene su planilla. Sofía propone cuatro agentes, uno por noche, que preparen la lista y los mensajes. Ya puso los topes: 90 minutos de trabajo de las personas y 130 de reloj. Los créditos sobran. Esta es su cuenta:
 
 | Minutos | Uno solo | Cuatro a la vez |
 | --- | --- | --- |
@@ -107,6 +111,6 @@ Elegí un trabajo tuyo con más de una parte. Quienes lo hacen pueden ser person
 ## Qué entregás
 
 - Las cuentas de A, B y C, con tu decisión y la pregunta que la decidió.
-- Tu revisión de la cuenta guardada y, si usaste un agente, de la suya. Decí qué vía usaste.
+- Tu revisión de la cuenta que miraste, la guardada o la de tu agente, y tus respuestas sobre lo que pasó después. Decí qué vía usaste.
 - Tu respuesta a Sofía.
 - La cuenta de tu trabajo, con los topes, el dato dudoso, el nombre y la decisión.

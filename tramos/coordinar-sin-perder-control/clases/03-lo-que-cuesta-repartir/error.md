@@ -17,6 +17,8 @@ Caso propio y ficticio, con los datos de los bomberos de toda la clase. Números
 | **El reloj** | **385** | **215** | **38** | **69** |
 | **El uso** | **43** | **52** | **5** | **8** |
 
+Las cuentas se hacen como en la clase: no adelantás nada mientras los agentes trabajan.
+
 Un compañero escribió estas notas para la próxima vez y las presentó con seguridad. **Tiene tres afirmaciones equivocadas.**
 
 1. Con la cronología repartida entre cuatro, la imprenta la recibe antes y vos trabajás más que con uno solo.

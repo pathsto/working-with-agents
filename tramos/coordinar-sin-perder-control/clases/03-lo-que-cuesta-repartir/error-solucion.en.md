@@ -1,5 +1,5 @@
 ---
-original: c4e98e6a41e4
+original: c7924f40b369
 ---
 # The notes for the next exhibition: solution
 
@@ -16,7 +16,7 @@ What refutes it: the new fire engine is in table 1, with bulletin 79, and in tab
 How I would write it: “When the four tables match their bulletins, someone looks at them together, decides on what does not fit together and only then is it printed”.
 
 **8. “We would still make it”.** Working at the same time does not share out the delay: you wait for the slowest.
-What refutes it: the wait goes from 75 to 120. The clock comes to 140 + 120 = 260, and the limit is 240. With the average of the four, about 86 minutes, the sum would give 226 and it would seem to fit.
+What refutes it: the wait goes from 75 to 120. The clock comes to 140 + 120 = 260, and the limit is 240. With the average of the four, about 86 minutes, the sum would give 226 and it would seem to fit. If you reviewed while the agents read, you might make it; the note does not say that, and the sums in the instructions get nothing done in advance.
 How I would write it: “If one file takes 120 minutes, we do not make it: we have to divide that file, get more time or adjust something else”.
 
 ## The five correct ones, and what supports them

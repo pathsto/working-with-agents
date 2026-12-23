@@ -1,5 +1,5 @@
 {
-  "original": "34edd17ac217",
+  "original": "ae7984cf613a",
   "preguntas": {
     "c2-1": {
       "enunciado": "The exhibition case, the leaflet. The limits are 90 minutes of yours, 120 on the clock and 48 credits. What did you decide?",
@@ -11,16 +11,16 @@
       "explicacion": "The sums come to 30 and 38 with one alone, and 66 and 69 with four. Both ways fit, and the third question ends there: if one alone fits, one alone does it. Everything the first option says is true, and it skips that question. Besides, with four you wait less and the leaflet is ready half an hour later, because of the briefs and the joining. The last one confuses being able to split with needing to. That it paid off for the timeline says nothing about the leaflet: there, one alone did not make it."
     },
     "c2-2": {
-      "enunciado": "The exhibition case, the timeline. Someone suggests two agents, with two files each. Your time would be 110 minutes: 25 for briefs, 5 for passing information on, 10 for joining, 60 for reviewing and 10 for deciding. Each file still takes 75 minutes. The limits are 180, 240 and 100 credits. What do you answer?",
+      "enunciado": "The exhibition case, the timeline. Someone suggests two agents, with two files each. Your time would be 110 minutes: 25 for briefs, 5 for passing information on, 10 for joining, 60 for reviewing and 10 for deciding. Each file still takes 75 minutes. The limits are 180, 240 and 100 credits. You get nothing done in advance while they read. What do you answer?",
       "opciones": [
         "No: each one reads two files, that is 150 of waiting, and the clock comes to 260",
         "Yes: it uses fewer agents than the split in four, and it asks me for less work",
         "Yes: the wait is 75 minutes, because the two work at the same time"
       ],
-      "explicacion": "Two agents work at the same time, and each one reads its two files one after the other: 75 + 75 = 150. With your 110 minutes, the clock comes to 260 and the limit is 240. The second option has the best argument: it is true that it uses fewer agents and asks you for less. But that preference is used between splits that fit, and this one does not. The third is missing each one’s second file. If you suggested getting some of the reviewing done while they read to gain those 20 minutes, it is a good idea: describe it as what it is, a change in the way of working, and redo the sums."
+      "explicacion": "Two agents work at the same time, and each one reads its two files one after the other: 75 + 75 = 150. With your 110 minutes, the clock comes to 260 and the limit is 240. The second option has the best argument: it is true that it uses fewer agents and asks you for less. But that preference is used between splits that fit, and this one does not. The third is missing each one’s second file. If you thought of reviewing while they read, it is a good idea and it changes the answer: the clock would drop to about 200 minutes and two agents would fit. It is another way of working: it has to be said and the sums redone."
     },
     "c2-3": {
-      "enunciado": "Fictional case, with made-up numbers. A hiking group needs the entries for 30 trails at 18:00. It is 16:20, so there are 100 minutes left on the clock, and you have 60 of your time. One alone: 50 minutes of yours and 90 of waiting. Three at once, with 10 trails each: 85 minutes of yours and 30 of waiting. Each entry can be done separately. What do you decide? Show the sums.",
+      "enunciado": "Fictional case, with made-up numbers. A hiking group needs the entries for 30 trails at 18:00. It is 16:20, so there are 100 minutes left on the clock, and you have 60 of your time. One alone: 50 minutes of yours and 90 of waiting. Three at once, with 10 trails each: 85 minutes of yours and 30 of waiting. Each entry can be done separately. The entries all arrive together at the end, so you cannot get anything done in advance while you wait. What do you decide? Show the sums.",
       "respuesta_modelo": "One alone: 50 minutes of mine, fits; clock, 50 + 90 = 140, does not fit. Three: 85 minutes of mine, does not fit; clock, 85 + 30 = 115, does not fit either. Neither of the two fits, so I do not choose the less bad one. I change something. For example, I do only the trails that will be used first and leave the rest for another day, or I ask whether the entries can wait until tomorrow. With the new work or the new deadline, I do the sums again.",
       "explicacion": "The most common mistake is to go for three because it is closer on the clock. It goes over anyway, and it also goes over your time. In practice that is paid for by reviewing in a hurry, which is just where mistakes get through. Splitting is one way to fit a job to what you have, and it is not the only one: you can also make the work smaller or move the deadline. If you suggested adding another person to do part of your minutes, that works, as long as a single one looks at the whole."
     }

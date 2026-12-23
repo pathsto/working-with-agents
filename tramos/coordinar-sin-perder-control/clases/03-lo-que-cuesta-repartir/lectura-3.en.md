@@ -1,5 +1,5 @@
 ---
-original: de4ed91d3683
+original: ccd254259a3c
 ---
 # What does not show up in minutes
 
@@ -11,7 +11,7 @@ The four tables of the timeline came back, and each row matches its bulletin. Tw
 >
 > **Table 2.** 1967. The new fire engine. Bulletin 86.
 
-Bulletin 79 says: “The new fire engine arrives next year”. Bulletin 86 says: “The new fire engine has arrived”. Nobody made anything up. The one that read file 1 could not know that it was delayed, and the one that read file 2 could not know that it was already in another table. If someone reviews each table separately, all four pass, and the exhibition has two new fire engines.
+Bulletin 79 says: “The new fire engine arrives this year”. Bulletin 86 says: “The new fire engine has arrived”. Nobody made anything up. The one that read file 1 could not know that it was delayed, and the one that read file 2 could not know that it was already in another table. If someone reviews each table separately, all four pass, and the exhibition has two new fire engines.
 
 With one alone it can happen too: having read the four files does not guarantee that it will notice. What changes is that, when you split, **none of them read them all**. Seeing the whole becomes a job that someone has to do, and it takes minutes. In our account they are under “joining” and “deciding”. If someone shows you an account with zero in those two rows, the work did not disappear: they did not write it down.
 
@@ -44,9 +44,9 @@ Sometimes the account depends on something you do not know. Do not put in a numb
 
 ## To take away
 
-- Splitting adds briefs, information to pass on, parts to join, more to review and more to decide.
+- Splitting adds briefs, information to pass on, parts to join, a whole to look at and more to decide.
 - There are three accounts: your time, the clock and usage. Working at the same time shortens the wait, and can add work for you.
-- First the limits, then the sums. If one alone fits, one alone does it. Splitting is justified when one alone does not fit and the split does.
+- First the limits, then the sums. If one alone fits, one alone does it. For time or usage, splitting is justified when one alone does not fit and the split does. Whether it turns out better has to be tested, and adding someone to review is decided separately.
 - One person, with a name, sees the whole and decides. If a figure that changes the decision is missing, find it out first.
 
 ## Decide it on your own
@@ -54,7 +54,7 @@ Sometimes the account depends on something you do not know. Do not put in a numb
 There are three things left for the exhibition:
 
 - **The eight.** Before starting on the timeline, your colleague suggests eight agents, with half a file each: “Twice the agents, half the time”. With eight, the briefs take 55 minutes; passing information on, 20; joining, 40; reviewing, 60, and deciding, 20. The wait is 38 and usage is 64 credits. The limits are those of the previous block: 180, 240 and 100.
-- **The photos.** The names written on the back of the photos in three boxes have to be put into a list. You have 120 minutes of your time, 120 on the clock and plenty of credits. One alone: 40 minutes of yours and 90 of waiting. Three at once, one per box: 55 minutes of yours **without counting joining**, and 30 of waiting. Joining takes 5 minutes if there are different people in each box. If the same people appear in several, with their names written in different ways, it takes 60. Nobody told you which of the two it is. Nelly sorted the boxes.
+- **The photos.** The names written on the back of the photos in three boxes have to be put into a list. You have 120 minutes of your time, 120 on the clock and plenty of credits. One alone: 40 minutes of yours and 90 of waiting. Three at once, one per box: 55 minutes of yours **without counting joining**, and 30 of waiting. Joining takes 5 minutes if there are different people in each box. If the same people appear in several, with their names written in different ways, it takes 60. Nobody told you which of the two it is. Nelly sorted the boxes. You cannot get anything done in advance while you wait.
 - **The signature.** For the timeline, your colleague suggests: “Each of the four of us reviews one table and puts their initials. With all four initials, it goes to the printer”.
 
 On paper, for each one, write what you do and why, with the sums where they are needed. With your paper ready, go on to the check: the feedback is there.

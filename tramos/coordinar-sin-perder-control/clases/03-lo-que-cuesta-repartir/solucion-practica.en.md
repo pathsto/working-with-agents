@@ -1,5 +1,5 @@
 ---
-original: 78bf3359bf36
+original: 379ee50a18ab
 ---
 # A reference solution
 
@@ -25,6 +25,8 @@ The third agent does not shorten anything. The wait is set by the North, and the
 
 If you chose three, your split fits within the limits and makes it to the printer. What can be questioned is what the third one is for. If you suggested three parts of 20 murals each, the wait drops to 60: it is a good idea, with the addresses written in each brief, and you would have to estimate how long joining takes.
 
+If you suggested that one alone does it and that you review each entry while the agent goes on with the rest, that is valid too. The clock comes to about 206 minutes (15 + 180 + 1 for the last entry + 10), it fits within the limits and it asks you for 85 minutes instead of 115. The entries have to reach you little by little and you have to be available during that time. It is another way of working: write it down and redo the sums. Under the class’s assumption, one alone does not fit.
+
 **B. The route.**
 
 | | One | Three | Limit |
@@ -35,6 +37,8 @@ If you chose three, your split fits within the limits and makes it to the printe
 The numbers for the split fit and **it is not split that way**. The first question decides it. You cannot set the time for each mural without knowing the order, or choose where to rest without knowing which way you are going. The 5 minutes for joining assume that the three parts are going to fit together, and nothing guarantees it.
 
 One alone misses the clock limit by 10 minutes. Something has to change: ask for more time or make the work smaller, for example with fewer stops. Doing it in order, first the route and then the times, is possible too; with these details it is not known whether it fits.
+
+If you suggested that one alone does it and that you review the order while it goes on with the times, that is valid too: it is 10 minutes short, and you may gain them. You would have to estimate how much you get done in advance. For the split in three nothing changes, because the first question stops it.
 
 **C. The messages.**
 
@@ -59,28 +63,30 @@ The same rule gave three answers: in A it is split, in B it cannot be and in C t
 | **6.** The same credits | No: 72 against 64, because each agent reads the common part | Usage |
 | **7.** There is no need for anyone to look at everything | No. No agent saw the three areas, and a person answers for the guide | It does not show up in minutes |
 
-**The recommendation.** Splitting holds up, and not because of what the account says: it holds up because one alone does not make it by 18:00. Using three fits within the limits and improves nothing compared with two. A conclusion that matches yours may rest on numbers that are no use. Here you can see it in sentence 3: if you tell the printer “in one hour”, you let them down.
+**The recommendation.** Splitting holds up, and not because of what the account says: it holds up because one alone, if you get nothing done in advance, does not make it by 18:00. Using three fits within the limits and improves nothing compared with two. A conclusion that matches yours may rest on numbers that are no use. Here you can see it in sentence 3: if you tell the printer “in one hour”, you let them down.
 
 **What happened next.** Joining took 30 minutes more. Your time was 115 + 30 = 145, and the clock, 205 + 30 = 235. It made it, with 5 minutes of margin in both accounts. With three agents and those same 30 extra minutes, the clock would have come to 250 and your time to 160: neither would have fitted.
 
-**What to add to the common part.** How each artist’s name is written (a list of names, or the form: first name and surname, no nicknames) and who has the murals on the avenue. It is also valid to ask each one to note the doubtful names. They are a few more minutes of briefing that save minutes when joining.
+**What to add to the common part.** How each artist’s name is written (a list of names, or the form: first name and surname, no nicknames) and which name is used for the avenue. It is also valid to ask each one to note the doubtful names. They are a few more minutes of briefing that save minutes when joining.
 
 This tells of one time in a made-up case. It does not say how long joining takes in another job.
 
 ## Section 3. Another case, without questions
 
-**Not yet.** The parts can be briefed separately, one alone does not fit on the clock (180 against 150) and the split fits within the limits. The sums are right. What is missing is the second question: nobody looks at the four lists together and nobody decides on the sending. Each one reviews their night, and anyone sends.
+**Not yet.** The parts can be briefed separately, one alone does not fit on the clock (180 against 130) and the split fits within the limits. What is missing is the second question: nobody looks at the four lists together and nobody decides on the sending. Each one reviews their night, and anyone sends.
 
 What can happen: someone signed up for two nights receives two notices, and if one has the place wrong, they receive two different places. The four lists may be well reviewed and nobody sees it. And if someone turns up at the wrong place, there is no name to reply to them.
 
 **What you would answer.** “Yes, with one change: we put a name. One person receives the four lists already reviewed, looks at who is repeated and that the place is the same for everyone, and is the one who sends them. Can it be you?”. There are two ways for it to fit within the limits:
 
 - Sofía does all of the people’s work: 80 minutes, if she has them.
-- Each one reviews their night and Sofía looks at the whole at the end. If that takes up to 10 minutes, the total is 90 and it just fits.
+- Each one reviews their night and Sofía looks at the whole at the end. If that takes up to 10 minutes, it is 90 of work and 130 on the clock: it just fits.
+
+**What if all four review at the same time?** The table counts the reviewing in turns. If they review at the same time, the 40 minutes of work are still 40, and on the clock only the person who takes longest counts. With even nights that is 10, and the clock comes to 150 with one alone and 90 with four. The decision is the same. It does not change either if they review while the agent prepares the lists: with one alone, the briefs, the wait and deciding already add up to 140.
 
 If you answered “it is not split” and gave this reason, you found the problem. Notice that it is fixed with a name: the rest of the account still stands. If you answered “yes”, read again who sends the messages.
 
-The hard part is that the table has no mistakes. The problem is in the note underneath.
+The hard part is that the sums in the table are right. The problem is in the note underneath.
 
 ## Section 4. Your account
 

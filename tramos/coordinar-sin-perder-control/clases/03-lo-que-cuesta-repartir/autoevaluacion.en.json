@@ -1,5 +1,5 @@
 {
-  "original": "f2db0e8eae54",
+  "original": "b778406c5848",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case, with made-up numbers. A small publisher has to put the biographies of 24 authors into a new format. One alone: 45 minutes of yours and 40 of waiting. Four at once: 70 of yours and 10 of waiting. You need them for tomorrow, you have two hours of your own and there are enough credits either way. What do you decide?",
@@ -11,7 +11,7 @@
       "explicacion": "One alone fits in everything: 45 of the 120 minutes you have, and 85 on the clock with a deadline tomorrow. The account ends there. The first option is right that it can be split, and it does not follow that it needs to be. With four you finish 5 minutes earlier and work 25 more. The middle point sounds balanced, but there is no problem to balance."
     },
     "final-2": {
-      "enunciado": "Fictional case, with made-up numbers. At 9:00, 48 recipes for a contest arrive, in three languages: 30 in Portuguese, 12 in English and 6 in Italian. The jury needs them translated by 12:00. An agent takes 5 minutes per recipe. One alone asks you for 50 minutes. Three, one per language, ask you for 75. You have 100 minutes. Four, with the Portuguese ones divided in two, ask you for 85. What do you choose?",
+      "enunciado": "Fictional case, with made-up numbers. At 9:00, 48 recipes for a contest arrive, in three languages: 30 in Portuguese, 12 in English and 6 in Italian. The jury needs them translated by 12:00. An agent takes 5 minutes per recipe. One alone asks you for 50 minutes. Three, one per language, ask you for 75. You have 100 minutes. Four, with the Portuguese ones divided in two, ask you for 85. You cannot get anything done in advance while you wait. What do you choose?",
       "opciones": [
         "One per language: 80 minutes of waiting plus 75 of mine, 155 in total, and it is the one that uses fewest agents",
         "One alone: it asks me for less work than the other two, and that way all the translations come out even",
@@ -34,7 +34,7 @@
       "explicacion": "The relationship turned around: before, you did the account, and now you are a row that someone did not write down. Splitting does not only add work: it can pass it to another person, and then it seems to have disappeared. The most common mistake is to unify in silence, because then the next split is decided with the same 20 minutes. The other is to answer that agents are no use: with these details it is not known. “They are already reviewed” may be true of each list and say nothing about the five together."
     },
     "final-5": {
-      "enunciado": "Fictional case. Three agents prepare the notices for a physiotherapy practice: one, the changes of appointment; another, the renewals; another, the public holidays. Passing on the information each one needs takes you 15 minutes. Someone suggests giving all three the full patient spreadsheet, with phone numbers and diagnoses, “and you save yourself that step”. What do you do?",
+      "enunciado": "Fictional case, with made-up numbers. Three agents prepare the notices for a physiotherapy practice: one, the changes of appointment; another, the renewals; another, the public holidays. Passing on the information each one needs takes you 15 minutes. Someone suggests giving all three the full patient spreadsheet, with phone numbers and diagnoses, “and you save yourself that step”. What do you do?",
       "opciones": [
         "I accept and write in the common part that they must not use the diagnoses, and so I save the 15 minutes without risk",
         "I pass each one only the data its part uses, and leave the 15 minutes in the account",

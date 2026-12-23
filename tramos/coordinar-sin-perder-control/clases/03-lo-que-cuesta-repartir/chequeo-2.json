@@ -15,19 +15,19 @@
     {
       "id": "c2-2",
       "tipo": "opcion",
-      "enunciado": "Caso de la muestra, la cronología. Alguien propone dos agentes, con dos archivos cada uno. Tu tiempo sería de 110 minutos: 25 de encargos, 5 de pasar información, 10 de juntar, 60 de revisar y 10 de decidir. Cada archivo sigue llevando 75 minutos. Los topes son 180, 240 y 100 créditos. ¿Qué contestás?",
+      "enunciado": "Caso de la muestra, la cronología. Alguien propone dos agentes, con dos archivos cada uno. Tu tiempo sería de 110 minutos: 25 de encargos, 5 de pasar información, 10 de juntar, 60 de revisar y 10 de decidir. Cada archivo sigue llevando 75 minutos. Los topes son 180, 240 y 100 créditos. No adelantás nada mientras leen. ¿Qué contestás?",
       "opciones": [
         "Que no: cada uno lee dos archivos, son 150 de espera, y el reloj da 260",
         "Que sí: usa menos agentes que el reparto en cuatro, y me pide menos trabajo",
         "Que sí: la espera es de 75 minutos, porque los dos trabajan a la vez"
       ],
       "correcta": 0,
-      "explicacion": "Dos agentes trabajan a la vez, y cada uno lee sus dos archivos uno después del otro: 75 + 75 = 150. Con tus 110 minutos, el reloj da 260 y el tope es 240. La segunda opción tiene el mejor argumento: es cierto que usa menos agentes y te pide menos. Pero esa preferencia se usa entre repartos que entran, y este no entra. En la tercera falta el segundo archivo de cada uno. Si propusiste adelantar la revisión mientras leen para ganar esos 20 minutos, es una buena idea: contala como lo que es, un cambio en la manera de trabajar, y rehacé la cuenta."
+      "explicacion": "Dos agentes trabajan a la vez, y cada uno lee sus dos archivos uno después del otro: 75 + 75 = 150. Con tus 110 minutos, el reloj da 260 y el tope es 240. La segunda opción tiene el mejor argumento: es cierto que usa menos agentes y te pide menos. Pero esa preferencia se usa entre repartos que entran, y este no entra. En la tercera falta el segundo archivo de cada uno. Si pensaste en revisar mientras leen, es una buena idea y cambia la respuesta: el reloj bajaría a unos 200 minutos y dos agentes entrarían. Es otra manera de trabajar: hay que decirla y rehacer la cuenta."
     },
     {
       "id": "c2-3",
       "tipo": "abierta",
-      "enunciado": "Caso propio y ficticio, con números inventados. Un grupo de senderismo necesita la ficha de 30 caminos a las 18. Son las 16:20, así que quedan 100 minutos de reloj, y vos tenés 60 de tu tiempo. Uno solo: 50 minutos tuyos y 90 de espera. Tres a la vez, con 10 caminos cada uno: 85 minutos tuyos y 30 de espera. Cada ficha se puede hacer por separado. ¿Qué decidís? Mostrá la cuenta.",
+      "enunciado": "Caso propio y ficticio, con números inventados. Un grupo de senderismo necesita la ficha de 30 caminos a las 18. Son las 16:20, así que quedan 100 minutos de reloj, y vos tenés 60 de tu tiempo. Uno solo: 50 minutos tuyos y 90 de espera. Tres a la vez, con 10 caminos cada uno: 85 minutos tuyos y 30 de espera. Cada ficha se puede hacer por separado. Las fichas llegan todas juntas al final, así que no podés adelantar nada mientras esperás. ¿Qué decidís? Mostrá la cuenta.",
       "respuesta_modelo": "Uno solo: 50 minutos míos, entra; reloj, 50 + 90 = 140, no entra. Tres: 85 minutos míos, no entra; reloj, 85 + 30 = 115, tampoco entra. No entra ninguna de las dos, así que no elijo la menos mala. Cambio algo. Por ejemplo, hago solo los caminos que se usan primero y dejo el resto para otro día, o pregunto si las fichas pueden esperar hasta mañana. Con el trabajo o el plazo nuevo, hago la cuenta otra vez.",
       "explicacion": "El error más común es quedarse con la de tres porque se acerca más al reloj. Se pasa igual, y además se pasa de tu tiempo. En la práctica eso se paga revisando apurado, que es justo donde se escapan los errores. Repartir es una manera de ajustar un trabajo a lo que tenés, y no es la única: también se achica el trabajo o se corre el plazo. Si propusiste sumar a otra persona que haga parte de tus minutos, sirve, siempre que una sola mire el conjunto."
     }
