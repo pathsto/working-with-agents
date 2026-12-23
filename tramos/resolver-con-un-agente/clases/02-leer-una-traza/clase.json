@@ -2,7 +2,7 @@
   "id": "resolver-con-un-agente/02",
   "titulo": "Leer una traza",
   "version": "0.1.1",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: revisar un plan paso por paso y buscar lo que falta desde las condiciones y las fuentes.",
     "Del tramo Revisar y verificar: comparar una afirmación con su fuente antes de darla por buena.",

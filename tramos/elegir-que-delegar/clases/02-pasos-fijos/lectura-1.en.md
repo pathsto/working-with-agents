@@ -57,7 +57,7 @@ Watch out for a common confusion: the **data** changing does not mean the **step
 
 **Part 1, the reminder.** Can you write down the steps? Yes: every day, look up tomorrow’s appointments in the book and send each customer the same text with their day and time. There is nothing to decide. It goes to **fixed steps**: the appointment book or a scheduled send does it without AI. What gets reviewed is the text and the rule, just once, before switching it on.
 
-**Part 5, the part.** Can you write down the steps? No. You do not know which shops it will turn up in, whether you will need to ask on forums or collectors, how many searches it will take or what to do if a used one appears in another city. Each step depends on the one before. It goes to **decided steps**: it is work for an agent, or for you.
+**Part 5, the derailleur.** Can you write down the steps? No. You do not know which shops it will turn up in, whether you will need to ask on forums or ask collectors, how many searches it will take or what to do if a used one appears in another city. Each step depends on the one before. It goes to **decided steps**: it is work for an agent, or for you.
 
 | Part | Can the steps be written beforehand? | Form |
 | --- | --- | --- |

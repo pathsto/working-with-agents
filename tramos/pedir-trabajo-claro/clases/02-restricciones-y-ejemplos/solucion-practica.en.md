@@ -60,7 +60,7 @@ If your request has ten constraints and the result would be the same with four, 
 
 **How the request could look:** the same, with the example fixed and two more lines.
 
-> “[…] Example, the message from a previous week: ‘Good morning, everyone. This week: on Tuesday, knitting from 15 to 17 with Marta; on Thursday, phones from 10 to 11:30 with Julián; on Friday, choir from 16 to 18 with Hugo. See you there!’ From the example, take the greeting, the order by day and the closing. The workshops, the times and who runs them come from the timetable, and what is cancelled or changed comes only from what I tell you for this week.”
+> “[…] Example, the message from a previous week: ‘Good morning, everyone. This week: on Tuesday, knitting from 15:00 to 17:00 with Marta; on Thursday, phones from 10:00 to 11:30 with Julián; on Friday, choir from 16:00 to 18:00 with Hugo. See you there!’ From the example, take the greeting, the order by day and the closing. The workshops, the times and who runs them come from the timetable, and what is cancelled or changed comes only from what I tell you for this week.”
 
 The emoji was taken out of the example, instead of adding “no emojis, seriously!”. And the holiday was replaced with an ordinary week: an example with an exception teaches the exception.
 

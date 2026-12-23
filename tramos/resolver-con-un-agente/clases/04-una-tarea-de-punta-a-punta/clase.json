@@ -2,7 +2,7 @@
   "id": "resolver-con-un-agente/04",
   "titulo": "Una tarea de punta a punta",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De las clases 1 a 3 de este tramo: escribir un plan con puntos de control, leer una traza fila por fila y poner condiciones para parar que digan quién las mira.",
     "Del tramo Pedir trabajo claro: condiciones de terminado que se contestan con sí o no.",

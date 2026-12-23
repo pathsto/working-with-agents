@@ -39,7 +39,7 @@ In practice, the three cases get mixed: the same result can have a badly copied 
 Go back to the market. You sent the new request for the call, the one from the first block, and the request for the summary of the rules, now complete, with the rules attached. They came back with three problems:
 
 - **The stall fee.** The call says: “The stall fee is 5,000 pesos per market day”.
-- **Setting up.** The summary says the stalls are set up from 8 to 9:30. Later you find out that the January assembly moved setting up to the slot from 8:30 to 9:30, and that the rules file you attached is the one from before that change.
+- **Setting up.** The summary says the stalls are set up from 8:00 to 9:30. Later you find out that the January assembly moved setting up to the slot from 8:30 to 9:30, and that the rules file you attached is the one from before that change.
 - **The register.** The call is written in the formal register (*usted*), with phrases like “We cordially invite you to become part of our market”. In the neighbourhood group everyone uses the informal *vos* and writes with familiarity.
 
 On paper, for each of the three problems, write whether the work failed, context was missing or the context was wrong, why, and what you change: the result, the request or the source. If you change the request, write the line you add. With your paper ready, go to the check: the feedback is there.

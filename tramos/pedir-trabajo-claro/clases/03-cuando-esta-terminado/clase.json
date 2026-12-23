@@ -2,7 +2,7 @@
   "id": "pedir-trabajo-claro/03",
   "titulo": "Cuándo está terminado",
   "version": "0.1.1",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: escribir un pedido con lo que quien recibe no sabe (para qué es, para quién es, qué ya está decidido y lo que en tu lugar «todos saben»), y distinguir si un resultado malo vino del trabajo, de un contexto que faltó o de un contexto equivocado.",
     "De la clase 2 de este tramo: escribir restricciones con su medida y de dónde salen, separar una restricción de un gusto y decir qué tomar de un ejemplo.",

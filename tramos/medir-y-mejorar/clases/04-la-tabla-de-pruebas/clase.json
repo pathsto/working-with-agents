@@ -2,7 +2,7 @@
   "id": "medir-y-mejorar/04",
   "titulo": "La tabla de pruebas",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: armar la ficha de un caso, escribir lo esperado antes de mirar y corregirlo por la fuente, no por la respuesta.",
     "De la clase 2: distinguir un caso normal, uno con un dato ausente y uno contradictorio, y decir qué se espera en cada uno.",

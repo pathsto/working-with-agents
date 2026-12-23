@@ -1,5 +1,5 @@
 ---
-original: bbcf64896cd4
+original: a1c686938ed9
 ---
 # Working with agents
 
@@ -13,7 +13,7 @@ The title above is not shown (the page already has it). Each "##" is a section.
 
 This path teaches you to do real work by delegating parts of it to AI agents while keeping what is not delegated: deciding what to do, checking what they deliver and taking responsibility for the result.
 
-It is a method, not a tool. It is for anyone, whether they program or not. It has eight stages in a single path, in order. It is open and free, and it is under construction: the plan is ready and classes are being added little by little.
+It is a method, not a tool. It is for anyone, whether they program or not. It has eight stages in a single path, in order. It is open and free. The classes are published. No one has reviewed them yet; if you find a mistake, let us know.
 
 ## Two routes in every stage
 

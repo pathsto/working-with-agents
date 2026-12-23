@@ -2,7 +2,7 @@
   "id": "herramientas-y-permisos/03",
   "titulo": "Instrucciones que no son tuyas",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase Leer, cambiar, enviar: darle a un agente solo los permisos que algún paso de la tarea usa, y por qué una instrucción escrita en el prompt no reemplaza un permiso.",
     "De la clase Lo que no se deshace: reconocer una acción que no se deshace y poner ahí una pausa, para que espere la aprobación de una persona.",

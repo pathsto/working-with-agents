@@ -15,7 +15,9 @@ Es para cualquier persona, programe o no. Cada tramo se puede hacer por dos vía
 
 Ninguna práctica exige pagar ni crear cuentas.
 
-Está en construcción. Ya están el plan del camino y el de cada tramo; las clases se suman de a una.
+Las clases están publicadas. Ninguna persona las revisó todavía; si encontrás un error, avisanos.
+
+The classes are published. No one has reviewed them yet; if you find a mistake, let us know.
 
 ## Los tramos
 

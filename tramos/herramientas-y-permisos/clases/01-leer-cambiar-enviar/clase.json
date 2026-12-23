@@ -2,7 +2,7 @@
   "id": "herramientas-y-permisos/01",
   "titulo": "Leer, cambiar, enviar",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo Elegir qué delegar: partir una tarea en lo que decidís vos y lo que delegás, y preguntarte qué datos tendrías que darle al agente para cada parte.",
     "Del tramo Pedir trabajo claro: escribir un pedido con sus restricciones y sus condiciones de terminado.",

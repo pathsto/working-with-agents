@@ -58,7 +58,7 @@ This is another request from the pensioners’ centre, with the same data as the
 >
 > “Write the message with this week’s workshops for the pensioners’ centre group, like the one below. No emojis, because the members’ meeting asked for it: several members do not understand what they mean. Up to 60 words, because many read it in large print on their phone and do not want to have to scroll. This week all the workshops are at their usual time, except Friday’s choir, which is cancelled because Hugo is away. I’m attaching the timetable.
 >
-> Example, the message from a previous week: ‘Good morning, everyone 👋. This week: on Tuesday, knitting from 15 to 17 with Marta; on Thursday there is no phones workshop because it is a holiday; on Friday, choir from 16 to 18 with Hugo. See you there!’”
+> Example, the message from a previous week: ‘Good morning, everyone 👋. This week: on Tuesday, knitting from 15:00 to 17:00 with Marta; on Thursday there is no phones workshop because it is a holiday; on Friday, choir from 16:00 to 18:00 with Hugo. See you there!’”
 
 **Before going on, note:** what you think will be copied from the example that you did not want, and whether the example passes the two checks.
 
@@ -74,7 +74,7 @@ Use this saved output. It is a fictional text, written for this class as if it w
 
 > **Saved output (fictional case).**
 >
-> “Good morning, everyone 👋. This week: on Monday and Wednesday, chair yoga from 10 to 11 with Rosa; on Tuesday, knitting from 15 to 17 with Marta; on Thursday there is no phones workshop because it is a holiday; on Friday there is no choir because Hugo is away. See you there!”
+> “Good morning, everyone 👋. This week: on Monday and Wednesday, chair yoga from 10:00 to 11:00 with Rosa; on Tuesday, knitting from 15:00 to 17:00 with Marta; on Thursday there is no phones workshop because it is a holiday; on Friday there is no choir because Hugo is away. See you there!”
 
 ### What you note, by either route
 

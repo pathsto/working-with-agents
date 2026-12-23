@@ -7,25 +7,25 @@ original: 51810344dd25
 
 In the previous block one word was left without a constraint: “nice”. What the committee means by that is in the knitting description: short sentences, speaking directly to the reader, that say what you will do in the first class and take away the fear of not knowing how. Describing that with adjectives is hard. Showing it is not.
 
-That is what an **example** in a request is for. Anthropic’s guide says examples are one of the most reliable ways to steer the format, tone and structure of a result. OpenAI’s calls asking with examples (*few-shot*) including a few examples of what goes in and what has to come out: the model takes the pattern from those examples and applies it to the new case.
+That is what an **example** in a request is for. Anthropic’s guide says examples are one of the most reliable ways to steer the format, tone and structure of a result. OpenAI’s uses the term **few-shot** (asking with examples) for including a few examples of what goes in and what has to come out: the model takes the pattern from those examples and applies it to the new case.
 
 Notice that word: **the pattern**. The receiver does not know which part of the example you liked. They take what repeats and what looks like a rule, and with a single example, everything looks like a rule. That is why both guides advise varied examples: Anthropic’s, so that patterns you did not want are not copied; OpenAI’s, to show different kinds of cases with their result.
 
-> **Source:** that examples steer format, tone and structure, and that they should be close to your case and varied so that patterns you did not want are not copied, comes from [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), by Anthropic; what asking with examples is, and the advice to show varied cases, from [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering), by OpenAI. Neither has an open licence: we link to them and summarise them in our own words.
+> **Source:** that examples steer format, tone and structure, and that they should be close to your case and varied so that patterns you did not want are not copied, comes from [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), by Anthropic; what few-shot is, and the advice to show varied cases, from [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering), by OpenAI. Neither has an open licence: we link to them and summarise them in our own words.
 
 ## The example in the leaflet request
 
 To the request from the previous block you added this line, with the knitting description:
 
-> “Write them like this one, which everyone liked a lot: ‘Knitting, with Marta. Tuesdays from 15 to 17. In the first class you learn to cast on and you start your scarf. Bring two size 5 needles and a ball of chunky wool. No knitting experience is needed.’”
+> “Write them like this one, which everyone liked a lot: ‘Knitting, with Marta. Tuesdays from 15:00 to 17:00. In the first class you learn to cast on and you start your scarf. Bring two size 5 needles and a ball of chunky wool. No knitting experience is needed.’”
 
 Back came 8 descriptions of between 30 and 40 words. Three of them, written for this class as if they were an agent’s answer (they are not the output of a real agent):
 
-> “Chair yoga, with Rosa. Mondays and Wednesdays from 10 to 11. In the first class you learn to breathe and you start your routine. Bring a mat and comfortable clothes. No yoga experience is needed.”
+> “Chair yoga, with Rosa. Mondays and Wednesdays from 10:00 to 11:00. In the first class you learn to breathe and you start your routine. Bring a mat and comfortable clothes. No yoga experience is needed.”
 >
-> “Phones for beginners, with Julián. Thursdays from 10 to 11:30. In the first class you learn to make video calls and you start your contact list. Bring your phone charged. No experience at all is needed.”
+> “Phones for beginners, with Julián. Thursdays from 10:00 to 11:30. In the first class you learn to make video calls and you start your contact list. Bring your phone charged. No experience at all is needed.”
 >
-> “Choir, with Hugo. Fridays from 16 to 18. In the first class you learn to warm up your voice and you start your first song. Bring a folder and a pencil. No singing experience is needed.”
+> “Choir, with Hugo. Fridays from 16:00 to 18:00. In the first class you learn to warm up your voice and you start your first song. Bring a folder and a pencil. No singing experience is needed.”
 
 What the example achieved: the length, the order, speaking directly to the reader and everyday words. No description talks about “holistic programmes”. Three adjectives had not managed that.
 

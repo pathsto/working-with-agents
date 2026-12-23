@@ -21,7 +21,7 @@ These costs are not an invention of this class. In the 2025 METR trial you saw i
 
 It is a trial with experienced developers, on projects they knew well: it does not say how much these costs weigh in other kinds of work. What it does show is that they exist and that they are easy to forget when you only look at how fast the tool answers.
 
-> **Source:** how the time recorded on screen was split, that they accepted fewer than 44% of the suggestions, that they had to modify what they accepted and the 9% of time spent reviewing and cleaning up come, translated and summarised, from [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://arxiv.org/abs/2507.09089), by Joel Becker, Nate Rush, Elizabeth Barnes and David Rein, METR, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translation, selection of figures and summary in our own words. The five parts of the sum are our own.
+> **Source:** how the time recorded on screen was split, that they accepted fewer than 44% of the suggestions, that they had to modify what they accepted and the 9% of time spent reviewing and cleaning up come, summarised, from [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://arxiv.org/abs/2507.09089), by Joel Becker, Nate Rush, Elizabeth Barnes and David Rein, METR, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: selection of figures and summary in our own words. The five parts of the sum are our own.
 
 ## The case for this class
 

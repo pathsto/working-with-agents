@@ -6,7 +6,7 @@ Cuando un resultado vuelve con un problema, ya sabés buscar de dónde vino: fal
 
 | Lo que falla | Qué lo arregla | En el folleto |
 | --- | --- | --- |
-| Algo que se puede medir o decir en una regla: el largo, las palabras, lo que no se toca | Una **restricción**, con su medida y de dónde sale | «Hasta 40 palabras, porque con letra de 14 puntos no entran las 8» |
+| Algo que se puede medir o decir en una regla: el largo, las palabras, lo que no se toca | Una **restricción**, con su medida y de dónde sale | «Hasta 40 palabras, porque con más, en letra de 14 puntos, no entran las 8» |
 | Algo que cuesta describir: cómo suena, el orden, el trato | Un **ejemplo**, con lo que hay que tomar de él | La descripción de tejido, con «tomá el orden, el largo y el trato de vos» |
 | Algo que quien recibe no podía saber: un dato, para quién es, lo que ya se decidió | El **contexto**, como en la clase anterior. Ni una restricción ni un ejemplo lo reemplazan | La grilla adjunta, con lo que hay que traer en cada taller |
 

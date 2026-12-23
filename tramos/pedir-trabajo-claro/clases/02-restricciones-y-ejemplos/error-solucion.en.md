@@ -8,7 +8,7 @@ The wrong ones are **2**, **3** and **7**.
 ## The three wrong ones
 
 **2. “With the example, the timetable is no longer needed”.** An example shows what a description looks like, not the data for the other workshops. From the example, the receiver can work out that each description carries a day, a time and who runs it, but not which ones belong to the choir. Without the timetable, it makes them up, or copies the knitting ones. It is what you saw in the third block: what the receiver could not know is fixed with context, and neither a constraint nor an example replaces it.
-Case where it fails: the choir description comes out “Fridays from 15 to 17, with Hugo”, with the knitting times moved to another day. Members arrive at 15, and the choir starts at 16.
+Case where it fails: the choir description comes out “Fridays from 15:00 to 17:00, with Hugo”, with the knitting times moved to another day. Members arrive at 15:00, and the choir starts at 16:00.
 How I would write it: “The example shows the form; each workshop’s data comes from the timetable, which is attached”.
 
 **3. “The more constraints, the better”.** A constraint that does not come from anything does not tell the receiver what to do when it clashes with another, and it does not tell you what to look at when the result comes back. A list of everything it must not do, moreover, says what to avoid and not what to put. Each constraint has to pass the question of what breaks if it is not met.

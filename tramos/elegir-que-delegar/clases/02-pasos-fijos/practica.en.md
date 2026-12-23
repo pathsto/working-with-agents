@@ -3,7 +3,7 @@ original: c69fc5fef25b
 ---
 # The form of each part
 
-**Help allowed:** no help in sections 1 and 2. In section 3, an assistant is allowed if you choose the route with an agent; the route without an agent uses the saved log further down. Both routes ask for the same decisions.
+**Help allowed:** no help in sections 1 and 2. In section 3, an assistant is allowed if you choose the route with an agent; the route without an agent uses the saved log (the record of what the agent did) further down. Both routes ask for the same decisions.
 
 You will use the class’s two questions: can you write down all the steps in advance?, is there a step that does not fit into a rule? And for each agent, its four limits: what it does on its own, what waits for your approval, when it stops and what it shows you at the end.
 
@@ -51,7 +51,7 @@ If any part goes to an agent, write its four limits below the table.
 Then review it with these two questions:
 
 - Is there a part you gave to an agent whose steps you could, in fact, write down in advance?
-- Was any agent left without a cap, or with a payment or a send with a new text without your approval?
+- Was any agent left without a cap, or with a payment or a message with new text without your approval?
 
 If you are not happy with any answer, correct the sheet and note what you changed.
 

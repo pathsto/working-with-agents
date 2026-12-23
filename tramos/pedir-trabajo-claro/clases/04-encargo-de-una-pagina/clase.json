@@ -2,7 +2,7 @@
   "id": "pedir-trabajo-claro/04",
   "titulo": "Un encargo de una página",
   "version": "0.1.1",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: escribir lo que quien recibe no sabe, dejar afuera los datos que la tarea no necesita y distinguir si falló el trabajo, faltó contexto o el contexto estaba mal.",
     "De la clase 2: escribir límites con su medida y de dónde salen, y decir qué tomar de un ejemplo.",
