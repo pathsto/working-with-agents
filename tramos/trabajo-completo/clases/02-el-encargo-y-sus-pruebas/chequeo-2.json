@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Volvé a la hoja de la convocatoria. Para «están todos los requisitos», alguien abrió la hoja, vio cinco renglones y escribió: «Cuento los renglones. Tienen que ser cinco». Dio «sí». ¿Por qué esa prueba no sirve?",
+      "opciones": [
+        "Porque el cinco salió de la hoja que tenía que revisar, y no de las bases",
+        "Porque contar es algo mecánico, y una prueba necesita que alguien lea y opine",
+        "Porque la hizo una sola vez, y con una sola vez no se puede confiar en el «sí»"
+      ],
+      "correcta": 0,
+      "explicacion": "La hoja se compara con ella misma: con cualquier cantidad de renglones, el número habría coincidido. Lo esperado tenía que salir de las bases, antes: nueve requisitos, uno por uno. Contar no es el problema; una cuenta que sale de la fuente es de las pruebas más fáciles de repetir. La tercera parece prudente, y hacerla diez veces da diez veces «sí»."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club encarga un resumen de su asamblea. Una línea dice: «Cada decisión figura con los votos que tuvo». El acta dice: «Cambiar el horario: 14 a favor, 9 en contra». El resumen dice: «Se cambió el horario (9 a favor, 14 en contra)». ¿Cuál de estas pruebas da «no»?",
+      "opciones": [
+        "Miro que cada decisión del resumen tenga dos números al lado",
+        "Busco cada decisión en el acta y copio los votos al lado de los del resumen",
+        "Sumo los votos de cada decisión y comparo con los 23 presentes"
+      ],
+      "correcta": 1,
+      "explicacion": "Es la única que pone los dos textos juntos: 14 y 9 contra 9 y 14. La primera mira la forma, y los dos números están. La tercera es la mejor trampa: usa un dato de afuera y hace una cuenta de verdad, pero 9 más 14 también es 23. Sirve para encontrar un voto perdido, no uno dado vuelta. Para elegir, pensá en el trabajo mal hecho y preguntate qué daría cada prueba."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente pasó a una hoja las 5 recetas de un comedor, con sus alérgenos. La fuente son las fichas de la cocina. Alguien probó la línea «cada receta dice qué alérgenos tiene» así: «Miré que las cinco tengan escrito algo en la parte de alérgenos». Dio «sí». Inventá una hoja mal hecha que también pase, y escribí una prueba que la frene.",
+      "respuesta_modelo": "Una hoja donde la torta dice «sin alérgenos» y la ficha dice que lleva nueces: tiene algo escrito y pasa. Prueba: por cada receta, abro la ficha de la cocina y busco cada alérgeno de la ficha en la hoja, y cada uno de la hoja en la ficha. Espero los mismos en las cinco. Lo escribo antes, receta por receta.",
+      "explicacion": "La prueba miraba que el espacio estuviera lleno. «Sin alérgenos» lo llena, y es el error que hace daño. Si tu prueba solo va de la hoja a la ficha, encuentra un alérgeno mal puesto y no uno que falta: acá el que falta es el peligroso. Si escribiste «le pregunto al agente si está seguro», eso no compara con nada. Que la prueba dé «sí» tampoco dice que la ficha esté al día: eso lo sabe la cocina."
+    }
+  ]
+}

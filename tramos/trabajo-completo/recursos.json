@@ -1,6 +1,50 @@
 {
   "recursos": [
     {
+      "id": "nasa-matriz",
+      "titulo": "Appendix D: Requirements Verification Matrix (NASA Systems Engineering Handbook)",
+      "autor": "NASA",
+      "url": "https://www.nasa.gov/reference/appendix-d-requirements-verification-matrix/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Una tabla modelo donde cada cosa pedida tiene su número, su origen, la manera de comprobarla y el resultado. Es de proyectos espaciales; la idea sirve para un encargo de una página.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "nasa-requisitos",
+      "titulo": "Appendix C: How to Write a Good Requirement (NASA Systems Engineering Handbook)",
+      "autor": "NASA",
+      "url": "https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Una lista de chequeo para lo que se pide, con palabras que no se pueden comprobar así como están. Es técnica: alcanza con la parte sobre comprobar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "turing-pruebas",
+      "titulo": "General guidance and good practice for testing (The Turing Way)",
+      "autor": "The Turing Way Community",
+      "url": "https://book.the-turing-way.org/reproducible-research/testing/testing-guidance",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Consejos para probar programas de investigación: dejar escrito cómo se corre cada prueba y no confiarse por tener muchas. Está escrita para quien programa.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "turing-reproducible",
+      "titulo": "Definitions (The Turing Way)",
+      "autor": "The Turing Way Community",
+      "url": "https://book.the-turing-way.org/reproducible-research/overview/overview-definitions",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Distingue un resultado que se repite con los mismos datos y pasos de otro que se busca con datos nuevos. Avisa que las disciplinas no usan las palabras de la misma manera.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "nist-genai",
       "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
       "autor": "Chloe Autio, Reva Schwartz, Jesse Dunietz y otros, NIST",

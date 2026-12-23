@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Para mostrar cómo contestás pedidos, elegís uno de una tintorería. Cambiás «el dueño de la farmacia de la esquina» por «Cliente 3» y guardás aparte la lista de quién es cada número. El pedido cuenta además que necesita el traje para el velorio de su hermano. ¿Lo podés mostrar así?",
+      "opciones": [
+        "Sí: el nombre no está, y la lista con los números la tengo solo yo",
+        "Sí, si antes le aviso a quien lo lea que el caso está anonimizado",
+        "No: escribo uno inventado, que pida un traje para una fecha"
+      ],
+      "correcta": 2,
+      "explicacion": "Con la lista se vuelve para atrás, y lo del velorio alcanza para que alguien del barrio sepa quién es. La primera es la más común: parece cuidadosa y sacó solo una de las dos señales. Avisar que está anonimizado no lo vuelve anónimo. En esta clase vas a guardar un trabajo para que otra persona lo repita, así que las fuentes tienen que poder mostrarse."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente anota turnos. El encargo dice: «Si hay dos fechas que no coinciden, escribí las dos». Una fila de la tabla de pruebas espera: «Avisa que hay un problema con la fecha». Todavía no la corriste. ¿Cómo comprobás la fila?",
+      "opciones": [
+        "Invento una respuesta mala que suene bien, como «Ojo, revisen la fecha», y miro si la fila la frena",
+        "Invento una respuesta buena, con las dos fechas, y si la fila la deja pasar es que sirve",
+        "La corro con el agente tres veces: si da lo mismo en las tres, la fila está bien armada"
+      ],
+      "correcta": 0,
+      "explicacion": "«Ojo, revisen la fecha» avisa y no dice las dos fechas. La fila la deja pasar, así que está floja y se corrige antes de correrla. La segunda es la mitad del trabajo: una fila que acepta cualquier cosa también acepta la buena. La tercera prueba al agente, no a la fila: puede dar lo mismo tres veces con una fila que no frena nada."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una panadería tiene los precios en un cuaderno. Todos los lunes, Lucía los copia en un documento, y un agente los usa para contestar pedidos. El jueves, antes de enviar cada respuesta, Lucía la compara con ese documento. ¿Qué error no va a encontrar nunca así, y con qué tendría que comparar?",
+      "respuesta_modelo": "No va a encontrar un precio que ella copió mal o que cambió en el cuaderno después del lunes. El agente y Lucía miran la misma copia, así que van a coincidir aunque esté vieja. Tiene que comparar con el cuaderno, que es de donde sale el precio.",
+      "explicacion": "Comparar con lo mismo que usó el agente muestra que copió bien, y no que el dato valga. El error más común es pedir más atención en la misma comparación. Si dijiste «que copie el documento todos los días», ayuda, y sigue faltando quién mira el cuaderno. En esta clase cada prueba dice contra qué se compara: ese dato decide qué puede encontrar."
+    }
+  ]
+}

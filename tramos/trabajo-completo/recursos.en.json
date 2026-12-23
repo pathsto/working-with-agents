@@ -1,6 +1,22 @@
 {
-  "original": "948d34c58a2f",
+  "original": "79cd0fcc7308",
   "recursos": {
+    "nasa-matriz": {
+      "titulo": "Appendix D: Requirements Verification Matrix (NASA Systems Engineering Handbook)",
+      "por_que": "A model table where each thing requested has its number, its origin, the way of checking it and the result. It is for space projects; the idea works for a one-page brief."
+    },
+    "nasa-requisitos": {
+      "titulo": "Appendix C: How to Write a Good Requirement (NASA Systems Engineering Handbook)",
+      "por_que": "A checklist for what is requested, with words that cannot be checked as they stand. It is technical: the part about checking is enough."
+    },
+    "turing-pruebas": {
+      "titulo": "General guidance and good practice for testing (The Turing Way)",
+      "por_que": "Advice for testing research programs: writing down how each test is run and not being overconfident because you have many. It is written for people who program."
+    },
+    "turing-reproducible": {
+      "titulo": "Definitions (The Turing Way)",
+      "por_que": "It separates a result that is repeated with the same data and steps from one that is sought with new data. It warns that disciplines do not use the words in the same way."
+    },
     "nist-genai": {
       "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
       "por_que": "For the delivery: which generative AI risks NIST names and which actions it suggests for managing them. Take the risks that apply to your work; it is not a guarantee of safety."

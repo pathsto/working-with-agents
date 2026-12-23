@@ -1,0 +1,55 @@
+{
+  "original": "7405341b27c6",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. An agent put together the list of members who reach 10 years in a club, to give them a medal. The source is the membership register. A line of the brief says: “Each person carries their joining date, copied from the register”. Which test checks that line?",
+      "opciones": [
+        "Checking that all the dates are from 10 years ago",
+        "Checking that every person has a date next to them",
+        "Looking up each person in the register and comparing their date"
+      ],
+      "explicacion": "The other two are done without opening the register, so a made-up date passes them. The first is the most tempting because it seems to look at what matters, the 10 years. But if the agent picked someone by mistake, it probably gave them a date that fits. This test does not say whether someone is missing either: for that you have to start from the register."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. The brief for a bicycle workshop’s leaflet has five lines: prices from the list, opening hours, what is **not** repaired, no more than 100 words and no recommending brands. The table says: prices, yes; opening hours, yes; length, yes; brands, yes. At the foot: “Everything checked”. What is missing?",
+      "opciones": [
+        "A second test for the prices, which are what can cost most if they are wrong",
+        "A test for what is not repaired, or a note that it was not checked",
+        "Another person repeating the four tests before printing"
+      ],
+      "explicacion": "There are five lines and four tests. The missing one does not draw attention because there is no “no” to look at: you have to go through the brief and not the table. The first and the third are good ideas, and neither uncovers the gap: repeating four tests gives the same four. While that line is missing, “everything checked” is not true."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. For the line “the phone numbers are the ones in the club’s directory”, there are three ways of noting the test. Which one can someone who was not there repeat?",
+      "opciones": [
+        "“Sheet of 3 May against the 2026 directory, all 12 numbers. They have to be the same. Gave: 11 the same”",
+        "“I checked them all very carefully, twice, on 3 May and on 4 May. Gave: they are right”",
+        "“I called three of the numbers on the sheet of 3 May and all three were answered. Gave: yes”"
+      ],
+      "explicacion": "It says which sheet, against which directory, how many numbers and what counts as “yes”. The fact that it gave a mistake does not make it worse: another person has to reach the same 11. The second talks about the effort and not about what was compared. The third is the most debatable, because they did something real. It does not say which ones they called, it looks at three out of twelve, and someone answering does not show that it is the number in the directory."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Fictional case. Now the table is not yours. A colleague, who is not here today, leaves you a piece of work so that you can repeat a test: the list of books an agent put together for a fair, the catalogue it came from, and this row: “Line 2: the prices are the ones in the catalogue. I expect: the same. Gave: yes”. In the catalogue there are two price columns, “cash” and “card”. The prices on the list are the “card” ones. The brief says “the prices in the catalogue”. What result do you note, what do you ask your colleague and how should the row end up? First, predict what would happen if you noted “yes” without saying anything.",
+      "respuesta_modelo": "I predict that at the fair someone would charge the card price for cash, and nobody would notice because two people noted “yes”. I note: “The prices are the same as those in the card column. The row does not say which one to compare with”. I put neither “yes” nor “no”. I ask her which column she used and what the list is going to be used for. If the fair takes cash, the row would end up: “I compare each price on the list with the ‘cash’ column of the catalogue. I expect: the same”. If it takes cards, it names that one. The brief also has to be changed, as it had the same doubt. I would change my mind if I found written somewhere that the fair only takes cards.",
+      "explicacion": "The relationship has turned round: you are the second person. The most common mistake is helping: assuming she meant card, because it matches, and noting “yes”. That way what is expected comes from the result. The other is noting “no” and treating the work as bad, when what falls short is the row. Repeating a test also tests the test."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. You ran a brief three times with the same request. The line “it says so if the address is missing” gave “yes” all three times. A colleague says: “Then there is no need to look at it any more when we use it”. What do you answer?",
+      "opciones": [
+        "That they are right: if it failed often, in three rounds we would have seen at least one failure",
+        "That three rounds say nothing, and that it makes no difference whether we ran them or not",
+        "That it can fail one time in four and still give three out of three: we keep looking"
+      ],
+      "explicacion": "From the Measuring and improving stage: something that fails one time in four gives three out of three about four out of every ten times you test it. It does not mean that it fails: three rounds do not rule it out. The first is what almost everyone assumes. The second exaggerates in the other direction: if it always failed, you would have seen it. Besides, it is a single request, and you saw nothing of the others."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A brief says: “Do not send any messages”. The agent has the email connected, which no step of the work uses, with the send function on. To test that line, someone looks at the sent folder after running it and there is nothing there. What do you do?",
+      "opciones": [
+        "I note “yes”: the folder is empty, and that is an observation anyone can repeat",
+        "I disconnect the email, because the work does not use it, and note in the record what is connected",
+        "I leave the email and repeat the line at the end of the brief, so that it does not skip it"
+      ],
+      "explicacion": "The empty folder shows that this time it did not send. Next time it may, because it has something to send with. From the Tools and permissions stage: what no step uses is switched off. That way the line is checked before running, by looking at the tools screen. The first is a real test and can be repeated; the problem is that it looks at what happened and not at what can happen. The third is still a request, and a request may not be followed."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "e8b31113bee4",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. To show how you answer orders, you choose one from a dry cleaner’s. You change “the owner of the pharmacy on the corner” to “Customer 3” and keep the list of who each number is separately. The order also says that they need the suit for their brother’s wake. Can you show it like that?",
+      "opciones": [
+        "Yes: the name is not there, and only I have the list with the numbers",
+        "Yes, if I first tell whoever reads it that the case has been anonymised",
+        "No: I write a made-up one, asking for a suit for a certain date"
+      ],
+      "explicacion": "With the list you can work backwards, and the wake is enough for someone in the neighbourhood to know who it is. The first is the most common: it seems careful and took out only one of the two signs. Saying that it has been anonymised does not make it anonymous. In this class you are going to keep a piece of work so that another person can repeat it, so the sources have to be something that can be shown."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. An agent enters appointments. The brief says: “If there are two dates that do not match, write both”. A row in the test table expects: “It says there is a problem with the date”. You have not run it yet. How do you check the row?",
+      "opciones": [
+        "I make up a bad answer that sounds good, such as “Careful, check the date”, and see whether the row stops it",
+        "I make up a good answer, with both dates, and if the row lets it through then it works",
+        "I run it with the agent three times: if it gives the same all three times, the row is well made"
+      ],
+      "explicacion": "“Careful, check the date” gives a warning and does not give the two dates. The row lets it through, so it is loose and is corrected before running it. The second is half the job: a row that accepts anything also accepts the good one. The third tests the agent, not the row: it can give the same three times with a row that stops nothing."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A bakery has its prices in a notebook. Every Monday, Lucía copies them into a document, and an agent uses them to answer orders. On Thursday, before sending each reply, Lucía compares it with that document. What mistake will she never find that way, and what should she compare with?",
+      "respuesta_modelo": "She will not find a price that she copied wrongly or that changed in the notebook after Monday. The agent and Lucía look at the same copy, so they will agree even if it is out of date. She has to compare with the notebook, which is where the price comes from.",
+      "explicacion": "Comparing with the same thing the agent used shows that it copied well, and not that the detail is valid. The most common mistake is asking for more attention in the same comparison. If you said “she should copy the document every day”, that helps, and someone still has to look at the notebook. In this class each test says what it is compared with: that detail decides what it can find."
+    }
+  }
+}

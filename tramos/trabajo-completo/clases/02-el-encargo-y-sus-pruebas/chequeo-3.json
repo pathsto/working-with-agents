@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Volvé a la hoja de la convocatoria. Hugo pegó el encargo en su agente, le salió una hoja con los nueve requisitos y te escribe: «Tu prueba de la línea 3 no se puede repetir». ¿Qué le contestás?",
+      "opciones": [
+        "Que tiene razón: si el mismo encargo da dos hojas distintas, la prueba no es confiable",
+        "Que le paso la versión 1 y las bases, y que pruebe ahí; la suya es otra hoja",
+        "Que use la suya, que está completa, y que la mía se puede tirar con sus pruebas"
+      ],
+      "correcta": 1,
+      "explicacion": "Hugo repitió el encargo. La prueba se repite sobre la hoja guardada, y ahí tiene que llegar a lo mismo: falta la página 13. La primera confunde al agente, que puede contestar distinto cada vez, con la prueba, que no. La tercera es tentadora porque su hoja parece mejor. Puede serlo, y todavía nadie le pasó las otras pruebas. Además, tirar la tuya borra algo útil: con este encargo, a veces falta un requisito."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Sobre la misma hoja, Beto propone: «Corregí las dos cosas arriba y mandá esa. Contar lo que falló va a hacer que desconfíen». ¿Qué hacés?",
+      "opciones": [
+        "Guardo la 1 con su nota, corrijo en otra hoja y a esa le paso todas las pruebas",
+        "Corrijo arriba de la misma hoja y le paso de nuevo las dos pruebas que habían dado «no»",
+        "Mando la versión 1 con su nota y no la corrijo, para que se vea cómo trabaja el agente"
+      ],
+      "correcta": 0,
+      "explicacion": "La comisión puede recibir la hoja buena, y la 1 queda guardada con lo que falló. La corregida es un texto nuevo: arreglar una cosa puede romper otra, como pasarse de las 120 palabras. La segunda es la más razonable de las otras y tiene dos fallas: borra la versión 1 y deja tres líneas sin probar en el texto nuevo. La tercera cuida la evidencia y le da a quien vota una hoja con errores que ya conocés."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. En la misma hoja, alguien agregó la línea «que tenga un tono serio», con esta prueba: «La leyó Tito, que sabe de estas cosas, y le pareció seria». Decí por qué otra persona no la puede repetir. Después escribí una que sí, o qué anotarías en su lugar.",
+      "respuesta_modelo": "No dice qué miró Tito ni qué le habría hecho decir que no, y otra persona puede opinar distinto sin que nadie esté equivocado. La cambio por algo que se pueda buscar: «No hay signos de exclamación, chistes ni palabras como “genial”. Espero ninguno». Si eso no es lo que querían decir con «serio», anoto: «No se comprueba. A Tito le pareció bien».",
+      "explicacion": "Que Tito sepa no arregla el problema: la prueba depende de tenerlo a él. Lo que se puede buscar es menos que «tono serio», y hay que decirlo así. Si mantuviste la opinión y la anotaste como opinión, con nombre, también está bien: lo que no va es ponerle «sí» como si se hubiera comprobado."
+    }
+  ]
+}

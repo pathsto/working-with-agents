@@ -1,0 +1,28 @@
+{
+  "original": "aeac5ab10119",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A library asked an agent for a sheet with its 6 workshops. It had to say the day, the time, who runs it and whether you have to sign up. Someone tested it and noted: “All 6 are there. The days and times are the ones on the spreadsheet. It fits on one page”. All three tests came out well. What do you say?",
+      "opciones": [
+        "It can be used: they are three different tests, and all three came out well",
+        "Who runs each workshop and whether you have to sign up still have to be tested",
+        "It still has to be asked for again, to see whether it comes out the same as the first"
+      ],
+      "explicacion": "Four details were asked for per workshop and two were looked at. Nothing is known about the other two, and the three good tests do not say they are missing: you only see that if you put the brief next to the tests. The first is the most tempting, because everything that was looked at is right. The third answers another question: whether the agent works consistently. Two identical sheets can have the same name wrong. If you answered before reading, it is normal to have looked at the tests and not at what was missing."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. The brief for a poster for a fair has this line: “That it can be understood at a glance”. The poster has come out and nobody from outside has seen it. In the test table, what do you put on that line?",
+      "opciones": [
+        "Nothing: I delete the line from the brief, because a test has to be able to give yes or no",
+        "“Yes”: I looked at it for a second and understood what it was, what day and where",
+        "“Not checked: only those of us who made it have seen it”"
+      ],
+      "explicacion": "The line matters and today there is nothing to check it with, so you say so. Whoever uses the poster finds out which part nobody tested. The first is tidy, and hides the problem: the table is complete and the fair still needs it to be understood. The second is answered by someone who already knew what it said. Another good way out, which is not among the options, is to show it for a few seconds to someone from outside and ask them what day it is."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. An agent makes the price board for a greengrocer’s. A line of the brief says: “Each price comes from Monday’s list. If a product is not on the list, do not give it a price”. The board includes tomatoes, potatoes and lettuce. The list says: “Tomatoes, 1,200 a kilo. Potatoes, 800 a kilo”. You have not seen the board yet. Write the test for that line: what you do, against what and what you expect.",
+      "respuesta_modelo": "I look for the three products on the board and compare each price with Monday’s list. I expect tomatoes at 1,200, potatoes at 800 and the lettuce without a price.",
+      "explicacion": "What is most often forgotten is the lettuce: what is expected also says what must **not** be there. “That the prices are right” is not enough, because it does not say what they are. If you wrote only “I compare with the list”, add the numbers: that way another person knows when to say no. In the brief they are two requests on one line; if you separated them into two tests, that is very good."
+    }
+  }
+}
