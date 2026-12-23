@@ -43,7 +43,7 @@ Las filas numeradas las anota el programa cuando el agente usa algo: una página
 
 Por eso, pedirle «contame qué hiciste» no te da una traza. Te da otro mensaje.
 
-> **Fuente:** la idea de traza como la tarea completa, y de cada paso como una parte de ella, está adaptada de [AI Agent Observability and Evaluation](https://huggingface.co/learn/agents-course/en/bonus-unit2/what-is-agent-observability-and-evaluation), del curso de agentes de Hugging Face, [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Cambios: traducción, resumen y ejemplo propio. El caso y la traza son propios de esta clase.
+> **Fuente:** la idea de traza como la tarea completa, y de cada paso como una parte de ella, está adaptada de [Observabilidad y Evaluación de Agentes de IA](https://huggingface.co/learn/agents-course/es/bonus-unit2/what-is-agent-observability-and-evaluation), del curso de agentes de Hugging Face, [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Cambios: traducción, resumen y ejemplo propio. El caso y la traza son propios de esta clase.
 
 ## Dónde empezó a desviarse
 
@@ -56,7 +56,7 @@ Poné la traza al lado del plan. En cada fila preguntá: **¿qué usó?, ¿qué 
 | 4 | 2 | Bien. Recibió 24 confirmados y 4 sin confirmar |
 | 5 | 3 | Bien |
 | **6** | 4 | **Otro desvío.** Había recibido 24 confirmados y dividió por 28. Con 24, son 7.000 del micro más 2.000: 9.000 |
-| 7 | 5 | Hizo lo que decía el plan, con los dos errores adentro |
+| 7 | 5 | Guardó un borrador, como decía el plan. La traza no muestra qué dice: si usó esos datos, lleva los dos errores |
 | No hay | 6 | Ninguna fila corresponde a este paso |
 
 Buscá la **primera** fila que se aparta del plan. Lo que viene después puede estar bien hecho y traer el error de antes: la fila 6 suma los 2.000 pesos que entraron en la 3. Y seguí leyendo hasta el final, porque puede haber otro desvío que no dependa del primero.

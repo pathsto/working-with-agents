@@ -51,7 +51,7 @@
       "url": "https://huggingface.co/learn/agents-course/en/bonus-unit2/what-is-agent-observability-and-evaluation",
       "licencia": "Apache-2.0",
       "idioma": "en",
-      "por_que": "En inglés. Explica qué es una traza, la tarea completa, y cómo se divide en pasos. Está escrito para quien construye agentes: para este tramo alcanza con esa parte.",
+      "por_que": "En inglés, con versión en español. Explica qué es una traza, la tarea completa, y cómo se divide en pasos. Está escrito para quien construye agentes: para este tramo alcanza con esa parte.",
       "tipo": "curso",
       "revisado": null
     },
@@ -81,10 +81,10 @@
       "id": "claude-razonamiento",
       "titulo": "Change the model, effort, and thinking settings",
       "autor": "Anthropic",
-      "url": "https://support.claude.com/en/articles/10574485-using-extended-thinking",
+      "url": "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Un ejemplo de lo que un producto muestra del razonamiento: un resumen, en una sección que se abre. Puede cambiar: es un ejemplo, no una regla.",
+      "por_que": "En inglés, con versión en español. Un ejemplo de lo que un producto muestra del razonamiento: un resumen, en una sección que se abre. Puede cambiar: es un ejemplo, no una regla.",
       "tipo": "documento",
       "revisado": null
     },
@@ -95,7 +95,7 @@
       "url": "https://support.claude.com/en/articles/14477985-monitor-claude-cowork-activity-with-opentelemetry",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Dice qué guarda y qué deja afuera el registro de un producto para empresas. Sirve para ver que «quedó registrado» depende de qué se decidió guardar. Es técnico: alcanza con las listas.",
+      "por_que": "En inglés, con versión en español. Dice qué guarda y qué deja afuera el registro de un producto para empresas. Sirve para ver que «quedó registrado» depende de qué se decidió guardar. Es técnico: alcanza con las listas.",
       "tipo": "documento",
       "revisado": null
     },
@@ -106,7 +106,7 @@
       "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Dice cómo ver las fuentes de una respuesta con búsqueda web y recomienda abrirlas. Puede cambiar: es un ejemplo, no una regla.",
+      "por_que": "En inglés, con versión en español. Dice cómo ver las fuentes de una respuesta con búsqueda web y recomienda abrirlas. Puede cambiar: es un ejemplo, no una regla.",
       "tipo": "documento",
       "revisado": null
     }

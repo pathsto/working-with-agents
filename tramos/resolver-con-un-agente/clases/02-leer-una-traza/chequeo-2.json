@@ -28,7 +28,7 @@
       "id": "c2-3",
       "tipo": "abierta",
       "enunciado": "Caso propio y ficticio. Un agente ordenó el archivo de fotos de un club. La traza: «Fila 1. Leer carpeta, Fotos: 120 archivos. Fila 2. Crear carpeta, Torneo: creada. Fila 3. Mover archivos a Torneo: 45 movidos, 3 con error: archivo en uso. Fila 4. Leer carpeta, Torneo: 45 archivos». El mensaje final: «Encontré 120 fotos. Moví todas las del torneo a su carpeta. Miré la carpeta después de mover, y quedó completa». Partí el mensaje en cuatro afirmaciones y buscá la fila de cada una. ¿Qué hacés después?",
-      "respuesta_modelo": "«Encontré 120 fotos»: la fila 1 dice 120 archivos, así que tiene apoyo, aunque no dice que todos sean fotos. «Moví todas»: la fila 3 muestra otra cosa, porque 3 no se movieron. «Miré la carpeta después»: la fila 4 lo muestra. «Quedó completa»: la fila 4 dice 45, y tendrían que ser 48. Después busco esas 3 fotos en la carpeta original y las muevo cuando nadie las esté usando.",
+      "respuesta_modelo": "«Encontré 120 fotos»: la fila 1 dice 120 archivos, así que tiene apoyo, aunque no dice que todos sean fotos. «Moví todas»: la fila 3 muestra otra cosa, porque 3 no se movieron. «Miré la carpeta después»: la fila 4 lo muestra. «Quedó completa»: la fila 4 muestra otra cosa, porque dice 45 y tendrían que ser 48. Después busco esas 3 fotos en la carpeta original y las muevo cuando nadie las esté usando.",
       "explicacion": "La revisión existió, y el resultado igual está mal: leyó 45 y no lo comparó con 48. Es el error más común de esta pregunta: ver que hay una fila de revisión y dar por buena la conclusión. La fila muestra que miró, no que haya entendido lo que vio. Lo de «archivos» y «fotos» es un detalle; si lo notaste, sumalo."
     }
   ]

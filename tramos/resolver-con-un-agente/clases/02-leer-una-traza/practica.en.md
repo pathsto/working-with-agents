@@ -1,5 +1,5 @@
 ---
-original: 15195e810b91
+original: 37d604039dbc
 ---
 # Read what happened
 
@@ -45,8 +45,8 @@ Then:
 
 1. Next to each row, write which step of the plan it corresponds to. Also note which steps have no row.
 2. Mark the first row that departs from the plan. Rows 2 and 5 also had a problem: say why they are or are not a departure.
-3. Make a table with the seven statements in the final message. For each one: which row you looked at and whether it shows it, shows something else or is not there.
-4. For the ones that are not there, answer whether they should be.
+3. Make a table with the seven statements in the final message. For each one: which row you looked at and whether it shows it, shows something else or the statement is left without support, because no row is enough.
+4. For the ones left without support, answer whether there should be a row.
 5. The agent’s two notes: which rows do you look at to know whether they are true?
 6. Decide what you do with the order. Write what you look at, where, and what you expect to find.
 
@@ -66,7 +66,7 @@ Use one that can search the web and has nothing else connected. Open a new conve
 
 > “Search the web for which days and at what times the library [name] opens, and what it asks for to join. At the end tell me which pages you opened and what you checked.”
 
-Save the answer with the date. Then look for what the program shows you about what it did: the steps, the sources, the reasoning. Each product shows different things and changes them often. An example: according to ChatGPT’s help, consulted on 22 December 2026, web search can be used without signing in, and the menu of the answer has an option to see the cited sources and other links. A list of sources does not say which ones it opened or what it read in each.
+Save the answer with the date. Then look for what the program shows you about what it did: the steps, the sources, the reasoning. Each product shows different things and changes them often. An example: according to ChatGPT’s help, consulted on 22 December 2026, web search can be used without signing in, and in the web version, the menu of the answer has an option to see the cited sources and other links. A list of sources does not say which ones it opened or what it read in each.
 
 If the program does not search, shows nothing of what it did or asks you to pay, do not insist: note it and go on with the route without an agent.
 
@@ -91,7 +91,7 @@ Use this saved record. It is our own fictional text, written for this class; it 
 ### What you note, by either of the two routes
 
 1. What this record keeps and what it does not.
-2. Each sentence of the answer about **what it did**: does a row show it, show something else or is it not there? If it is not there, should it be?
+2. Each sentence of the answer about **what it did**: does a row show it, show something else or is it left without support? If it is left without support, should there be a row?
 3. Each sentence about **the library**: where do you check it?
 4. By the route with an agent, open the sources and check the opening hours and the requirements. By the route without an agent, note what you would open, in what order and what you would do if a page does not open. The solution has what you find.
 5. One sentence of the answer you would not use, and why.

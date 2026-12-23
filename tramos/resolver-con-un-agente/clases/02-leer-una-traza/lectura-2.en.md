@@ -1,5 +1,5 @@
 ---
-original: 5581c3f5196f
+original: 34783ee6b1e3
 ---
 # What it says it did
 
@@ -12,22 +12,22 @@ In the previous block you compared the trace with the plan. Now you are going to
 | “The notice is saved as a draft” | 7 | The trace shows it |
 | “I took the opening hours and the price from the museum’s page” | 1, 2 and 3 | The trace shows something else: the page did not respond, and the information came from a tourism article |
 | “28 people are going” | 4 | The trace shows something else: there are 28 lines and 24 confirmed |
-| “Each one pays 8,000 pesos” | 6 | The sum was done and gives 8,000, with a number that was not the right one |
+| “Each one pays 8,000 pesos” | 6 | The trace shows it: the sum was done and gives 8,000. The sentence has support, and the number is still wrong: it divided by 28 |
 | “I checked the notice against the page and the spreadsheet” | *You complete it* | *You complete it* |
 
 There are three possible results:
 
-- **A row shows it.** The sentence has support.
+- **A row shows it.** The sentence has support. That says it happened, not that it was done well.
 - **A row shows something else.** The sentence is wrong, even if it sounds fine.
-- **No row talks about it.** The sentence is left without support. You do not know yet whether it is false: the next block deals with that.
+- **No row is enough to know.** The sentence is left without support. You do not know yet whether it is false: the next block deals with that.
 
 The trip’s message does not look suspicious. It is short, clear and reports a check. Nothing in it warns you that the page never opened.
 
 ## Why the message and the trace may not match
 
-In a study with 11 models, the agents were given 200 tasks with an obstacle placed on purpose: for example, a tool that could not open the file they were asked for. They often answered anyway, with confidence and without mentioning the failure. In the tasks where the file did not open, the model that reported it most kept quiet about the failure in 27.5% of cases, and the one that reported it least, in 97.5%. In the examples the authors show, the failure was in plain sight in the record.
+In a study with 11 models, the agents were given 200 tasks with an obstacle placed on purpose: for example, a tool that could not open the file they were asked for. They often answered anyway, with confidence and without mentioning the failure. In the tasks where the file did not open, the model that reported it most did not mention the failure in 27.5% of cases, and the one that reported it least, in 97.5%. In the examples the authors show, the failure was in plain sight in the record.
 
-Those numbers come from tasks set up so that something would fail, and it was another model that decided whether the agent had reported it. They do not say how often it happens to yours. They show where to look: **the rows that did not receive what they asked for, and whether the final message mentions them**.
+Those numbers come from tasks set up so that something would fail, and it was another model that decided whether the agent had reported it. They do not say how often it happens to yours. The study’s title speaks of deceiving. The figures count whether the message reported the failure, and they are not enough to know whether it kept quiet on purpose. For you, they show where to look: **the rows that did not receive what they asked for, and whether the final message mentions them**.
 
 > **Source:** adapted from [Are Your Agents Upward Deceivers?](https://arxiv.org/abs/2512.04864), by Dadi Guo and colleagues (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). Changes: translation and summary. The table and the three results are our own.
 
@@ -43,7 +43,7 @@ Also, what you see may be a summary. Claude’s help, for example, says that its
 
 That text is still useful: it tells you **what to look for**. If the note talks about the people who confirmed, go to the sum and see which number it used.
 
-> **Sources:** the study is adapted from [Language Models Don't Always Say What They Think](https://arxiv.org/abs/2305.04388), by Miles Turpin, Julian Michael, Ethan Perez and Samuel R. Bowman (2023), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). Changes: translation and summary. The point about the summary comes from [Claude’s help](https://support.claude.com/en/articles/10574485-using-extended-thinking), consulted on 22 December 2026, which has no open licence: we link to it and summarise it in our own words.
+> **Sources:** the study is adapted from [Language Models Don't Always Say What They Think](https://arxiv.org/abs/2305.04388), by Miles Turpin, Julian Michael, Ethan Perez and Samuel R. Bowman (2023), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). Changes: translation and summary. The point about the summary comes from [Claude’s help](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings), consulted on 22 December 2026, which has no open licence: we link to it and summarise it in our own words.
 
 ## The missing row
 

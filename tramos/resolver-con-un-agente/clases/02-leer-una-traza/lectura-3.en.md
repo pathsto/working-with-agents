@@ -1,5 +1,5 @@
 ---
-original: 737ad0bd97d3
+original: 0cb63979b5a9
 ---
 # What the trace does not show
 
@@ -10,11 +10,12 @@ A trace keeps what the program is set up to keep. The one for the trip, for exam
 | Stays in this trace | Does not stay in this trace |
 | --- | --- |
 | Opening a page, reading a file, using the calculator | Comparing two texts it had already read: it uses nothing new |
-| Creating a draft, sending an email | What a person does with that draft afterwards |
+| Saving a draft | What that draft says |
+| Sending an email | What a person does with that draft afterwards |
 | What it received at that moment | Whether that was true, or whether it changed later |
 | This conversation | What it did in another one |
 
-So, when you do not find a row, there is one more question to ask: **if it had done it, should it be here?**
+So, when a sentence is left without support, there is one more question to ask: **if it had done it, should there be a row?**
 
 - **Yes.** Sending an email leaves a row. The trace is complete and there is none: in this conversation it did not send it.
 - **No.** Comparing the notice with the spreadsheet it had already read leaves no row. You do not know whether it did it. The trace is not going to tell you.
@@ -23,7 +24,7 @@ In the second case, you do not need to find out whether the agent told the truth
 
 ## Not all records keep the same things
 
-Before reading a trace, see what it keeps. The same product may have more than one view. An example, consulted on 22 December 2026: companies that use Claude Cowork can receive a record of what it does. According to its help, it includes the name of each tool, whether it worked or failed and how long it took. What the tool was asked for is not included, unless someone turns it on.
+Before reading a trace, see what it keeps. The same product may have more than one view. An example, consulted on 22 December 2026: companies that use Claude Cowork can receive a record of what it does. According to its help, in current versions it includes which tool it used, whether it worked or failed and how long it took. What the tool was asked for, and the exact name of some connected tools, are not included, unless someone turns that on.
 
 With a record like that, the trip would look like this:
 
@@ -47,8 +48,8 @@ Be careful with time. If today you open a page the agent read yesterday, you see
 
 - The program writes down the trace. The agent writes the notes, the reasoning and the final message: they say what to look for, not what happened.
 - Look for the first row that departs from the plan, and keep going to the end.
-- For each sentence of the message, its row: it shows it, it shows something else or it is not there.
-- If it is not there, ask whether it should be. What the trace does not keep is checked somewhere else.
+- For each sentence of the message, its row: it shows it, it shows something else or none is enough. Showing it says that it happened, not that it is right.
+- If it is left without support, ask whether there should be a row. What the trace does not keep is checked somewhere else.
 
 ## Decide on your own
 

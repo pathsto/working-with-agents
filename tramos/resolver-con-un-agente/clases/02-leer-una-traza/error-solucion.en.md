@@ -1,5 +1,5 @@
 ---
-original: 77513c58d835
+original: ceb081aefb72
 ---
 # Someone else’s notes: solution
 
@@ -17,7 +17,7 @@ How I would write it: “We do not know whether it compared them. I open the dra
 
 **7. “It can be sent without opening it”.** Following the steps does not say that what was written is right. Row 6 shows that an email to bookshop B was saved. It does not show what it says inside.
 What refutes it: a possible case with this same trace. The email asks for 51 copies instead of 15, or has the title wrong. The six rows would be the same.
-How I would write it: “The steps have their row. Before sending it, I open the draft and look at title, number of copies and price”.
+How I would write it: “The rows follow the plan. Before sending it, I open the draft and look at title, number of copies and price”.
 
 ## The five right ones, and what supports them
 

@@ -1,11 +1,11 @@
 ---
-original: be39cd64a9b3
+original: d4dc46912716
 ---
 # Someone else’s notes
 
 Fictional case. A reading workshop is going to buy a novel for the people who signed up. The approved plan said: “1. I read the spreadsheet and count the people signed up. 2. I look for the price on the pages of two bookshops, A and B. 3. I choose the cheapest one that has copies for everyone. 4. I leave the order as a draft”.
 
-The trace is complete. It keeps each time the agent uses something, with what it asked for and what it received. Comparing texts it has already read leaves no row.
+The trace is complete. It keeps each time the agent uses something, with what it asked for and what it received. For a draft, it keeps who it is for, not what it says. Comparing texts it has already read leaves no row.
 
 | Row | Time | What it used | What it asked for | What it received |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ A colleague read it all and wrote these notes, with great confidence. **Three of
 4. “I looked at both bookshops” has support in the trace: A’s price arrived in row 2, and B’s, in row 4.
 5. No row shows a comparison of the order with the spreadsheet, so that sentence of the message is false: the agent did not make it.
 6. The agent did not send the order in this conversation: sending it would have left a row, and there is none.
-7. Each step of the plan has its row and the draft was saved without problems, so the order can be sent without opening it.
+7. The rows follow the plan and the draft was saved without problems, so the order can be sent without opening it.
 8. If tomorrow B’s page says 13,000 pesos, that does not prove that the agent read it wrong: row 4 keeps what it said at 18:02.
 
 Before reasoning about each one, note your first verdict: right or wrong. Then apply what the class covered: who wrote each text, which rows there are and what this trace keeps. For each wrong statement, write what refutes it and how you would write it. For each right statement, point out the row or the rule that supports it. Save your verdict before opening the solution.

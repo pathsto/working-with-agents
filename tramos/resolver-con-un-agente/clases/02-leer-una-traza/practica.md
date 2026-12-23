@@ -42,8 +42,8 @@ Después:
 
 1. Al lado de cada fila, escribí a qué paso del plan corresponde. Anotá también qué pasos no tienen ninguna fila.
 2. Marcá la primera fila que se aparta del plan. Las filas 2 y 5 también tuvieron un problema: decí por qué son o no son un desvío.
-3. Hacé una tabla con las siete afirmaciones del mensaje final. Para cada una: qué fila miraste y si la muestra, si muestra otra cosa o si no está.
-4. Para las que no están, contestá si tendrían que estar.
+3. Hacé una tabla con las siete afirmaciones del mensaje final. Para cada una: qué fila miraste y si la muestra, si muestra otra cosa o si queda sin apoyo, porque ninguna fila alcanza.
+4. Para las que quedan sin apoyo, contestá si tendría que haber una fila.
 5. Las dos notas del agente: ¿qué filas mirás para saber si son ciertas?
 6. Decidí qué hacés con el pedido. Escribí qué mirás, dónde, y qué esperás encontrar.
 
@@ -63,11 +63,11 @@ Usá uno que pueda buscar en la web y no tenga conectado nada más. Abrí una co
 
 > «Buscá en la web qué días y en qué horario abre la biblioteca [nombre], y qué piden para asociarse. Al final decime qué páginas abriste y qué comprobaste.»
 
-Guardá la respuesta con la fecha. Después buscá qué te muestra el programa sobre lo que hizo: los pasos, las fuentes, el razonamiento. Cada producto muestra cosas distintas y las cambia seguido. Un ejemplo: según la ayuda de ChatGPT, consultada el 22 de diciembre de 2026, la búsqueda web se puede usar sin iniciar sesión, y en el menú de la respuesta hay una opción para ver las fuentes citadas y otros enlaces. Una lista de fuentes no dice cuáles abrió ni qué leyó en cada una.
+Guardá la respuesta con la fecha. Después buscá qué te muestra el programa sobre lo que hizo: los pasos, las fuentes, el razonamiento. Cada producto muestra cosas distintas y las cambia seguido. Un ejemplo: según la ayuda de ChatGPT, consultada el 22 de diciembre de 2026, la búsqueda web se puede usar sin iniciar sesión, y en la versión web, el menú de la respuesta tiene una opción para ver las fuentes citadas y otros enlaces. Una lista de fuentes no dice cuáles abrió ni qué leyó en cada una.
 
 Si el programa no busca, no muestra nada de lo que hizo o te pide pagar, no insistas: anotalo y seguí con la vía sin agente.
 
-> **Fuente:** lo que muestra ChatGPT sale de [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt), de la ayuda de OpenAI, sin licencia abierta: se enlaza y se resume con palabras propias.
+> **Fuente:** lo que muestra ChatGPT sale de [Buscar en la web con ChatGPT](https://help.openai.com/es-419/articles/9237897-searching-the-web-with-chatgpt), de la ayuda de OpenAI, sin licencia abierta: se enlaza y se resume con palabras propias.
 
 ### Vía sin agente
 
@@ -88,7 +88,7 @@ Usá este registro guardado. Es un texto propio y ficticio, escrito para esta cl
 ### Lo que anotás, por cualquiera de las dos vías
 
 1. Qué guarda este registro y qué no.
-2. Cada frase de la respuesta sobre **lo que hizo**: ¿una fila la muestra, muestra otra cosa o no está? Si no está, ¿tendría que estar?
+2. Cada frase de la respuesta sobre **lo que hizo**: ¿una fila la muestra, muestra otra cosa o queda sin apoyo? Si queda sin apoyo, ¿tendría que haber una fila?
 3. Cada frase sobre **la biblioteca**: ¿dónde la comprobás?
 4. Con la vía con agente, abrí las fuentes y comprobá los horarios y los requisitos. Con la vía sin agente, anotá qué abrirías, en qué orden y qué harías si una página no abre. La solución trae lo que encontrás.
 5. Una frase de la respuesta que no usarías, y por qué.

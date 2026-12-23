@@ -1,5 +1,5 @@
 {
-  "original": "22dfc30977b3",
+  "original": "7dea298dc802",
   "titulo": "Reading a trace",
   "objetivos": [
     "Compare a trace with the plan, row by row, and point out the first one that departs from it",
@@ -23,7 +23,7 @@
   },
   "bibliografia": {
     "hf-trazas": {
-      "para_que": "In English. What a trace is and what each step is come from here. The part titled “Traces and Spans” is enough. The rest is for people who build agents."
+      "para_que": "In English, with a Spanish version. What a trace is and what each step is come from here. The part titled “Traces and Spans” is enough. The rest is for people who build agents."
     },
     "guo-informes": {
       "para_que": "In English, only available in that language. The agents that did not mention a failure in their final message come from here. The abstract and sections 3.2 and 3.3 are enough."
@@ -32,13 +32,13 @@
       "para_que": "In English, only available in that language. The point that an explanation can sound fine and not mention what influenced the answer comes from here. The abstract and the introduction are enough."
     },
     "claude-razonamiento": {
-      "para_que": "In English. The point that the reasoning you see is a summary comes from here. Read the part about viewing the thought process."
+      "para_que": "In English, with a Spanish version. The point that the reasoning you see is a summary comes from here. Read the part about viewing the thought process."
     },
     "cowork-registro": {
-      "para_que": "In English. The example of a record that keeps which tool was used and not what it was asked for comes from here. Read what can be seen and the privacy considerations. The rest is for administrators."
+      "para_que": "In English, with a Spanish version. The example of a record that keeps which tool was used and not what it was asked for comes from here. Read what can be seen and the privacy considerations. The rest is for administrators."
     },
     "chatgpt-busqueda": {
-      "para_que": "In English. What a web search shows, for the route with your own agent, comes from here. Read the part about reviewing the sources."
+      "para_que": "In English, with a Spanish version. What a web search shows, for the route with your own agent, comes from here. Read the part about reviewing the sources."
     }
   },
   "pasos": {

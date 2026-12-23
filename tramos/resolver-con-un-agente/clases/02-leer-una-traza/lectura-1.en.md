@@ -1,5 +1,5 @@
 ---
-original: 9b4949f028b4
+original: d1990b7ea4c5
 ---
 # Row by row
 
@@ -59,7 +59,7 @@ Put the trace next to the plan. For each row ask: **what did it use?, what did i
 | 4 | 2 | Fine. It received 24 confirmed and 4 not confirmed |
 | 5 | 3 | Fine |
 | **6** | 4 | **Another departure.** It had received 24 confirmed and divided by 28. With 24, it is 7,000 for the coach plus 2,000: 9,000 |
-| 7 | 5 | It did what the plan said, with both mistakes inside |
+| 7 | 5 | It saved a draft, as the plan said. The trace does not show what it says: if it used that information, it carries both mistakes |
 | None | 6 | No row corresponds to this step |
 
 Look for the **first** row that departs from the plan. What comes later may be done well and carry the earlier mistake: row 6 adds the 2,000 pesos that came in at row 3. And keep reading to the end, because there may be another departure that does not depend on the first.

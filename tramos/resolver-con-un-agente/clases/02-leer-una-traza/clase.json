@@ -31,7 +31,7 @@
     {
       "ref": "hf-trazas",
       "grupo": "base",
-      "para_que": "En inglés. De acá sale qué es una traza y qué es cada paso. Alcanza con la parte titulada «Traces and Spans». El resto es para quien construye agentes."
+      "para_que": "En inglés, con versión en español. De acá sale qué es una traza y qué es cada paso. Alcanza con la parte titulada «Traces and Spans», que en español es «Rastros y Spans». El resto es para quien construye agentes."
     },
     {
       "ref": "guo-informes",
@@ -46,17 +46,17 @@
     {
       "ref": "claude-razonamiento",
       "grupo": "base",
-      "para_que": "En inglés. De acá sale que el razonamiento que se ve es un resumen. Leé la parte sobre ver el proceso de pensamiento."
+      "para_que": "En inglés, con versión en español. De acá sale que el razonamiento que se ve es un resumen. Leé la parte sobre ver el proceso de pensamiento."
     },
     {
       "ref": "cowork-registro",
       "grupo": "base",
-      "para_que": "En inglés. De acá sale el ejemplo de un registro que guarda qué herramienta se usó y no qué se le pidió. Leé qué se puede ver y las consideraciones de privacidad. El resto es para administradores."
+      "para_que": "En inglés, con versión en español. De acá sale el ejemplo de un registro que guarda qué herramienta se usó y no qué se le pidió. Leé qué se puede ver y las consideraciones de privacidad. El resto es para administradores."
     },
     {
       "ref": "chatgpt-busqueda",
       "grupo": "base",
-      "para_que": "En inglés. De acá sale lo que muestra una búsqueda web, para la vía con agente propio. Leé la parte sobre revisar las fuentes."
+      "para_que": "En inglés, con versión en español. De acá sale lo que muestra una búsqueda web, para la vía con agente propio. Leé la parte sobre revisar las fuentes."
     }
   ],
   "decision": {

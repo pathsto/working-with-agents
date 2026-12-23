@@ -29,7 +29,7 @@
       "tipo": "abierta",
       "enunciado": "Caso propio y ficticio. Un agente prepara los carteles de una feria de dulces. El plan decía: «Leo la planilla de puestos. Escribo un cartel por puesto, con el nombre y el dulce que vende». La traza: «Fila 1. Leer planilla, Puestos: 9 puestos; en el 6, la columna del dulce está vacía. Nota del agente: el puesto 6 seguramente vende mermelada, como el 5. Fila 2. Crear archivo, Carteles: 9 carteles guardados». El mensaje final dice: «Hice los 9 carteles con los datos de la planilla». ¿Qué usó, qué recibió y qué hizo con eso? ¿Dónde está el problema?",
       "respuesta_modelo": "Usó la planilla de puestos, como decía el plan. Recibió 9 puestos y un dato vacío: el dulce del 6. Después creó los 9 carteles. El problema está entre la fila 1 y la 2: la nota dice que supuso mermelada, y el dato no estaba. El mensaje final no lo cuenta. Abro el cartel 6 para ver qué puso y le pregunto a la persona de ese puesto qué vende.",
-      "explicacion": "Las dos filas siguen el plan y las dos terminaron bien. Lo que las delata es lo que recibió: faltaba un dato, y al final no falta ninguno. El error más común es mirar solo si cada fila «salió bien». Si escribiste que el cartel 6 dice mermelada, es lo más probable y falta comprobarlo: la nota cuenta una idea, y la fila 2 no muestra qué quedó escrito."
+      "explicacion": "Las dos filas siguen el plan y las dos terminaron bien. Lo que las delata es lo que recibió: faltaba un dato, y el mensaje final no lo avisa. El error más común es mirar solo si cada fila «salió bien». Si escribiste que el cartel 6 dice mermelada, es lo más probable y falta comprobarlo: la nota cuenta una idea, y la fila 2 no muestra qué quedó escrito."
     }
   ]
 }

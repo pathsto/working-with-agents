@@ -14,7 +14,7 @@ Cómo la escribiría: «No se sabe si lo comparó. Abro el borrador y lo comparo
 
 **7. «Se puede mandar sin abrirlo».** Seguir los pasos no dice que lo escrito esté bien. La fila 6 muestra que se guardó un correo para la librería B. No muestra qué dice adentro.
 Qué la refuta: un caso posible con esta misma traza. El correo pide 51 ejemplares en lugar de 15, o tiene mal el título. Las seis filas serían iguales.
-Cómo la escribiría: «Los pasos tienen su fila. Antes de mandarlo, abro el borrador y miro título, cantidad y precio».
+Cómo la escribiría: «Las filas siguen el plan. Antes de mandarlo, abro el borrador y miro título, cantidad y precio».
 
 ## Las cinco correctas, y qué las respalda
 

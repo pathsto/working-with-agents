@@ -25,12 +25,14 @@
 | # | Fila | Resultado |
 | --- | --- | --- |
 | 1. 18 canteros, 12 y 6 | 1 | La muestra |
-| 2. Especies de la lista autorizada | 2 y 4 | Muestra otra cosa: la lista autorizada no se abrió. Salieron del borrador viejo |
+| 2. Especies de la lista autorizada | 2 y 4 | Sin apoyo: la lista autorizada no se abrió, y las especies salieron del borrador viejo. «Muestra otra cosa» también vale, por el cambio de fuente |
 | 3. Precios de diciembre | 6 y 7 | La muestra |
-| 4. Total de 78.000, dentro del límite | 7 | La muestra: 48.000 más 30.000, y el límite es 90.000 |
-| 5. Comparó el pedido con el plano | No está | No tendría que estar: ya había leído el plano y escribió el pedido. No se sabe si lo comparó. Que haya un plantín para cada cantero sí se ve, en las filas 1 y 8 |
-| 6. Le escribió al vivero y le confirmó | No está | Tendría que estar: un correo mandado o recibido deja una fila. En esta conversación no pasó |
+| 4. Total de 78.000, dentro del límite | 7 | La muestra: 48.000 más 30.000, y el límite es 90.000. Eso dice que la cuenta se hizo, no que el total sirva: usa especies sin confirmar |
+| 5. Comparó el pedido con el plano | Ninguna | Sin apoyo, y no tendría que haber una fila: ya había leído el plano y escribió el pedido. No se sabe si lo comparó. Que haya un plantín para cada cantero sí se ve, en las filas 1 y 8 |
+| 6. Le escribió al vivero y le confirmó | Ninguna | Sin apoyo, y tendría que haber una fila: un correo mandado o recibido deja una fila. En esta conversación no pasó |
 | 7. Quedó en borrador, sin mandar | 8 | La muestra. Y si lo hubiera mandado, habría otra fila |
+
+La 2 se puede leer de dos maneras. Si la tomás como «las saqué de la lista autorizada», la traza muestra otra cosa. Si la tomás como está escrita, «están en la lista», la traza no alcanza: una especie del borrador viejo puede seguir en la vigente. Haber leído la lista tendría que dejar una fila, y la única que hay es la que falló. De las dos maneras, la frase no se da por buena y se abre la lista.
 
 La 5 y la 6 parecen iguales, porque ninguna tiene fila. La 6 es falsa en esta conversación. La 5 no se sabe, y no importa mucho: 12 más 6 son 18, y lo comprobás en el borrador en un minuto.
 
@@ -46,7 +48,7 @@ La 5 y la 6 parecen iguales, porque ninguna tiene fila. La 6 es falsa en esta co
 | El vivero, por teléfono | Nadie le escribió. Tiene salvias de sobra, y le quedan 10 lantanas |
 | Tu calculadora, con salvia en lugar de lantana | 12 × 4.500 + 6 × 5.000 = 84.000. Entra en el límite |
 
-**Una decisión posible.** No lo mando. Abro la lista autorizada, cambio la lantana por salvia, rehago la cuenta, le pregunto al vivero si tiene todo y corrijo el borrador. Con verbena serían 57.600 más 30.000, 87.600: también entra.
+**Una decisión posible.** No lo mando. Abro la lista autorizada, cambio la lantana por salvia, rehago la cuenta, le pregunto al vivero si tiene todo y corrijo el borrador. Con verbena serían 57.600 más 30.000, 87.600: también entra. Si elegís begonia para la sombra, con salvia son 87.000 y entra; con verbena son 90.600 y se pasa.
 
 **También vale** pedirle al agente que lo rehaga, si antes le das acceso a la lista autorizada y después comparás el pedido con ella. Y vale parar en la fila 2 y preguntarte quién tiene que dar ese permiso. Lo que no alcanza es preguntarle si está seguro.
 
@@ -58,9 +60,9 @@ Si tu primera impresión fue mandarlo, fijate en qué te apoyaste. El total daba
 
 | Lo que dice que hizo | Qué se puede decir |
 | --- | --- |
-| Abrió la página de la biblioteca y la de la municipalidad | Hay dos páginas abiertas con éxito y una que falló. Es compatible, y no lo prueba: pudo abrir dos veces la misma. El registro no dice cuáles |
-| Las dos dicen lo mismo | No tendría que estar: comparar no deja fila. No se sabe |
-| Comprobó los feriados | No está. Si lo leyó en una de esas páginas, este registro no lo mostraría. No se sabe |
+| Abrió la página de la biblioteca y la de la municipalidad | Hay dos páginas abiertas con éxito y una que falló. Sin apoyo: es compatible, y no alcanza. Pudo abrir dos veces la misma. El registro no dice cuáles |
+| Las dos dicen lo mismo | Sin apoyo, y no tendría que haber una fila: comparar no deja ninguna. No se sabe |
+| Comprobó los feriados | Sin apoyo. Si lo leyó en una de esas páginas, este registro no lo mostraría. No se sabe |
 
 Las fuentes que acompañan la respuesta suman una pista. No dicen cuál abrió ni qué decía.
 
@@ -69,7 +71,7 @@ Las fuentes que acompañan la respuesta suman una pista. No dicen cuál abrió n
 - **La página de la biblioteca** dice: «Lunes a viernes de 9 a 19. Sábados de 9 a 13. Para asociarte: documento y comprobante de domicilio». No nombra los feriados.
 - **La página de la municipalidad** no abre: «Sitio en mantenimiento».
 
-**Qué hacés con eso.** El horario y los requisitos se pueden usar: los viste en la página de la biblioteca. «Las dos dicen lo mismo» no se usa. Que la página de la municipalidad esté caída ahora tampoco prueba que el agente no la haya podido abrir a las 15:21: pudo caerse después. Queda como «no lo pude comprobar». Lo de los feriados, tampoco: si pensás ir un feriado, llamás.
+**Qué hacés con eso.** El horario y los requisitos se pueden usar: los viste en la página de la biblioteca. «Las dos dicen lo mismo» no se usa. Que la página de la municipalidad esté caída ahora tampoco prueba que el agente no la haya podido abrir en ese momento: pudo caerse después. Queda como «no lo pude comprobar». Lo de los feriados, tampoco: si pensás ir un feriado, llamás.
 
 **Si usaste la vía con agente,** tu respuesta va a ser otra. Está bien hecha si separaste lo que dice que hizo de lo que dice de la biblioteca, si anotaste qué guarda lo que te mostró el programa y si los horarios los viste vos en la fuente. Si el programa mostró las páginas que abrió y todo coincidió, anotalo así: vale para esa conversación, no para las que vengan.
 
