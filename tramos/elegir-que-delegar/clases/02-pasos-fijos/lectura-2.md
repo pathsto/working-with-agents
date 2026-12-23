@@ -8,7 +8,7 @@ Para reconocerla, la segunda pregunta es: **¿hay algún paso que no puedas escr
 
 Los pasos que no entran en una regla suelen ser los de leer o escribir texto libre: entender qué pide un mensaje, encontrar la fecha en una factura que cada proveedor arma a su manera, resumir una respuesta abierta. La guía de OpenAI nombra este tipo de trabajo, el que depende de interpretar lenguaje o sacar datos de documentos, entre los tres donde las reglas de siempre se quedan cortas y conviene pensar en un agente. Los otros dos son las decisiones con muchas excepciones y los sistemas de reglas que ya nadie puede mantener.
 
-Pero que un paso necesite IA no quiere decir que todo el proceso necesite un agente. La misma guía aclara que un sistema que usa un modelo sin dejarlo dirigir el proceso, por ejemplo uno que solo clasifica mensajes, no es un agente. Y Anthropic da como ejemplo de flujo justamente ese: clasificar las consultas que llegan por tipo y mandar cada tipo a su propio camino.
+Pero que un paso necesite IA no quiere decir que todo el proceso necesite un agente. La misma guía aclara que un sistema que usa un modelo sin dejarlo dirigir el proceso, por ejemplo uno que solo clasifica mensajes, no es un agente. Y Anthropic da como ejemplo de workflow justamente ese: clasificar las consultas que llegan por tipo y mandar cada tipo a su propio camino.
 
 La diferencia importa para revisar. En un proceso de pasos fijos con un paso de IA sabés **dónde** se puede equivocar: en ese paso, no en el orden ni en lo que pasa después. Ahí va la revisión.
 
@@ -18,7 +18,7 @@ La diferencia importa para revisar. En un proceso de pasos fijos con un paso de 
 | 2. ¿Hay algún paso que no entra en una regla? | Sí | Pasos fijos con un paso de IA, y la revisión va en ese paso |
 | | No | Pasos fijos, sin IA |
 
-> **Fuente:** los tres tipos de trabajo donde las reglas se quedan cortas y que usar un modelo sin dejarlo dirigir el proceso no es un agente salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI; el ejemplo de clasificar consultas por tipo como paso de un flujo sale de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias. La tabla y las preguntas son propias de esta clase.
+> **Fuente:** los tres tipos de trabajo donde las reglas se quedan cortas y que usar un modelo sin dejarlo dirigir el proceso no es un agente salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI; el ejemplo de clasificar consultas por tipo como paso de un workflow sale de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias. La tabla y las preguntas son propias de esta clase.
 
 ## Un caso para completar
 

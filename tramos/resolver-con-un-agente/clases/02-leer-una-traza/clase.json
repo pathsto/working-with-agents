@@ -1,7 +1,7 @@
 {
   "id": "resolver-con-un-agente/02",
   "titulo": "Leer una traza",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De la clase 1 de este tramo: revisar un plan paso por paso y buscar lo que falta desde las condiciones y las fuentes.",
@@ -51,7 +51,7 @@
     {
       "ref": "cowork-registro",
       "grupo": "base",
-      "para_que": "En inglés, con versión en español. De acá sale el ejemplo de un registro que guarda qué herramienta se usó y no qué se le pidió. Leé qué se puede ver y las consideraciones de privacidad. El resto es para administradores."
+      "para_que": "En inglés, con versión en español. De acá sale el ejemplo de un log que guarda qué herramienta se usó y no qué se le pidió. Leé qué se puede ver y las consideraciones de privacidad. El resto es para administradores."
     },
     {
       "ref": "chatgpt-busqueda",

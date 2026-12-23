@@ -1,7 +1,7 @@
 {
   "id": "elegir-que-delegar/02",
   "titulo": "Pasos fijos o pasos decididos",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De la clase 1: repartir las partes de una tarea en decidís vos, delegás y revisás, y no se delega, con las cuatro preguntas (qué tendrías que darle, de quién es la decisión, cómo vas a revisar y si se puede deshacer)."
@@ -12,7 +12,7 @@
   ],
   "construir": {
     "que": "La ficha de la clase 1, ampliada: para cada parte que se delega, la forma que conviene (pasos fijos, pasos fijos con un paso de IA o un agente), la pregunta que lo decide y, si es un agente, sus cuatro límites.",
-    "comprobar": "Contrastá tu ficha con la solución del caso del centro cultural y con lo que encontraste en el registro de un agente (el guardado o el de tu agente). Si una parte con pasos que podés escribir de antemano quedó para un agente, o si un agente quedó sin tope o con una compra o un envío sin tu aprobación, la ficha falla aunque cada parte esté en la columna correcta."
+    "comprobar": "Contrastá tu ficha con la solución del caso del centro cultural y con lo que encontraste en el log de un agente (el registro de los pasos que dio), sea el guardado o el del tuyo. Si una parte con pasos que podés escribir de antemano quedó para un agente, o si un agente quedó sin tope o con una compra o un envío sin tu aprobación, la ficha falla aunque cada parte esté en la columna correcta."
   },
   "objetivos": [
     "Distinguir una tarea de pasos fijos de una que pide pasos decididos",
@@ -26,7 +26,7 @@
     {
       "ref": "a1-agentes",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá salen la diferencia entre un flujo de pasos fijos y un agente, el ejemplo de separar consultas por tipo como paso de un flujo, cuándo conviene un agente, el consejo de empezar por lo más simple y la idea de ponerle al agente una condición para parar."
+      "para_que": "En inglés, solo en ese idioma. De acá salen la diferencia entre un workflow de pasos fijos y un agente, el ejemplo de separar consultas por tipo como paso de un workflow, cuándo conviene un agente, el consejo de empezar por lo más simple y la idea de ponerle al agente una condición para parar."
     },
     {
       "ref": "o1-guia",

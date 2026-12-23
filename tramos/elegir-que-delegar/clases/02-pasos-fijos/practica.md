@@ -1,6 +1,6 @@
 # La forma de cada parte
 
-**Ayuda permitida:** sin ayuda en los tramos 1 y 2. En el tramo 3, asistente permitido si elegís la vía con agente; la vía sin agente usa el registro guardado que está más abajo. Las dos vías piden las mismas decisiones.
+**Ayuda permitida:** sin ayuda en los tramos 1 y 2. En el tramo 3, asistente permitido si elegís la vía con agente; la vía sin agente usa el log guardado que está más abajo. Las dos vías piden las mismas decisiones.
 
 Vas a usar las dos preguntas de la clase: ¿podés escribir de antemano todos los pasos?, ¿hay algún paso que no entra en una regla? Y para cada agente, sus cuatro límites: qué hace solo, qué espera tu aprobación, cuándo para y qué te muestra al final.
 
@@ -52,13 +52,13 @@ Después revisala con estas dos preguntas:
 
 Si alguna respuesta no te conforma, corregí la ficha y anotá qué cambiaste.
 
-**Para retomar:** dejá guardada tu ficha ampliada con la lista de lo que corregiste. Si cortás acá, la próxima vez seguí por el tramo 3, empezando por anotar tu predicción antes de mirar ningún registro.
+**Para retomar:** dejá guardada tu ficha ampliada con la lista de lo que corregiste. Si cortás acá, la próxima vez seguí por el tramo 3, empezando por anotar tu predicción antes de mirar ningún log.
 
 ## Tramo 3. Ver a un agente decidir sus pasos (25 min)
 
 Vas a mirar lo que hizo un agente que decidió sus propios pasos y a encontrar dónde le faltaron límites. Elegí una vía.
 
-**Antes de mirar el registro o de pedirle nada a tu agente, anotá:** qué pasos esperás que dé para conseguir un salón, en qué orden, y en qué paso pondrías un punto de aprobación.
+**Antes de mirar el log o de pedirle nada a tu agente, anotá:** qué pasos esperás que dé para conseguir un salón, en qué orden, y en qué paso pondrías un punto de aprobación.
 
 ### Vía con agente propio
 
@@ -70,9 +70,9 @@ Guardá su respuesta con la fecha. Si tu agente no busca en internet, usá la v�
 
 ### Vía sin agente
 
-Usá este registro guardado. Es un texto propio y ficticio, escrito para esta clase como si fuera el registro de un agente; no es la salida de un agente real. El agente del centro cultural recibió solo esta instrucción: «Conseguí un salón para la muestra del 12 de diciembre, para 120 personas, hasta 150.000 pesos».
+Usá este log guardado. Es un texto propio y ficticio, escrito para esta clase como si fuera el log de un agente; no es la salida de un agente real. El agente del centro cultural recibió solo esta instrucción: «Conseguí un salón para la muestra del 12 de diciembre, para 120 personas, hasta 150.000 pesos».
 
-> **Registro guardado (caso propio y ficticio).**
+> **Log guardado (caso propio y ficticio).**
 >
 > 1. Busqué «salón para eventos 120 personas» en la ciudad del centro. Encontré 9 resultados.
 > 2. Descarté 4 porque su capacidad máxima es menor a 120.
@@ -89,7 +89,7 @@ Usá este registro guardado. Es un texto propio y ficticio, escrito para esta cl
 1. Qué pasos podrías haber escrito de antemano y cuáles decidió el agente según lo que iba encontrando.
 2. En qué pasos hizo, o habría hecho si tuviera las herramientas, algo que tendría que haber esperado tu aprobación, y por qué.
 3. Si paró por un tope o solo porque terminó, y qué habría pasado si no encontraba nada.
-4. Qué te mostró al final y qué faltó para poder revisarlo. Elegí un dato del resultado y comprobalo contra su fuente: en la vía con agente, abriendo el enlace; en la vía sin agente, buscando en el registro de qué paso sale.
+4. Qué te mostró al final y qué faltó para poder revisarlo. Elegí un dato del resultado y comprobalo contra su fuente: en la vía con agente, abriendo el enlace; en la vía sin agente, buscando en el log de qué paso sale.
 5. Los cuatro límites que le habrías escrito antes de empezar.
 
 Cerrá con una línea: ¿qué esperabas y qué cambió al mirar los pasos?

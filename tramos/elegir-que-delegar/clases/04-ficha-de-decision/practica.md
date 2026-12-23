@@ -21,9 +21,9 @@ Estos son errores frecuentes del tramo. Marcá los que te pasaron y, al lado, d�
 | 3 | Revisar con una muestra algo que se publica, se cobra, se firma o se manda | |
 | 3 | Comparar un tiempo medido con uno recordado | |
 
-Con lo que marcaste, escribí tu **lista de control**: dos o tres preguntas que te vas a hacer en los tramos 2 y 3, cada una con el error que quiere atajar. Por ejemplo: «¿Alguna fila delegada termina en una acción que no se deshace?, porque en la clase 1 puse el envío del aviso del lado delegado».
+Con lo que marcaste, escribí tu **lista de chequeo**: dos o tres preguntas que te vas a hacer en los tramos 2 y 3, cada una con el error que quiere atajar. Por ejemplo: «¿Alguna fila delegada termina en una acción que no se deshace?, porque en la clase 1 puse el envío del aviso del lado delegado».
 
-**Para retomar:** dejá guardada tu lista de control. Si cortás acá, la próxima vez seguí por el tramo 2.
+**Para retomar:** dejá guardada tu lista de chequeo. Si cortás acá, la próxima vez seguí por el tramo 2.
 
 ## Tramo 2. Un caso nuevo (25 min)
 
@@ -53,7 +53,7 @@ Al final, marcá qué parte medirías primero con una prueba chica y por qué es
 
 Antes de abrir la solución, anotá cuál de las seis partes te parece más fácil de decidir mal y por qué.
 
-**Para retomar:** dejá guardada la ficha de la cooperativa con tu predicción. Si cortás acá, la próxima vez seguí por el tramo 3, con tu lista de control a mano.
+**Para retomar:** dejá guardada la ficha de la cooperativa con tu predicción. Si cortás acá, la próxima vez seguí por el tramo 3, con tu lista de chequeo a mano.
 
 ## Tramo 3. Tu ficha (20 min)
 
@@ -72,7 +72,7 @@ Debajo de la tabla:
 - Los cuatro límites de cada parte que va a un agente.
 - La fecha, y una línea que diga cuándo la volverías a mirar: «La reviso si…».
 
-Después pasala por tu lista de control del tramo 1. Si alguna pregunta encuentra algo, corregilo y anotá qué cambiaste.
+Después pasala por tu lista de chequeo del tramo 1. Si alguna pregunta encuentra algo, corregilo y anotá qué cambiaste.
 
 **Para retomar:** dejá guardada tu ficha con lo que corregiste. Si cortás acá, la próxima vez seguí por el tramo 4, empezando por anotar tu predicción.
 
@@ -132,7 +132,7 @@ Corregí las filas que fallaron y anotá qué cambiaste. Cerrá con una línea: 
 
 ## Qué entregás
 
-- Tu lista de control, con los errores que marcaste y dónde te pasaron.
+- Tu lista de chequeo, con los errores que marcaste y dónde te pasaron.
 - La ficha de la cooperativa, con tu predicción y la parte que medirías primero.
-- Tu ficha en limpio, con lo que corregiste por tu lista de control y por la prueba del lector, y quién hizo la prueba.
+- Tu ficha en limpio, con lo que corregiste por tu lista de chequeo y por la prueba del lector, y quién hizo la prueba.
 - Lo que encontraste en la ficha del coro, con la vía que usaste.

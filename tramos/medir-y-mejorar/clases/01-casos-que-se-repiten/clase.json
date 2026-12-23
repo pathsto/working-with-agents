@@ -1,7 +1,7 @@
 {
   "id": "medir-y-mejorar/01",
   "titulo": "Casos que se repiten",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "estado": "borrador",
   "saber_antes": [
     "Del tramo Pedir trabajo claro: escribir condiciones de terminado que se contestan con sí o no mirando el resultado y su fuente.",
@@ -9,7 +9,7 @@
     "Del tramo Herramientas y permisos: dar un permiso solo si un paso de la tarea lo usa."
   ],
   "entender": [
-    "Qué es una evaluación (en inglés, eval): un conjunto de casos que se repiten, cada uno con su resultado esperado.",
+    "Qué es una eval (evaluación): un conjunto de casos que se repiten, cada uno con su resultado esperado.",
     "Por qué lo esperado se escribe antes de mirar la respuesta y a partir de la fuente, y cuándo corresponde corregirlo.",
     "Por qué un caso que salió bien no asegura que vuelva a salir bien, y qué se puede afirmar con unos pocos casos."
   ],

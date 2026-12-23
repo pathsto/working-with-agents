@@ -1,7 +1,7 @@
 {
   "id": "coordinar-sin-perder-control/03",
   "titulo": "Lo que cuesta repartir",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De las clases 1 y 2 de este tramo: escribir el encargo de cada parte, hacer la prueba de si se puede repartir y separar hacer una parte de responder por el resultado.",
@@ -51,7 +51,7 @@
     {
       "ref": "fallas-multiagente",
       "grupo": "profundizar",
-      "para_que": "En inglés, solo en ese idioma. Agrega una clasificación de las maneras en que fallan los sistemas con varios agentes, hecha a partir de sus registros. Alcanza con el resumen."
+      "para_que": "En inglés, solo en ese idioma. Agrega una clasificación de las maneras en que fallan los sistemas con varios agentes, hecha a partir de sus trazas. Alcanza con el resumen."
     }
   ],
   "decision": {

@@ -18,7 +18,7 @@
       "url": "https://www.anthropic.com/engineering/building-effective-agents",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Distingue los flujos, que siguen rutas fijadas de antemano, de los agentes, que deciden sus pasos, y recomienda empezar por lo más simple. Escrito para quien construye sistemas: tomá la distinción y los costos.",
+      "por_que": "En inglés. Distingue los workflows (flujos de trabajo), que siguen rutas fijadas de antemano, de los agentes, que deciden sus pasos, y recomienda empezar por lo más simple. Escrito para quien construye sistemas: tomá la distinción y los costos.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -95,7 +95,7 @@
       "url": "https://support.claude.com/en/articles/14477985-monitor-claude-cowork-activity-with-opentelemetry",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés, con versión en español. Dice qué guarda y qué deja afuera el registro de un producto para empresas. Sirve para ver que «quedó registrado» depende de qué se decidió guardar. Es técnico: alcanza con las listas.",
+      "por_que": "En inglés, con versión en español. Dice qué guarda y qué deja afuera el log (registro de actividad) de un producto para empresas. Sirve para ver que «quedó registrado» depende de qué se decidió guardar. Es técnico: alcanza con las listas.",
       "tipo": "documento",
       "revisado": null
     },

@@ -1,7 +1,7 @@
 {
   "id": "medir-y-mejorar/03",
   "titulo": "Una cosa por vez",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De la clase 1 de este tramo: armar la ficha de un caso, escribir lo esperado antes de mirar y corregirlo por la fuente, no por la respuesta.",
@@ -50,7 +50,7 @@
     {
       "ref": "anthropic-evals",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale el consejo de volver a correr lo que ya salía bien. Está donde separa las evaluaciones de capacidad de las de regresión (regression evals)."
+      "para_que": "En inglés, solo en ese idioma. De acá sale el consejo de volver a correr lo que ya salía bien. Está donde separa dos tipos de eval (un conjunto de casos que se repiten): las capability evals, que miden qué logra hacer el agente, y las regression evals, que comprueban que no se rompió lo que ya salía bien."
     }
   ],
   "decision": {

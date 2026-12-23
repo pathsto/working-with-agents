@@ -1,5 +1,5 @@
 ---
-original: 075ffb410279
+original: cd2db82bdb18
 ---
 # When it looks like two classes
 
@@ -25,7 +25,7 @@ Think of three bad agents.
 
 If you test only with normal cases, the first and the third get past you. If you test only with missing ones like the one about the steps, the second and the third. And with contradictory ones alone you do not see whether it handles the most common requests well, or whether it makes up information that is not there. That is why all three are needed, and the normal one is not there as padding.
 
-Anthropic’s guide to evaluations gives the same advice in other words: test the cases where a behaviour has to appear and the cases where it does not. If only one side is tested, you may end up with an agent that does it almost every time.
+Anthropic’s guide to evals (sets of cases that are repeated, each with its expected result) gives the same advice in other words: test the cases where a behaviour has to appear and the cases where it does not. If only one side is tested, you may end up with an agent that does it almost every time.
 
 The mistake of the one that stops is not made up. In the study on sources that do not match, the authors went over 40 failed answers from the model that had worked best for them. On the questions where the sources did not contradict each other, they often found that it still showed doubts or gave several possible answers. What they expected there was a clear, direct answer.
 

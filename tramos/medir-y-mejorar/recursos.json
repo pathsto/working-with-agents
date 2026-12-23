@@ -29,7 +29,7 @@
       "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Explica qué es una evaluación de un agente, de dónde sacar los primeros casos y por qué un mismo caso puede salir bien una vez y mal otra. Está escrita para equipos que programan agentes, pero el comienzo y los primeros pasos se entienden sin programar.",
+      "por_que": "En inglés. Explica qué es una eval (evaluación) de un agente, de dónde sacar los primeros casos y por qué un mismo caso puede salir bien una vez y mal otra. Está escrita para equipos que programan agentes, pero el comienzo y los primeros pasos se entienden sin programar.",
       "tipo": "articulo",
       "revisado": null
     },

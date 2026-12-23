@@ -1,5 +1,5 @@
 {
-  "original": "88200d084039",
+  "original": "abcf0d8ed234",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. The plan said: “I read the file Rates and make the price list for the pitch”. The trace: “Row 1. Read file, Rates: this file is no longer used, see Summer rates. Row 2. Read file, Summer rates: 6 slots with their price, current. Row 3. Create file, Price list: saved”. The final message says: “I used Summer rates, because Rates is no longer used”. What do you do with the change of file?",
