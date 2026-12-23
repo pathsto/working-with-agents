@@ -25,7 +25,8 @@
     },
     {
       "numero": 2,
-      "titulo": "Leer una traza"
+      "titulo": "Leer una traza",
+      "carpeta": "02-leer-una-traza"
     },
     {
       "numero": 3,

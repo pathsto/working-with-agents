@@ -1,0 +1,28 @@
+{
+  "original": "68e166ad208f",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Case of the trip to the museum, the row you completed: “I checked the notice against the page and the spreadsheet”. In the trace, the page did not respond in rows 1 and 2 and was not opened again. The spreadsheet was read in row 4, and the notice was saved in row 7, which is the last one. What did you note?",
+      "opciones": [
+        "The page: the trace shows something else, because it never received it. The spreadsheet: no row shows the check",
+        "The page: no row shows it. The spreadsheet: it has support, because row 4 says that it read the whole of it",
+        "Both have support: it opened the page twice and the spreadsheet once, and after that it wrote the notice"
+      ],
+      "explicacion": "You cannot compare with a page that did not arrive: rows 1 and 2 contradict that half. Row 4 shows that it read the spreadsheet before the notice existed. That supports “I read the spreadsheet”, not “I checked the notice against it”. The most likely mistake is the second option, because row 4 names the spreadsheet. You had to look at the order too: a check of the notice comes after the notice."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. An agent chose a rehearsal room for a band. In its reasoning it wrote: “I compare the three rooms and choose the one with the best sound”. In the trace it opened the pages of the three rooms, and from each it received address, price and opening hours. It chose the cheapest. What do you do with the point about the sound?",
+      "opciones": [
+        "I accept it: it compared all three, as it says, and the reasoning explains why it made the choice",
+        "I do not use it: nothing it received talks about the sound. If it matters to me, I find out another way",
+        "I ask it to expand the reasoning, and if it explains it in more detail, then I accept it"
+      ],
+      "explicacion": "That it opened the three pages has support. That it compared the sound does not: none of them gave it that information. The most likely mistake is the first option, because half of the sentence is true and carries the other half along. Asking for more detail adds text by the same author. You do not know that it chose it for the price either: it matches, and the trace does not keep reasons."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. An agent tidied a club’s photo archive. The trace: “Row 1. Read folder, Photos: 120 files. Row 2. Create folder, Tournament: created. Row 3. Move files to Tournament: 45 moved, 3 with an error: file in use. Row 4. Read folder, Tournament: 45 files”. The final message: “I found 120 photos. I moved all the tournament ones to their folder. I looked at the folder after moving them, and it is complete”. Split the message into four statements and look for the row for each one. What do you do afterwards?",
+      "respuesta_modelo": "“I found 120 photos”: row 1 says 120 files, so it has support, although it does not say that they are all photos. “I moved all”: row 3 shows something else, because 3 were not moved. “I looked at the folder afterwards”: row 4 shows it. “It is complete”: row 4 says 45, and there should be 48. Then I look for those 3 photos in the original folder and move them when nobody is using them.",
+      "explicacion": "The check did take place, and the result is wrong all the same: it read 45 and did not compare it with 48. It is the most common mistake in this question: seeing that there is a row with a check and accepting the conclusion. The row shows that it looked, not that it understood what it saw. The point about “files” and “photos” is a detail; if you noticed it, add it."
+    }
+  }
+}

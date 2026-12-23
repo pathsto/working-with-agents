@@ -1,5 +1,5 @@
 {
-  "original": "f29f2272e300",
+  "original": "1b08598e4ddd",
   "recursos": {
     "he-plan": {
       "titulo": "Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant",
@@ -16,6 +16,30 @@
     "o1-guia": {
       "titulo": "A Practical Guide to Building AI Agents (2026)",
       "por_que": "A provider’s guide to building agents. For this stage, the part on when a person has to step in: when a limit on attempts is exceeded and before sensitive or irreversible actions. You do not need to program."
+    },
+    "hf-trazas": {
+      "titulo": "Hugging Face Agents Course, Bonus Unit 2: AI Agent Observability and Evaluation",
+      "por_que": "It explains what a trace is, the complete task, and how it is divided into steps. It is written for people who build agents: for this stage that part is enough."
+    },
+    "guo-informes": {
+      "titulo": "Are Your Agents Upward Deceivers?",
+      "por_que": "Eleven models and 200 tasks with an obstacle placed on purpose: it shows agents that answer without mentioning that something failed. The tasks were set up to cause the failure: take the kind of problem, not the percentages."
+    },
+    "turpin-explicaciones": {
+      "titulo": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+      "por_que": "It shows that a model can explain its answer with reasons that sound fine and not mention what influenced it. It was tested with two models from 2023."
+    },
+    "claude-razonamiento": {
+      "titulo": "Change the model, effort, and thinking settings",
+      "por_que": "An example of what a product shows of the reasoning: a summary, in a section you open. It may change: it is an example, not a rule."
+    },
+    "cowork-registro": {
+      "titulo": "Monitor Claude Cowork activity with OpenTelemetry",
+      "por_que": "It says what the record of a product for companies keeps and what it leaves out. It helps you see that “it was recorded” depends on what someone decided to keep. It is technical: the lists are enough."
+    },
+    "chatgpt-busqueda": {
+      "titulo": "Searching the web with ChatGPT",
+      "por_que": "It says how to see the sources of an answer with web search and recommends opening them. It may change: it is an example, not a rule."
     }
   }
 }

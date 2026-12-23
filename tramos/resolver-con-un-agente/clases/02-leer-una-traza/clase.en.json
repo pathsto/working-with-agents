@@ -1,0 +1,84 @@
+{
+  "original": "22dfc30977b3",
+  "titulo": "Reading a trace",
+  "objetivos": [
+    "Compare a trace with the plan, row by row, and point out the first one that departs from it",
+    "Look for the row that supports each statement in the final message, and separate what the trace shows, what it contradicts and what it does not have",
+    "Tell apart what did not happen from what was not recorded, and decide where it is checked",
+    "Use the agent’s reasoning as a clue about what to look for, and not as proof"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: reviewing a plan step by step and looking for what is missing from the conditions and the sources.",
+    "From the Reviewing and verifying stage: comparing a statement with its source before accepting it.",
+    "From the Tools and permissions stage: telling apart reading, changing and sending, and recognising what cannot be undone."
+  ],
+  "entender": [
+    "What a trace is, which part the program writes and which part the agent writes.",
+    "Why an agent’s final message and reasoning do not prove what it did, and what they are useful for all the same.",
+    "Why something that is not in the trace sometimes did not happen and sometimes was not recorded, and how you tell them apart."
+  ],
+  "construir": {
+    "que": "The complete reading of a trace: each row with its step in the plan, the first one that departs from it and each sentence of the final message with the row that supports it, plus the trace of a task of yours done by hand.",
+    "comprobar": "Contrast your table of the seedlings with the solution. Then give another person your trace and your final message, with one sentence changed for something you did not do, and see whether they find it. If you accepted a sentence because it sounded fine, if you said that something did not happen without asking whether it would have been recorded, or if you cannot point out the first row that departs, the reading is incomplete."
+  },
+  "bibliografia": {
+    "hf-trazas": {
+      "para_que": "In English. What a trace is and what each step is come from here. The part titled “Traces and Spans” is enough. The rest is for people who build agents."
+    },
+    "guo-informes": {
+      "para_que": "In English, only available in that language. The agents that did not mention a failure in their final message come from here. The abstract and sections 3.2 and 3.3 are enough."
+    },
+    "turpin-explicaciones": {
+      "para_que": "In English, only available in that language. The point that an explanation can sound fine and not mention what influenced the answer comes from here. The abstract and the introduction are enough."
+    },
+    "claude-razonamiento": {
+      "para_que": "In English. The point that the reasoning you see is a summary comes from here. Read the part about viewing the thought process."
+    },
+    "cowork-registro": {
+      "para_que": "In English. The example of a record that keeps which tool was used and not what it was asked for comes from here. Read what can be seen and the privacy considerations. The rest is for administrators."
+    },
+    "chatgpt-busqueda": {
+      "para_que": "In English. What a web search shows, for the route with your own agent, comes from here. Read the part about reviewing the sources."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The notice for the trip (10 min)",
+      "texto": "Fictional case. A senior citizens’ centre is organising a trip to a museum. You asked an agent for the notice, with the opening hours and the price from the museum’s page, and counting only the people who confirmed. It answers: “Done. The notice is saved as a draft. I took the opening hours and the price from the museum’s page. 28 people are going and each one pays 8,000 pesos. I checked the notice against the page and the spreadsheet, and everything is fine”. The program also kept what it was using: 1. Open the museum’s page: not responding. 2. Open the museum’s page: not responding. 3. Search the web: a tourism article from two years ago, with opening hours and a price of 2,000 pesos. 4. Read the spreadsheet: 28 lines, 24 confirmed and 4 to be confirmed. 5. Read the coach quote: 168,000 pesos. 6. Calculator: 168,000 divided by 28, plus 2,000, gives 8,000. 7. Create draft: saved. On paper, write what you do with the notice and why. Also note at which number the problem started, if you see one, and which sentence of the message you cannot check with this list. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of what came before (6 min)"
+    },
+    "lectura": {
+      "titulo": "Row by row (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The haberdashery, the bookings and the sweets (7 min)"
+    },
+    "lectura-2": {
+      "titulo": "What it says it did (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The check, the room and the photos (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "What the trace does not show (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The sending, today’s price and the phone (8 min)"
+    },
+    "practica": {
+      "titulo": "Read what happened (95 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s notes (20 min)",
+      "pista": "For each statement, ask yourself what it rests on: a row, a text by the agent or something this trace does not keep."
+    },
+    "final": {
+      "titulo": "New cases (24 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (20 min)"
+    }
+  }
+}

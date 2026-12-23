@@ -1,0 +1,151 @@
+{
+  "id": "resolver-con-un-agente/02",
+  "titulo": "Leer una traza",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: revisar un plan paso por paso y buscar lo que falta desde las condiciones y las fuentes.",
+    "Del tramo Revisar y verificar: comparar una afirmación con su fuente antes de darla por buena.",
+    "Del tramo Herramientas y permisos: distinguir leer, cambiar y enviar, y reconocer lo que no se deshace."
+  ],
+  "entender": [
+    "Qué es una traza, qué parte escribe el programa y qué parte escribe el agente.",
+    "Por qué el mensaje final y el razonamiento de un agente no prueban lo que hizo, y para qué sirven igual.",
+    "Por qué algo que no figura en la traza a veces no pasó y a veces no quedó registrado, y cómo se distingue."
+  ],
+  "construir": {
+    "que": "La lectura completa de una traza: cada fila con su paso del plan, la primera que se aparta y cada frase del mensaje final con la fila que la apoya, más la traza de una tarea tuya hecha a mano.",
+    "comprobar": "Contrastá tu tabla de los plantines con la solución. Después dale a otra persona tu traza y tu mensaje final, con una frase cambiada por algo que no hiciste, y fijate si la encuentra. Si diste por buena una frase porque sonaba bien, si dijiste que algo no pasó sin preguntar si habría quedado registrado, o si no podés señalar la primera fila que se aparta, la lectura está incompleta."
+  },
+  "objetivos": [
+    "Comparar una traza con el plan, fila por fila, y señalar la primera que se aparta",
+    "Buscar la fila que apoya cada afirmación del mensaje final, y separar lo que la traza muestra, lo que contradice y lo que no tiene",
+    "Distinguir lo que no pasó de lo que no quedó registrado, y decidir dónde se comprueba",
+    "Usar el razonamiento del agente como pista de qué buscar, y no como prueba"
+  ],
+  "requiere": [
+    "resolver-con-un-agente/01"
+  ],
+  "minutos": 224,
+  "bibliografia": [
+    {
+      "ref": "hf-trazas",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale qué es una traza y qué es cada paso. Alcanza con la parte titulada «Traces and Spans». El resto es para quien construye agentes."
+    },
+    {
+      "ref": "guo-informes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen los agentes que no contaron una falla en su mensaje final. Alcanza con el resumen y las secciones 3.2 y 3.3."
+    },
+    {
+      "ref": "turpin-explicaciones",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que una explicación puede sonar bien y no nombrar lo que influyó en la respuesta. Alcanza con el resumen y la introducción."
+    },
+    {
+      "ref": "claude-razonamiento",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale que el razonamiento que se ve es un resumen. Leé la parte sobre ver el proceso de pensamiento."
+    },
+    {
+      "ref": "cowork-registro",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale el ejemplo de un registro que guarda qué herramienta se usó y no qué se le pidió. Leé qué se puede ver y las consideraciones de privacidad. El resto es para administradores."
+    },
+    {
+      "ref": "chatgpt-busqueda",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale lo que muestra una búsqueda web, para la vía con agente propio. Leé la parte sobre revisar las fuentes."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El aviso del viaje (10 min)",
+      "texto": "Caso propio y ficticio. Un centro de jubilados organiza un viaje a un museo. Le encargaste a un agente el aviso, con el horario y el precio de la página del museo, y contando solo a quienes confirmaron. Te contesta: «Listo. El aviso quedó en borrador. Tomé el horario y el precio de la página del museo. Van 28 personas y cada una paga 8.000 pesos. Revisé el aviso con la página y con la planilla, y está todo bien». El programa guardó, además, lo que fue usando: 1. Abrir la página del museo: no responde. 2. Abrir la página del museo: no responde. 3. Buscar en la web: una nota de turismo de hace dos años, con horario y precio de 2.000 pesos. 4. Leer la planilla: 28 renglones, 24 confirmados y 4 a confirmar. 5. Leer el presupuesto del micro: 168.000 pesos. 6. Calculadora: 168.000 dividido 28, más 2.000, da 8.000. 7. Crear borrador: guardado. Escribí en un papel qué hacés con el aviso y por qué. Anotá también en qué número empezó el problema, si ves alguno, y qué frase del mensaje no podés comprobar con esta lista. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de lo anterior (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Fila por fila (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "La mercería, las reservas y los dulces (7 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Lo que dice haber hecho (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La revisión, la sala y las fotos (8 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Lo que la traza no muestra (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El envío, el precio de hoy y el teléfono (8 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Leé lo que pasó (95 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate en qué se apoya: en una fila, en un texto del agente o en algo que esta traza no guarda.",
+      "titulo": "Las notas de otra persona (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (24 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (20 min)"
+    }
+  ]
+}

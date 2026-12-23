@@ -1,0 +1,28 @@
+{
+  "original": "7ec3499aafc8",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An agent updated the prices of a haberdashery and tells you: “I used the supplier’s new list”. In the folder there is an old list and a new one. You want to know which one it opened. What do you look at?",
+      "opciones": [
+        "Its explanation: I ask it to tell me, step by step, how it found the list and why it chose it",
+        "The prices: if they were all filled in and none stands out, it opened the list it was supposed to",
+        "The record the program keeps: which file it opened, at what time and what was inside"
+      ],
+      "explicacion": "The record is written by the program when the file is opened. The explanation is written by the agent, just like the sentence you want to check: it may be true, and it is still its word. It is the most likely mistake, because an explanation with details looks like proof. Tidy prices do not say which list they came from either. Comparing some of them with the new list would help you know whether they are right, which is another question."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. The plan said: “1. I read Friday’s bookings. 2. I count the diners. 3. I write the total on the kitchen sheet”. The trace says: “Row 1. Read bookings, Friday: the file is in use. Row 2. Read bookings, Friday: 14 tables, 52 diners. Row 3. Read bookings, Saturday: 20 tables, 75 diners. Row 4. Write on Friday’s kitchen sheet: 75”. Where does the departure start?",
+      "opciones": [
+        "In row 1: the file could not be opened, and from there on the work no longer followed the plan",
+        "In row 3: it already had Friday’s information and it opened Saturday’s, which nobody asked for",
+        "In row 4: until then it had only read, and the wrong number first appears on the sheet"
+      ],
+      "explicacion": "Row 1 is a failure that was solved in row 2: it asked for the same thing and received it. Row 3 opens something else, with nothing to explain it. Row 4 is where the mistake can be seen, and that is why it is the most tempting answer. But the 75 had come in one row earlier. If you only correct the sheet, you do not find out that it mixed up two days. You had to go backwards from the wrong number to the row where it came in."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. An agent prepares the signs for a fair of sweets and preserves. The plan said: “I read the spreadsheet of stalls. I write one sign per stall, with its name and the sweet it sells”. The trace: “Row 1. Read spreadsheet, Stalls: 9 stalls; for number 6, the sweet column is empty. Agent’s note: stall 6 surely sells jam, like number 5. Row 2. Create file, Signs: 9 signs saved”. The final message says: “I made the 9 signs with the information in the spreadsheet”. What did it use, what did it receive and what did it do with that? Where is the problem?",
+      "respuesta_modelo": "It used the spreadsheet of stalls, as the plan said. It received 9 stalls and one empty piece of information: the sweet for number 6. Then it created the 9 signs. The problem is between row 1 and row 2: the note says it assumed jam, and the information was not there. The final message does not mention it. I open sign 6 to see what it put and ask the person at that stall what they sell.",
+      "explicacion": "Both rows follow the plan and both ended well. What gives them away is what it received: a piece of information was missing, and at the end none is. The most common mistake is looking only at whether each row “went well”. If you wrote that sign 6 says jam, that is the most likely thing and it still has to be checked: the note tells an idea, and row 2 does not show what was written."
+    }
+  }
+}
