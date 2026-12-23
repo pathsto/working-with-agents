@@ -1,0 +1,149 @@
+{
+  "id": "coordinar-sin-perder-control/04",
+  "titulo": "Dos roles contra uno",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: hacer la prueba de si un trabajo se puede dividir y ver qué aparece solo al juntar las partes.",
+    "De la clase 2: escribir el encargo de quien revisa y decidir si una observación es una falla, no va o es una sugerencia.",
+    "De la clase 3: poner topes antes de contar, y separar tu tiempo, el reloj y el uso. Si armaste una tabla de pruebas en Medir y mejorar, tenela a mano; si no, la clase trae una completa."
+  ],
+  "entender": [
+    "Qué tiene que quedar igual para que una comparación entre uno solo y dos roles diga algo.",
+    "Por qué una prueba que mejora puede no alcanzar, y por qué quedarse con uno solo, si entra en los topes, es un buen resultado.",
+    "Cómo se corre la decisión final a uno de los roles sin que nadie lo diga, y qué no demuestra una sola comparación."
+  ],
+  "construir": {
+    "que": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea: las pruebas, la cuenta de cada versión, la decisión y su razón.",
+    "comprobar": "Dale a otra persona tu proceso y tu tabla, sin tu decisión. Pedile que señale dónde se frena y quién decide, y que aplique las cuatro preguntas. Si ubica la decisión en uno de los roles, o llega a otra respuesta, busquen qué fila, qué tope o qué paso leyeron distinto. Si ninguna prueba que te haga falta mejoró y uno solo entra en tus topes, el reparto no se justifica: revisá que tu decisión lo diga. Si no entra ninguna de las dos maneras, tiene que decir qué cambiás. Contrastá además tu cuenta del taller de marcos con la solución."
+  },
+  "objetivos": [
+    "Decidir si conviene dividir un trabajo, con el reloj contado de dos maneras",
+    "Preparar una comparación en la que cambie solo el reparto",
+    "Comparar prueba por prueba y calcular cuánto costó la diferencia",
+    "Decidir con cuatro preguntas si dos roles se justifican, y aceptar que no",
+    "Señalar dónde se toma la decisión final y decir qué no muestra una sola comparación"
+  ],
+  "requiere": [
+    "coordinar-sin-perder-control/03"
+  ],
+  "minutos": 262,
+  "bibliografia": [
+    {
+      "ref": "uno-o-varios",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen los empates entre uno solo y varios, y los casos en que gana cada uno. Alcanza con el resumen, la sección 3.2 y la figura 2; el resto es técnico."
+    },
+    {
+      "ref": "ley-ia-ue",
+      "grupo": "base",
+      "para_que": "En español, con edición oficial en inglés. De acá sale que quien supervisa pueda descartar un resultado y tenga presente la tendencia a confiar de más. Leé solo el artículo 14. Es una ley para sistemas de alto riesgo, no para una hoja de ruta."
+    },
+    {
+      "ref": "anthropic-evals",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que una prueba que salió una vez puede fallar la siguiente. Buscá la parte sobre el comportamiento que varía entre corridas."
+    },
+    {
+      "ref": "personas-con-ia",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Agrega otra comparación que la clase no hace: una persona sola, un sistema solo y los dos juntos, en 106 estudios. Alcanza con el resumen. Mide otras tareas, así que sirve para hacerse la pregunta, no para contestar la tuya."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "texto": "Caso propio y ficticio. Una compañía de títeres hace cuatro funciones por semana en escuelas, y estás a cargo de los viajes. Por cada función, un agente escribe una hoja de ruta con los mensajes que mandó la escuela: el día, la hora de llegada, la dirección, cuántos chicos son y si hay un enchufe para las luces. Vos la mirás y la mandás. A veces sale con un dato mal. Un compañero propone sumar a otro agente que revise cada hoja antes de que te llegue. Escribí en un papel cómo harías para saber si conviene: qué compararías con qué, qué dejarías igual y qué anotarías. Después escribí qué resultado te haría decir que no, y quién tendría que decidir que una hoja sale. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final.",
+      "titulo": "La hoja de ruta (10 min)"
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso: el herbario, el museo y los barriletes (7 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Una comparación justa (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El hostel, la tabla y la muestra (8 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Qué ganaste y qué te costó (10 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La lista de carga, los avisos y las tarjetas (9 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Quién decide, y qué no dice una comparación (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El envío, la segunda vez y la gira (9 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "titulo": "El taller de marcos: antes de comparar (55 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "El taller de marcos: las dos versiones (65 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada nota, preguntate qué prueba cambió y si lo que concluye llega más lejos que eso.",
+      "titulo": "Las notas del compañero (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (25 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "La entrega del tramo (25 min)"
+    }
+  ]
+}

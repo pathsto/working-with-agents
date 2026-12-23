@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un hostel contesta las reseñas de sus huéspedes. El lunes, un agente solo escribió cinco respuestas, y tres salieron bien. El jueves, con otras cinco reseñas, uno escribió y otro revisó, y salieron bien las cinco. El encargo fue el mismo. ¿Qué sabés?",
+      "opciones": [
+        "Que con dos sale mejor: pasaron de tres respuestas bien hechas a cinco, con el mismo encargo",
+        "Que todavía no se puede comparar: las reseñas del jueves pueden haber sido más fáciles",
+        "Que conviene uno solo: dos cuestan más, y tres de cinco ya es más de la mitad"
+      ],
+      "correcta": 1,
+      "explicacion": "Cambiaron dos cosas a la vez: el reparto y las reseñas. Puede que revisar haya ayudado, y con esto no se sabe. La primera opción es la más tentadora, porque el encargo fue el mismo y el resultado subió. Se arregla fácil: se les da a los dos roles las cinco reseñas del lunes, o mejor, las mismas cinco respuestas que ya estaban escritas. La tercera decide por el costo sin saber todavía qué se gana. Si contestaste antes de leer, es normal haber mirado primero los números."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de los títeres. Tu compañero propone darle a quien revisa la tabla de pruebas completa, con la columna de lo esperado, «para que revise mejor». ¿Qué contestás?",
+      "opciones": [
+        "Que sí: cuanta más información tenga quien revisa, mejor va a salir la revisión de cada hoja",
+        "Que sí, si también se la damos a quien escribe: así las dos versiones quedan en igualdad",
+        "Que no: con la respuesta a la vista, la prueba deja de mostrar qué encuentra por su cuenta"
+      ],
+      "correcta": 2,
+      "explicacion": "La tabla sirve para saber cómo va a trabajar la semana que viene, cuando nadie tenga escrita la respuesta. Si la ve, marca la T2 porque la leyó ahí. La primera opción suena bien porque es cierta para otra cosa: quien revisa sí necesita el encargo, los mensajes y la hoja de la compañía. Dársela a los dos empata las condiciones y arruina las dos versiones."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una escuela de patinaje arma el programa de su muestra. Hoy lo hace un agente solo, con tres carpetas: los números, la música y los horarios. Querés compararlo con dos especialistas y alguien que coordina. Esta vez nadie revisa: el trabajo se divide. Escribí qué dejás igual en las dos versiones, qué cambia y por qué no podés partir del mismo programa ya hecho.",
+      "respuesta_modelo": "Dejo igual las tres carpetas, lo que se pide del programa, las pruebas con lo esperado escrito antes, el momento en que las paso (el programa junto, antes de mi decisión) y lo que miro yo al final. Cambia quién hace qué: uno solo con todo, o dos con una parte cada uno y alguien que junta. No puedo partir del programa ya hecho porque acá el segundo rol no trabaja sobre un resultado: hace una parte. Hay que hacerlo las dos veces, en conversaciones nuevas.",
+      "explicacion": "Lo que más se olvida es el momento: si las pruebas se pasan sobre las partes sueltas, dan bien y no muestran si el conjunto encaja. Usar la misma hoja de partida es un atajo que sirve cuando uno hace y otro revisa. Al dividir, los encargos de los especialistas son nuevos por fuerza: lo que se mantiene es lo que se pide del programa. Si anotaste que conviene repetir cada versión porque pueden salir distinto, mejor."
+    }
+  ]
+}

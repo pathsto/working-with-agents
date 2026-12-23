@@ -164,6 +164,50 @@
       "por_que": "En inglés. Clasifica en tres grupos las fallas que aparecen en las trazas de siete sistemas con varios agentes: cómo están armados, cómo se entienden entre sí y cómo se comprueba el resultado. Son tareas de programación, de matemática y generales.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "uno-o-varios",
+      "titulo": "Single-agent or Multi-agent Systems? Why Not Both? (2025)",
+      "autor": "Mingyan Gao, Yanzi Li, Banruo Liu y otros",
+      "url": "https://arxiv.org/abs/2505.18286",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Compara a un agente solo con sistemas de varios, caso por caso, en pruebas de programación y de matemática: la mayoría termina en empate, y en el resto gana a veces uno y a veces el otro. No mide tareas cotidianas ni el tiempo de una persona.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "ley-ia-ue",
+      "titulo": "Reglamento (UE) 2024/1689, de inteligencia artificial",
+      "autor": "Parlamento Europeo y Consejo de la Unión Europea",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202401689",
+      "licencia": "reutilizacion-ue",
+      "idioma": "es",
+      "por_que": "En español, con edición oficial en inglés. El artículo 14 dice qué tiene que poder hacer la persona que supervisa un sistema de alto riesgo, y nombra la tendencia a confiar de más. La Unión Europea permite reutilizar sus textos legales citando la fuente.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "anthropic-evals",
+      "titulo": "Demystifying evals for AI agents",
+      "autor": "Anthropic (2026)",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Explica por qué un mismo caso puede salir bien una vez y mal otra, y qué hacer con eso al comparar. Está escrita para equipos que programan agentes: tomá esa parte.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "personas-con-ia",
+      "titulo": "When combinations of humans and AI are useful: A systematic review and meta-analysis (2024)",
+      "autor": "Michelle Vaccaro, Abdullah Almaatouq y Thomas Malone",
+      "url": "https://doi.org/10.1038/s41562-024-02024-1",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Junta 106 estudios y encuentra que, en promedio, una persona con un sistema de inteligencia artificial rindió menos que el mejor de los dos por separado, aunque mejor que la persona sola, con mucha diferencia entre tareas. Sirve para no dar por hecho que sumar mejora.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

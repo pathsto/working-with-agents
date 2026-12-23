@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de los títeres, la lista de carga. Los topes son 40 minutos tuyos, 60 de reloj y 20 créditos. ¿Qué decidiste?",
+      "opciones": [
+        "Uno solo: ninguna prueba mejoró, y con dos trabajo 15 minutos más. La L3 la arreglo aparte",
+        "Dos roles: los tres números entran en los topes, y las cinco observaciones muestran que la revisión fue a fondo",
+        "Ninguna de las dos maneras: si la L3 falla con uno y con dos, la lista la tengo que hacer yo a mano"
+      ],
+      "correcta": 0,
+      "explicacion": "Con uno solo son 13 minutos tuyos y 19 de reloj, y entra en los topes; con dos, 28 y 40. Si quien revisa trabaja mientras el otro sigue, el reloj da 36, y no cambia nada: la decisión se toma en la tercera pregunta. L1 y L2 ya salían, y L3 falla de las dos maneras. La segunda opción cuenta observaciones en lugar de pruebas, y ninguna era una falla. La tercera se pasa: con las obras que están en el inventario, uno solo trabaja bien. Para la L3 hay que cargar la obra nueva en el inventario o mirar vos si la obra está."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una cooperativa compara dos maneras de escribir los avisos de corte de luz de sus socios. Con uno solo salen bien 4 de 5 pruebas. Con uno que hace y otro que revisa, también 4 de 5: se arregló un barrio que faltaba, y se rompió un horario que estaba bien. Quien revisa había marcado ese horario como error, y se aplicó sin comprobar. ¿Qué hacés?",
+      "opciones": [
+        "Me quedo con uno solo: las dos maneras dan 4 de 5, y dos roles cuestan más",
+        "Me quedo con dos roles: que falte un barrio es más grave que un horario equivocado",
+        "Compruebo cada observación antes de aplicarla y paso las cinco pruebas otra vez"
+      ],
+      "correcta": 2,
+      "explicacion": "El total es el mismo y esconde dos cambios. El barrio lo trajo la revisión. El horario se rompió por aplicar sin abrir la fuente, y eso tiene arreglo: esa observación no iba. Recién con el proceso corregido se sabe qué dan dos roles. La primera opción resta uno menos uno, y no mira qué pasó. La segunda puede tener razón sobre qué es más grave, y acepta mandar un horario falso que se podía evitar. Mientras tanto, si hay que mandar un aviso hoy, se corrigen a mano las dos cosas."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio, con números inventados. Una florería arma las tarjetas de diez pedidos. Con uno solo se equivocó un nombre; con uno que hace y otro que revisa salieron las diez. Decidís vos en las dos versiones, y la comparación fue justa. Con dos roles trabajás 35 minutos: 12 de encargos, 10 de comprobar, 10 de mirar y 3 de decidir. Quien hace tarda 2 minutos por tarjeta y quien revisa, 1. Los topes son 50 minutos tuyos y 60 de reloj. Los créditos alcanzan. Calculá el reloj de las dos maneras: todo al final, y revisando cada tarjeta mientras el otro hace la que sigue. Lo tuyo no lo adelantás en ninguna. ¿Qué decidís?",
+      "respuesta_modelo": "Todo al final: la espera es 20 + 10 = 30, y el reloj, 35 + 30 = 65. No entra. Revisando mientras el otro sigue: la última tarjeta sale a los 20 y se revisa a los 21, así que el reloj es 35 + 21 = 56. Entra. Mi tiempo es 35 de las dos maneras. Se justifica si quien revisa recibe cada tarjeta apenas sale. Si las tarjetas llegan todas juntas, no entra, y tengo que conseguir 5 minutos o cambiar algo.",
+      "explicacion": "Acá el supuesto decide, y por eso hay que decirlo. El error más común es sumar 20 y 10 siempre, como si uno tuviera que esperar a que el otro termine todo. El contrario es contar 20 y olvidarse de la última tarjeta. Fijate qué no cambió: tus 35 minutos. Que el trabajo se superponga acorta el reloj, no lo que hacés vos. Si contestaste solo «entra» o «no entra», te faltó decir en cuál de los dos casos."
+    }
+  ]
+}

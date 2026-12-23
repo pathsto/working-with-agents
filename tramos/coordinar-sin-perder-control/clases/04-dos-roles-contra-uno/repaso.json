@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Cuatro agentes pasan a una planilla las fichas de un herbario. Trabajan a la vez: tres tardan 20 minutos y uno, 60. Vos trabajás 50 en total y no adelantás nada mientras esperás. Querés tenerla antes. ¿Qué cambio sirve?",
+      "opciones": [
+        "Sumar un quinto agente para que ayude a los tres que tardan 20 minutos",
+        "Ninguno: el promedio es de 30 minutos, así que el trabajo ya está bien repartido",
+        "Dividir en dos la parte que tarda 60: es la única que se está esperando"
+      ],
+      "correcta": 2,
+      "explicacion": "Hoy está lista a los 110 minutos: tus 50 más los 60 del más lento. Los otros tres ya terminaron hace rato, así que ayudarlos no acorta nada. Si la parte larga se divide en dos de 30, la espera baja a 30 y el reloj, a 80, más lo que lleve un encargo de más. El error más común es mirar el promedio: nadie espera el promedio."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente hizo el folleto de un museo con la lista de precios que le diste. Otro lo revisó y marcó: «Falta el precio para estudiantes». Tu encargo no lo pedía, y la lista no trae ninguno. ¿Qué es esa observación?",
+      "opciones": [
+        "Una sugerencia: se lo podés preguntar al museo, y el folleto no se completa por las dudas",
+        "Una falla: un estudiante lo va a preguntar, así que el folleto está incompleto",
+        "No va: si la lista no trae ese precio, quien revisa se equivocó al nombrarlo"
+      ],
+      "correcta": 0,
+      "explicacion": "Una falla es apartarse del encargo o de la fuente, y el folleto no se aparta de ninguno. La segunda opción confunde útil con pedido: puede ser una buena idea y no por eso el trabajo está mal. La última descarta de más. Quien revisa no dijo que algo estuviera mal copiado: propuso agregar algo que los dos papeles dejan abierto."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Para un festival de barriletes, un agente armó los horarios y otro, el plano del predio. Cada parte coincide con su papel. A las 16 hay una carrera de barriletes en el mismo sector donde el plano pone los puestos de comida. ¿Quién se equivocó, quién lo puede ver y quién lo resuelve?",
+      "respuesta_modelo": "Ninguno de los dos se equivocó: cada uno copió bien su papel. Lo puede ver quien tiene las dos partes a la vista, que es quien junta. No lo resuelve en silencio: muestra los dos datos con su origen, y decide quien organiza el festival.",
+      "explicacion": "Las partes pueden estar bien y el conjunto mal. El error más común es devolverle el trabajo a uno de los dos para que «preste más atención»: con lo que recibió no podía verlo. El otro es que quien junta corra la carrera o los puestos sin avisar. Si dijiste que decide quien organiza y además propusiste una solución, está bien."
+    }
+  ]
+}

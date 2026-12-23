@@ -1,5 +1,5 @@
 {
-  "original": "4d8bd14f5df3",
+  "original": "de1d854dbd14",
   "recursos": {
     "a1-agentes": {
       "titulo": "Building effective agents (2024)",
@@ -60,6 +60,22 @@
     "fallas-multiagente": {
       "titulo": "Why Do Multi-Agent LLM Systems Fail? (2025)",
       "por_que": "It sorts into three groups the failures that appear in the traces of seven systems with several agents: how they are built, how they understand each other and how the result is checked. The tasks are programming, mathematics and general ones."
+    },
+    "uno-o-varios": {
+      "titulo": "Single-agent or Multi-agent Systems? Why Not Both? (2025)",
+      "por_que": "It compares a single agent with systems of several, case by case, in programming and mathematics tests: most end in a tie, and in the rest sometimes one wins and sometimes the other. It does not measure everyday tasks or a person’s time."
+    },
+    "ley-ia-ue": {
+      "titulo": "Regulation (EU) 2024/1689, on artificial intelligence",
+      "por_que": "In Spanish, with an official edition in English. Article 14 says what the person who oversees a high-risk system has to be able to do, and names the tendency to rely too much. The European Union allows its legal texts to be reused with the source cited."
+    },
+    "anthropic-evals": {
+      "titulo": "Demystifying evals for AI agents",
+      "por_que": "It explains why the same case can come out right once and wrong another time, and what to do with that when comparing. It is written for teams that program agents: take that part."
+    },
+    "personas-con-ia": {
+      "titulo": "When combinations of humans and AI are useful: A systematic review and meta-analysis (2024)",
+      "por_que": "It brings together 106 studies and finds that, on average, a person with an artificial intelligence system did worse than the better of the two separately, although better than the person alone, with a great deal of difference between tasks. It is a reason not to take for granted that adding improves."
     }
   }
 }

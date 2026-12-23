@@ -43,7 +43,7 @@ A veces la cuenta depende de algo que no sabés. No pongas un número del medio 
 
 - Repartir agrega encargos, información que hay que pasar, partes que juntar, un conjunto que mirar y más que decidir.
 - Son tres cuentas: tu tiempo, el reloj y el uso. Trabajar a la vez acorta la espera, y puede sumarte trabajo.
-- Primero los topes, después la cuenta. Si uno solo entra, lo hace uno solo. Por tiempo o por uso, repartir se justifica cuando uno solo no entra y el reparto sí. Que salga mejor hay que probarlo, y sumar a alguien que revise se decide aparte.
+- Primero los topes, después la cuenta. Si uno solo entra, lo hace uno solo, salvo que ya hayas comprobado que repartido sale mejor y te haga falta. Por tiempo o por uso, repartir se justifica cuando uno solo no entra y el reparto sí. Si no entra ninguna de las dos maneras, cambiás algo antes de seguir. Que salga mejor hay que probarlo, y sumar a alguien que revise se decide aparte.
 - Una persona, con nombre, ve el conjunto y decide. Si falta un dato que cambia la decisión, se averigua antes.
 
 ## Decidilo solo

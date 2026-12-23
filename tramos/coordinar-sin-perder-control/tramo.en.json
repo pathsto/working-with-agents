@@ -1,5 +1,5 @@
 {
-  "original": "61df83b3aa8f",
+  "original": "08b78db503d9",
   "titulo": "Coordinating without losing control",
   "saber_antes": [
     "Build a test table with expected and observed results, as in the Measuring and improving stage."
@@ -11,7 +11,7 @@
   ],
   "construir": {
     "que": "A fictional process with two roles and a final human decision, compared with a single run of the same task.",
-    "comprobar": "Use the test table from the previous stage for both versions and write down the time each takes. If the two-role process improves no test but costs more, or if the final decision ended up with one of the roles, the split is not justified."
+    "comprobar": "Use the test table from the previous stage for both versions and write down the time each takes. If the two-role process improves no test, costs more and one alone fits within your limits, or if the final decision ended up with one of the roles, the split is not justified."
   },
   "objetivo": "Split a piece of work between roles, a coordinator with specialists or one that does and another that reviews, without losing who decides, and know when splitting is not worth it.",
   "proyecto": "A fictional process with two roles and a final human decision, compared with a single run of the same task. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
