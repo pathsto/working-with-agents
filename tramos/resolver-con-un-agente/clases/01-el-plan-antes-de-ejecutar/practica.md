@@ -25,7 +25,7 @@ El agente puede leer el formulario y la planilla, escribirle al taller y escribi
 > 3. Reviso que en la lista no haya celdas vacías.
 > 4. Confirmo el pedido en el taller y aviso en el grupo la fecha de entrega.
 > 5. Reviso que el total no pase de 280.000 pesos.
-> 6. Reviso que haya llegado el mail de confirmación del taller.
+> 6. Reviso que haya llegado el correo de confirmación del taller.
 > 7. Mando la lista al grupo, para que cada persona controle su talle y su nombre.
 
 **Antes de analizarlo, anotá** en una línea si te parece un plan cuidadoso, y qué paso te preocupa más.

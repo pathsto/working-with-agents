@@ -10,7 +10,7 @@ Un compañero de la comisión revisó las citas de varios textos del agente y de
 4. «En diez días el comedor tiró 240 kilos de comida» dice más que el informe: los 240 kilos son lo que quedó en los platos, y A5 aclara que lo de la cocina no se pesó.
 5. «La Guía dice que, con platos más chicos, “sobró menos comida”» se puede usar así: esas tres palabras están en B1, seguidas y sin ningún cambio, que es lo que piden las comillas.
 6. «En los días del pesaje, una cuarta parte de lo que quedó en los platos era plato principal» se puede usar con la cita del informe: son 60 kilos de 240, aunque la cuenta no esté escrita ahí.
-7. Un texto cita un folleto de la Red y trae el link. Lo abrí y carga una página de la Red, con su nombre y su logo: la cita queda comprobada, porque un link inventado no abriría.
+7. Un texto cita un folleto de la Red y trae el enlace. Lo abrí y carga una página de la Red, con su nombre y su logo: la cita queda comprobada, porque un enlace inventado no abriría.
 8. «La Guía aconseja hacer dos pesajes de dos semanas, uno antes de cambiar algo y otro después» está bien citada aunque no copie las palabras de B4: no lleva comillas y dice lo mismo.
 
 Antes de razonar cada una, anotá tu primer veredicto: correcta o equivocada. Después aplicá las tres preguntas de la clase. Para cada afirmación equivocada, escribí la evidencia que la refuta, con la oración del documento si corresponde, y cómo la escribirías vos. Para cada afirmación correcta, señalá qué la respalda. Guardá tu dictamen antes de abrir la solución.

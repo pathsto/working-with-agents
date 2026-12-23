@@ -10,7 +10,7 @@ Ahora llega un texto de otro tema: un resumen de varios documentos, con sus cita
 2. **Numerá todas las frases, también las que no llevan cita.** Si una tiene dos afirmaciones, son dos.
 3. **Compará la lista con el texto.** Si un paso no tiene nada que mirar, anotalo. Y buscá lo contrario: qué parte del texto no mira ningún paso.
 
-La segunda parece un detalle. Un resumen con citas invita a revisar las citas, y lo que no lleva ninguna pasa de largo. En 2023, un estudio miró las respuestas de cuatro buscadores con IA que ponen links. Contó por separado cuántas citas apoyaban su frase y cuántas frases quedaban apoyadas del todo por sus citas: esto último pasaba solo en la mitad, más o menos. Son sistemas de ese año, y no dice cuánto falla uno de hoy. La diferencia entre las dos cuentas sí sirve: revisar las citas no es lo mismo que revisar las frases.
+La segunda parece un detalle. Un resumen con citas invita a revisar las citas, y lo que no lleva ninguna pasa de largo. En 2023, un estudio miró las respuestas de cuatro buscadores con IA que ponen enlaces. Contó por separado cuántas citas apoyaban su frase y cuántas frases quedaban apoyadas del todo por sus citas: esto último pasaba solo en la mitad, más o menos. Son sistemas de ese año, y no dice cuánto falla uno de hoy. La diferencia entre las dos cuentas sí sirve: revisar las citas no es lo mismo que revisar las frases.
 
 > **Fuente:** la cifra sale, resumida, traducida y redondeada, de [Evaluating Verifiability in Generative Search Engines](https://aclanthology.org/2023.findings-emnlp.467/), de Nelson F. Liu, Tianyi Zhang y Percy Liang, 2023, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): 51,5 % de las frases. Los tres preparativos son propios de esta clase.
 
