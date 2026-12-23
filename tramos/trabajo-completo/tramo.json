@@ -26,7 +26,8 @@
     },
     {
       "numero": 2,
-      "titulo": "El encargo y sus pruebas"
+      "titulo": "El encargo y sus pruebas",
+      "carpeta": "02-el-encargo-y-sus-pruebas"
     },
     {
       "numero": 3,

@@ -1,0 +1,176 @@
+{
+  "id": "trabajo-completo/02",
+  "titulo": "El encargo y sus pruebas",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: tener la página con el trabajo elegido, para quién es, hasta dónde llega y qué queda afuera. Si no la tenés, la clase trae los mismos casos preparados.",
+    "De los tramos Pedir trabajo claro y Herramientas y permisos: escribir un encargo de una página con condiciones de terminado, y conectar solo lo que algún paso usa.",
+    "De los tramos Revisar y verificar y Medir y mejorar: comparar un resultado con su fuente en las dos direcciones, y escribir lo esperado antes de correr."
+  ],
+  "entender": [
+    "Por qué cada línea del encargo necesita una prueba, o que quede escrito que no se comprueba.",
+    "Por qué una prueba puede dar «sí» con un trabajo que está mal, y cómo se la encuentra.",
+    "Qué hace falta para que otra persona repita una prueba, y por qué repetir la prueba no es repetir el encargo."
+  ],
+  "construir": {
+    "que": "El encargo de tu trabajo, con sus líneas numeradas; una tabla con la prueba de cada línea y lo esperado escrito antes; y la primera versión del trabajo, sin tocar, con lo que salió mal y lo que no se comprobó.",
+    "comprobar": "Dale a otra persona el encargo, la fuente, la versión 1 y una fila de tu tabla con el resultado tapado, y pedile que la haga sin tu ayuda. Tiene que llegar a lo mismo. Si no puede, a la fila le falta decir qué se mira, contra qué, qué se hace o qué cuenta como sí. Después recorré el encargo línea por línea: si una no tiene prueba y la tabla no lo dice, falta evidencia aunque el trabajo haya salido bien. Contrastá además tu corrección de la tabla de Lidia con la solución."
+  },
+  "objetivos": [
+    "Escribir el encargo de tu trabajo en líneas numeradas, con un solo pedido en cada una",
+    "Relacionar cada línea con una prueba, o anotar que no se comprueba y por qué",
+    "Detectar una prueba que pasa aunque el trabajo esté mal y corregirla",
+    "Escribir una prueba que otra persona pueda repetir y llegar al mismo resultado",
+    "Presentar una primera versión con lo que salió mal y lo que no se comprobó a la vista"
+  ],
+  "requiere": [
+    "trabajo-completo/01"
+  ],
+  "minutos": 266,
+  "bibliografia": [
+    {
+      "ref": "nasa-matriz",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la tabla con una fila por cada cosa pedida: su número, de dónde sale, cómo se comprueba y qué cuenta como éxito. Es una página corta con una tabla. Está pensada para naves: mirá las columnas y no el ejemplo."
+    },
+    {
+      "ref": "nasa-requisitos",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la lista de palabras que no se pueden comprobar así como están, como «fácil» o «adecuado». Buscá la parte «Verifiability/Testability»."
+    },
+    {
+      "ref": "turing-pruebas",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la advertencia sobre tener todo cubierto con pruebas que miran poco. Buscá «The illusion of good coverage». Habla de programas: no hace falta saber programar para leer ese párrafo."
+    },
+    {
+      "ref": "turing-reproducible",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale qué quiere decir que un resultado se pueda repetir. Leé la segunda mitad, desde la tabla de definiciones. Al principio cuenta por qué otras disciplinas usan las palabras al revés."
+    },
+    {
+      "ref": "o3-evals",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Agrega el paso que sigue: convertir lo que salió mal en pruebas que se vuelven a correr cuando cambiás el encargo. Alcanza con el principio; el resto supone que programás."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La hoja que «ya está revisada» (8 min)",
+      "texto": "Caso propio y ficticio. El municipio abrió una convocatoria que da dinero a talleres de barrio. Las bases tienen 14 páginas. Un centro de reparación le pidió a un agente una hoja con todo lo que hay que presentar, hasta cuándo y para qué se puede usar el dinero. La comisión la va a leer para votar si se presenta. Te pasan la hoja y te dicen: «Ya la revisé, está bien». Escribí en un papel qué harías para comprobarla vos, qué dejarías anotado para que otra persona pudiera hacer lo mismo sin preguntarte, y qué parte de la hoja creés que no se puede comprobar antes de la votación. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final. Esta clase lleva unas cuatro horas y media. La primera lectura dice dónde cortar."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso: la tintorería, los turnos y la panadería (7 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Cada línea del encargo, con su prueba (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Los talleres, el cartel y la verdulería (8 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "La prueba que pasa aunque el trabajo esté mal (9 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El cinco, los votos y las recetas (8 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Que otra persona la pueda repetir (10 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "La otra hoja, el arreglo y el tono (8 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "La tabla de Lidia (25 min)"
+    },
+    {
+      "id": "casos",
+      "tipo": "lectura",
+      "archivo": "casos.md",
+      "titulo": "Los casos, otra vez a mano (6 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "titulo": "Tu encargo, línea por línea (35 min)"
+    },
+    {
+      "id": "practica-3",
+      "tipo": "practica",
+      "archivo": "practica-3.md",
+      "entrega": true,
+      "solucion": "solucion-practica-3.md",
+      "titulo": "Las pruebas, antes de correr (35 min)"
+    },
+    {
+      "id": "practica-4",
+      "tipo": "practica",
+      "archivo": "practica-4.md",
+      "entrega": true,
+      "solucion": "solucion-practica-4.md",
+      "titulo": "La primera versión, con lo que salió mal (40 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "En cada nota, separá lo que Marta miró de lo que concluye. Después preguntate si una cosa alcanza para la otra.",
+      "titulo": "Las notas de Marta (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (22 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu encargo y sus pruebas (15 min)"
+    }
+  ]
+}

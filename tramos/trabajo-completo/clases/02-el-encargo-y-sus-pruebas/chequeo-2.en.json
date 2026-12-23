@@ -1,0 +1,28 @@
+{
+  "original": "b170fbd75a45",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. Go back to the sheet about the call. For “all the requirements are there”, someone opened the sheet, saw five lines and wrote: “I count the lines. There have to be five”. It gave “yes”. Why is that test no use?",
+      "opciones": [
+        "Because the five came from the sheet it had to review, and not from the call document",
+        "Because counting is mechanical, and a test needs someone to read and give an opinion",
+        "Because it was done only once, and with only once you cannot trust the “yes”"
+      ],
+      "explicacion": "The sheet is compared with itself: with any number of lines, the figure would have matched. What is expected had to come from the call document, beforehand: nine requirements, one by one. Counting is not the problem; a count that comes from the source is one of the easiest tests to repeat. The third seems prudent, and doing it ten times gives “yes” ten times."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A club asks for a summary of its assembly. One line says: “Each decision appears with the votes it got”. The minutes say: “Change the opening hours: 14 in favour, 9 against”. The summary says: “The opening hours were changed (9 in favour, 14 against)”. Which of these tests gives “no”?",
+      "opciones": [
+        "I check that each decision in the summary has two numbers next to it",
+        "I look for each decision in the minutes and copy the votes next to the ones in the summary",
+        "I add up the votes for each decision and compare with the 23 people present"
+      ],
+      "explicacion": "It is the only one that puts the two texts together: 14 and 9 against 9 and 14. The first looks at the form, and both numbers are there. The third is the best trap: it uses a detail from outside and does a real sum, but 9 plus 14 is also 23. It is useful for finding a lost vote, not one turned round. To choose, think of the badly done work and ask yourself what each test would give."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. An agent copied a community kitchen’s 5 recipes onto a sheet, with their allergens. The source is the kitchen’s cards. Someone tested the line “each recipe says what allergens it has” like this: “I checked that all five have something written in the allergens part”. It gave “yes”. Make up a badly done sheet that also passes, and write a test that stops it.",
+      "respuesta_modelo": "A sheet where the cake says “no allergens” and the card says it contains nuts: it has something written and passes. Test: for each recipe, I open the kitchen’s card, look on the sheet for each allergen the card lists, and look on the card for each one the sheet lists. I expect the same ones in all five. I write it beforehand, recipe by recipe.",
+      "explicacion": "The test checked that the space was filled. “No allergens” fills it, and it is the mistake that does harm. If your test only goes from the sheet to the card, it finds an allergen put in wrongly and not one that is missing: here the missing one is the dangerous one. If you wrote “I ask the agent whether it is sure”, that does not compare with anything. The test giving “yes” does not say that the card is up to date either: the kitchen knows that."
+    }
+  }
+}

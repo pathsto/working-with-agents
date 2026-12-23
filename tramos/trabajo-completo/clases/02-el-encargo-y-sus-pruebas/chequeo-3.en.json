@@ -1,0 +1,28 @@
+{
+  "original": "3e91f35a8d99",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. Go back to the sheet about the call. Hugo pasted the brief into his agent, got a sheet with all nine requirements and writes to you: “Your test for line 3 cannot be repeated”. What do you answer?",
+      "opciones": [
+        "That he is right: if the same brief gives two different sheets, the test is not reliable",
+        "That I will give him version 1 and the call document, to test there; his is another sheet",
+        "That he should use his, which is complete, and that mine can be thrown away with its tests"
+      ],
+      "explicacion": "Hugo repeated the brief. The test is repeated on the saved sheet, and there he has to reach the same result: page 13 is missing. The first confuses the agent, which can answer differently each time, with the test, which cannot. The third is tempting because his sheet seems better. It may be, and nobody has put it through the other tests yet. Besides, throwing yours away deletes something useful: with this brief, a requirement is sometimes missing."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. About the same sheet, Beto suggests: “Correct the two things on it and send that one. Telling them what failed is going to make them distrust it”. What do you do?",
+      "opciones": [
+        "I keep 1 with its note, correct on another sheet and put that one through all the tests",
+        "I correct on the same sheet and put it again through the two tests that had given “no”",
+        "I send version 1 with its note and do not correct it, so that they see how the agent works"
+      ],
+      "explicacion": "The committee can receive the good sheet, and 1 is kept with what failed. The corrected one is a new text: fixing one thing can break another, such as going over the 120 words. The second is the most reasonable of the others and has two faults: it deletes version 1 and leaves three lines untested in the new text. The third looks after the evidence and gives the people voting a sheet with mistakes you already know about."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. On the same sheet, someone added the line “that it has a serious tone”, with this test: “Tito, who knows about these things, read it and thought it was serious”. Say why another person cannot repeat it. Then write one they can, or what you would note instead.",
+      "respuesta_modelo": "It does not say what Tito looked at or what would have made him say no, and another person may think differently without anyone being wrong. I change it for something that can be looked for: “There are no exclamation marks, jokes or words like ‘awesome’. I expect none”. If that is not what they meant by “serious”, I note: “Not checked. Tito thought it was fine”.",
+      "explicacion": "The fact that Tito knows does not solve the problem: the test depends on having him. What can be looked for is less than “a serious tone”, and it has to be said that way. If you kept the opinion and noted it as an opinion, with a name, that is fine too: what does not work is giving it a “yes” as if it had been checked."
+    }
+  }
+}

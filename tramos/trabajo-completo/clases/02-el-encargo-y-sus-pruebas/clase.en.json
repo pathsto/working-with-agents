@@ -1,0 +1,94 @@
+{
+  "original": "e8e3f9b63773",
+  "titulo": "The brief and its tests",
+  "objetivos": [
+    "Write the brief for your work in numbered lines, with a single request in each one",
+    "Link each line to a test, or note that it is not checked and why",
+    "Detect a test that passes even though the work is wrong and correct it",
+    "Write a test that another person can repeat and reach the same result",
+    "Present a first version with what went wrong and what was not checked in plain sight"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: having the page with the work you chose, who it is for, how far it goes and what is left out. If you do not have it, the class includes the same prepared cases.",
+    "From the Asking for clear work and Tools and permissions stages: writing a one-page brief with done conditions, and connecting only what some step uses.",
+    "From the Reviewing and verifying and Measuring and improving stages: comparing a result with its source in both directions, and writing what is expected before running."
+  ],
+  "entender": [
+    "Why each line of the brief needs a test, or a written note that it is not checked.",
+    "Why a test can give “yes” with work that is wrong, and how to find it.",
+    "What is needed for another person to repeat a test, and why repeating the test is not repeating the brief."
+  ],
+  "construir": {
+    "que": "The brief for your work, with its lines numbered; a table with the test for each line and what is expected written beforehand; and the first version of the work, untouched, with what went wrong and what was not checked.",
+    "comprobar": "Give another person the brief, the source, version 1 and a row of your table with the result covered, and ask them to do it without your help. They have to reach the same result. If they cannot, the row does not say what is looked at, against what, what is done or what counts as yes. Then go through the brief line by line: if one has no test and the table does not say so, evidence is missing even if the work went well. Also compare your correction of Lidia’s table with the solution."
+  },
+  "bibliografia": {
+    "nasa-matriz": {
+      "para_que": "In English, only available in that language. This is where the table with one row for each thing requested comes from: its number, where it comes from, how it is checked and what counts as success. It is a short page with a table. It is meant for spacecraft: look at the columns and not at the example."
+    },
+    "nasa-requisitos": {
+      "para_que": "In English, only available in that language. This is where the list of words that cannot be checked as they stand, such as “easy” or “adequate”, comes from. Look for the part “Verifiability/Testability”."
+    },
+    "turing-pruebas": {
+      "para_que": "In English, only available in that language. This is where the warning about having everything covered by tests that look at very little comes from. Look for “The illusion of good coverage”. It is about programs: you do not need to know how to program to read that paragraph."
+    },
+    "turing-reproducible": {
+      "para_que": "In English, only available in that language. This is where what it means for a result to be repeatable comes from. Read the second half, from the table of definitions. At the beginning it explains why other disciplines use the words the other way round."
+    },
+    "o3-evals": {
+      "para_que": "In English, only available in that language. It adds the next step: turning what went wrong into tests that are run again when you change the brief. The beginning is enough; the rest assumes that you program."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The sheet that “has already been reviewed” (8 min)",
+      "texto": "Fictional case. The municipality opened a call that gives money to neighbourhood workshops. The call document has 14 pages. A repair centre asked an agent for a sheet with everything that has to be submitted, by when and what the money can be used for. The committee is going to read it in order to vote on whether to apply. You are handed the sheet and told: “I’ve already reviewed it, it’s fine”. Write on paper what you would do to check it yourself, what you would leave noted so that another person could do the same without asking you, and which part of the sheet you think cannot be checked before the vote. Answer without looking anything up and keep your answer: you will go back over it at the end. This class takes about four and a half hours. The first reading says where to stop."
+    },
+    "repaso": {
+      "titulo": "Review: the dry cleaner’s, the appointments and the bakery (7 min)"
+    },
+    "lectura": {
+      "titulo": "Each line of the brief, with its test (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The workshops, the poster and the greengrocer’s (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "The test that passes even if the work is wrong (9 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The five, the votes and the recipes (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "So that another person can repeat it (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The other sheet, the fix and the tone (8 min)"
+    },
+    "practica": {
+      "titulo": "Lidia’s table (25 min)"
+    },
+    "casos": {
+      "titulo": "The cases, at hand again (6 min)"
+    },
+    "practica-2": {
+      "titulo": "Your brief, line by line (35 min)"
+    },
+    "practica-3": {
+      "titulo": "The tests, before running (35 min)"
+    },
+    "practica-4": {
+      "titulo": "The first version, with what went wrong (40 min)"
+    },
+    "error": {
+      "titulo": "Marta’s notes (20 min)",
+      "pista": "In each note, separate what Marta looked at from what she concludes. Then ask yourself whether one is enough for the other."
+    },
+    "final": {
+      "titulo": "New cases (22 min)"
+    },
+    "entrega": {
+      "titulo": "Your brief and its tests (15 min)"
+    }
+  }
+}

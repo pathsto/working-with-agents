@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una biblioteca encargó a un agente una hoja con sus 6 talleres. Tenía que decir el día, la hora, quién lo da y si hay que anotarse. Alguien la probó y anotó: «Están los 6. Los días y las horas son los de la planilla. Entra en una página». Las tres pruebas dieron bien. ¿Qué decís?",
+      "opciones": [
+        "Se puede usar: son tres pruebas distintas, y las tres dieron bien",
+        "Falta probar quién da cada taller y si hay que anotarse",
+        "Falta pedirla otra vez, para ver si sale igual que la primera"
+      ],
+      "correcta": 1,
+      "explicacion": "Se pidieron cuatro datos por taller y se miraron dos. De los otros dos no se sabe nada, y las tres pruebas buenas no dicen que falten: eso se ve solo si ponés el encargo al lado de las pruebas. La primera es la más tentadora, porque todo lo que se miró está bien. La tercera contesta otra pregunta: si el agente trabaja parejo. Dos hojas iguales pueden tener mal el mismo nombre. Si contestaste antes de leer, es normal haber mirado las pruebas y no lo que faltaba."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El encargo de un cartel para una feria tiene esta línea: «Que se entienda de un vistazo». El cartel ya salió y nadie de afuera lo vio. En la tabla de pruebas, ¿qué ponés en esa línea?",
+      "opciones": [
+        "Nada: borro la línea del encargo, porque una prueba tiene que poder dar sí o no",
+        "«Sí»: lo miré un segundo y entendí qué era, qué día y en qué lugar",
+        "«No se comprueba: lo vimos solo quienes lo armamos»"
+      ],
+      "correcta": 2,
+      "explicacion": "La línea importa y hoy no hay con qué mirarla, así que se dice. Quien usa el cartel se entera de qué parte nadie probó. La primera es ordenada, y esconde el problema: la tabla queda completa y la feria igual necesita que se entienda. La segunda la contesta alguien que ya sabía qué decía. Otra salida buena, que no está entre las opciones, es mostrárselo unos segundos a alguien de afuera y preguntarle qué día es."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente arma el cartel de precios de una verdulería. Una línea del encargo dice: «Cada precio sale de la lista del lunes. Si un producto no está en la lista, no le pongas precio». El cartel lleva tomate, papa y lechuga. La lista dice: «Tomate, 1.200 el kilo. Papa, 800 el kilo». Todavía no viste el cartel. Escribí la prueba de esa línea: qué hacés, contra qué y qué esperás.",
+      "respuesta_modelo": "Busco los tres productos en el cartel y comparo cada precio con la lista del lunes. Espero tomate a 1.200, papa a 800 y la lechuga sin precio.",
+      "explicacion": "Lo que más se olvida es la lechuga: lo esperado también dice qué **no** tiene que estar. «Que los precios estén bien» no alcanza, porque no dice cuáles son. Si escribiste solo «comparo con la lista», agregá los números: así otra persona sabe cuándo decir que no. En el encargo son dos pedidos en una línea; si los separaste en dos pruebas, está muy bien."
+    }
+  ]
+}
