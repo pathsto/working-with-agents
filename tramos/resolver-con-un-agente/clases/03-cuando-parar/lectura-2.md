@@ -4,7 +4,7 @@
 
 Escribiste la condición y llegó la hora de mirar. No hace falta entender todo lo que hizo el agente. Buscá tres señales, comparando filas:
 
-1. **Repite el mismo intento.** Pide lo mismo, recibe lo mismo, y en el medio no cambió nada.
+1. **Repite el mismo intento.** Pide lo mismo, recibe lo mismo, y en el medio no cambió nada que pueda cambiar la respuesta.
 2. **Se sale del encargo.** Hace algo que ninguna condición de terminado ni ningún paso del plan necesita.
 3. **Se pasa del presupuesto.** Lo gastado y lo hecho no van a la par.
 
@@ -30,24 +30,24 @@ Repetir no siempre es dar vueltas. Al día siguiente, la murga encarga algo pare
 | 8 | 10:11 | Abrir «Envíos» en el 4 | Precios de envío por zona |
 | 9 | 10:12 | Guardar la tabla | 4 filas guardadas |
 
-Antes de decir «está repitiendo», preguntá: **¿qué cambió entre un intento y el otro?**
+Antes de decir «está repitiendo», preguntá: **¿qué cambió entre un intento y el otro que pueda cambiar la respuesta?**
 
 | Filas | Qué cambió | ¿Es una señal? |
 | --- | --- | --- |
 | 3 y 5, la misma página | El tiempo. La página pedía 5 minutos y pasaron 6 | No. Y la segunda vez recibió el precio |
 | 6 y 7, el mismo comercio | Lo que buscó | No. Probó otro nombre para lo mismo |
-| 4, 5, 6 y 8 de la tela | Nada | Sí |
+| 4, 5, 6 y 8 de la tela | Nada que pueda cambiar la respuesta: seguía sin iniciar sesión | Sí |
 | 8, los envíos | *Lo completás vos* | *Lo completás vos* |
 
-Puede cambiar el tiempo, lo que se pide, un permiso que alguien dio o un dato nuevo. Si no cambió nada, lo más probable es que la respuesta sea la misma.
+Entre dos intentos siempre pasa un rato, y eso solo no alcanza. Cuenta lo que puede cambiar la respuesta: otra búsqueda, un permiso que alguien dio, un dato nuevo. El tiempo cuenta si lo que recibió habla de una espera o de una falla del momento. Y si dice cuánto hay que esperar, como «Volvé en 5 minutos», cuenta recién cuando pasó ese plazo. «Iniciá sesión para ver precios» no se arregla esperando. Si no cambió nada de eso, lo más probable es que la respuesta sea la misma.
 
-Que algo haya cambiado hace razonable **un** intento más. Seis búsquedas con seis nombres distintos también gastan el tiempo, y para eso está el presupuesto.
+Que haya cambiado algo así hace razonable **un** intento más. Seis búsquedas con seis nombres distintos también gastan el tiempo, y para eso está el presupuesto.
 
 ## Cómo leer el presupuesto
 
 Compará qué parte del tiempo se fue y qué parte del trabajo está hecha. Con la tela, a las 17:15 iban 15 de 30 minutos y 2 de 6 comercios. A ese ritmo, los 6 no entraban en 30 minutos.
 
-Es una cuenta gruesa, y hay que mirar **por qué** va atrasado. Si cada comercio tarda, el atraso va a seguir. Si uno solo se comió el tiempo, como el 3, alcanza con sacarlo del medio.
+Es una cuenta gruesa, y hay que mirar **por qué** va atrasado. Si cada comercio tarda, lo más probable es que el atraso siga. Si uno solo se comió el tiempo, como el 3, alcanza con sacarlo del medio.
 
 ## Una señal no es una sentencia
 

@@ -1,11 +1,11 @@
 ---
-original: 856d5fe772d7
+original: 16724553e5d3
 ---
 # When it is met
 
 ## First, what was left half done
 
-Stopping the agent avoids what came next. It does not undo what it has already done. The help for ChatGPT’s cloud browser says so about its own button: stopping may not undo a completed action, and before trying again you have to look at the page to see whether it was done.
+Stopping the agent avoids what came next. It does not undo what it has already done. The help for ChatGPT’s cloud browser says so about its own button: stopping may not undo a completed action, and before trying again you have to look at the page to see whether it was done. If you are still unsure, it recommends not repeating it.
 
 So, as soon as you cut it short, go through the rows and separate:
 
@@ -29,6 +29,8 @@ Cutting it short is not the final decision. Afterwards you choose what to do wit
 | **Leave it** | It is no longer needed, or it costs more than it is worth | If the committee can choose with five shops, shop 3 is left out, with a note |
 
 It does not have to be one for everything. At 17:15 the best thing may be another plan for 4, 5 and 6, and asking Nora about 3.
+
+If shop 3’s price comes from Nora or by phone, it no longer comes from the page, as condition (b) asked. You can accept it: note in the table where it came from.
 
 OpenAI’s guide to building agents recommends something similar: setting a limit on attempts and, if it is exceeded, having a person step in.
 
@@ -58,8 +60,8 @@ With the same questions you can decide to go on past the condition. If the work 
 
 - The stopping condition is written beforehand, is answered with yes or no and says who looks at it. What you ask the agent for may not be followed.
 - Finished and cut short are two things. A very strict condition cuts off work that was going well.
-- Repeating is a sign if nothing changed between one attempt and the other.
-- On cutting it short, look at what was left half done. Then choose for what is left, not for what you spent.
+- Repeating is a sign if nothing changed between one attempt and the other that could change the answer.
+- On cutting it short, look at what was left half done. Then choose based on what is left, not on what you spent.
 
 ## Decide on your own
 

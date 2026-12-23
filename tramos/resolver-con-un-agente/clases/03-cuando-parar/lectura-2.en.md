@@ -1,5 +1,5 @@
 ---
-original: 3fb959f36c44
+original: d80c197d7bd8
 ---
 # The signs in the trace
 
@@ -7,7 +7,7 @@ original: 3fb959f36c44
 
 You wrote the condition and it is time to look. You do not need to understand everything the agent did. Look for three signs, comparing rows:
 
-1. **It repeats the same attempt.** It asks for the same thing, receives the same thing, and nothing changed in between.
+1. **It repeats the same attempt.** It asks for the same thing, receives the same thing, and nothing changed in between that could change the answer.
 2. **It goes outside the request.** It does something that no condition for finished and no step of the plan needs.
 3. **It overruns the budget.** What has been spent and what has been done are not keeping pace.
 
@@ -33,24 +33,24 @@ Repeating is not always going round in circles. The next day, the murga requests
 | 8 | 10:11 | Open “Delivery” in shop 4 | Delivery prices by area |
 | 9 | 10:12 | Save the table | 4 rows saved |
 
-Before saying “it is repeating”, ask: **what changed between one attempt and the other?**
+Before saying “it is repeating”, ask: **what changed between one attempt and the other that could change the answer?**
 
 | Rows | What changed | Is it a sign? |
 | --- | --- | --- |
 | 3 and 5, the same page | The time. The page asked for 5 minutes and 6 went by | No. And the second time it received the price |
 | 6 and 7, the same shop | What it searched for | No. It tried another name for the same thing |
-| 4, 5, 6 and 8 of the fabric | Nothing | Yes |
+| 4, 5, 6 and 8 of the fabric | Nothing that could change the answer: it was still not signed in | Yes |
 | 8, the delivery | *You complete it* | *You complete it* |
 
-What changes may be the time, what is asked for, a permission someone gave or a new piece of information. If nothing changed, the answer will most likely be the same.
+Some time always goes by between two attempts, and that alone is not enough. What counts is what could change the answer: another search, a permission someone gave, a new piece of information. Time counts if what it received speaks of a wait or a momentary failure. And if it says how long to wait, like “Come back in 5 minutes”, it counts only once that time has gone by. “Sign in to see prices” is not fixed by waiting. If none of that changed, the answer will most likely be the same.
 
-Something having changed makes **one** more attempt reasonable. Six searches with six different names also use up the time, and that is what the budget is for.
+Something like that having changed makes **one** more attempt reasonable. Six searches with six different names also use up the time, and that is what the budget is for.
 
 ## How to read the budget
 
 Compare how much of the time has gone with how much of the work is done. With the fabric, at 17:15 it was at 15 of 30 minutes and 2 of 6 shops. At that pace, the 6 did not fit in 30 minutes.
 
-It is a rough sum, and you have to look at **why** it is behind. If every shop takes long, the delay is going to continue. If just one ate up the time, like shop 3, it is enough to get it out of the way.
+It is a rough sum, and you have to look at **why** it is behind. If every shop takes long, the delay will most likely continue. If just one ate up the time, like shop 3, it is enough to get it out of the way.
 
 ## A sign is not a verdict
 

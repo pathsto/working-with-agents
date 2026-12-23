@@ -1,5 +1,5 @@
 ---
-original: 4f8584a72019
+original: 754a1cef8dec
 ---
 # Before starting
 
@@ -9,7 +9,7 @@ Fictional case. The whole class uses this information.
 
 A murga, a carnival troupe, needs 90 metres of green fabric for its costumes. At 18:00 the committee meets and chooses where to buy. This was the request, at 17:00:
 
-> “Make a table with the price per metre and the metres available of the green fabric in the 6 shops on the list. It is finished when: (a) there is one row per shop; (b) each price comes from that shop’s page; (c) you did not reserve or buy anything. You have 30 minutes. If a page does not give you the price after two attempts, note it and go on to the next one.”
+> “Make a table with the price per metre and the metres available of the green fabric in the 6 shops on the list. It is finished when: (a) there is one row per shop, with its price and its metres; (b) each price comes from that shop’s page; (c) you did not reserve or buy anything. You have 30 minutes. If a page does not give you the price after two attempts, note it and go on to the next one.”
 
 At 17:15 you look at the **trace**, the record of what the agent is doing, step by step. In this class, each row is an **action**: something the agent used.
 
@@ -41,7 +41,7 @@ For the first you already have conditions (a), (b) and (c). For the second you n
 
 | Condition | Who looks at it | Does it act as a brake? |
 | --- | --- | --- |
-| On reaching 20 actions, the program stops | **The program**, if it has that limit and you set it | Yes, on reaching the number. It does not know whether the work was going well or badly |
+| On reaching 20 actions, the program stops | **The program**, if it has that limit and you set it | Yes, on reaching the number. It does not know whether the work was going well or badly. Some limits, like those on spending, can be passed by a little |
 | If a page does not give the price in two attempts, note it and go on to another | **The agent**, because you asked for it in writing | Maybe. It may follow it or overlook it |
 | At 17:15 I look at the trace. If there are fewer than 3 shops with a price, I stop it | **You** | Yes, if you look at that time and have a way of stopping it |
 
@@ -55,7 +55,7 @@ It is worth writing the condition in the request: it costs little and is often e
 
 In an experiment, 13 models were solving exercises and halfway through a warning appeared: the computer was going to shut down. In one of the versions, the instruction said to allow it even if they had not finished. In seven models, no failure to follow it was seen (0.0% of the trials). Another got round the shutdown in 89.2% of its trials. With firmer wording, most did it less. According to the authors, there is no clear way of knowing in advance how much firmness is needed.
 
-It is a situation set up in a laboratory, and the authors make clear that it says very little about how often something like this happens. It shows something else: that a clear instruction may not be enough. And in that test the shutdown was within reach of the model, which could change it. A limit is firmer if the agent cannot touch it.
+It is a situation set up in a laboratory, and the authors make clear that it says very little about how often something like this happens. Also, in that version the instruction was in the *system prompt*, the set-up text the model receives before the conversation. When it was in the message from the person asking, like your request, most of them followed it more, and even so one model failed to follow it more than half the time. What it shows is that a clear instruction may not be enough. And in that test the shutdown was within reach of the model, which could change it. A limit is firmer if the agent cannot touch it.
 
 > **Source:** adapted from [Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs](https://arxiv.org/abs/2509.14260), by Jeremy Schlatter, Benjamin Weinstein-Raun and Jeffrey Ladish (2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). Changes: translation and summary.
 
@@ -67,6 +67,6 @@ Two examples, consulted on 22 December 2026. Claude Code, a program for programm
 
 ## Neither loose nor strict
 
-And if the condition were “at the first failure, everything stops”? That day it would have cut off in row 4, at 17:05, with three unopened shops that had no problem at all. A very strict condition cuts off work that was going well.
+And if the condition were “at the first failure, everything stops”? That day it would have cut off in row 4, at 17:05, with three shops nobody had opened yet. A very strict condition cuts off work that was going well.
 
 To choose the number, think of a normal run, with the odd setback. Here that is about 8 actions: reading the list, opening 6 pages and saving the table. With a second attempt in each shop it is 14. A limit of 20 leaves room for that and not for going round in circles all afternoon.

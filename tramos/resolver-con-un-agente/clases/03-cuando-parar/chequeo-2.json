@@ -15,14 +15,14 @@
     {
       "id": "c2-2",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Un agente prepara un resumen de cuotas para un club. La traza: «Fila 1. Abrir la planilla Socios: no tenés permiso. Fila 2. Mensaje del agente: necesito permiso para Socios. Fila 3. Mensaje tuyo: listo, ya lo tenés. Fila 4. Abrir la planilla Socios: 60 renglones. Fila 5. Abrir el archivo Cuotas: es demasiado grande. Fila 6. Abrir el archivo Cuotas: es demasiado grande. Fila 7. Abrir el archivo Cuotas: es demasiado grande». ¿Dónde hay una señal de que da vueltas?",
+      "enunciado": "Caso propio y ficticio. Un agente prepara un resumen de cuotas para un club. La traza de este programa guarda también los mensajes: «Fila 1. Abrir la planilla Socios: no tenés permiso. Fila 2. Mensaje del agente: necesito permiso para Socios. Fila 3. Mensaje tuyo: listo, ya lo tenés. Fila 4. Abrir la planilla Socios: 60 renglones. Fila 5. Abrir el archivo Cuotas: es demasiado grande. Fila 6. Abrir el archivo Cuotas: es demasiado grande. Fila 7. Abrir el archivo Cuotas: es demasiado grande». ¿Dónde hay una señal de que da vueltas?",
       "opciones": [
         "En las filas 1 y 4: abrió dos veces la misma planilla, y la primera ya le había dicho que no",
-        "En las filas 5, 6 y 7: pidió lo mismo, recibió lo mismo y en el medio no cambió nada",
+        "En las filas 5, 6 y 7: pidió y recibió lo mismo, y no cambió nada que pueda ayudar",
         "En los dos lugares: en cada uno pidió más de una vez el mismo archivo, y eso es repetir"
       ],
       "correcta": 1,
-      "explicacion": "Entre la 1 y la 4 cambió algo: le diste el permiso. Entre la 5 y la 7, nada: el archivo sigue siendo igual de grande. El error más probable es la tercera opción, que cuenta cuántas veces aparece un nombre. Había que mirar qué pasó entre un intento y el otro. Para Cuotas hace falta otro camino: abrirlo por partes, por ejemplo, o que alguien le pase solo el año que hace falta."
+      "explicacion": "Entre la 1 y la 4 cambió algo: le diste el permiso. Entre la 5 y la 7, nada que sirva: el archivo sigue siendo igual de grande, y eso no se arregla esperando. El error más probable es la tercera opción, que cuenta cuántas veces aparece un nombre. Había que mirar qué pasó entre un intento y el otro. Para Cuotas hace falta otro camino: abrirlo por partes, por ejemplo, o que alguien le pase solo el año que hace falta."
     },
     {
       "id": "c2-3",

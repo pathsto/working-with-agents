@@ -26,7 +26,7 @@
   "requiere": [
     "resolver-con-un-agente/02"
   ],
-  "minutos": 222,
+  "minutos": 227,
   "bibliografia": [
     {
       "ref": "a1-agentes",
@@ -36,7 +36,7 @@
     {
       "ref": "schlatter-apagado",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale que una instrucción clara puede no cumplirse, y que escribirla con más firmeza ayuda sin garantizarlo. Alcanza con el resumen, la sección 3.1, la 3.3 y las limitaciones."
+      "para_que": "En inglés, solo en ese idioma. De acá sale que una instrucción clara puede no cumplirse, y que escribirla con más firmeza ayuda sin garantizarlo. Alcanza con el resumen, la sección 3.1, la tabla 2, la sección 3.3 y las limitaciones."
     },
     {
       "ref": "claude-code-limites",
@@ -128,7 +128,7 @@
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md",
-      "titulo": "Poné la condición y usala (90 min)"
+      "titulo": "Poné la condición y usala (95 min)"
     },
     {
       "id": "error",

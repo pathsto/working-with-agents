@@ -13,16 +13,16 @@ Qué la refuta: es una instrucción, y el agente la puede pasar por alto. En el 
 Cómo la escribiría: «Puedo pedirlo con más firmeza. Para contar con eso, lo miro yo o pongo un límite más chico».
 
 **6. «Había que dejarlo terminar la 17».** Las 16 recetas y la media hora no hacen más legible la foto 17.
-Qué la refuta: la fila 8. Entre las cuatro lecturas no cambió nada. Y cortar no tiró las 16: están guardadas.
+Qué la refuta: la fila 8. Entre las cuatro lecturas no cambió nada que la hiciera legible. Y cortar no tiró las 16: están guardadas.
 Cómo la escribiría: «Cortar estuvo bien. Con la 17 hace falta algo distinto: más contraste, como en la fila 5, otra foto, o preguntarle a la familia».
 
 ## Las cinco correctas, y qué las respalda
 
-- **1. La fila 5.** Cambió algo y el resultado fue otro. Fijate que también se pasó de las dos lecturas que se habían pedido. Acá salió bien, y muestra que esa condición no distingue repetir de probar otra cosa. Se puede mejorar: «no más de dos veces de la misma manera».
+- **1. La fila 5.** Cambió algo y el resultado fue otro. Pasarse de lo pedido y dar vueltas son dos cosas. Acá salió bien, y muestra que esa condición no distingue repetir de probar otra cosa. Se puede mejorar: «no más de dos veces de la misma manera».
 - **3. Lo de las 11:30.** Son 9, más la 10, más 6: 16. La condición no se cumplía. Inés cortó por una señal que ninguna de sus condiciones cubría, y eso también se puede.
-- **5. El límite de 35.** Al terminar la fila 7 iban 36. Se hubiera detenido en la receta 16, con el trabajo avanzando. Se parece a la 2 porque las dos hablan del límite. Esta solo cuenta.
+- **5. El límite de 35.** Al terminar la fila 7 iban 36. Se hubiera detenido con la receta 16 leída y sin guardar, con el trabajo avanzando. Se parece a la 2 porque las dos hablan del límite. Esta solo cuenta.
 - **7. Las fotos 18 a 24.** Ninguna fila las abrió. No se sabe si se leen, y hay que probarlas: es seguir con otro plan.
-- **8. Sin revisar.** «Guardado» dice que el archivo se creó. Las cantidades se comparan con la foto.
+- **8. Sin revisión a la vista.** La traza guarda lo que usó el agente, no lo que hizo una persona. «Guardado» dice que el archivo se creó. Las cantidades se comparan con la foto.
 
 ## Qué había que mirar
 

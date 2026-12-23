@@ -1,11 +1,11 @@
 {
-  "original": "7e170cc39027",
+  "original": "b0a7e0d9165c",
   "titulo": "When to stop",
   "objetivos": [
     "Write, before starting, a stopping condition that is answered with yes or no and says who looks at it",
     "Tell apart a limit that acts as a brake from a request the agent may not respect",
     "Recognise in a trace the repeated attempt, going outside the request and the overrun budget, and say when repeating is reasonable",
-    "On cutting short, look at what was left half done and choose a way out for what is left, not for what has already been spent"
+    "On cutting short, look at what was left half done and choose a way out based on what is left, not on what has already been spent"
   ],
   "saber_antes": [
     "From class 2 of this stage: reading a trace row by row, compared with the request and the plan.",
@@ -26,7 +26,7 @@
       "para_que": "In English, only available in that language. The point that it is common to give an agent a limit on rounds as well as letting it finish comes from here. Read the part about agents."
     },
     "schlatter-apagado": {
-      "para_que": "In English, only available in that language. The point that a clear instruction may not be followed, and that wording it more firmly helps without making it certain, comes from here. The abstract, sections 3.1 and 3.3 and the limitations are enough."
+      "para_que": "In English, only available in that language. The point that a clear instruction may not be followed, and that wording it more firmly helps without making it certain, comes from here. The abstract, section 3.1, table 2, section 3.3 and the limitations are enough."
     },
     "claude-code-limites": {
       "para_que": "In English, with a Spanish version. The examples of a limit on turns and one on spending come from here. It is a page for programming: look only for “max-turns” and “max-budget-usd”."
@@ -71,7 +71,7 @@
       "titulo": "The reservation, the catalogue and the measurements (8 min)"
     },
     "practica": {
-      "titulo": "Set the condition and use it (90 min)"
+      "titulo": "Set the condition and use it (95 min)"
     },
     "error": {
       "titulo": "The recipe book (20 min)",

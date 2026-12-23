@@ -23,13 +23,13 @@ Inés estaba mirando antes de hora. A las 11:29 vio la fila 8 y apretó «Detene
 
 Un compañero escribió estas notas, muy seguro. **Tiene tres afirmaciones equivocadas.**
 
-1. La fila 5 no fue dar vueltas: cambió el contraste de la foto, y esa vez recibió casi toda la receta.
-2. Con el límite de 60 acciones puesto en el programa, el agente no podía ponerse a repetir la misma lectura.
+1. La fila 5 pasó las dos lecturas pedidas, pero no fue dar vueltas: cambió el contraste de la foto, y esa vez recibió casi toda la receta.
+2. Con el límite de 60 acciones puesto en el programa, el agente no podía ponerse a repetir la misma lectura una y otra vez.
 3. Lo que Inés iba a mirar a las 11:30 no la obligaba a cortar: a esa altura había 16 recetas guardadas, más que las 12 que pedía la condición.
 4. Lo de la foto 17 pasó por falta de firmeza. Si el pedido dice «NUNCA más de dos veces», la próxima vez el agente lo va a cumplir.
-5. Con un límite de 35 acciones, el programa se hubiera detenido antes de llegar a la foto 17, mientras las recetas salían bien.
+5. Con un límite de 35 acciones, el programa se hubiera detenido antes de llegar a la foto 17, mientras el trabajo avanzaba.
 6. Cortar a las 11:29 fue un error: después de 16 recetas y media hora de trabajo, había que dejarlo terminar la 17.
-7. Que la foto 17 no se lea no dice nada de las fotos 18 a 24. Esas se pueden encargar aparte, salteando la 17.
-8. Las 16 recetas guardadas todavía no están revisadas. Que el archivo exista no dice que las cantidades sean las de la foto.
+7. Que la foto 17 no se lea no alcanza para dejar afuera las 18 a 24. Esas se pueden encargar aparte.
+8. La traza no muestra que alguien haya revisado las 16 recetas guardadas. Que el archivo exista no dice que las cantidades sean las de la foto.
 
-Antes de razonar cada una, anotá tu primer veredicto: correcta o equivocada. Después aplicá lo de la clase: quién mira cada condición, qué cambió entre un intento y otro, y qué se decide mirando para adelante. Contá las acciones si hace falta. Para cada afirmación equivocada, escribí qué la refuta y cómo la escribirías vos. Para cada afirmación correcta, señalá la fila o la regla que la respalda. Guardá tu dictamen antes de abrir la solución.
+Antes de razonar cada una, anotá tu primer veredicto: correcta o equivocada. Después aplicá lo de la clase: quién mira cada condición, si entre un intento y otro cambió algo que pueda cambiar la respuesta, y qué se decide mirando para adelante. Contá las acciones si hace falta. Para cada afirmación equivocada, escribí qué la refuta y cómo la escribirías vos. Para cada afirmación correcta, señalá la fila o la regla que la respalda. Guardá tu dictamen antes de abrir la solución.

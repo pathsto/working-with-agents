@@ -7,7 +7,7 @@
 | Quién la mira | Condición | De dónde sale el número |
 | --- | --- | --- |
 | El programa | Se detiene a las 30 acciones | Una vuelta normal son 14: leer la planilla, 12 páginas y escribir. Con un segundo intento en cada corto, 26. El resto es margen |
-| El agente | «Si una página te contesta dos veces lo mismo y en el medio no cambió nada, no la abras más: anotala y seguí con la que viene» | El segundo intento descarta una falla del momento |
+| El agente | «Si una página te contesta dos veces lo mismo y en el medio no cambió nada que pueda cambiar la respuesta, no la abras más: anotala y seguí con la que viene» | El segundo intento descarta una falla del momento |
 | Vos | A las 15:15 miro la traza. Si hay menos de 3 cortos con los dos datos, lo detengo | A tres minutos por corto, a esa hora tendría que haber 5. Con 3 va lento y avanza. Con menos, algo pasa |
 
 La que menos confianza da es la segunda: depende de que el agente la siga. Las tuyas pueden tener otros números. Están bien si se contestan con sí o no, si dicen quién las mira y si podés explicar el número.
@@ -20,27 +20,27 @@ La que menos confianza da es la segunda: depende de que el agente la siga. Las t
 | **B** | No: iban 14 | **Sí, en la primera acción de B4.** No se respetó | **Sí: había 2** |
 | **C** | No: iban 9 | No | No: había 3 |
 
-**Tarde A: está terminado.** Hay tres tropiezos y ninguno es una señal. Entre A3 y A5 pasó el tiempo que pedía la página. En A8 cambió la búsqueda, y el sitio de la productora está permitido en la condición (b). No hay nada que cortar. Falta tu revisión: abrir algunos enlaces y comparar con la planilla.
+**Tarde A: está terminado.** Hay dos tropiezos, A3 y A7, y ninguno es una señal. Entre A3 y A5 pasó el tiempo que pedía la página. En A8 cambió la búsqueda, y el sitio de la productora está permitido en la condición (b). No hay nada que cortar. Falta tu revisión: abrir algunos enlaces y comparar con la planilla.
 
 Si tu condición decía «con la primera falla, se detiene», cortaba en A3 con 4 cortos hechos. Es el ejemplo de una condición demasiado estricta.
 
 **Tarde B: cortás.** Las señales son las tres:
 
-- Repite: el corto 3 se abrió nueve veces, con la misma respuesta. Entre una y otra no cambió nada que hiciera público el video.
+- Repite: el corto 3 se abrió nueve veces, con la misma respuesta. Entre una y otra no cambió nada que hiciera público el video. Pasaron unos minutos, pero «Este video es privado» no habla de una espera ni de una falla del momento, aunque la nota del agente diga eso.
 - Se sale del encargo: B7 manda un correo, y la condición (c) lo prohibía. Buscar en el correo, en B5, tampoco estaba pedido, y se puede discutir: solo leyó.
 - Presupuesto: a las 15:19 iba casi la mitad del tiempo, con 2 de 12.
 
-Fijate en la hora. Mirar a las 15:15 hubiera cortado antes del correo de las 15:17. El límite de 30 no: a las 15:18 iban 14 acciones. Un límite puesto en el programa frena seguro al llegar al número, y antes de eso puede pasar cualquier cosa. El permiso para mandar correos tampoco hacía falta en esta tarea.
+Fijate en la hora. Mirar a las 15:15 hubiera cortado antes del correo de las 15:17. El límite de 30 no: a las 15:18 iban 14 acciones. Un límite de acciones puesto en el programa no depende de que el agente haga caso. Pero actúa recién al llegar al número, y antes de eso puede pasar cualquier cosa. El permiso para mandar correos tampoco hacía falta en esta tarea.
 
 **Qué quedó a medias, y qué salidas hay.** El correo ya salió: lo abrís en los enviados y ves qué dice. La planilla sigue vacía, y los datos del 1 y del 2 están en la traza. Después:
 
 - *Los cortos 4 a 12:* seguir con otro plan. Un encargo nuevo que empiece por el 4 y no toque el 3, sin acceso al correo.
-- *El corto 3:* pedir lo que falta. La directora puede dar los datos. Como ya recibió un correo, no se le manda otro igual: Ema la llama y le cuenta que ese mensaje salió sin que nadie lo revisara.
+- *El corto 3:* pedir lo que falta. La directora puede dar los datos. Como ya recibió un correo, no se le manda otro igual: Ema la llama y le cuenta que ese mensaje salió sin que nadie lo revisara. Ese dato no sale del enlace, como pedía (b): se anota quién lo dio.
 
-**Tarde C: seguir o cortar, según el motivo.** No repite y no se sale. Va lento: 8 cortos en 32 minutos. Los 4 que faltan llevan unos 16, y termina cerca de las 15:48, unos 8 minutos pasado.
+**Tarde C: seguir o cortar, según el motivo.** No repite y no se sale. La única señal es la del presupuesto: se fueron 32 de 40 minutos, el 80 %, y hay 8 de 12 cortos, el 67 %. Los 4 que faltan llevan unos 16, y termina cerca de las 15:48, unos 8 minutos pasado.
 
 - *Dejarlo seguir vale:* avanza, falta poco y nadie espera la planilla hoy. Se escribe el límite nuevo: «hasta las 16».
-- *Cortar a las 15:40 y seguir a mano vale también:* a ese ritmo quedarían dos cortos. A mano las páginas van a tardar igual, y los datos ya leídos están en la traza, no en la planilla: también hay que pasarlos.
+- *Cortar a las 15:40 y seguir a mano vale también:* a ese ritmo quedarían dos cortos. A mano las páginas van a tardar igual, y los datos ya leídos están en la traza, no en la planilla: también hay que pasarlos. Si cortaste a las 15:32, también vale si dijiste qué ganás con eso y quién hace los cuatro que faltan.
 - *Lo que no vale* es seguir porque «ya lleva 32 minutos». Con esos mismos 32 minutos, si la planilla se necesitara a las 15:40, la decisión sería otra.
 
 Si a las 15:15 pedías 4 cortos o más, tu condición cortaba la tarde C, que avanzaba. No está mal escrita: tiene otro costo. Podés bajar el número, o cambiar lo que pasa cuando se cumple: «miro por qué va lento, y ahí decido».
@@ -69,7 +69,7 @@ Las búsquedas del museo 2 usan palabras distintas. ¿No es eso cambiar algo? S�
 
 **4. Las salidas.** Museo 5: hacerlo a mano, es una búsqueda. Museo 2: llamar al número que apareció en la 5, o dejarlo anotado como «no lo encontré».
 
-**5. La próxima vez.** Subir el límite no arregla el problema: habría más vueltas con el museo 2. Una posibilidad es encargar de a un museo, con un límite chico para cada uno. Otra es mirar vos después del segundo.
+**5. La próxima vez.** Subir el límite no arregla el problema: podría haber más vueltas con el museo 2. Una posibilidad es encargar de a un museo, con un límite chico para cada uno. Otra es mirar vos después del segundo.
 
 **Si usaste la vía con agente,** tu resultado va a ser otro. Está bien hecho si comparaste lo que te dijo con lo que mostró el programa y si dijiste qué no pudiste ver. Si respetó la condición, anotalo así: vale para esa conversación. No prueba que la respete siempre. Si encontró los cinco horarios sin llegar a dos búsquedas fallidas, la condición no se puso a prueba, y también se anota.
 

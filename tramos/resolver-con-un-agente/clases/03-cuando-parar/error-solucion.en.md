@@ -1,5 +1,5 @@
 ---
-original: 964cfbdf000c
+original: 0f6ddfc1ee0b
 ---
 # The recipe book: solution
 
@@ -16,16 +16,16 @@ What refutes it: it is an instruction, and the agent may overlook it. In the exp
 How I would write it: “I can ask for it more firmly. To be able to count on that, I look at it myself or set a smaller limit”.
 
 **6. “It should have been left to finish number 17”.** The 16 recipes and the half hour do not make photo 17 easier to read.
-What refutes it: row 8. Between the four readings nothing changed. And cutting it short did not throw away the 16: they are saved.
+What refutes it: row 8. Between the four readings nothing changed that would make it readable. And cutting it short did not throw away the 16: they are saved.
 How I would write it: “Cutting it short was right. Number 17 needs something different: more contrast, as in row 5, another photo, or asking the family”.
 
 ## The five right ones, and what supports them
 
-- **1. Row 5.** Something changed and the result was different. Notice that it also went past the two readings that had been asked for. Here it turned out well, and it shows that this condition does not tell repeating apart from trying something else. It can be improved: “no more than twice in the same way”.
+- **1. Row 5.** Something changed and the result was different. Going past what was asked and going round in circles are two different things. Here it turned out well, and it shows that this condition does not tell repeating apart from trying something else. It can be improved: “no more than twice in the same way”.
 - **3. The 11:30 one.** They are 9, plus number 10, plus 6: 16. The condition was not met. Inés cut it short because of a sign that none of her conditions covered, and that is allowed too.
-- **5. The limit of 35.** At the end of row 7 it was on 36. It would have stopped at recipe 16, with the work moving along. It resembles 2 because both talk about the limit. This one only counts.
+- **5. The limit of 35.** At the end of row 7 it was on 36. It would have stopped with recipe 16 read and not saved, with the work moving along. It resembles 2 because both talk about the limit. This one only counts.
 - **7. Photos 18 to 24.** No row opened them. It is not known whether they can be read, and they have to be tried: that is going on with another plan.
-- **8. Not reviewed.** “Saved” says that the file was created. The amounts are compared with the photo.
+- **8. No review in sight.** The trace keeps what the agent used, not what a person did. “Saved” says that the file was created. The amounts are compared with the photo.
 
 ## What you had to look at
 

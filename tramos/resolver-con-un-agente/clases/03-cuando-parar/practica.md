@@ -4,7 +4,7 @@
 
 Vas a usar lo de esta clase: escribir condiciones para parar que digan quién las mira, buscar las señales en una traza y elegir qué hacer con lo que falta.
 
-## Tramo 1. La muestra de cortos (45 min)
+## Tramo 1. La muestra de cortos (50 min)
 
 Caso propio y ficticio. Un cineclub prepara una muestra de 12 cortometrajes. Este fue el encargo, a las 15:
 
@@ -28,7 +28,7 @@ Lo que sabés:
 
 Para cada una, anotá el número o el hecho que se mira, de dónde sacaste ese número y qué harías si se cumple. Anotá también en cuál confiás menos y por qué.
 
-### Parte B. Tres tardes posibles (30 min)
+### Parte B. Tres tardes posibles (35 min)
 
 El mismo encargo podría haber salido de tres maneras. Cada traza guarda todo lo que el agente usó. Una fila puede juntar varias acciones seguidas, y entonces dice cuántas.
 
@@ -76,11 +76,11 @@ Son las 15:32 y sigue trabajando.
 Para cada tarde:
 
 1. Aplicá tus tres condiciones **como las escribiste**. ¿Cuál se cumple, en qué fila o a qué hora? ¿Cuál no?
-2. Buscá las tres señales: repite el mismo intento, se sale del encargo, se pasa del presupuesto. Si repite, decí qué cambió en el medio.
+2. Buscá las tres señales: repite el mismo intento, se sale del encargo, se pasa del presupuesto. Si repite, decí si en el medio cambió algo que pueda cambiar la respuesta.
 3. Decidí: está terminado, cortás o lo dejás seguir. Escribí el motivo.
 4. Si cortás, anotá qué quedó a medias y dónde lo mirás. Después elegí una salida para cada parte de lo que falta.
 
-Al final, si alguna de tus condiciones hubiera cortado una tarde que iba bien, o dejado pasar una que iba mal, reescribila. Dejá la versión anterior a la vista.
+Al final, si alguna de tus condiciones hubiera cortado una tarde que iba bien, o dejado pasar una que iba mal, reescribila. Dejá la versión anterior a la vista. No hace falta redactar todo de nuevo: marcá solo la línea que cambia.
 
 Al abrir la solución vas a encontrar una hoja que cuenta qué había en cada lugar.
 
@@ -147,4 +147,4 @@ Elegí una tarea tuya que le darías a un agente. Si hiciste el plan de una en l
 
 - De los cortos: tus tres condiciones, la primera versión y la corregida, y qué decidiste en cada tarde.
 - De los museos: la vía que usaste, si la condición se respetó y cómo lo sabés.
-- De tu tarea: las condiciones, con las dos historias que las probaron.
+- De tu tarea: las condiciones, qué revisarías primero al cortar y las dos historias que las probaron.

@@ -2,7 +2,7 @@
 
 ## Primero, qué quedó a medias
 
-Detener al agente evita lo que venía después. No deshace lo que ya hizo. La ayuda del navegador en la nube de ChatGPT lo dice de su propio botón: detener puede no deshacer una acción completada, y antes de volver a intentar hay que mirar en la página si se hizo.
+Detener al agente evita lo que venía después. No deshace lo que ya hizo. La ayuda del navegador en la nube de ChatGPT lo dice de su propio botón: detener puede no deshacer una acción completada, y antes de volver a intentar hay que mirar en la página si se hizo. Si quedan dudas, recomienda no repetirla.
 
 Entonces, apenas cortás, recorré las filas y separá:
 
@@ -26,6 +26,8 @@ Cortar no es la decisión final. Después elegís qué hacer con lo que falta:
 | **Dejarlo** | Ya no hace falta, o cuesta más de lo que vale | Si con cinco comercios la comisión puede elegir, el 3 queda afuera, anotado |
 
 No tiene que ser una para todo. A las 17:15 lo mejor puede ser otro plan para el 4, el 5 y el 6, y preguntarle a Nora por el 3.
+
+Si el precio del 3 llega por Nora o por teléfono, ya no sale de la página, como pedía la condición (b). Podés aceptarlo: anotá en la tabla de dónde salió.
 
 La guía de OpenAI para armar agentes recomienda algo parecido: poner un límite de intentos y, si se pasa, que intervenga una persona.
 
@@ -55,7 +57,7 @@ Con las mismas preguntas podés decidir seguir más allá de la condición. Si e
 
 - La condición para parar se escribe antes, se contesta con sí o no y dice quién la mira. Lo que le pedís al agente puede no cumplirse.
 - Terminado y cortado son dos cosas. Una condición muy estricta corta trabajo que iba bien.
-- Repetir es una señal si no cambió nada entre un intento y el otro.
+- Repetir es una señal si entre un intento y el otro no cambió nada que pueda cambiar la respuesta.
 - Al cortar, mirá qué quedó a medias. Después elegí por lo que falta, no por lo que gastaste.
 
 ## Decidilo solo

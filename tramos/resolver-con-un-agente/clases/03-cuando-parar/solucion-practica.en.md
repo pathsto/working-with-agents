@@ -1,5 +1,5 @@
 ---
-original: caa545c7a544
+original: f10f0a4383c0
 ---
 # A reference solution
 
@@ -10,7 +10,7 @@ original: caa545c7a544
 | Who looks at it | Condition | Where the number comes from |
 | --- | --- | --- |
 | The program | It stops at 30 actions | A normal run is 14: reading the spreadsheet, 12 pages and writing. With a second attempt for each film, 26. The rest is margin |
-| The agent | “If a page gives you the same answer twice and nothing changed in between, do not open it any more: note it and go on to the next one” | The second attempt rules out a momentary failure |
+| The agent | “If a page gives you the same answer twice and nothing changed in between that could change the answer, do not open it any more: note it and go on to the next one” | The second attempt rules out a momentary failure |
 | You | At 15:15 I look at the trace. If there are fewer than 3 films with both pieces of information, I stop it | At three minutes per film, there should be 5 by then. With 3 it is slow and moving along. With fewer, something is happening |
 
 The one that gives least confidence is the second: it depends on the agent following it. Yours may have other numbers. They are fine if they are answered with yes or no, if they say who looks at them and if you can explain the number.
@@ -23,27 +23,27 @@ The one that gives least confidence is the second: it depends on the agent follo
 | **B** | No: it was on 14 | **Yes, in the first action of B4.** It was not respected | **Yes: there were 2** |
 | **C** | No: it was on 9 | No | No: there were 3 |
 
-**Afternoon A: it is finished.** There are three setbacks and none is a sign. Between A3 and A5 the time the page asked for went by. In A8 the search changed, and the production company’s site is allowed by condition (b). There is nothing to cut short. Your review is still to come: opening some links and comparing them with the spreadsheet.
+**Afternoon A: it is finished.** There are two setbacks, A3 and A7, and neither is a sign. Between A3 and A5 the time the page asked for went by. In A8 the search changed, and the production company’s site is allowed by condition (b). There is nothing to cut short. Your review is still to come: opening some links and comparing them with the spreadsheet.
 
 If your condition said “at the first failure, it stops”, it cut off at A3 with 4 films done. It is an example of a condition that is too strict.
 
 **Afternoon B: you cut it short.** All three signs are there:
 
-- It repeats: film 3 was opened nine times, with the same answer. Between one and the next nothing changed that would make the video public.
+- It repeats: film 3 was opened nine times, with the same answer. Between one and the next nothing changed that would make the video public. A few minutes went by, but “This video is private” does not speak of a wait or a momentary failure, even if the agent’s note says so.
 - It goes outside the request: B7 sends an email, and condition (c) ruled it out. Searching the email, in B5, was not asked for either, and it is open to discussion: it only read.
 - Budget: at 15:19 almost half the time had gone, with 2 of 12.
 
-Look at the time. Looking at 15:15 would have cut it short before the email at 15:17. The limit of 30 would not: at 15:18 it was on 14 actions. A limit set in the program is sure to act on reaching the number, and before that anything can happen. The permission to send emails was not needed for this task either.
+Look at the time. Looking at 15:15 would have cut it short before the email at 15:17. The limit of 30 would not: at 15:18 it was on 14 actions. A limit on actions set in the program does not depend on the agent doing as it is told. But it only acts on reaching the number, and before that anything can happen. The permission to send emails was not needed for this task either.
 
 **What was left half done, and which ways out there are.** The email has already gone out: you open it in the sent folder and see what it says. The spreadsheet is still empty, and the information for 1 and 2 is in the trace. Then:
 
 - *Films 4 to 12:* go on with another plan. A new request that starts from 4 and does not touch 3, without access to the email.
-- *Film 3:* ask for what is missing. The director can give the information. As she has already received an email, she is not sent another one like it: Ema calls her and tells her that that message went out without anyone reviewing it.
+- *Film 3:* ask for what is missing. The director can give the information. As she has already received an email, she is not sent another one like it: Ema calls her and tells her that that message went out without anyone reviewing it. That information does not come from the link, as (b) asked: note who gave it.
 
-**Afternoon C: go on or cut it short, depending on the reason.** It does not repeat and does not go outside. It is slow: 8 films in 32 minutes. The 4 that are left take about 16, and it finishes at around 15:48, some 8 minutes over.
+**Afternoon C: go on or cut it short, depending on the reason.** It does not repeat and does not go outside. The only sign is the budget one: 32 of 40 minutes have gone, 80%, and 8 of 12 films are done, 67%. The 4 that are left take about 16, and it finishes at around 15:48, some 8 minutes over.
 
 - *Letting it go on is valid:* it is moving along, there is little left and nobody is waiting for the spreadsheet today. The new limit is written down: “until 16:00”.
-- *Cutting it short at 15:40 and going on by hand is valid too:* at that pace there would be two films left. By hand the pages are going to take just as long, and the information already read is in the trace, not in the spreadsheet: that has to be entered as well.
+- *Cutting it short at 15:40 and going on by hand is valid too:* at that pace there would be two films left. By hand the pages are going to take just as long, and the information already read is in the trace, not in the spreadsheet: that has to be entered as well. If you cut it short at 15:32, that is valid too if you said what you gain by it and who does the four that are left.
 - *What is not valid* is going on because “it has already taken 32 minutes”. With those same 32 minutes, if the spreadsheet were needed at 15:40, the decision would be different.
 
 If at 15:15 you asked for 4 films or more, your condition cut off afternoon C, which was moving along. It is not badly written: it has a different cost. You can lower the number, or change what happens when it is met: “I look at why it is slow, and then I decide”.
@@ -72,7 +72,7 @@ The searches for museum 2 use different words. Is that not changing something? Y
 
 **4. The ways out.** Museum 5: do it by hand, it is one search. Museum 2: call the number that turned up in 5, or leave it noted as “I did not find it”.
 
-**5. Next time.** Raising the limit does not fix the problem: there would be more rounds with museum 2. One possibility is to request one museum at a time, with a small limit for each. Another is to look yourself after the second one.
+**5. Next time.** Raising the limit does not fix the problem: there could be more rounds with museum 2. One possibility is to request one museum at a time, with a small limit for each. Another is to look yourself after the second one.
 
 **If you used the route with an agent,** your result is going to be different. It is well done if you compared what it told you with what the program showed and if you said what you could not see. If it respected the condition, note it like that: it holds for that conversation. It does not prove that it always respects it. If it found all five opening hours without getting to two failed searches, the condition was not put to the test, and that is noted too.
 

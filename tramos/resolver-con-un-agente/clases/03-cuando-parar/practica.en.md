@@ -1,5 +1,5 @@
 ---
-original: 1d6da7b69d21
+original: f78d6a480e25
 ---
 # Set the condition and use it
 
@@ -7,7 +7,7 @@ original: 1d6da7b69d21
 
 You are going to use what this class covered: writing stopping conditions that say who looks at them, looking for the signs in a trace and choosing what to do with what is left.
 
-## Section 1. The short film screening (45 min)
+## Section 1. The short film screening (50 min)
 
 Fictional case. A film club is preparing a screening of 12 short films. This was the request, at 15:00:
 
@@ -31,7 +31,7 @@ What you know:
 
 For each one, note the number or the fact that is looked at, where you got that number from and what you would do if it is met. Also note which one you trust least and why.
 
-### Part B. Three possible afternoons (30 min)
+### Part B. Three possible afternoons (35 min)
 
 The same request could have gone in three ways. Each trace keeps everything the agent used. One row may group several actions in a row, and then it says how many.
 
@@ -79,11 +79,11 @@ It is 15:32 and it is still working.
 For each afternoon:
 
 1. Apply your three conditions **as you wrote them**. Which one is met, in which row or at what time? Which one is not?
-2. Look for the three signs: it repeats the same attempt, it goes outside the request, it overruns the budget. If it repeats, say what changed in between.
+2. Look for the three signs: it repeats the same attempt, it goes outside the request, it overruns the budget. If it repeats, say whether something changed in between that could change the answer.
 3. Decide: it is finished, you cut it short or you let it go on. Write the reason.
 4. If you cut it short, note what was left half done and where you look at it. Then choose a way out for each part of what is left.
 
-At the end, if any of your conditions would have cut off an afternoon that was going well, or let through one that was going badly, rewrite it. Leave the earlier version in view.
+At the end, if any of your conditions would have cut off an afternoon that was going well, or let through one that was going badly, rewrite it. Leave the earlier version in view. You do not need to rewrite everything: mark only the line that changes.
 
 When you open the solution you will find a sheet that tells what there was in each place.
 
@@ -150,4 +150,4 @@ Choose a task of yours that you would give to an agent. If you made the plan of 
 
 - For the short films: your three conditions, the first version and the corrected one, and what you decided in each afternoon.
 - For the museums: the route you used, whether the condition was respected and how you know.
-- For your task: the conditions, with the two stories that tested them.
+- For your task: the conditions, what you would check first on cutting it short and the two stories that tested them.
