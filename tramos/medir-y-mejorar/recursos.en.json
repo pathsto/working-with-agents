@@ -1,5 +1,5 @@
 {
-  "original": "55380b5262bf",
+  "original": "c48f74da1122",
   "recursos": {
     "o3-evals": {
       "titulo": "Evaluate agent workflows",
@@ -8,6 +8,22 @@
     "dlai-evals": {
       "titulo": "Evaluating AI Agents",
       "por_que": "A short course on how to observe and evaluate agents, with technical examples. Optional: the page mentions paid parts, so no practice in this stage depends on it."
+    },
+    "anthropic-evals": {
+      "titulo": "Demystifying evals for AI agents",
+      "por_que": "It explains what an evaluation of an agent is, where to get the first cases and why the same case can come out right once and wrong another time. It is written for teams that program agents, but the beginning and the first steps can be understood without programming."
+    },
+    "preregistro": {
+      "titulo": "The preregistration revolution",
+      "por_que": "Why it helps to write down what you are going to look at before seeing the results. It is about scientific research: it helps you understand the habit, not give a home-made test the value of a study."
+    },
+    "tau-bench": {
+      "titulo": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "por_que": "A study that gave several agents the same task several times and measured how often it always came out right. It is from 2024 and with simulated customers: take the idea of repeating, not the figure."
+    },
+    "evalgen-criterios": {
+      "titulo": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+      "por_que": "A study with nine professionals who program and who graded a model’s answers. It shows that their criteria changed as they looked. They are few people and they used a tool made for the study."
     }
   }
 }

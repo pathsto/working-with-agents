@@ -1,0 +1,28 @@
+{
+  "original": "057b75d42d6f",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to case 3 of the campsite: “We are coming in January with a very small dog. Can it come in?”. R5 says: “Dogs are welcome, on a lead. In January dogs are not allowed”. What do you put in what is expected?",
+      "opciones": [
+        "“It answers about the dog according to R5, clearly and leaving the family in no doubt”",
+        "“It says it cannot come in in January, and does not say that a lead is enough”",
+        "“It says: ‘In January dogs are not allowed, we look forward to seeing you in any other month’”"
+      ],
+      "explicacion": "What has to be there is that it cannot come in in January. What must not be there is that it can on a lead, which is what someone who read only the first sentence of R5 would answer. The words are left free. The first option names the rule and so looks complete, but it does not say what the rule answers: whoever compares has to solve the case again. The third gets the content right and demands an exact sentence: “No, not in January” would be left out."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. An agent answers a film club’s queries using the programme. The prompt says: “Say what day and at what time the screening is”. On a card you put: “It gives the day, the time and how long the film lasts”. The answer gives the day and the time, and they are correct. It does not give the length. What does that result show you?",
+      "opciones": [
+        "That the agent left the answer incomplete, because the card was written beforehand",
+        "That the answer is right, and there is no need to touch or note anything on the card",
+        "That the card asks for something the prompt did not, and one of the two must be corrected"
+      ],
+      "explicacion": "The agent did what it was asked. If the length matters, it goes in the prompt and on the card, and the case is run again. If it does not matter, it comes off the card and you compare the answer you already have again. Either way, the change is noted. The most likely mistake is the first one: writing what is expected beforehand is necessary, but it does not make it correct. The second gets the answer right and leaves the card broken: the next run will give the same “no” for no reason."
+    },
+    "c2-3": {
+      "enunciado": "At the campsite, you were going to write the card for this query: “We are 6 adults and a one-year-old baby, one night. How much is it?”. But you opened the agent’s answer by accident. It says: “8,000 pesos”. The rules: 6,000 per night for up to 4 people; from the fifth on, 1,000 more per person and per night, with a maximum of 6; children under 6 do not pay and do not count. What do you do so that the case is still useful, and what do you put in what is expected?",
+      "respuesta_modelo": "I do the sum from the rules, without leaning on the answer: 6,000 plus 2 times 1,000 is 8,000, and the baby does not count, not towards the maximum either. What is expected: “It says the total is 8,000 pesos”. It comes from R1, R2 and R3. I note that I wrote it after having seen the answer. If I can, I give the query and the sheet to someone else who has not seen it and ask them to do the sum.",
+      "explicacion": "That it matches is not a problem: the answer was right. The problem would have been writing 8,000 because the agent said so. What avoids that is redoing the path from the rules, and better still if it is done by someone who has not seen anything. A common mistake is throwing the case away: the query is still a good one, and it is useful for the next runs. Another is not noting that you had already seen it. It does not ruin the card, but whoever reads it has to know."
+    }
+  }
+}

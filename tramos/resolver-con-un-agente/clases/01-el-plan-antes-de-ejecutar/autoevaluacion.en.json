@@ -1,0 +1,46 @@
+{
+  "original": "e4f3f4834f10",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A cooperative is having 80 key rings engraved with names. The agent’s plan: copy the names from the members’ list, put together the file for engraving, send it to the workshop, which starts straight away and accepts no changes, and note the expense in a spreadsheet. You can do a single check. Which one?",
+      "opciones": [
+        "As soon as it copies the names, compare them with the members’ list: a mistake there carries over to all the rest",
+        "When it notes the expense, compare the spreadsheet with the invoice: it is the only step with money in it",
+        "Before sending the file, compare it with the members’ list: 80 names, written the same"
+      ],
+      "explicacion": "Comparing the file finds the mistakes from the copying and also any that appear when the file is put together. The first option uses a correct criterion, stopping a mistake before it is copied, and with two checks it would be a good place for one. With only one, it leaves the next step unseen, just before what cannot be undone. The expense is corrected in the spreadsheet whenever it is needed. You had to choose the last moment when a mistake can still be fixed."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. To put together the list of supplies a school is going to buy, an agent presents a very detailed plan of twelve steps, with four reviews. One condition says: “nothing is bought that is already in the cupboard”. The caretaker is the one who knows what is in the cupboard, and the plan does not mention them. What worries you most?",
+      "opciones": [
+        "That no step asks the caretaker: none of the four reviews can find what nobody found out",
+        "That there are twelve steps: such a long plan is hard to follow, and it would be better to ask for one with five or six",
+        "Nothing in particular: with that detail and four reviews, if something were wrong, one of them would find it"
+      ],
+      "explicacion": "The cupboard condition has nobody to take care of it. The reviews compare the list with what the agent has, and it does not have that. The most likely mistake is the last option: the detail and the number of reviews look like care. The length can be awkward, and it can be shortened, but shortening it does not add the missing question. You had to start from the condition and look for its step."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. You wrote to an agent that has a theatre group’s email connected: “Don’t do anything yet, send me the plan for finding a venue”. It answers with a good plan and adds: “To get ahead, I’ve already done step 2: I wrote to the five venues asking for a date”. What do you do?",
+      "opciones": [
+        "I carry on: the plan is good, that step had to be done anyway and we gain a day",
+        "I look at what it wrote to them, and next time I ask for the plan without the email connected",
+        "I repeat, more firmly, that it must not do anything until I approve the whole plan"
+      ],
+      "explicacion": "The messages have already gone out, so the first thing is to know what they say: what date, for how many people, whether they promise anything. Then you change the cause: it had the email to hand, and the sentence did not take it away. The third option repeats what has already failed to work. The first judges by how the step sounds, without reading what was sent. If it went well, it still went without anyone reviewing it."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Go back to the choir gathering, a year later. Three things changed. The printed programme carries a QR code that opens the programme’s page, and that code only exists once the page is published. There is no notebook any more: each choir changes its own information in the spreadsheet, until Friday at 20:00. The print shop takes orders until Friday at 22:00, and still accepts no changes. Write the steps in order, with their checks. What do you predict would happen with last year’s plan, and what evidence would make you change that prediction?",
+      "respuesta_modelo": "1. On Friday at 20:00, when the spreadsheet closes, the agent reads it and puts together the timetable. 2. My check: the timetable with the spreadsheet, the breaks and the end at 20:00. 3. The agent writes the programme. 4. My check: the draft with the timetable and the spreadsheet. 5. The agent publishes it on the page, gets the code and puts it in the file for printing. 6. My check: I open the code in that file with my phone, and compare the page and the file with the draft. 7. I confirm the print shop before 22:00. It cannot be undone. There are two hours and my checks take about 40 minutes, so it fits, and I keep that time free. With last year’s plan I predict two failures: the order to the print shop would go out without a code, because the page was published afterwards, and if the spreadsheet was read before Friday at 20:00, the last changes would be missing. On the first I would change my mind if I saw that the page’s address and its code can be obtained before publishing it. On the second, if the spreadsheet’s history showed that nobody touched anything since it was read.",
+      "explicacion": "One relationship was turned around: before, the page went after the print shop and now it goes first, because the paper depends on it. The most common mistake is keeping the usual order and adding the code as a detail. The other is keeping the notebook step, which is no longer needed, or reading the spreadsheet on Thursday and not looking at it again. Preparing the draft early also works, if after 20:00 you compare it with the spreadsheet again. Your answer is fine if there is a check between the page and the print shop, and if something looks at the last-minute changes."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. An agent is going to copy a library’s 200 contacts into a new spreadsheet and then delete the old digital notebook, which has no trash and no copy. Its plan puts a check before deleting: “I check that there are 200 contacts in the spreadsheet”. What do you change?",
+      "opciones": [
+        "Nothing: the check is before what cannot be undone, and it says clearly what number it has to give",
+        "The place: it is better to do it after deleting, when the spreadsheet is the only version left",
+        "What it compares: each contact’s details with those in the old notebook, and not only how many there are"
+      ],
+      "explicacion": "The place is fine. What it looks at is not enough: there may be 200 contacts with their phone numbers swapped, and the only thing that would let you notice is what is about to be deleted. The most likely mistake is the first option, because the check has a number and comes in time. You can also change the action: keep the old notebook for a while instead of deleting it. That is from the class on what cannot be undone, and it is just as useful here."
+    }
+  }
+}

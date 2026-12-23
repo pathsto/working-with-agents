@@ -20,7 +20,8 @@
   "clases": [
     {
       "numero": 1,
-      "titulo": "Coordinador y especialistas"
+      "titulo": "Coordinador y especialistas",
+      "carpeta": "01-coordinador-y-especialistas"
     },
     {
       "numero": 2,

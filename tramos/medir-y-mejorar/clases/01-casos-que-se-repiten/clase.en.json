@@ -1,0 +1,84 @@
+{
+  "original": "ea7eecf682a6",
+  "titulo": "Cases that repeat",
+  "objetivos": [
+    "Make a case card with a real request, what is expected, where it comes from and a place for what came out",
+    "Write what is expected before looking at the answer, so that two people reach the same yes or no",
+    "Decide, when something does not match, whether the answer, what is expected or what went in failed, and correct it leaving a record",
+    "Write what can be claimed with a few cases and what cannot"
+  ],
+  "saber_antes": [
+    "From the Asking for clear work stage: writing conditions for done that are answered yes or no by looking at the result and its source.",
+    "From the Reviewing and verifying stage: telling what a source says from what someone adds to it, and checking an answer against its source.",
+    "From the Tools and permissions stage: giving a permission only if a step of the task uses it."
+  ],
+  "entender": [
+    "What an evaluation (eval) is: a set of cases that are repeated, each with its expected result.",
+    "Why what is expected is written before looking at the answer and from the source, and when it should be corrected.",
+    "Why a case that came out right does not guarantee that it will come out right again, and what can be claimed with a few cases."
+  ],
+  "construir": {
+    "que": "Two case cards for a task of yours that repeats: the real request that goes in, what is expected, where it comes from and what came out, with their dates.",
+    "comprobar": "Give someone else one of your cards and the answer you got, without telling them what you marked, and ask them to say yes or no. If you do not reach the same verdict, what is expected is loose: find which word allowed it. Also compare your library cards with the solution. If one of your cards rejects an answer that follows the rules in other words, or accepts the one that takes the encyclopaedia, the card is badly made even if the rest matched."
+  },
+  "bibliografia": {
+    "anthropic-evals": {
+      "para_que": "In English, only available in that language. The idea of building cases from real failures, the test of two people reaching the same verdict and the point that the same case can come out right once and wrong another time come from here. Read the beginning and steps 0 to 2; the rest is for teams that program agents."
+    },
+    "o3-evals": {
+      "para_que": "In English, only available in that language. A short page that proposes turning each failure into a test that is repeated. The list in the second part is enough; the rest is for people who program."
+    },
+    "preregistro": {
+      "para_que": "In English, only available in that language. The reason for writing what is expected before looking comes from here. It is about scientific studies, not agents. The abstract is enough."
+    },
+    "tau-bench": {
+      "para_que": "In English, only available in that language. How far the result fell when the same task had to come out right eight times comes from here. They are 2024 agents on simulated tasks: take the idea, not the figure. The abstract gives less than 50% in one attempt because it combines two areas; the figure for retail is in the introduction and in table 2."
+    },
+    "evalgen-criterios": {
+      "para_que": "In English, only available in that language. The point that the participants changed their criteria while they graded comes from here. They were nine professionals with programming experience. Read the abstract and section 7.3.1."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The campsite queries (10 min)",
+      "texto": "Fictional case. You answer the messages for a municipal campsite. An AI agent writes you a draft of each reply from the rules sheet: prices per night, times, dogs, deposits. On Monday you tested it with one query, “there are two of us, three nights in February, how much is it?”, and it answered well. On Thursday, it worked out the total wrongly for a family of five. You saw it by chance, just before sending it. The season starts in ten days and about 20 queries a day are going to arrive. You have kept the notebook with last summer’s ones. On paper, write what you would do in these ten days to find out how far you can rely on those drafts: which queries you would test with, how many, and how you would know whether each answer is right. Also note what would have to happen for you to trust it more, and what would make you change your mind. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of the previous stages (6 min)"
+    },
+    "lectura": {
+      "titulo": "A case is kept (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The hardware shop and the deposit (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Writing what is expected before looking (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The dog, the film club and the baby (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "What you can say with what came out (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The museum, the holiday and 11 in the morning (7 min)"
+    },
+    "practica": {
+      "titulo": "What is expected, before looking (25 min)"
+    },
+    "practica-2": {
+      "titulo": "Running and comparing (55 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s test notebook (20 min)",
+      "pista": "When someone changes a “yes”, a “no” or what was expected, look for what made them change it: the rules sheet or the answer. And check whether each conclusion is about what was run or about something bigger."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (20 min)"
+    }
+  }
+}

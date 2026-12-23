@@ -1,0 +1,32 @@
+{
+  "original": "b6055af8f474",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An estate agency’s agent is going to do two things: change the order of the photos in a spreadsheet that keeps versions, and accept a buyer’s offer by email. You want a single pause. Where?",
+      "opciones": [
+        "Before accepting the offer: the buyer reads it and acts, and another email later does not take it back",
+        "Before changing the photos: there are many, and a mistake in the order is easier to make than one in an email",
+        "After both: with everything done it is easier to see if something went wrong, and both things are on record"
+      ],
+      "explicacion": "The spreadsheet goes back to its previous version. The acceptance has already been read by someone who may pay a deposit, travel or turn down another house. The most likely mistake is choosing by how easy it is to get it wrong: whether you can go back counts too. Having it on record lets you know what happened, not undo it. In this class you are going to look for that action in a plan, before anything starts."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A plant nursery hands an agent the signs for 40 plants, based on a list with name and watering. Which of these conditions for being finished is answered with yes or no?",
+      "opciones": [
+        "The signs are clear and are useful to anyone who visits the nursery",
+        "The signs have all the important information about watering each plant",
+        "There is one sign for each plant on the list, and the watering is the one given there"
+      ],
+      "explicacion": "The last one is checked with the signs in one hand and the list in the other. The other two depend on who is looking: “clear” to whom, “important” according to what. The second is the most tempting, because it talks about watering, but it does not say which watering is right. In this class you are going to use the conditions to find out which step a plan is missing."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An agent copied a clinic’s appointments into a table and wrote at the end: “I compared the 25 appointments with the diary and they match”. You are going to use the table tomorrow. What do you do?",
+      "opciones": [
+        "I use it: it says how many it compared and with what, and that is what a review has to say",
+        "I open the diary and compare the table with it, appointment by appointment, before using it",
+        "I ask it to make the comparison again and tell me what it found for each appointment"
+      ],
+      "explicacion": "The sentence is one more statement, written by whoever made the table. It is checked against the diary. The most likely mistake is the first option: the sentence is well put together, and that is why it convinces, but it does not show the comparison. Asking for it again adds detail, not a different pair of eyes. In this class you are going to decide at what point in the work you make that comparison."
+    }
+  }
+}

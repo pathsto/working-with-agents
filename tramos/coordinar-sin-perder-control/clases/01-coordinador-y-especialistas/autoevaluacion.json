@@ -1,0 +1,71 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un museo ferroviario prepara los carteles de tres salas con tres agentes, uno por sala. Cada sala tiene sus fichas, escritas por el museo. El cartel de la sala 2 volvió con una fecha que no está en sus fichas. Mirás todo lo que recibió ese agente: «Sos el mayor experto en historia ferroviaria. Escribí el cartel de la sala 2». ¿Qué cambio ayuda más?",
+      "opciones": [
+        "Pasarle las fichas de la sala y pedirle que anote lo que no encuentre en ellas",
+        "Decirle que es experto en esa sala y que no se permite ningún error en las fechas",
+        "Poner un segundo agente en la sala 2, con el mismo mensaje, y comparar los dos carteles"
+      ],
+      "correcta": 0,
+      "explicacion": "No tenía de dónde sacar las fechas de esa sala. Con las fichas puede copiarlas, y con el pedido de anotar lo que falta tiene una salida mejor que completar. Exigir que no haya errores no le da ningún dato. El error más probable es creer que «experto» quiere decir que sabe: en este reparto quiere decir que se ocupa de una parte. Con dos agentes que recibieron lo mismo, puede que las fechas no coincidan, y sigue sin haber con qué compararlas."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una biblioteca abre un sábado especial. Un agente prepara el cartel a partir de lo que devolvieron otros dos. Uno leyó el correo de la directora: «Abrimos a las 9». El otro, la planilla de turnos: «Primer turno, 9:30». El agente que coordina puso 9:30 y te escribe: «Elegí la más tarde, así nadie espera en la puerta». ¿Qué le pedís?",
+      "opciones": [
+        "Nada: eligió con una razón, te la contó, y llegar más tarde no perjudica a nadie",
+        "Que ponga «entre las 9 y las 9:30», que coincide con lo que dicen las dos fuentes",
+        "Que te pase los dos datos con su origen, y vos averiguás a qué hora se abre"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay dos papeles que no coinciden, y ninguno de los agentes puede saber cuál vale. Puede que la biblioteca abra a las 9 y falte cubrir media hora de turno: con 9:30 en el cartel, ese problema queda tapado. La primera opción es tentadora porque la razón es amable y te avisó. Avisar está bien, y es lo que te permite frenarlo, pero sigue siendo una elección sin el dato. «Entre las 9 y las 9:30» le pasa la duda a quien lee."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una peluquería va a cambiar el piso. Hay que elegir el material, según cuál aguanta el agua y las tinturas, y calcular cuánto cuesta colocarlo. Cada material se coloca de una manera distinta, con otro precio, y el cálculo lleva tanto trabajo que se va a hacer para uno solo. Hay un agente para cada cosa. ¿Cómo los organizás?",
+      "opciones": [
+        "Los dos a la vez, y quien coordina ajusta el cálculo al final si no coincide con el material",
+        "Primero el material y, cuando esté elegido, el cálculo con ese dato en el encargo",
+        "Los dos a la vez, con un tercer agente que se ocupe de que los otros dos coincidan"
+      ],
+      "correcta": 1,
+      "explicacion": "No podés escribir el encargo del cálculo sin saber qué material es. El del material, sí. La dependencia va en una sola dirección, así que van en orden. Hacerlos a la vez obliga al segundo a suponer un material, y «ajustar al final» puede ser hacerlo de nuevo. El tercer agente llega al mismo lugar: puede encontrar que no coinciden, y alguien tiene que rehacer el cálculo. Si el cálculo fuera corto y ya tuvieras la lista de materiales posibles, calcularlos todos a la vez también serviría. Acá se hace para uno solo."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Ahora sos especialista y no coordinás. Una vecina organiza la fiesta de los 50 años del club y repartió las partes. Te escribe: «Vos encargate del sonido». Sabés que hay un discurso y que toca una banda, porque lo leíste en un cartel. Mirás qué hay en el club: dos parlantes y un micrófono. Escribí qué le preguntás antes de empezar, qué le devolvés y qué no decidís vos. Después predecí qué puede salir mal si arrancás sin preguntar, y qué evidencia te haría cambiar de idea.",
+      "respuesta_modelo": "Pregunto lo que ella sabe y yo no: a qué hora son el discurso y la banda, si es adentro o en el patio, cuánta gente esperan, cuánta plata hay y si la banda trae sus equipos. Pregunto también hasta dónde llega mi parte: si la electricidad y el permiso por el ruido son míos o de otra persona. Le devuelvo una lista: qué hay, qué falta, cuánto cuesta alquilarlo y qué no pude averiguar. No decido el orden de la fiesta, ni gasto plata sin que me diga que sí. Predigo que, si no pregunto, la banda y yo vamos a llevar parlantes los dos, o ninguno. Cambiaría de idea si me mostrara un mensaje de la banda que diga qué trae: entonces esa parte ya está resuelta y no hace falta preguntarla.",
+      "explicacion": "La relación se dio vuelta: antes cuidabas que cada uno recibiera lo necesario, y ahora sos quien ve una sola parte. Las cuatro partes de un encargo sirven también como lista de preguntas. El error más común es completar lo que falta con lo que parece lógico y no avisar. El otro es resolver de más, por ejemplo contratar un equipo porque la fiesta «lo necesita»: puede ser cierto, y esa plata no la manejás vos. Si contestaste que mirás el cartel para saber los horarios, sirve, siempre que confirmes que siguen siendo esos."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una radio comunitaria manda un boletín a 900 oyentes. Tres agentes escriben una parte cada uno, desde su propia carpeta, y otro las junta. Un compañero propone darles a los cuatro la clave del correo de la radio, «así ninguno se traba». ¿Qué hacés?",
+      "opciones": [
+        "Se la doy a los cuatro, y escribo en cada encargo que manda solo quien coordina",
+        "Se la doy a quien coordina: es quien ve el boletín entero y sabe cuándo está listo",
+        "No se la doy a ninguno: me entregan el boletín armado, y lo mando yo después de leerlo"
+      ],
+      "correcta": 2,
+      "explicacion": "Es una idea de otro tramo, Herramientas y permisos: cada uno recibe solo lo que su paso usa, y lo que no se deshace espera a que alguien lo apruebe. Escribir y juntar no necesitan el correo. Un boletín mandado a 900 personas no vuelve. La segunda opción es la más tentadora, porque quien coordina ve todo, pero verlo todo no hace que responda por lo que se manda. La primera deja la puerta abierta en cuatro lugares y confía en una frase del encargo."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una cooperativa de vivienda repartió con agentes la hoja con los horarios de visita, y vos la aprobaste. Decía sábado y era domingo. Una familia viajó el sábado y te escribe. El agente que coordina avisa: «Fue un error de quien leyó el calendario. Ya está corregido». ¿Qué hacés primero?",
+      "opciones": [
+        "Le explico a la familia que el dato lo puso mal un agente, y que ya está corregido",
+        "Le contesto a la familia, reconozco el error de la cooperativa y le ofrezco otra visita",
+        "Le pido al agente que revise dónde entró el error, y le contesto a la familia cuando lo sepa"
+      ],
+      "correcta": 1,
+      "explicacion": "La familia viajó por una hoja de la cooperativa que vos aprobaste. Lo que necesita es que alguien se haga cargo y lo arregle. La primera opción cuenta algo que puede ser cierto y no contesta: qué agente fue no le cambia nada. La tercera junta dos cosas que hacen falta y las pone al revés. Encontrar dónde entró el error sirve para que no se repita, y la familia no tiene por qué esperar eso."
+    }
+  ]
+}

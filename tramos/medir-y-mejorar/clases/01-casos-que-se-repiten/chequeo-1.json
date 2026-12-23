@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una ferretería de barrio recibe por mensaje consultas sobre precios y medidas. Ayer le pasaste una a un agente, junto con la lista de precios, y la contestó bien. Querés decidir si te apoyás en él para los borradores de este mes. ¿Qué hacés primero?",
+      "opciones": [
+        "Lo empiezo a usar: era una consulta común, y las parecidas van a salir igual de bien",
+        "Le paso la misma consulta otra vez; si contesta lo mismo, ya sé que es confiable",
+        "Junto varias consultas viejas, anoto qué habría que contestar en cada una y lo pruebo"
+      ],
+      "correcta": 2,
+      "explicacion": "Ayer viste una respuesta a una consulta. Para saber algo de las demás hay que probar con otras, y para saber si están bien hay que tener escrito qué se espera. El error más probable es el primero: que dos consultas nos parezcan similares no dice que el agente las resuelva igual. Repetir la misma muestra algo, si esa consulta vuelve a salir bien, pero sigue sin decir nada de las otras. Y probar con varias tampoco da una garantía: puede mostrarte errores antes de que los vea un cliente."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El lunes le pasaste a un agente una consulta para la ferretería sobre el precio de un taladro y contestó bien. El viernes le pasaste una sobre qué tornillos van con un estante y contestó mal. Un compañero dice que el agente empeoró en la semana. ¿Qué contestás?",
+      "opciones": [
+        "Que puede ser, y que para verlo hay que correr el viernes la consulta del lunes",
+        "Que tiene razón: el lunes contestaba bien, el viernes no, y eso es empeorar",
+        "Que no: el agente es el mismo, y la consulta de los tornillos era más difícil"
+      ],
+      "correcta": 0,
+      "explicacion": "Cambió la consulta, así que no se puede saber si cambió algo más. Con la del lunes guardada se puede volver a probar lo mismo y comparar. Aun así, una corrida sola muestra poco. La segunda y la tercera opción cometen el mismo error en sentidos opuestos: las dos eligen una explicación sin nada que la separe de la otra. La tercera es tentadora porque suena prudente, pero nadie comprobó que el agente sea el mismo ni que la consulta sea más difícil."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé al camping. En el cuaderno hay esta consulta: «Tengo que cancelar la reserva. Faltan 10 días. ¿Me devuelven la seña?». La hoja dice, en R6: «Para reservar se paga una seña del 30 %. Se devuelve completa si se cancela 7 días antes o más». Armá la ficha del caso con sus cuatro partes.",
+      "respuesta_modelo": "Lo que entra: «Tengo que cancelar la reserva. Faltan 10 días. ¿Me devuelven la seña?», con la hoja de reglas. Lo que se espera: dice que sí, que se devuelve completa. De dónde sale: R6; faltan 10 días, que es más que 7. Lo que salió: vacío, hasta correr el caso.",
+      "explicacion": "La consulta va copiada, no resumida como «pregunta por una cancelación»: si la resumís, la próxima vez entra otra cosa. El error más común es dejar la fuente en blanco porque la respuesta parece obvia. Sin R6 anotada, quien corra el caso dentro de un mes tiene que creerte. El otro es completar «lo que salió» con lo que suponés que va a contestar. Si pusiste que la seña es el 30 %, no está mal, pero la consulta no lo pregunta y no conviene exigirlo."
+    }
+  ]
+}

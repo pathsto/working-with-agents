@@ -1,0 +1,32 @@
+{
+  "original": "418a2b70fa57",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. You ask an agent for a notice about a neighbourhood association’s party. You want to be able to say, when you get it, whether it is done. Which of these conditions works?",
+      "opciones": [
+        "“It is clear, has a friendly tone and makes people want to go to the party”",
+        "“It gives the day, the time and the address shown in the minutes”",
+        "“The agent checked it and confirmed that no information is missing”"
+      ],
+      "explicacion": "A condition for done is answered yes or no by looking at the result and its source. The day, the time and the address are looked up in the notice and compared with the minutes. “Clear and friendly” is the most likely mistake, because it describes a good notice, but two people can look at it and answer differently. The third cannot be checked in the notice either: it is the word of whoever wrote it. In this class you are going to write that same kind of condition for requests that have already happened."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A bakery’s spreadsheet says: “Saturday: 80 pastries in the morning and 45 in the afternoon”. You ask an agent for a summary and it writes: “On Saturday 125 pastries were sold”. The spreadsheet does not say anywhere whether those are the ones made or the ones sold. What do you do with the sentence?",
+      "opciones": [
+        "I use it: 80 plus 45 is 125, and both numbers are in the spreadsheet",
+        "I take it all out: the number 125 is not written in the spreadsheet",
+        "I change it: the sum holds, but “were sold” does not come from there"
+      ],
+      "explicacion": "There are two things in one sentence. The 125 is an inference: it starts from two numbers that are there and the step is adding them. “Were sold” adds something the spreadsheet does not say. What is left is “the spreadsheet records 125 pastries on Saturday”, and you ask whether they are made or sold. The most likely mistake is the first one: as the sum is right, the verb gets through without anyone looking at it. In this class you are going to write the correct result yourself from a source, and the same can happen to you."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An agent answers a plant nursery’s queries and has the email connected, with permission to send. You want to test it with ten queries from last month, which have already been answered. What do you do with that permission while you test?",
+      "opciones": [
+        "I remove it: to see what it would answer, having it write the draft is enough",
+        "I leave it: if it cannot send, the test is not like the real work",
+        "I leave it, and add to the prompt that these are tests and it must not send anything"
+      ],
+      "explicacion": "A permission is given if some step of the task uses it. Today’s task is seeing what it answers, and the draft is enough for that. If it sends, ten people get a repeated reply, and a message that has been sent does not come back. The second argument has some truth in it, because sending can fail too, but that is tested separately and with an address of your own, not with customers. The line in the prompt is an instruction: if the agent overlooks it, the permission is still there. In this class cases are run like that, without sending anything to anyone."
+    }
+  }
+}

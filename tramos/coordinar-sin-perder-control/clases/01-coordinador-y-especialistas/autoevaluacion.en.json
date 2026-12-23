@@ -1,0 +1,55 @@
+{
+  "original": "bd359d8146bf",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A railway museum is preparing the panels for three rooms with three agents, one per room. Each room has its record cards, written by the museum. The panel for room 2 came back with a date that is not on its cards. You look at everything that agent received: “You are the greatest expert in railway history. Write the panel for room 2”. Which change helps most?",
+      "opciones": [
+        "Passing it the room’s cards and asking it to note what it does not find in them",
+        "Telling it that it is an expert in that room and that no mistake in the dates is allowed",
+        "Putting a second agent on room 2, with the same message, and comparing the two panels"
+      ],
+      "explicacion": "It had nowhere to take that room’s dates from. With the cards it can copy them, and with the request to note what is missing it has a better way out than filling in. Demanding that there be no mistakes gives it no data. The most likely mistake is believing that “expert” means that it knows: in this way of splitting work it means that it takes care of one part. With two agents that received the same thing, the dates may not match, and there is still nothing to compare them with."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A library is opening on a special Saturday. An agent prepares the sign from what two others returned. One read the director’s email: “We open at 9:00”. The other, the shift spreadsheet: “First shift, 9:30”. The coordinating agent put 9:30 and writes to you: “I chose the later one, so nobody waits at the door”. What do you ask it for?",
+      "opciones": [
+        "Nothing: it chose with a reason, it told you, and arriving later does no harm to anyone",
+        "That it put “between 9:00 and 9:30”, which matches what both sources say",
+        "That it pass you both pieces of data with their origin, and you find out what time it opens"
+      ],
+      "explicacion": "There are two documents that do not match, and neither agent can know which one holds. The library may be opening at 9:00 with half an hour of shift still to be covered: with 9:30 on the sign, that problem is hidden. The first option is tempting because the reason is kind and it told you. Telling you is right, and it is what lets you stop it, but it is still a choice made without the data. “Between 9:00 and 9:30” passes the doubt on to whoever reads it."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A hairdresser’s is going to change its floor. The material has to be chosen, according to which one stands up to water and dyes, and the cost of laying it has to be worked out. Each material is laid in a different way, at a different price, and the sum takes so much work that it will be done for only one. There is one agent for each thing. How do you organise them?",
+      "opciones": [
+        "Both at once, and the coordinator adjusts the sum at the end if it does not match the material",
+        "First the material and, once it is chosen, the sum, with that piece of data in the brief",
+        "Both at once, with a third agent that takes care of making the other two match"
+      ],
+      "explicacion": "You cannot write the brief for the sum without knowing which material it is. The one for the material, you can. The dependency goes in a single direction, so they go in order. Doing them at once forces the second to assume a material, and “adjusting at the end” may mean doing it again. The third agent ends up in the same place: it may find that they do not match, and someone has to redo the sum. If the sum were short and you already had the list of possible materials, working them all out at once would do too. Here it is done for only one."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Now you are a specialist and you do not coordinate. A neighbour is organising the club’s 50th anniversary party and split up the parts. She writes to you: “You take care of the sound”. You know that there is a speech and that a band is playing, because you read it on a poster. You look at what the club has: two speakers and a microphone. Write what you ask her before starting, what you return to her and what you do not decide. Then predict what can go wrong if you start without asking, and what evidence would make you change your mind.",
+      "respuesta_modelo": "I ask what she knows and I do not: what time the speech and the band are, whether it is indoors or in the yard, how many people they expect, how much money there is and whether the band brings its own equipment. I also ask how far my part goes: whether the electricity and the noise permit are mine or someone else’s. I return a list: what there is, what is missing, how much it costs to hire it and what I could not find out. I do not decide the order of the party, and I do not spend money without her saying yes. I predict that, if I do not ask, the band and I will both bring speakers, or neither will. I would change my mind if she showed me a message from the band saying what it brings: then that part is already resolved and does not need asking.",
+      "explicacion": "The relationship was turned around: before, you made sure each one received what was needed, and now you are the one who sees a single part. The four parts of a brief also work as a list of questions. The most common mistake is filling in what is missing with what seems logical and not saying so. The other is resolving too much, for example hiring equipment because the party “needs it”: it may be true, and that money is not yours to manage. If you answered that you look at the poster to know the times, that works, as long as you confirm that they are still the same."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A community radio station sends a newsletter to 900 listeners. Three agents write one part each, from their own folder, and another joins them. A colleague suggests giving all four the password to the station’s email, “so none of them gets stuck”. What do you do?",
+      "opciones": [
+        "I give it to all four, and write in each brief that only the coordinator sends",
+        "I give it to the coordinator: it sees the whole newsletter and knows when it is ready",
+        "I give it to none of them: they hand me the finished newsletter, and I send it after reading it"
+      ],
+      "explicacion": "It is an idea from another stage, Tools and permissions: each one receives only what its step uses, and what cannot be undone waits for someone to approve it. Writing and joining do not need the email. A newsletter sent to 900 people does not come back. The second option is the most tempting, because the coordinator sees everything, but seeing everything does not make it the one who answers for what is sent. The first leaves the door open in four places and trusts a sentence in the brief."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A housing cooperative split among agents the sheet with its visiting times, and you approved it. It said Saturday and it was Sunday. A family travelled on Saturday and writes to you. The coordinating agent reports: “It was a mistake by the one that read the calendar. It is already corrected”. What do you do first?",
+      "opciones": [
+        "I explain to the family that an agent got the data wrong, and that it is already corrected",
+        "I reply to the family, acknowledge the cooperative’s mistake and offer them another visit",
+        "I ask the agent to check where the mistake came in, and reply to the family once I know"
+      ],
+      "explicacion": "The family travelled because of a sheet from the cooperative that you approved. What they need is for someone to take responsibility and put it right. The first option says something that may be true and does not answer: which agent it was changes nothing for them. The third joins two things that are both needed and puts them the wrong way round. Finding where the mistake came in is useful so that it does not happen again, and the family has no reason to wait for that."
+    }
+  }
+}

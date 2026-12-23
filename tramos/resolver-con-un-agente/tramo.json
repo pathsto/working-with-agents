@@ -20,7 +20,8 @@
   "clases": [
     {
       "numero": 1,
-      "titulo": "El plan antes de ejecutar"
+      "titulo": "El plan antes de ejecutar",
+      "carpeta": "01-el-plan-antes-de-ejecutar"
     },
     {
       "numero": 2,
