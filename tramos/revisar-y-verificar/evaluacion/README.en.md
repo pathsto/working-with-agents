@@ -1,5 +1,5 @@
 ---
-original: 33de0e9eeb59
+original: b7e1d877366d
 ---
 
 # Reviewing and verifying assessment
@@ -29,7 +29,7 @@ Set aside up to an hour per case, including the comparison. This is an estimate 
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. That case has no “To compare” section: check each box against the facts of the case and, if you can, ask someone else to mark it with you.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. For that case, whether someone else changed it or it is a task of your own, “To compare” does not apply: compare each box with the facts of the case and, if you can, ask someone else to tick it with you.
 
 In this stage, the facts that decide are what total a figure is of, under what condition or for which dates and cases a sentence applies, and what the summary leaves out. If you use a task of your own, pick a short summary whose sources you have at hand, that explains why something happened, carries citations and figures and recommends doing something. The small test can be another text from the same origin: before reviewing it, predict how many of its citations hold. Read the numbers and the shores in the checklist as the ones in your text. If you find no fault at all, pick another: that one does not show whether you see them.
 

@@ -1,5 +1,5 @@
 ---
-original: 3c5aae484341
+original: ae1713c71195
 ---
 # Assessment for “Choosing what to delegate”
 
@@ -28,9 +28,9 @@ Allow up to an hour per case, comparing included. It is an estimate we have not 
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. That case has no “To compare” section: check each box against the facts of the case and, if you can, ask someone else to mark it with you.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. For that case, whether someone else changed it or it is a task of your own, “To compare” does not apply: compare each box with the facts of the case and, if you can, ask someone else to tick it with you.
 
-In this stage, the facts that decide are what the result is used for and how long it takes to check. If you use a task of your own, pick one with parts like those in the cases: a decision that is not the agent’s (b), data about other people (d), an open-ended search (e), an action that cannot be undone (f) and two parts to work out the sum for (a and c). Read the letters in the checklist as those parts.
+In this stage, the facts that decide are what the result is used for and how long it takes to check. If you use a task of your own, pick one with parts like those in the cases: a decision that is not the agent’s (b), data about other people (d), an open-ended search that includes something that cannot be undone, such as sending an email (e), another action that cannot be undone (f) and two parts to work out the sum for (a and c). Read the letters in the checklist as those parts.
 
 ## When it is passed for you
 
