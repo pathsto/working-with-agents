@@ -1,0 +1,146 @@
+{
+  "id": "coordinar-sin-perder-control/03",
+  "titulo": "Lo que cuesta repartir",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De las clases 1 y 2 de este tramo: escribir el encargo de cada parte, hacer la prueba de si se puede repartir y separar hacer una parte de responder por el resultado.",
+    "Del tramo Elegir qué delegar: contar lo que lleva pedir, esperar, revisar y corregir, y no solo lo que tarda el agente."
+  ],
+  "entender": [
+    "Qué trabajo aparece por ser varios, y por qué se anota en tres cuentas distintas: tu tiempo, el reloj y el uso.",
+    "Por qué trabajar a la vez puede acortar la espera, sumarte trabajo y hasta terminar más tarde.",
+    "Por qué hace falta una persona que vea el conjunto y decida, aunque todos los números entren."
+  ],
+  "construir": {
+    "que": "La cuenta de un trabajo tuyo antes de repartirlo: los topes, las tres cuentas con uno solo y con varios, el dato dudoso calculado dos veces, quién mira el conjunto y la decisión.",
+    "comprobar": "Dale tu tabla a otra persona, sin tu decisión, y pedile que aplique las cuatro preguntas. Si llega a otra respuesta, busquen qué fila o qué tope leyeron distinto. Después subí al doble los minutos de juntar: si la decisión cambia y no lo habías anotado, faltaba mirar el margen. Contrastá además tus cuentas de los murales con la solución."
+  },
+  "objetivos": [
+    "Nombrar el trabajo que aparece por repartir y anotarlo en la cuenta que corresponde: tu tiempo, el reloj o el uso",
+    "Calcular el reloj con la espera del más lento, sin confundirla con la suma ni con el promedio",
+    "Decidir con cuatro preguntas y tres topes si un reparto se justifica",
+    "Reconocer cuándo falta un dato que cambia la decisión, y averiguarlo antes de repartir",
+    "Señalar quién ve el conjunto y decide, y si tiene los minutos para hacerlo"
+  ],
+  "requiere": [
+    "coordinar-sin-perder-control/02"
+  ],
+  "minutos": 234,
+  "bibliografia": [
+    {
+      "ref": "a2-multiagente",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale cuánto más gastan, en los datos de la empresa, un agente y un sistema con varios. Buscá el párrafo que empieza por las desventajas: está al final de la parte sobre los beneficios."
+    },
+    {
+      "ref": "escala-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen los turnos de uno solo y de un equipo, y los resultados que cambian según la tarea. Alcanza con el resumen, la figura 2 y la tabla 5; el resto es técnico."
+    },
+    {
+      "ref": "cc-equipos",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en español en el mismo sitio. De acá sale que coordinar tiene un costo y que una tarea muy chica no lo paga. Es la guía de un producto para programar: buscá cuándo usar un equipo y de qué tamaño hacer las tareas."
+    },
+    {
+      "ref": "esfuerzo-en-grupo",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que, en grupo, algunas personas ponen menos esfuerzo, y qué ayuda a que no pase. Es corto y no pide saber psicología. Habla de personas, no de agentes."
+    },
+    {
+      "ref": "fallas-multiagente",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Agrega una clasificación de las maneras en que fallan los sistemas con varios agentes, hecha a partir de sus registros. Alcanza con el resumen."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La muestra de los bomberos (10 min)",
+      "texto": "Caso propio y ficticio, con números inventados. Los bomberos voluntarios de un pueblo cumplen 80 años y hacen una muestra. Estás a cargo de dos cosas. Una es la cronología: unos 60 hechos sacados de 320 boletines, que están en cuatro archivos. Un agente solo tarda 5 horas en leerlos, y la imprenta la necesita en 4. La otra es un folleto de una carilla con cuatro partes: cómo llegar, los horarios, qué se ve y los agradecimientos. Un agente solo lo escribe en 8 minutos. Un compañero propone cuatro agentes a la vez para cada cosa. Escribí en un papel, para cada una, si la repartirías y por qué. Después anotá qué trabajo nuevo aparece por ser cuatro, quién lo hace y cuánto te parece que lleva. Anotá también quién tendría que mirar todo antes de imprimir, y qué dato te falta para estar seguro. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de lo anterior (7 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Tres cuentas, no una (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Las charlas, los pisos y el departamento (9 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "¿Se justifica? (10 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El folleto, los dos agentes y los caminos (9 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Lo que no se ve en minutos (10 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "Los ocho, las fotos y la firma (9 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "La guía de los murales (95 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada nota, preguntate qué cuenta toca, si contesta lo que hacía falta y quién vio el conjunto.",
+      "titulo": "Las notas para la próxima muestra (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (25 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (20 min)"
+    }
+  ]
+}

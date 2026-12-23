@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la muestra, los ocho. ¿Qué le contestás a tu compañero?",
+      "opciones": [
+        "Que sí: la espera baja de 75 a 38 minutos y el reloj entra en los 240",
+        "Que no: son demasiados agentes para mirarlos a todos, y gastan más créditos de los que hay",
+        "Que no: mi tiempo sube a 195 y se pasa del tope, y encima terminamos después que con cuatro"
+      ],
+      "correcta": 2,
+      "explicacion": "Tu tiempo es 55 + 20 + 40 + 60 + 20 = 195, y el tope es 180. El reloj da 195 + 38 = 233: entra, y son 18 minutos más que con cuatro. La espera bajó a la mitad y lo tuyo subió más que eso. La primera opción mira dos datos ciertos y deja afuera tu tiempo. La segunda llega a la misma decisión con una razón que no se sostiene: gastan 64 créditos y hay 100, y ocho no es demasiado siempre. Si anotaste que no por los créditos, volvé a mirar qué tope se pasa."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la muestra, las fotos. Uno solo: 40 minutos tuyos y 90 de espera. Tres: 55 minutos tuyos sin juntar y 30 de espera. Juntar lleva 5 o 60, según si las mismas personas aparecen en varias cajas. Los topes son 120 de tu tiempo y 120 de reloj. No podés adelantar nada mientras esperás. ¿Qué hacés?",
+      "opciones": [
+        "Le pregunto a Nelly si hay gente repetida entre las cajas: con 5 entra y con 60 no",
+        "Pongo 30 minutos para juntar, que está en el medio: da 115 de reloj, así que reparto",
+        "Se lo doy a uno solo: ante la duda, lo más simple es lo más seguro"
+      ],
+      "correcta": 0,
+      "explicacion": "Uno solo da 130 de reloj y no entra. Con tres, si juntar lleva 5, el reloj da 55 + 5 + 30 = 90 y entra; si lleva 60, da 145 y no entra. La decisión depende de ese dato, y hay a quién preguntarle. El número del medio es lo más tentador, porque la cuenta cierra: 115. Pero juntar no va a llevar 30. Va a llevar cerca de 5 o cerca de 60. Uno solo suena prudente y ya sabés que se pasa. Mirar unas pocas fotos de cada caja también sirve. Preguntar lleva minutos, y con 30 de margen en el caso bueno, entran."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la muestra, la firma. «Cada uno de nosotros cuatro revisa una tabla y pone su inicial. Con las cuatro iniciales, va a la imprenta». ¿Qué tiene de bueno, qué falta y cómo lo cambiarías?",
+      "respuesta_modelo": "Tiene de bueno que cada tabla la revisa una persona, y que se sabe quién fue. Eso puede bajar mi tiempo. Falta alguien que vea las cuatro juntas: con las cuatro iniciales, las dos autobombas llegan igual a la imprenta. También falta quien decida, porque cuatro iniciales no dicen quién contesta si hay un error. Lo cambiaría así: cada uno revisa su tabla y pone su inicial; después las leo yo juntas, por año, decido lo que no encaja y soy quien dice que se imprima. Esos minutos los anoto en la cuenta.",
+      "explicacion": "La propuesta es mejor que no revisar, y por eso es fácil aceptarla. El problema está en lo que las iniciales parecen decir. Cada una dice «mi tabla coincide con mis boletines». Las cuatro juntas no dicen «la cronología está bien», porque nadie la leyó entera. Si pusiste a otra persona en ese lugar, está bien: importa que sea una, que vea todo y que tenga el tiempo. Si propusiste que los cuatro miren el conjunto, sumás ojos; igual hace falta que uno decida."
+    }
+  ]
+}

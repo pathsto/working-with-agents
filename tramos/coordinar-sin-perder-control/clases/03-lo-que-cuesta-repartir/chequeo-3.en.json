@@ -1,0 +1,28 @@
+{
+  "original": "45ca6461a217",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The exhibition case, the eight. What do you answer your colleague?",
+      "opciones": [
+        "Yes: the wait drops from 75 to 38 minutes and the clock fits within the 240",
+        "No: they are too many agents to look at them all, and they use more credits than there are",
+        "No: my time goes up to 195 and goes over the limit, and on top of that we finish later than with four"
+      ],
+      "explicacion": "Your time is 55 + 20 + 40 + 60 + 20 = 195, and the limit is 180. The clock comes to 195 + 38 = 233: it fits, and it is 18 minutes more than with four. The wait dropped by half and your part went up by more than that. The first option looks at two true figures and leaves out your time. The second reaches the same decision with a reason that does not hold up: they use 64 credits and there are 100, and eight is not always too many. If you wrote no because of the credits, look again at which limit is exceeded."
+    },
+    "c3-2": {
+      "enunciado": "The exhibition case, the photos. One alone: 40 minutes of yours and 90 of waiting. Three: 55 minutes of yours without joining and 30 of waiting. Joining takes 5 or 60, depending on whether the same people appear in several boxes. The limits are 120 of your time and 120 on the clock. You cannot get anything done in advance while you wait. What do you do?",
+      "opciones": [
+        "I ask Nelly whether there are people repeated across the boxes: with 5 it fits and with 60 it does not",
+        "I put 30 minutes for joining, which is in the middle: it comes to 115 on the clock, so I split",
+        "I give it to one alone: when in doubt, the simplest is the safest"
+      ],
+      "explicacion": "One alone comes to 130 on the clock and does not fit. With three, if joining takes 5, the clock comes to 55 + 5 + 30 = 90 and fits; if it takes 60, it comes to 145 and does not. The decision depends on that figure, and there is someone to ask. The number in the middle is the most tempting, because the sum works out: 115. But joining is not going to take 30. It is going to take about 5 or about 60. One alone sounds prudent and you already know that it goes over. Looking at a few photos from each box works too. Asking takes minutes, and with 30 of margin in the good case, they fit."
+    },
+    "c3-3": {
+      "enunciado": "The exhibition case, the signature. “Each of the four of us reviews one table and puts their initials. With all four initials, it goes to the printer”. What is good about it, what is missing and how would you change it?",
+      "respuesta_modelo": "What is good is that each table is reviewed by a person, and it is known who it was. That may lower my time. What is missing is someone who sees the four together: with all four initials, the two fire engines still get to the printer. Someone who decides is missing too, because four sets of initials do not say who replies if there is a mistake. I would change it like this: each one reviews their table and puts their initials; then I read them together, by year, decide on what does not fit together and am the one who says it can be printed. I write those minutes into the account.",
+      "explicacion": "The proposal is better than not reviewing, and that makes it easy to accept. The problem is in what the initials seem to say. Each one says “my table matches my bulletins”. The four together do not say “the timeline is right”, because nobody read it whole. If you put another person in that place, that is fine: what matters is that it is one, that they see everything and that they have the time. If you suggested that all four look at the whole, you add eyes; one still has to decide."
+    }
+  }
+}

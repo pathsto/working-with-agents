@@ -1,0 +1,71 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Una editorial chica tiene que pasar a un formato nuevo las biografías de 24 autoras. Uno solo: 45 minutos tuyos y 40 de espera. Cuatro a la vez: 70 tuyos y 10 de espera. Las necesitás para mañana, tenés dos horas tuyas y los créditos alcanzan de las dos maneras. ¿Qué decidís?",
+      "opciones": [
+        "Reparto entre cuatro: las biografías no dependen unas de otras, y es el caso ideal para trabajar a la vez",
+        "Lo hace uno solo: está hoy mismo, dentro de mis dos horas, y repartir no me resuelve nada",
+        "Reparto entre dos: es un punto medio entre esperar 40 minutos y trabajar 70"
+      ],
+      "correcta": 1,
+      "explicacion": "Uno solo entra en todo: 45 de los 120 minutos que tenés, y 85 de reloj con plazo hasta mañana. La cuenta termina ahí. La primera opción acierta en que se puede repartir, y de eso no sale que haga falta. Con cuatro terminás 5 minutos antes y trabajás 25 más. El punto medio suena equilibrado, pero no hay ningún problema para equilibrar."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. A las 9 llegan 48 recetas de un concurso, en tres idiomas: 30 en portugués, 12 en inglés y 6 en italiano. El jurado las necesita traducidas a las 12. Un agente tarda 5 minutos por receta. Uno solo te pide 50 minutos. Tres, uno por idioma, te piden 75. Tenés 100 minutos. Cuatro, con las de portugués divididas en dos, te piden 85. No podés adelantar nada mientras esperás. ¿Qué elegís?",
+      "opciones": [
+        "Uno por idioma: 80 minutos de espera más 75 míos, 155 en total, y es el que usa menos agentes",
+        "Uno solo: me pide menos trabajo que los otros dos, y así todas las traducciones salen parejas",
+        "Cuatro: la espera es de 75 minutos y el reloj da 160, dentro de los 180"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay 180 minutos. Uno solo espera 240, así que no llega. Con uno por idioma, el de portugués tarda 30 × 5 = 150, y con tus 75 son 225: tampoco llega. Los 80 de la primera opción son el promedio de los tres (150, 60 y 30). Al dividir el portugués en dos, el más lento tarda 75, y 75 + 85 = 160. Entra en el reloj y en tus 100. Fijate qué cambió: no fue tener un agente más, fue partir la parte que marcaba la espera."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un compañero leyó que, según Anthropic, sus sistemas con varios agentes gastan unas 15 veces más tokens que una conversación. Escribe: «Entonces, repartir nuestro inventario entre tres nos va a salir 15 veces más que dárselo a un agente». ¿Qué le contestás?",
+      "opciones": [
+        "Que ese dato compara con una conversación y es de su producto: para el inventario hay que hacer nuestra cuenta",
+        "Que tiene razón en el número, y que por eso conviene repartir solo cuando el trabajo es muy importante",
+        "Que el dato no sirve para nada, porque una empresa siempre va a hablar bien de lo que vende"
+      ],
+      "correcta": 0,
+      "explicacion": "La cifra compara varios agentes con una conversación común. Tu compañero la usa para comparar tres agentes con uno, que es otra cosa: la misma empresa dice que un solo agente ya gasta unas 4 veces lo que una conversación. Y son los datos de su producto, en 2025. La segunda opción saca una conclusión razonable de una cuenta mal hecha. La tercera descarta de más: el dato avisa que el uso puede crecer mucho. Sirve para acordarse de mirar esa cuenta, no para llenarla."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Ahora no repartís vos. Caso propio y ficticio, con números inventados. Trabajás en el archivo de un museo. Un colega te escribe: «Buenísimo lo de los agentes: repartí entre cinco las fichas de la donación y a mí me llevó 20 minutos. Antes tardaba dos horas. Te paso las cinco listas para que las unifiques y las subas hoy, que ya están revisadas». Abrís las listas: cada una nombra los materiales a su manera y dos traen la misma caja. Escribí qué le contestás. Después predecí qué dice su cuenta y qué dice la del museo, y qué evidencia te haría cambiar de idea.",
+      "respuesta_modelo": "Le contesto que las listas todavía no se pueden subir: hay una caja repetida y los materiales están nombrados de cinco maneras. Le pregunto quién las revisó y contra qué, quién decide cuál de las dos fichas de la caja vale y para cuándo hacen falta. Le digo que unificarlas es parte del trabajo y le paso cuánto calculo que me lleva. Predigo que su cuenta dice 20 minutos, porque anotó solo lo suyo. La del museo es 20 más lo que me lleve a mí más lo que haga falta para decidir lo que no encaja. Puede dar menos de dos horas o más: todavía no lo sé. Cambiaría de idea sobre subirlas si me muestra que alguien ya miró las cinco juntas. Y diría que el reparto convino si la suma de los dos, con todo unificado, entra en el tiempo que teníamos y uno solo no entraba.",
+      "explicacion": "La relación se dio vuelta: antes hacías la cuenta, y ahora sos una fila que alguien no anotó. Repartir no solo agrega trabajo: puede pasárselo a otra persona, y entonces parece que desapareció. El error más común es unificar en silencio, porque así el próximo reparto se decide con los mismos 20 minutos. El otro es contestar que los agentes no sirven: con estos datos no se sabe. «Ya están revisadas» puede ser cierto de cada lista y no decir nada de las cinco juntas."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Tres agentes preparan los avisos de un consultorio de kinesiología: uno, los cambios de horario; otro, las renovaciones; otro, los feriados. Pasarles la información que cada uno necesita te lleva 15 minutos. Alguien propone darles a los tres la planilla completa de pacientes, con teléfonos y diagnósticos, «y te ahorrás ese paso». ¿Qué hacés?",
+      "opciones": [
+        "Acepto y escribo en lo común que no usen los diagnósticos, así ahorro los 15 minutos sin riesgo",
+        "Le paso a cada uno solo los datos que usa su parte, y dejo los 15 minutos en la cuenta",
+        "Le doy la planilla completa a uno solo, para que él les pase a los otros dos lo que necesiten"
+      ],
+      "correcta": 1,
+      "explicacion": "Pasar información cuesta, y la manera más rápida de bajar ese costo es darles todo a todos. Es una idea del tramo Herramientas y permisos: cada paso recibe solo lo que usa. Quien prepara el aviso de un feriado no necesita ningún diagnóstico. Escribir «no los uses» no saca el dato de donde está. La tercera achica el problema, y sigue poniendo los diagnósticos en manos de un agente que no los necesita. A veces un costo de la cuenta está cuidando algo. Si los 15 minutos no entran, se busca otra manera: por ejemplo, una planilla que ya venga sin esas columnas."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Querés repartir entre cuatro agentes las respuestas de 200 encuestas en papel. Uno solo no llega. Con cuatro, todo entra si juntar lleva 15 minutos, y no entra si lleva 50, porque depende de que los cuatro agrupen las respuestas de la misma manera. Nunca lo hiciste y no hay a quién preguntarle. ¿Qué hacés?",
+      "opciones": [
+        "Reparto las 200 y miro cuánto lleva juntar: si se pasa, ya sé para la próxima vez",
+        "Escribo en lo común que agrupen todos igual, y con eso cuento 15 minutos",
+        "Les doy primero cinco encuestas a cada uno, junto esas veinte y veo cuánto difieren"
+      ],
+      "correcta": 2,
+      "explicacion": "La decisión depende de un dato que falta, y se puede averiguar barato. Con veinte encuestas ves si los cuatro agrupan parecido, y de paso qué hay que aclarar en lo común. No te da el número exacto: te dice de qué lado estás. La segunda es buena idea y hay que hacerla igual, pero pedirlo no asegura que pase, y contaste con que sí. La primera aprende lo mismo al precio de perder el plazo. Esos minutos de prueba también van en la cuenta."
+    }
+  ]
+}
