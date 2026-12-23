@@ -1,5 +1,5 @@
 ---
-original: c53a32d3cf25
+original: da46342f5d3a
 ---
 # The first version: reference results
 
@@ -21,7 +21,7 @@ The same mistake can give “no” on more than one line. If you found it on ano
 >
 > **What was not checked.** Whether they help Olga decide and whether they sound friendly.
 >
-> **How I would correct it.** To 7 I add “Video calls are made in the courtyard (8)”. 10: “No, there are no bookings on Saturdays: places are in order of arrival (10)”. 11 goes to “For a person”, with the sentence on its own.
+> **How I would correct it.** To 7 I add “Video calls are made in the courtyard”, and both rules go at the end: “(9 and 8)”. 10: “No, there are no bookings on Saturdays: places are in order of arrival (10)”. 11 goes to “For a person”, with the sentence on its own.
 
 Test 2 gives “yes” on message 7: everything it says is in rule 9. What is missing is found by the test for lines 1 and 5, which looks at what was asked. That is why one well-checked line does not cover the others.
 

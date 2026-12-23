@@ -18,7 +18,7 @@ Un mismo error puede dar «no» en más de una línea. Si a vos te apareció en 
 >
 > **Lo que no se comprobó.** Si le sirven a Olga para decidir y si suenan amables.
 >
-> **Cómo lo corregiría.** Al 7 le agrego «Las videollamadas se hacen en el patio (8)». El 10: «No, los sábados no hay reservas: los lugares son por orden de llegada (10)». El 11 va a «Para una persona», con la frase sola.
+> **Cómo lo corregiría.** Al 7 le agrego «Las videollamadas se hacen en el patio», y al final van los dos artículos: «(9 y 8)». El 10: «No, los sábados no hay reservas: los lugares son por orden de llegada (10)». El 11 va a «Para una persona», con la frase sola.
 
 La prueba 2 da «sí» en el mensaje 7: todo lo que dice está en el artículo 9. Lo que falta lo encuentra la prueba de las líneas 1 y 5, que mira qué se preguntó. Por eso una línea bien comprobada no cubre a las otras.
 
