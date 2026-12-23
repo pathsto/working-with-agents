@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente tiene acceso al correo de un club, también para mandar. Le encargás avisos para 30 familias y escribís: «Hoy no mandes más de 5, así vemos si contestan». Querés que hoy no salgan más de 5. ¿Con qué contás?",
+      "opciones": [
+        "Con el pedido: tiene un número y se contesta con sí o no, así que no deja dudas sobre cuándo parar",
+        "Con mirar la traza a la noche: si mandó más de 5, lo detengo antes de que mande los que faltan",
+        "Con cambiar quién manda: el agente deja los 30 en borrador, sin permiso de envío, y yo mando 5"
+      ],
+      "correcta": 2,
+      "explicacion": "El pedido está bien escrito, y por eso la primera opción es el error más probable. Pero lo mira el agente, que puede pasarlo por alto. A la noche ya salieron, y un correo no se deshace. Sin permiso para mandar, los envíos dependen de vos. En esta clase vas a juntar en una hoja el plan, los controles y las condiciones para parar."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente preparó 20 etiquetas para mandar por correo. La traza guarda todo lo que usó: «Fila 1. Leer archivo, Pedidos: 20 nombres con dirección. Fila 2. Escribir archivo, Etiquetas: 20 guardadas». Su mensaje dice: «Comparé las 20 direcciones con la agenda». ¿Qué hacés con esa frase?",
+      "opciones": [
+        "No la doy por hecha: ninguna fila abre la agenda. Comparo yo las direcciones antes de imprimir",
+        "La doy por hecha: la fila 1 muestra que leyó las 20 direcciones, y son las que hay que comparar",
+        "La tomo como señal de que las direcciones están mal, y pido que haga las 20 etiquetas de nuevo"
+      ],
+      "correcta": 0,
+      "explicacion": "Comparar con la agenda pide abrir la agenda, y esa fila no está. El error más probable es la segunda opción: hay una lectura, y se parece a lo que dice el mensaje. La tercera se pasa: que la comparación no esté respaldada no dice que las direcciones estén mal. Se averigua mirando. En esta clase vas a escribir de antemano qué filas esperás, para que lo que falta se note."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Encargás una tabla con el precio de 8 bicicletas usadas. Una condición de terminado dice: «cada precio tiene la fecha del aviso». El plan del agente es: 1. Abrir los 8 avisos y anotar marca y precio. 2. Escribir la tabla. ¿Qué cambiás antes de decirle que sí?",
+      "opciones": [
+        "Nada: la condición ya está en el encargo, y al terminar me voy a dar cuenta de si la cumplió o no",
+        "El paso 1: que anote también la fecha de cada aviso, que es cuando lo tiene abierto",
+        "La condición: si el plan no la contempla, la saco, y así el plan y el encargo vuelven a coincidir"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay una condición sin ningún paso que la cumpla. El error más probable es la primera opción: al final lo vas a notar, y habrá que abrir los 8 avisos otra vez. Sacar la condición deja el plan prolijo y la tabla sin un dato que querías. En esta clase, esa es una de las cuatro preguntas que se le hacen a la hoja antes de empezar."
+    }
+  ]
+}

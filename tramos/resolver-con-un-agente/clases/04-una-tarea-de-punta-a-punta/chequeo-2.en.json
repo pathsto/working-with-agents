@@ -1,0 +1,32 @@
+{
+  "original": "7f28e5b3fe88",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. The plan for pairing players in a chess tournament expected three rows: read the list of players, read the results of the previous round and write the pairings. The trace keeps everything the agent used, and it has two: read the list and write the pairings. The final message says: “I made the pairings according to the results of the previous round”. What do you note?",
+      "opciones": [
+        "“As planned”: the message makes clear that it used the results, and that completes the trace",
+        "“In another way”: it got the results by another path, and managed to write the pairings anyway",
+        "“Missing”: no row reads the results. I compare them with the pairings before publishing"
+      ],
+      "explicacion": "The plan expected a reading that is not there, and the trace keeps everything that was used. The most likely mistake is the first option: the message says exactly what you wanted to read. If there had been another path, it would have its row. The pairings may be right by chance: you know by comparing."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. The plan expected 5 rows: open the pages of 4 trails and save a card. The trace has 6. Row 2, at 9:02, opened trail 2 and received: “Site overloaded. Try in 3 minutes”. The agent went on with 3 and 4. Row 5, at 9:06, opened 2 again and received the information. Row 6 saved the card. What do you note about the extra row?",
+      "opciones": [
+        "A departure: there were more rows than in the plan, so the agent moved away from what was planned",
+        "A setback: the site was overloaded and it repeated once the time had passed. It helps to work out the time better",
+        "Nothing: the card is complete, and if the result is whole there is no need to explain where each row came from"
+      ],
+      "explicacion": "The second attempt asks for the same thing the plan said. The first failed because of something outside, and the second came 4 minutes after a message that asked for 3. The most likely mistake is the first option: counting extra rows and calling it a departure. Counting tells you there is something to look at, and then you look at what it was. The third skips the explanation, and there are extra rows that do matter."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. At the checkpoint, the agent sent you a list of 15 medicines from a first-aid cabinet with their expiry dates and waited. You were on the bus, did not have the boxes at hand and answered: “Sure, go on”. What do you write on the line for that checkpoint?",
+      "opciones": [
+        "“It went by without a review. The agent waited, I did not compare. I do it now, before using what followed”",
+        "“As planned. The plan said that the agent had to wait for my answer, and it waited until it had received it”",
+        "“The agent failed. It should have asked whether I compared the list with the boxes before going on”"
+      ],
+      "explicacion": "A checkpoint is the comparison, not the “yes”. The most likely mistake is the second option: the wait happened and looks fine in the trace. The agent did its part, and had no way of knowing that you had not looked. This difference is yours, and it is fixed like the others: you compare, and you check what was done afterwards."
+    }
+  }
+}

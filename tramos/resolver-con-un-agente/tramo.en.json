@@ -1,5 +1,5 @@
 {
-  "original": "c4f37273f3ec",
+  "original": "dc69eca4c456",
   "titulo": "Solving with an agent",
   "saber_antes": [
     "Decide what to delegate, write the request, review the result and set permissions, as in stages 1 to 4."
@@ -27,8 +27,7 @@
       "titulo": "When to stop"
     },
     "4": {
-      "titulo": "A task from start to finish",
-      "practica": "Wrap-up: you go back over what was hard for you in classes 1 to 3, plan and read the trace of a new case and then carry out your own task."
+      "titulo": "A task from start to finish"
     }
   }
 }

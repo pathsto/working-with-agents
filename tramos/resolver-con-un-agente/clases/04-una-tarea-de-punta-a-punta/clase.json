@@ -1,0 +1,156 @@
+{
+  "id": "resolver-con-un-agente/04",
+  "titulo": "Una tarea de punta a punta",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De las clases 1 a 3 de este tramo: escribir un plan con puntos de control, leer una traza fila por fila y poner condiciones para parar que digan quién las mira.",
+    "Del tramo Pedir trabajo claro: condiciones de terminado que se contestan con sí o no.",
+    "Del tramo Herramientas y permisos: dar solo el acceso que el encargo necesita."
+  ],
+  "entender": [
+    "Por qué el plan, las filas que esperás y las condiciones para parar se escriben juntos y antes de empezar.",
+    "Cómo se compara un plan con una traza, paso por paso, para encontrar también lo que falta.",
+    "Por qué un buen resultado no prueba que el plan haya controlado el trabajo, y qué se corrige en cada caso."
+  ],
+  "construir": {
+    "que": "El plan de una tarea tuya, su ejecución con un agente propio o con la simulación de la clase, la comparación paso por paso y una segunda versión del plan.",
+    "comprobar": "Tomá cada paso del plan y buscá sus filas en la traza o en la hoja de la simulación. La suma tiene que dar el total de filas. Si el trabajo pasó un punto de control sin revisión, si siguió después de una condición de parada o si hay una fila que no se explica, porque no responde a ningún paso ni tropiezo o porque el encargo la prohíbe, el plan no controló la ejecución: decí qué línea del plan cambia."
+  },
+  "objetivos": [
+    "Escribir en una sola hoja los pasos, las filas que esperás, el tiempo, los puntos de control y las condiciones para parar",
+    "Comparar el plan con la traza paso por paso y clasificar cada diferencia: de otra manera, falta o de más",
+    "Decidir con el trabajo en marcha si seguir, repetir, frenar o cortar, y dejar escrito el motivo",
+    "Llevar adelante una tarea propia y corregir el plan con lo que mostró la comparación"
+  ],
+  "requiere": [
+    "resolver-con-un-agente/03"
+  ],
+  "minutos": 244,
+  "bibliografia": [
+    {
+      "ref": "halkjelsvik-tiempos",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que dividir en pasos puede llevar a calcular de menos, y que conviene sumar tiempo para lo inesperado. También, que lo que llevaron tareas parecidas ayuda a estimar. Alcanza con las secciones 7.1 y 7.2."
+    },
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que un agente puede hacer una pausa en un punto de control para que opine una persona, y que es común ponerle condiciones para parar. Leé la parte sobre agentes."
+    },
+    {
+      "ref": "hf-trazas",
+      "grupo": "base",
+      "para_que": "En inglés, con versión en español. De acá sale la idea de traza como la tarea completa y de cada paso como una parte. Leé el comienzo, hasta donde explica las trazas."
+    },
+    {
+      "ref": "chatgpt-navegador",
+      "grupo": "base",
+      "para_que": "En inglés, con versión en español. De acá sale el aviso de que detener puede no deshacer. Leé la parte sobre tomar el control del navegador."
+    },
+    {
+      "ref": "o1-guia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que intervenga una persona cuando se pasa un límite de intentos o ante acciones que no se deshacen. Leé la parte sobre intervención humana."
+    },
+    {
+      "ref": "layland-revision",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen las preguntas para comparar lo que se esperaba con lo que pasó. Está escrita para equipos de personas. Alcanza con las páginas 8 y 9."
+    },
+    {
+      "ref": "he-plan",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que un plan con la mejor nota puede terminar en un resultado incorrecto. Alcanza con el resumen y la parte de resultados."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La gira (8 min)",
+      "texto": "Caso propio y ficticio. Un grupo de títeres sale de gira por cuatro pueblos y vos coordinás. Le encargaste a un agente la hoja de ruta: sala, dirección y horarios de las 4 funciones, y el tiempo de los 5 viajes. Tenía que usar los correos de las salas y la foto de una nota de Dante, que está en la carpeta: la sala 3 le avisó un cambio por teléfono. Tu plan era: 1. El agente lee los correos y la nota, y te da una lista. 2. Vos comparás la lista con los correos y la nota, y él espera tu «sí». 3. Busca los viajes en el mapa. 4. Deja la hoja en borrador. 5. Vos la revisás y la mandás. También le pusiste un límite de 25 acciones. La traza: filas 1 a 4, leer los correos de cada sala. Fila 5, buscar un viaje. Fila 6, buscar otro: «Servicio no disponible. Probá en 5 minutos». Filas 7 a 9, los otros tres viajes. Fila 10, seis minutos después de la 6, el viaje que faltaba. Fila 11, escribir el borrador. Fila 12, buscar hoteles en el pueblo 3. El mensaje dice: «La hoja está lista para mandar». Escribí en un papel: qué hacés ahora con la hoja de ruta; si tu plan controló el trabajo, y en qué te fijás para decirlo; y qué cambiarías para la próxima gira. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final. Esta clase lleva unas cuatro horas. Hay dos buenos lugares para cortar: antes de la práctica, después de una hora, y al terminar la parte 2 de la práctica, después de dos."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de lo anterior (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Una hoja para todo (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Los carteles, el tope y los trámites (7 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "El plan al lado de la traza (9 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El torneo, los senderos y el botiquín (7 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Decidir y corregir el plan (10 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El flete, la lista nueva y la gira que salió bien (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "De punta a punta (125 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, separá la parte que es cierta de la conclusión que saca. Después buscá en la hoja o en la traza qué respalda la conclusión.",
+      "titulo": "El concurso de empanadas (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (15 min)"
+    }
+  ]
+}

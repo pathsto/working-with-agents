@@ -1,0 +1,32 @@
+{
+  "original": "0009b08add93",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An agent has access to a club’s email, including to send. You ask it for messages to 30 families and write: “Today do not send more than 5, so we can see if they answer”. You want no more than 5 to go out today. What do you count on?",
+      "opciones": [
+        "On the request: it has a number and is answered with yes or no, so it leaves no doubt about when to stop",
+        "On looking at the trace tonight: if it sent more than 5, I stop it before it sends the ones that are left",
+        "On changing who sends: the agent leaves all 30 as drafts, with no permission to send, and I send 5"
+      ],
+      "explicacion": "The request is well written, and that is why the first option is the most likely mistake. But the one who looks at it is the agent, which may miss it. By tonight they have gone out, and an email cannot be undone. With no permission to send, the sending depends on you. In this class you are going to bring the plan, the checkpoints and the stopping conditions together on one sheet."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. An agent prepared 20 labels for sending things by post. The trace keeps everything it used: “Row 1. Read file, Orders: 20 names with address. Row 2. Write file, Labels: 20 saved”. Its message says: “I compared the 20 addresses with the address book”. What do you do with that sentence?",
+      "opciones": [
+        "I do not take it as done: no row opens the address book. I compare the addresses before printing",
+        "I take it as done: row 1 shows that it read the 20 addresses, and those are the ones to compare",
+        "I take it as a sign that the addresses are wrong, and ask it to make all 20 labels over again"
+      ],
+      "explicacion": "Comparing with the address book means opening the address book, and that row is not there. The most likely mistake is the second option: there is a reading, and it resembles what the message says. The third goes too far: that the comparison is not backed does not say the addresses are wrong. You find out by looking. In this class you are going to write beforehand which rows you expect, so that what is missing shows."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. You ask for a table with the price of 8 second-hand bicycles. One condition for finished says: “each price has the date of the advert”. The agent’s plan is: 1. Open the 8 adverts and note make and price. 2. Write the table. What do you change before saying yes?",
+      "opciones": [
+        "Nothing: the condition is already in the request, and at the end I will notice whether it was met or not",
+        "Step 1: that it also notes the date of each advert, which is when it has it open",
+        "The condition: if the plan does not provide for it, I remove it, and then the plan and the request match"
+      ],
+      "explicacion": "There is a condition with no step that meets it. The most likely mistake is the first option: you will notice at the end, and the 8 adverts will have to be opened again. Removing the condition leaves a tidy plan and a table without something you wanted. In this class, that is one of the four questions you ask the sheet before starting."
+    }
+  }
+}

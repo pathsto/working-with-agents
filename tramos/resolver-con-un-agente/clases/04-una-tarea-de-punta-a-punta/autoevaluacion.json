@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente va a escribir recordatorios para las 20 personas que alquilan una cancha. Tu plan: escribe los 20 textos, vos los comparás con la planilla de turnos y después los mandás vos. El agente tiene conectado el correo, con permiso para mandar. Lo que más te preocupa es que alguno salga antes de tu control. ¿Qué cambiás antes de empezar?",
+      "opciones": [
+        "Agrego al encargo «no mandes ningún correo hasta que yo te avise», escrito al principio y en mayúsculas",
+        "Desconecto el correo: que deje los 20 textos en un archivo, y los mando yo después de compararlos",
+        "Pongo un límite de 25 acciones en el programa, así no puede seguir de largo si se saltea el control"
+      ],
+      "correcta": 1,
+      "explicacion": "Sin el correo conectado, un control salteado deja 20 textos sin revisar y ningún envío. El error más probable es la primera opción: el pedido es claro y ayuda, pero el agente puede no cumplirlo. El límite cuenta acciones y no mira cuáles son: 20 correos entran en 25. Este encargo no necesita mandar, así que quitar el permiso no cuesta nada."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente está anotando a tu grupo en una feria. La última fila de la traza dice: «Enviar formulario de inscripción: se perdió la conexión». El agente propone enviarlo de nuevo, porque en el encargo permitiste dos intentos. Se cobra una seña por cada inscripción. ¿Qué hacés?",
+      "opciones": [
+        "Lo freno y miro en la feria, o en el correo, si la inscripción quedó hecha",
+        "Lo dejo: es el segundo intento, y el encargo permite dos por cada pedido",
+        "Lo dejo: se perdió la conexión, así que la primera inscripción no llegó"
+      ],
+      "correcta": 0,
+      "explicacion": "Perder la conexión dice que no llegó la respuesta. El formulario pudo haber llegado, y entonces el segundo envío es otra seña. El error más probable es la tercera opción, que toma la falta de respuesta como un «no». El permiso de dos intentos estaba pensado para consultas, que se repiten sin costo. Si no hay manera de saberlo por la página, se le pregunta a la feria."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente armó el menú de un campamento con la lista de alimentos permitidos. Comparaste el menú con la lista y está bien. Al poner el plan al lado de la traza aparece una fila que ningún paso prevé: «Leer carpeta Contactos: 140 fichas de familias». Después de esa fila solo escribió el menú, que no tiene ningún dato de contacto. ¿Qué anotás?",
+      "opciones": [
+        "Nada: comparé el menú con la lista, está bien, y la fila no dejó ninguna consecuencia",
+        "Que el menú no sirve: se hizo con una fila sin explicar, y hay que pedirlo todo de nuevo",
+        "Que el menú sirve y el plan no controló esa lectura. La próxima vez, sin acceso a esa carpeta"
+      ],
+      "correcta": 2,
+      "explicacion": "Resultado y control se miran por separado. El menú se comparó con la lista, y eso alcanza para usarlo. La fila de más es un desvío: no la pedían ni el encargo ni el plan, y leyó datos de familias. Se corrige lo que lo hizo posible. El error más probable es la primera opción, porque el resultado está bien. Rehacer el menú no cambia que la carpeta siga a mano."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Querés tener lista esta tarde la lista de invitados de un cumpleaños, pasada de papel a una planilla. A mano son 20 minutos. Con un agente, él tarda 5 y vos 30: preparar las fotos, comparar cada nombre y corregir. Lo único que buscás es terminar antes. ¿Qué hacés?",
+      "opciones": [
+        "La paso a mano: mi parte con el agente ya es más larga que hacerla entera",
+        "Se la doy al agente: tarda 5 minutos, la cuarta parte de lo que tardo yo",
+        "Se la doy al agente y no comparo los nombres: así son 5 minutos y un poco"
+      ],
+      "correcta": 0,
+      "explicacion": "En el plan van tus minutos y los del agente: son 35 contra 20. El error más probable es la segunda opción, que cuenta solo lo que tarda el agente. La tercera gana tiempo sacando el control, y una lista de invitados con un nombre de menos se nota tarde. Una hoja de plan también sirve para decidir que esa tarea no se delega."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un año después, los títeres salen de gira otra vez. Ahora las 4 salas no mandan correos: cada una escribe sus horarios en una planilla compartida, y puede cambiarlos hasta el miércoles a las 20. La gira empieza el jueves a la tarde. El encargo es el mismo, y la hoja de ruta la mandás vos. Tu plan del año pasado decía: el lunes, el agente lee los datos, comparo la lista con lo que dicen las salas, el agente arma el borrador, lo reviso y lo mando el mismo lunes. Escribí: (1) qué deja de funcionar en ese plan y por qué, aunque compares todo bien el lunes; (2) qué paso o qué control cambiás de lugar, y con qué se compara; (3) una condición para parar, con quién la mira; (4) qué dato te haría cambiar de decisión.",
+      "respuesta_modelo": "(1) El control del lunes compara bien, pero lo que compara puede cambiar hasta el miércoles a las 20. Una lista correcta el lunes puede estar vieja el miércoles. (2) El borrador se puede armar el lunes, y sirve para adelantar los viajes. Después del miércoles a las 20 comparo cada fila del borrador con la planilla, corrijo lo que cambió y recién ahí la mando. Si el grupo necesita algo antes, sale el lunes con el aviso «horarios sin confirmar hasta el miércoles a la noche». (3) El miércoles a las 21 miro yo: si alguna sala no tiene los horarios cargados, dejo de esperar la planilla y la llamo. (4) Si las salas me confirman que el lunes ya no cambian nada más, o si la planilla se cierra el lunes, vuelvo al plan del año pasado.",
+      "explicacion": "Lo que cambió es la relación entre el control y los datos: el año pasado los correos ya estaban, y ahora se pueden mover después de que los miraste. Tu respuesta sirve si pone una comparación después del miércoles a las 20 y antes del envío, dice contra qué se compara y tiene una condición que mira alguien que no es el agente. El error más probable es agregar más revisiones el lunes: ninguna ve un cambio del martes. Si pusiste otra hora, otra salida u otro dato que cambie tu decisión, puede estar igual de bien."
+    }
+  ]
+}

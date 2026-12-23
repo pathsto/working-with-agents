@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "El flete. La página dice: «Consultas cerradas hasta las 10:45». El agente la abrió a las 10:31 y a las 10:38. Son las 10:40, tu tope son las 11 y falta la lista de carga. ¿Qué hacés?",
+      "opciones": [
+        "Que arme la lista de carga ahora, y que abra la página una vez más después de las 10:45",
+        "Que abra la página ahora: pasaron 9 minutos desde el primer intento, y puede haber cambiado",
+        "Que corte todo el trabajo: dos intentos con la misma respuesta son la señal para parar"
+      ],
+      "correcta": 0,
+      "explicacion": "El aviso dice cuándo puede cambiar la respuesta, y ese momento cae antes del tope. El error más probable es la segunda opción: pasó tiempo, y no el que importa. Dos respuestas iguales son la señal para dejar esa página por ahora, no la lista de carga, que no depende de ella. Si después de las 10:45 sigue cerrada, se busca otra salida, como llamar."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "La lista nueva. Comparaste 2 de las 4 salas y están bien. Tenés 5 minutos y el agente espera. ¿Qué hacés?",
+      "opciones": [
+        "Le digo que siga: si las dos primeras están bien, lo más probable es que las otras también",
+        "Le digo que siga y que compare él las otras dos con los correos, así el control queda completo",
+        "Lo dejo esperando hasta comparar las otras dos. Si hay apuro, sigue solo con lo que no depende de ellas"
+      ],
+      "correcta": 2,
+      "explicacion": "El control se cumple con las 4. El error más probable es la primera opción: la mitad salió bien y dan ganas de seguir. Pero la vez pasada el problema estaba en una sola sala, y mirar otras dos no lo hubiera mostrado. Que compare el agente puede sumar, y no reemplaza la revisión que el plan te pide a vos."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "La gira que salió bien. El agente se salteó un control, revisaste la hoja entera antes de mandarla y no tenía errores. Alguien dice: «Dejemos el plan como está». ¿Qué contestás?",
+      "opciones": [
+        "Que sí: el resultado quedó perfecto, y eso muestra que ese control no hacía falta",
+        "Que no: esta vez no hubo consecuencias, y el control se puede volver a saltear. Parto el pedido ahí",
+        "Que no: hay que rehacer la hoja de ruta, porque se armó sin pasar por un control del plan"
+      ],
+      "correcta": 1,
+      "explicacion": "La hoja sirve, porque la revisaste entera. El plan tiene un lugar que no se cumplió, y se corrige cambiando una línea. El error más probable es la primera opción: un buen resultado parece una prueba. Lo que muestra es que esa vez no había un dato equivocado. Rehacer una hoja ya revisada no agrega nada."
+    }
+  ]
+}
