@@ -25,7 +25,7 @@ Reservá hasta una hora por caso, con el cotejo. Es una estimación sin medir.
 
 ### Si un criterio queda en «todavía no»
 
-La lista dice qué clase repasar. Otro día, volvé a resolver ese caso sin mirar tus respuestas. Como ya leíste la comparación, que te salga bien dice poco. Por eso, antes de darte por aprobado, resolvé también uno que no hayas visto. Pedile a otra persona que cambie, sin contártelo, los datos que deciden la respuesta y el dato nuevo, y que te dé ese dato recién cuando hayas escrito tu predicción. Si no tenés a quién pedírselo, usá una tarea tuya: escribí tu predicción, hacé una prueba chica y tomá lo que observaste como dato nuevo.
+La lista dice qué clase repasar. Otro día, volvé a resolver ese caso sin mirar tus respuestas. Como ya leíste la comparación, que te salga bien dice poco. Por eso, antes de darte por aprobado, resolvé también uno que no hayas visto. Pedile a otra persona que cambie, sin contártelo, los datos que deciden la respuesta y el dato nuevo, y que te dé ese dato recién cuando hayas escrito tu predicción. Si no tenés a quién pedírselo, usá una tarea tuya: escribí tu predicción, hacé una prueba chica y tomá lo que observaste como dato nuevo. Para ese caso, sea el que cambió otra persona o una tarea tuya, no sirve «Para comparar»: cotejá cada casilla con los datos del caso y, si podés, pedile a otra persona que la marque con vos.
 
 En este tramo, los datos que deciden son de qué total es una cifra, con qué condición o para qué fechas y casos vale una oración, y qué calla el resumen. Si usás una tarea tuya, elegí un resumen corto con sus fuentes a mano, que explique por qué pasó algo, traiga citas y cifras y recomiende hacer algo. La prueba chica puede ser otro texto del mismo origen: antes de revisarlo, predecí cuántas de sus citas se sostienen. Leé las cantidades y las orillas de la lista como las de tu texto. Si no encontrás ninguna falla, elegí otro: ese no muestra si las ves.
 
@@ -33,7 +33,7 @@ En este tramo, los datos que deciden son de qué total es una cifra, con qué co
 
 Cuando los cuatro criterios quedan en «logrado» o «destacado» en el caso A **y**, otro día, en la variante A2. No se promedia: un criterio en «todavía no» no se compensa con otro.
 
-Si tuviste que reintentar un caso, hace falta además uno que no hayas visto, también con todos los criterios en «logrado» o «destacado» (ver «Si un criterio queda en "todavía no"»). El sitio no puede comprobar ese paso: puede mostrarte el tramo como aprobado antes de que lo hagas.
+Si tuviste que reintentar un caso, hace falta además un tercero, que no sea A ni A2: el que cambió otra persona o una tarea tuya. Alcanza con uno, aunque hayas reintentado los dos, y también tiene que quedar con todos los criterios en «logrado» o «destacado» (ver «Si un criterio queda en "todavía no"»). El sitio no puede comprobar ese paso: puede mostrarte el tramo como aprobado antes de que lo hagas.
 
 Te dice si estás para seguir. No es un título.
 

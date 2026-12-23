@@ -1,5 +1,5 @@
 ---
-original: bdd05f6e802a
+original: b7e1d877366d
 ---
 
 # Reviewing and verifying assessment
@@ -29,7 +29,7 @@ Set aside up to an hour per case, including the comparison. This is an estimate 
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. For that case, whether someone else changed it or it is a task of your own, “To compare” does not apply: compare each box with the facts of the case and, if you can, ask someone else to tick it with you.
 
 In this stage, the facts that decide are what total a figure is of, under what condition or for which dates and cases a sentence applies, and what the summary leaves out. If you use a task of your own, pick a short summary whose sources you have at hand, that explains why something happened, carries citations and figures and recommends doing something. The small test can be another text from the same origin: before reviewing it, predict how many of its citations hold. Read the numbers and the shores in the checklist as the ones in your text. If you find no fault at all, pick another: that one does not show whether you see them.
 
@@ -37,7 +37,7 @@ In this stage, the facts that decide are what total a figure is of, under what c
 
 When all four criteria are at “achieved” or “outstanding” in case A **and**, on another day, in variant A2. There is no average: a criterion at “not yet” is not made up for by another.
 
-If you had to retry a case, you also need one you have not seen, again with all the criteria at “achieved” or “outstanding” (see “If a criterion ends up at ‘not yet’”). The site cannot check that step: it may show you the stage as passed before you do it.
+If you had to retry a case, you also need a third one, which is neither A nor A2: the one someone else changed or a task of your own. One is enough, even if you retried both, and it also has to end up with all the criteria at “achieved” or “outstanding” (see “If a criterion ends up at ‘not yet’”). The site cannot check that step: it may show you the stage as passed before you do it.
 
 It tells you whether you are ready to go on. It is not a qualification.
 

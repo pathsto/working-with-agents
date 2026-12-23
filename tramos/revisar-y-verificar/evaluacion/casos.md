@@ -93,6 +93,8 @@ Hay otras fallas que se pueden elegir:
 
 Cualquiera vale si está explicado por qué pesa. No vale un paso que solo diga «revisar bien las cifras», uno que solo sirva para el 75 % ni uno que haga sacar una frase que está bien.
 
+Si tu paso mira algo que aparece una sola vez, probalo en otra frase y anotá por qué ahí no encuentra una falla. Si mira la causa, probalo en la frase 1: «No dice por qué pasó. Nada que corregir: queda». Si mira la recomendación, probalo en la razón que da la frase 8: «No hacen falta postes en la oeste: T3 lo apoya. Esa razón queda».
+
 **Para destacado.** El paso de las cifras no ve la causa de la frase 3, que no trae ningún número, ni lo que el resumen no cuenta.
 
 **4. La decisión.** Una respuesta posible:
@@ -183,6 +185,8 @@ Hay otras fallas que se pueden elegir:
 - **La fecha de la 6**, porque pone en fecha 9 cajas que no lo están. El paso pide anotar, por cada regla o plazo, para qué casos vale, desde cuándo y si otro documento la cambia.
 
 Cualquiera vale si está explicado por qué pesa. No vale un paso que solo diga «leer con atención», uno que solo sirva para este resumen ni uno que haga sacar una frase que está bien.
+
+Si tu paso mira algo que aparece una sola vez, probalo en una parte que está bien. Si mira la recomendación, probalo en las 15 cajas de la norte: «Ninguna regla ni dato va en contra de limpiarlas el sábado. Esa parte queda».
 
 **Para destacado.** El paso de lo que falta no ve el motivo agregado de la frase 3: ningún documento lo nombra, así que recorriéndolos no aparece.
 

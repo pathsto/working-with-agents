@@ -1,5 +1,5 @@
 ---
-original: 419818347496
+original: ba5a752b753a
 ---
 
 # A case to check yourself in Reviewing and verifying
@@ -97,6 +97,8 @@ There are other faults you can choose:
 
 Any of them counts if you explain why it matters. What does not count is a step that only says “check the figures well”, one that only works for the 75%, or one that makes you take out a sentence that is right.
 
+If your step looks at something that appears only once, try it on another sentence and note why it finds no fault there. If it looks at the cause, try it on sentence 1: “It does not say why it happened. Nothing to correct: it stays”. If it looks at the recommendation, try it on the reason given in sentence 8: “No posts are needed on the west shore: T3 supports it. That reason stays”.
+
 **For outstanding.** The figures step does not see the cause in sentence 3, which carries no number, or what the summary does not tell.
 
 **4. The decision.** One possible answer:
@@ -187,6 +189,8 @@ There are other faults you can choose:
 - **The date in 6**, because it puts 9 boxes within the dates when they are not. The step asks you to note, for each rule or deadline, which cases it applies to, from when, and whether another document changes it.
 
 Any of them counts if you explain why it matters. What does not count is a step that only says “read carefully”, one that only works for this summary, or one that makes you take out a sentence that is right.
+
+If your step looks at something that appears only once, try it on a part that is right. If it looks at the recommendation, try it on the 15 north shore boxes: “No rule or data goes against cleaning them on Saturday. That part stays”.
 
 **For outstanding.** The step for what is missing does not see the added reason in sentence 3: no document mentions it, so it does not come up when you go through them.
 

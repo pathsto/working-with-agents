@@ -1,5 +1,5 @@
 ---
-original: 99b0e207588a
+original: 8ffb83a03324
 ---
 
 # Asking for clear work assessment
@@ -23,7 +23,7 @@ Each case takes up to an hour, including the comparison. This is an unmeasured e
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new information, and to give you that information only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new information. That case has no “To compare” section: check each box against the facts of the case and, if you can, ask someone else to mark it with you.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new information, and to give you that information only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new information. For that case, whether someone else changed it or it is a task of your own, “To compare” does not apply: compare each box with the facts of the case and, if you can, ask someone else to tick it with you.
 
 In this stage, the facts that decide are what the result is used for and how many people each quantity is for. If you use a task of your own, pick a request with parts like those in the cases: a sum that may not give a whole number, an example from another job and a fact you don't have today. Read the lines in the checklist as the ones in that task.
 
