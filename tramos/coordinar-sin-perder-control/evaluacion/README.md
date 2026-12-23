@@ -21,13 +21,13 @@ Los cuatro criterios son esenciales, uno por clase:
 3. Marcá la lista.
 4. Otro día, resolvé A2 y marcá una lista nueva.
 
-Calculá hasta una hora por caso, con el cotejo. Es una estimación sin medir.
+Calculá alrededor de una hora y cuarto por caso, con el cotejo. Es una estimación sin medir.
 
 ### Si un criterio queda en «todavía no»
 
 La lista dice qué clase repasar. Otro día, volvé a resolver ese caso sin mirar tus respuestas. Como ya leíste la comparación, que te salga bien dice poco. Por eso, antes de darte por aprobado, resolvé también uno que no hayas visto. Pedile a otra persona que cambie, sin contártelo, los datos que deciden la respuesta y el dato nuevo, y que te dé ese dato recién cuando hayas escrito tu predicción. Si no tenés a quién pedírselo, usá una tarea tuya: escribí tu predicción, hacé una prueba chica y tomá lo que observaste como dato nuevo. Para ese caso, sea el que cambió otra persona o una tarea tuya, no sirve «Para comparar»: cotejá cada casilla con los datos del caso y, si podés, pedile a otra persona que la marque con vos.
 
-En este tramo, los datos que deciden son de dónde sale la fuente que recibe quien revisa, los minutos de cada manera y los topes. Si usás una tarea tuya, elegí una con varias piezas parecidas que salgan de una fuente, algo que no se pueda deshacer al final y alguien que proponga sumar un segundo rol. Leé las fichas, la planilla y la imprenta de la lista como esas partes.
+En este tramo, los datos que deciden son de dónde sale la fuente que recibe quien revisa, los minutos de cada manera y los topes. Si usás una tarea tuya, elegí una con varias piezas parecidas que salgan de una fuente, algo que no se pueda deshacer al final y alguien que proponga sumar un segundo rol. Antes de resolver, escribí los topes, una tabla con los minutos de cada manera y una nota de quien hizo el trabajo que diga que quedó bien. Leé las fichas, la tabla y la imprenta de la lista como las partes de tu tarea.
 
 ## Cuándo está aprobado para vos
 

@@ -45,7 +45,7 @@ Destacado:
 Logrado, en la pregunta 3:
 
 - [ ] Saqué mi tiempo, el reloj y el uso de todas las maneras de la tabla, las cuentas dan bien y dije cuáles entran en los tres topes.
-- [ ] Elegí una manera que también entra, con los pasos que le agregué, por lo que gano y lo que me cuesta. Dije qué hago con los errores que mi mirada final no ve, y cuáles pueden quedar.
+- [ ] Elegí una manera que también entra, con los pasos que le agregué, por lo que gano y lo que me cuesta. Dije qué errores de los que mi mirada final no ve cubre, o con qué prueba los busco antes de elegir, y cuáles pueden llegar igual a la imprenta. Cubre, o busca, al menos uno que el caso muestra que pasa o que nadie comprobó todavía.
 
 Destacado:
 
@@ -55,7 +55,7 @@ Destacado:
 
 Logrado, en la pregunta 4 y con el dato nuevo:
 
-- [ ] Dije dónde se frena el trabajo antes de la imprenta, qué persona decide, qué mira y contra qué.
+- [ ] Dije dónde se frena el trabajo antes de la imprenta, qué persona decide, qué mira y contra qué. También mira lo que los agentes no marcaron.
 - [ ] Escribí, antes de leer el dato nuevo, una predicción con cantidades y una razón tomada del caso, y qué resultado me haría cambiar la decisión.
 - [ ] Con todo lo que dice el dato nuevo, y antes de seguir leyendo, dije en qué acerté y en qué no, y qué cambia en lo que decidí o por qué no cambia nada.
 

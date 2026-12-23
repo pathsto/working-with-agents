@@ -1,5 +1,5 @@
 ---
-original: d5bc6ff8fde0
+original: 56325eda5fa2
 ---
 # Checklist for Coordinating without losing control
 
@@ -48,7 +48,7 @@ Outstanding:
 Achieved, in question 3:
 
 - [ ] I worked out my time, the clock and the usage for every way in the table, the sums are right and I said which ones fit within the three limits.
-- [ ] I chose a way that also fits, with the steps I added to it, because of what I gain and what it costs me. I said what I do about the mistakes my final look does not see, and which ones may remain.
+- [ ] I chose a way that also fits, with the steps I added to it, because of what I gain and what it costs me. I said which of the mistakes my final look does not see it covers, or what test I use to look for them before choosing, and which ones could still reach the printer. It covers, or looks for, at least one that the case shows does happen or that nobody has checked yet.
 
 Outstanding:
 
@@ -58,7 +58,7 @@ Outstanding:
 
 Achieved, in question 4 and with the new data:
 
-- [ ] I said where the work stops before the printer, which person decides, what they look at and against what.
+- [ ] I said where the work stops before the printer, which person decides, what they look at and against what. They also look at what the agents did not flag.
 - [ ] I wrote, before reading the new data, a prediction with numbers and a reason taken from the case, and what result would make me change the decision.
 - [ ] With everything the new data says, and before reading on, I said what I got right and what I did not, and what changes in what I decided or why nothing changes.
 
