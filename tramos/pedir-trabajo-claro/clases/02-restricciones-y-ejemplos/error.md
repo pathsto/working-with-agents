@@ -4,7 +4,7 @@ Caso propio y ficticio, con los datos del centro de jubilados de toda la clase: 
 
 Un compañero de la comisión escribió estos consejos para el pedido del folleto, y los presentó con seguridad. **Tiene tres afirmaciones equivocadas.**
 
-1. «Hasta 40 palabras por descripción, porque con letra de 14 puntos no entran las 8» es una restricción que se puede cumplir sin adivinar y que dice de dónde sale.
+1. «Hasta 40 palabras por descripción, porque con más, en letra de 14 puntos, no entran las 8» es una restricción que se puede cumplir sin adivinar y que dice de dónde sale.
 2. Con la descripción de tejido adjunta como ejemplo, la grilla ya no hace falta: el ejemplo muestra qué datos lleva cada descripción, y el agente los completa para cada taller.
 3. Cuantas más restricciones tenga el pedido del folleto, mejor: una lista de todo lo que no tiene que hacer le deja a quien recibe menos lugar para equivocarse.
 4. Antes de mandar el pedido, conviene fijarse si la descripción de tejido trae datos que se pueden colar en las otras, como las agujas del número 5 o el «empezás tu bufanda».

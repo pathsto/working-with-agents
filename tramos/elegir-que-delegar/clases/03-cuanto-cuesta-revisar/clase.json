@@ -1,7 +1,7 @@
 {
   "id": "elegir-que-delegar/03",
   "titulo": "Cuánto cuesta revisar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De la clase 1: cómo es una revisión que sirve (se contesta con sí o no, compara con algo que no hizo el agente y llega antes de usar el resultado).",

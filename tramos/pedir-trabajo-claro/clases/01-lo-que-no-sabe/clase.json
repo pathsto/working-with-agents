@@ -1,7 +1,7 @@
 {
   "id": "pedir-trabajo-claro/01",
   "titulo": "Lo que quien recibe no sabe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "Del tramo Elegir qué delegar: partir una tarea en lo que decidís vos, lo que delegás y lo que no se delega, con una razón para cada parte, y decidir qué datos le das a un agente y cuáles no.",

@@ -7,7 +7,7 @@ original: 8a9fae482314
 
 The problem from the previous block is that you cannot see it from your side: when you reread your request, your head fills in what is missing. You need someone who does not know what you know.
 
-Anthropic’s guide suggests testing the request with a colleague who does not know the task: if, with what is written, that person cannot do it without getting confused, the model will have the same trouble. In the previous stage you did something similar with the sheet: the reader test. Here the test is on the request, and what you are looking for is what the person receiving it would have to guess.
+Anthropic’s guide suggests testing the request with a colleague who does not know the task: if, with what is written, that person cannot do it without getting confused, the model will have the same trouble. In the previous stage you did something similar with the sheet: the reader test. Here the test is on the request, and what you are looking for is what the receiver would have to guess.
 
 How it is done:
 
@@ -23,7 +23,7 @@ If you have nobody to give it to, you can do the test yourself the next day, rea
 
 ## The why behind each instruction
 
-There is a gap the test often finds: instructions without a reason. The same Anthropic guide advises explaining why you ask for something, because with the reason the person receiving it understands your goal better and can apply it in cases you did not foresee. Its example, told in other words: “do not use ellipses” works worse than “this is going to be read aloud by a program, and it does not know how to pronounce ellipses”.
+There is a gap the test often finds: instructions without a reason. The same Anthropic guide advises explaining why you ask for something, because with the reason the receiver understands your goal better and can apply it in cases you did not foresee. Its example, told in other words: “do not use ellipses” works worse than “this is going to be read aloud by a program, and it does not know how to pronounce ellipses”.
 
 At the market:
 
@@ -31,7 +31,7 @@ At the market:
 | --- | --- |
 | “No emojis.” | “It goes printed on the noticeboard in the square, in black and white: no emojis.” |
 
-With the reason, the person receiving it can work out what you did not write: on a sheet of paper stuck up in the square, “tap the link” or “message us privately” are no use either. Without the reason, they follow the rule and nothing more.
+With the reason, the receiver can work out what you did not write: on a sheet of paper stuck up in the square, “tap the link” or “message us privately” are no use either. Without the reason, they follow the rule and nothing more.
 
 The why is not a label. “Because it is important” says nothing; “because it goes printed” says what changes.
 

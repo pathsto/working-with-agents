@@ -1,5 +1,5 @@
 ---
-original: a178e13b5483
+original: ec84bab67c9f
 ---
 # Constraint, example or a missing piece of data?
 
@@ -9,7 +9,7 @@ When a result comes back with a problem, you already know how to look for where 
 
 | What fails | What fixes it | In the leaflet |
 | --- | --- | --- |
-| Something that can be measured or stated as a rule: the length, the words, what must not be touched | A **constraint**, with its measure and where it comes from | “Up to 40 words, because with a 14-point font the 8 do not fit” |
+| Something that can be measured or stated as a rule: the length, the words, what must not be touched | A **constraint**, with its measure and where it comes from | “Up to 40 words, because with more, in a 14-point font, the 8 do not fit” |
 | Something hard to describe: how it sounds, the order, the way of addressing the reader | An **example**, with what to take from it | The knitting description, with “take the order, the length and the direct, friendly way of addressing the reader” |
 | Something the receiver could not know: a piece of data, who it is for, what has already been decided | **Context**, as in the previous class. Neither a constraint nor an example replaces it | The attached timetable, with what to bring to each workshop |
 
@@ -37,7 +37,7 @@ The knitting description passes both checks: it has 38 words, uses no difficult 
 
 Go back to the pensioners’ centre. As well as the leaflet, you asked the agent for the sign-up notice for the noticeboard at the office, with this request:
 
-> “Write the sign-up notice for the second-term workshops for the noticeboard at the pensioners’ centre office. Data that goes in exactly as it is: signing up is at the office, Monday to Friday from 9 to 12, from 1 to 12 August; there is a limit of 15 people per workshop. It is printed on an A4 sheet pinned to the noticeboard.”
+> “Write the sign-up notice for the second-term workshops for the noticeboard at the pensioners’ centre office. Data that goes in exactly as it is: signing up is at the office, Monday to Friday from 9:00 to 12:00, from 1 to 12 August; there is a limit of 15 people per workshop. It is printed on an A4 sheet pinned to the noticeboard.”
 
 The notice came back with three problems:
 

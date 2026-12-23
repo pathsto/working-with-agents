@@ -14,7 +14,7 @@ That gives four limits, written down **before** you hand over the task:
 | Limit | What you write | Why |
 | --- | --- | --- |
 | What it does on its own | The actions it can take without asking you: searching, reading, comparing, preparing | If you do not say so, the agent uses every tool it has |
-| What waits for your approval | What cannot be undone (a payment, a send with a new text) and what needs data you do not give it | It is the fourth question from class 1, now before the agent starts |
+| What waits for your approval | What cannot be undone (a payment, a message with new text) and what needs data you do not give it | It is the fourth question from class 1, now before the agent starts |
 | When it stops | A cap on attempts or on time, and what it does when it reaches it: stop and tell you what it tried | A goal that may never be met is not a condition for stopping |
 | What it shows you at the end | The result and what it did to get there: where it searched, whom it wrote to, what it ruled out | You did not see the steps as they happened: you review them afterwards, before using the result |
 

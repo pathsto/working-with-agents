@@ -11,8 +11,8 @@ The wrong ones are **2**, **5** and **7**.
 Case where it fails: the call comes back inviting “craftspeople, producers and entrepreneurs of all kinds”. Twelve people from crafts and clothes sign up, and you have to answer them one by one that there is no room for them.
 How I would write it: “The committee decided that the 6 free stalls are for home-made prepared food, because it is what neighbours ask for most: write it in the request, exactly as it is”.
 
-**5. Explaining it out loud.** The colleague test found a gap: the neighbour did not know until when signing up was open. That you told her on the spot does not put it in the request. Whoever receives the real request, the agent, will not have your explanation. Every question from the colleague is something still to be written.
-Case where it fails: the call goes out without the deadline, or with a made-up one, such as “signing up open all month”. Several neighbours write on Thursday, when the list already closed on Wednesday.
+**5. Explaining it out loud.** The colleague test found a gap: the neighbour did not know when sign-up closed. That you told her on the spot does not put it in the request. Whoever receives the real request, the agent, will not have your explanation. Every question from the colleague is something still to be written.
+Case where it fails: the call goes out without the deadline, or with a made-up one, such as “sign-up open all month”. Several neighbours write on Thursday, when the list already closed on Wednesday.
 How I would write it: “If the person doing the test asks something, the answer is added to the request in writing before sending it”.
 
 **7. “Food only” without the why.** A rule without a reason is followed and nothing more. With the reason, that it is what neighbours ask for most and today there are only two stalls, the receiver can write a call that persuades people who cook: that neighbours are asking for it, that there is little competition. It is what Anthropic’s guide advises: explaining why you ask for something helps the receiver understand your goal.

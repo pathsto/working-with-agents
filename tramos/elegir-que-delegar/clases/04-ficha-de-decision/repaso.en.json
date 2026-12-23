@@ -23,7 +23,7 @@
       "enunciado": "Fictional case. You ask an agent to get two tickets for a sold-out concert; it can search the internet and pay with your card. What limits do you write for it?",
       "opciones": [
         "That it buys only if the tickets cost less than a certain price, and that it keeps searching the resale sites until it gets them",
-        "Searches and compares alone; payments and personal data await your approval; stops at a cap, says what it tried; shows each listing",
+        "That it searches and compares alone, gets your approval for payments and personal data, stops at a cap, says what it tried and shows each listing",
         "That it searches and pays on its own, and when it finishes shows you the purchase receipt, the seller and the price it paid for the tickets"
       ],
       "explicacion": "The four limits from class 2. What it does on its own: it searches resale sites and compares price and seller. What waits for your approval: any payment and any personal data, because they cannot be undone. When it stops: at a cap, for example 20 listings or the day before, and it tells you what it tried. What it shows you: each listing with its link, price and seller, and what it discarded. A price cap does not replace approval and is not a stopping condition, and “until it gets them” may never end. Seeing the receipt after paying is reviewing too late."

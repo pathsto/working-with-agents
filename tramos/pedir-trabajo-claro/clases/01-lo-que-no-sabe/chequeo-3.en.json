@@ -11,7 +11,7 @@
       "explicacion": "The work failed. Reread the request as the person who received it: it says, exactly, “stall fee of 6,000 pesos per market day”. With that it could be done well. The result is corrected, and the decided data in the call is compared one by one against what the committee decided before publishing it. Adding more explanations to the request changes nothing: the data was already there. Reviewing the rules would make sense if the request did not give the amount; since it does, looking for the mistake in the source is looking where it is not. The most likely mistake is reacting to any bad result by making the request longer."
     },
     "c3-2": {
-      "enunciado": "The square market case. The summary says the stalls are set up from 8 to 9:30, and the rules you attached were the ones from before the January change. What did you write?",
+      "enunciado": "The square market case. The summary says the stalls are set up from 8:00 to 9:30, and the rules you attached were the ones from before the January change. What did you write?",
       "opciones": [
         "The context was wrong: I replace the file with the current rules, ask for that part again and review what I attach",
         "The work failed: the agent should have searched the internet for a newer version of the rules before summarising them",

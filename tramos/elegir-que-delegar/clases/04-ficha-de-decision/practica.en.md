@@ -47,7 +47,7 @@ The parts:
 - **b.** Find out which enquiries are the most frequent, grouping the 900 in the log by topic, to choose those 15 questions. By hand, about 30 seconds per enquiry. With the agent: asking for it, about 10 minutes; checking an enquiry against the topic it was given, about 1 minute.
 - **c.** Every day, sort the enquiries that come in and prepare a draft reply for each one, which you send. With the draft, reading it and checking it against the rules or the spreadsheet takes, you reckon, about 2 minutes per enquiry.
 - **d.** Reply to a user who asks for a payment plan so that their supply is not cut off over a debt.
-- **e.** Tell the 600 households that on Thursday the water is cut off from 8 to 14 because of works. Writing the notice by hand, about 5 minutes. With the agent: asking for it, about 2 minutes; checking it against the works order, about 2.
+- **e.** Tell the 600 households that on Thursday the water is cut off from 8:00 to 14:00 because of works. Writing the notice by hand, about 5 minutes. With the agent: asking for it, about 2 minutes; checking it against the works order, about 2.
 - **f.** Change the tariff in the billing spreadsheet when the general meeting approves the increase.
 
 Build the complete sheet. For each part: the column (you decide, delegate and review, you approve, not delegated), why, the form, how it is reviewed (who, what yes-or-no question, against what and before what) and the sum, if it is delegated. If a part splits, each piece on its own row. If anything goes to an agent, write its four limits underneath.

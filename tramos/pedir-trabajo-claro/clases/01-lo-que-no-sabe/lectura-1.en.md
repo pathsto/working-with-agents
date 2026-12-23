@@ -21,7 +21,7 @@ You are on the committee of the market in the square, which your neighbourhood a
 
 | Data | Value |
 | --- | --- |
-| When | The first Saturday of every month, from 10 to 18, in the neighbourhood square. If it rains, it moves to the following Saturday |
+| When | The first Saturday of every month, from 10:00 to 18:00, in the neighbourhood square. If it rains, it moves to the following Saturday |
 | Stalls | 40. Today 34 are taken, almost all crafts and clothes, and only two food stalls |
 | What the committee decided | The 6 free stalls are for home-made prepared food (empanadas, baked goods, preserves), because it is what neighbours ask for most |
 | Rules | 8 pages, approved by the stallholders’ assembly. Each stallholder sells what they make: no reselling. Anyone selling food has to have a food handler’s card |
@@ -43,7 +43,7 @@ And this came back. It is a fictional text, written for this class as if it were
 
 It is well written and it is no use. It invites visitors, and you were looking for stallholders. It says nothing about food. And “this Saturday” it made up on its own: the request did not say when. Whoever does not know, guesses, and what they guess is the most usual thing: “inviting people to a market” usually means inviting them to stroll around.
 
-## Four things the person receiving it does not know
+## Four things the receiver does not know
 
 Before you send a request, ask yourself whether it says these four things:
 
@@ -56,11 +56,11 @@ And one that comes from the previous stage: **what you do not give it.** Context
 
 ## The request, again
 
-> “I need a text to get 6 new stallholders for home-made prepared food (empanadas, baked goods, preserves) for the market in the square. We are looking for food because it is what neighbours ask for most and today there are only two stalls. We are going to publish it in the neighbourhood messaging group and on the noticeboard in the square: it is read by neighbours who cook and may never have had a stall. This data has already been decided and goes in exactly as it is: first Saturday of every month, from 10 to 18; if it rains, the following Saturday; stall fee of 6,000 pesos per market day; each stallholder brings their own table and gazebo; signing up by message to the market’s number or at the committee’s stall, until the Wednesday before. I am attaching the rules: two of them matter for this text, that each person sells what they make and that selling food requires a food handler’s card. Last year’s call only said ‘join the market’ and resellers signed up: make it clear that there is no reselling.”
+> “I need a text to get 6 new stallholders for home-made prepared food (empanadas, baked goods, preserves) for the market in the square. We are looking for food because it is what neighbours ask for most and today there are only two stalls. We are going to publish it in the neighbourhood messaging group and on the noticeboard in the square: it is read by neighbours who cook and may never have had a stall. This data has already been decided and goes in exactly as it is: first Saturday of every month, from 10:00 to 18:00; if it rains, the following Saturday; stall fee of 6,000 pesos per market day; each stallholder brings their own table and gazebo; signing up by message to the market’s number or at the committee’s stall, until the Wednesday before. I am attaching the rules: two of them matter for this text, that each person sells what they make and that selling food requires a food handler’s card. Last year’s call only said ‘join the market’ and resellers signed up: make it clear that there is no reselling.”
 
 Where each thing is:
 
-| What the person receiving it does not know | Where the request says it |
+| What the receiver does not know | Where the request says it |
 | --- | --- |
 | What it is for | Getting 6 food stallholders, because it is what people ask for most and there are two stalls |
 | Who it is for | Neighbours who cook and may never have had a stall; they read it in the group and on the noticeboard |
@@ -68,6 +68,6 @@ Where each thing is:
 | What “everyone knows” | What happened with the resellers. “The committee’s stall” was left unexplained: the text reaches people who have never been to the market, and it is worth saying where it is |
 | What you do not give it | The stallholders’ spreadsheet |
 
-The request is longer, and every line is there because the person receiving it does not know it. Notice also what it does not say yet: how long the text has to be, what tone to use, whether there is an example you like, when you consider it finished. That comes in classes 2 and 3. This class deals with what the person receiving it does not know.
+The request is longer, and every line is there because the receiver does not know it. Notice also what it does not say yet: how long the text has to be, what tone to use, whether there is an example you like, when you consider it finished. That comes in classes 2 and 3. This class deals with what the receiver does not know.
 
-> **Source:** the case, the texts and the four things the person receiving it does not know are our own.
+> **Source:** the case, the texts and the four things the receiver does not know are our own.

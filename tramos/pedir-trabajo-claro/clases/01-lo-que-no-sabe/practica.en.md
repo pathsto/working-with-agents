@@ -15,8 +15,8 @@ Fictional case. The committee of a neighbourhood chess club is organising its fi
 | --- | --- |
 | What it is for | Getting children to come to the club: the Saturday chess school has free places |
 | Who it is for | Boys and girls aged 8 to 14 from the neighbourhood, many from the school opposite. Most have never played a tournament |
-| What the committee decided | Second Saturday in May, from 10 to 17, in the club hall. Five rounds, games of 15 minutes per player. Free entry, limited to 40. Each child comes with an adult who stays at the club. The club provides the boards and the clocks. Prizes: books and medals donated by neighbours |
-| Signing up | At the club office, Tuesdays and Thursdays from 18 to 20, or by message to the club’s number, until the Wednesday before |
+| What the committee decided | Second Saturday in May, from 10:00 to 17:00, in the club hall. Five rounds, games of 15 minutes per player. Free entry, limited to 40. Each child comes with an adult who stays at the club. The club provides the boards and the clocks. Prizes: books and medals donated by neighbours |
+| Signing up | At the club office, Tuesdays and Thursdays from 18:00 to 20:00, or by message to the club’s number, until the Wednesday before |
 | Where it is published | On the noticeboard of the school opposite and in the school’s families group |
 | What happened before | The rules for last year’s adult tournament did not say the club provided the clocks, and several people did not sign up because they had none |
 | What the secretary has | The list of children at the chess school, with name, age and parents’ phone number |
@@ -73,7 +73,7 @@ Use this saved reading. It is a fictional text, written for this class as if it 
 > **Saved reading (fictional case).**
 >
 > 1. I have to write a short, warm welcome message for the new food stallholders. You send it to each one.
-> 2. We expect them on the first Saturday of the month, from 10 to 18.
+> 2. We expect them on the first Saturday of the month, from 10:00 to 18:00.
 > 3. They have to bring their own table and gazebo.
 > 4. Before setting up, they go by the committee’s stall, which is at the entrance to the square, to pay the stall fee.
 > 5. I assume the stall fee is the same for all stalls; the request does not say how much it is.
