@@ -1,5 +1,5 @@
 {
-  "original": "0379e08088ec",
+  "original": "41266fdbbf87",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. A summary for choosing the venue for a birthday party has eight sentences. Six have a citation. Two do not: “It is the one that suits children best” and “It is a good idea to book as soon as possible”. What do you do with those two?",
@@ -21,8 +21,8 @@
     },
     "c1-3": {
       "enunciado": "Put the building summary through step 1 of the borrowed list: go through the four documents and look for something that could change Saturday’s vote and that the summary does not tell. Write what is missing, where it is and why it matters.",
-      "respuesta_modelo": "What is missing is that badly adjusted sensors did not cut consumption (G3): if they are bought, you have to ask for them to be adjusted and check it. It is also missing that it is a good idea to count first how many hours each light is on (G4) and that nobody noted it (P3): without that, it is not known how much can be saved.",
-      "explicacion": "One of the two is enough. It is also valid that the quote does not include the stairs or the entrance (T2): the summary talks about corridors and does not contradict it, but whoever votes may think everything is in. The most common mistake is looking for which sentence is wrong, and here there is no sentence to look at: you get there by starting from the documents. Notice that not everything missing goes in. That the newsletter is called *Pasillo y Portería* is not there either, and it does not change anyone’s vote."
+      "respuesta_modelo": "What is missing is that, in the 2 buildings where consumption did not change, the sensors had been left badly adjusted (G3): if they are bought, you have to check how they are left. It is also missing that it is a good idea to count first how many hours each light is on (G4) and that nobody noted it (P3): without that, it is not known how much can be saved.",
+      "explicacion": "One of the two is enough. It is also valid that the quote does not include the stairs or the entrance (T2): the summary talks about corridors and does not contradict it, but whoever votes may think everything is in. If you saw that the quote is for 8 floors and the building has 9, or that in 2 buildings consumption did not change, that is valid too. The floors come back in the next block. The most common mistake is looking for which sentence is wrong, and here there is no sentence to look at: you get there by starting from the documents. Notice that not everything missing goes in. That the newsletter is called *Pasillo y Portería* is not there either, and it does not change anyone’s vote."
     }
   }
 }

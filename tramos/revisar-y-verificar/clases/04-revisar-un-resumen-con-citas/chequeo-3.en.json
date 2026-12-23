@@ -1,5 +1,5 @@
 {
-  "original": "e3b41421ba03",
+  "original": "cb3f868282d8",
   "preguntas": {
     "c3-1": {
       "enunciado": "Sentence A of the new version says: “The corridor lights used, on average, 300 kWh a month [1]”. In the first version it said “the shared lights”, and you had not asked to change it. What do you do?",
@@ -21,8 +21,8 @@
     },
     "c3-3": {
       "enunciado": "It is Friday. Write what you tell the committee about the recommendation, sentence F, in four or five sentences: what is known, what is not known and what you propose doing.",
-      "respuesta_modelo": "“In the 6 buildings Red Albor measured, sensors cut the corridors’ consumption in 4, by between 20% and 35%, and in 2 nothing changed: there the sensors were badly adjusted. Fitting them on 8 of the 9 floors costs 640,000 pesos, and the price is valid until 31 August. We do not know how much our corridors use on their own or how many hours they are lit, so we do not know how much we would save. I propose counting the hours for a week, asking about the missing floor and voting before the quote expires”.",
-      "explicacion": "Look at three things: that it says what is not known, that it does not promise a saving and that the proposal comes from what is missing. Voting yes on Saturday is also a possible decision, if the committee knows it is doing so without knowing the saving: what cannot be done is presenting it as what the documents show. The most common mistake is the opposite of the summary’s: writing “the sensors should not be fitted”. Data being missing does not show that."
+      "respuesta_modelo": "“In the 6 buildings Red Albor measured, sensors cut the corridors’ consumption in 4, by between 20% and 35%, and in 2 nothing changed. In those 2, the sensors were badly adjusted. Fitting them on 8 of the 9 floors costs 640,000 pesos, and the price is valid until 31 August. We do not know how much our corridors use on their own or how many hours they are lit, so we do not know how much we would save. I propose counting the hours for a week, asking about the missing floor and voting before the quote expires”.",
+      "explicacion": "In the record, B, D and E hold; A, C and F go down as “not as it stands”. For what you tell the committee, look at three things: that it says what is not known, that it does not promise a saving and that the proposal comes from what is missing. Voting yes on Saturday is also a possible decision, if the committee knows it is doing so without knowing the saving: what cannot be done is presenting it as what the documents show. The most common mistake is the opposite of the summary’s: writing “the sensors should not be fitted”. Data being missing does not show that."
     }
   }
 }

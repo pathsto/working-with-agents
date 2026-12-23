@@ -4,7 +4,7 @@ Las equivocadas son la **3**, la **5** y la **8**.
 
 ## Las tres equivocadas
 
-**3. «Con eso queda comprobada».** Comparar con el documento citado es necesario, y acá no alcanza. El presupuesto habla de los pasillos de 8 pisos, y nada en él avisa que falta uno.
+**3. «Con eso queda comprobada».** Comparar con el documento citado es necesario, y acá no alcanza. El presupuesto habla de los pasillos de 8 pisos, y con él solo no se sabe si son todos.
 Evidencia que la refuta: P1, en otro documento, dice que el edificio tiene 9 pisos. La frase habla de «los pasillos del edificio».
 Cómo la escribiría: «La comparé con el presupuesto y después con la planilla: el precio es para 8 de los 9 pisos. Hay que preguntar por el que falta».
 

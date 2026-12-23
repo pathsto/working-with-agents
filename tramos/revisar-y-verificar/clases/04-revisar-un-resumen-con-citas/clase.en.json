@@ -1,5 +1,5 @@
 {
-  "original": "0e1b9aee8afc",
+  "original": "3f88648335bb",
   "titulo": "Reviewing a summary with citations",
   "objetivos": [
     "Prepare a review: write what is being decided with the text, number all the sentences and find which part the list does not look at",
@@ -15,7 +15,7 @@
   ],
   "entender": [
     "Why reviewing a summary’s citations is not the same as reviewing its sentences, and what has to be prepared before going through a list.",
-    "Which errors appear only when you compare the documents with one another: two citations that come from a single measurement and two documents that do not match.",
+    "What to do when the cited document is not enough: following a piece of data to whoever measured it and comparing documents that do not match.",
     "Why a summary can have support for all its sentences and not be enough for what it recommends."
   ],
   "construir": {
@@ -39,7 +39,7 @@
   "pasos": {
     "previa": {
       "titulo": "The summary for Saturday (10 min)",
-      "texto": "Fictional case. You are on the residents’ committee of a block of flats. The corridor lights stay on all night, and on Saturday there is a vote on whether to fit sensors. An agent read four documents and sent you this summary: “(1) Between January and June, the shared lights used, on average, 300 kWh a month [1]. (2) Fitting sensors in the building’s corridors costs 640,000 pesos [2]. (3) Sensors cut the corridors’ consumption by up to 35% [3]. (4) Another publication reached the same result [4]. (5) The building would save 105 kWh a month. (6) The quote expires on 31 August [2]. (7) The spending should be approved on Saturday”. The kWh is the unit electricity consumption is measured in. You have the four documents in a folder and an hour to review. On paper, write what you would do, in order, and what you would note. Then note which sentence convinces you most and why, which one you would review first and what you would have to find to tell the committee that the summary is not enough to vote on. Answer without looking anything up and keep your answer: you will go back over it at the end."
+      "texto": "Fictional case. You are on the residents’ committee of a block of flats. The corridor lights stay on all night, and on Saturday there is a vote on whether to fit sensors. It is the first week of August. An agent read four documents and sent you this summary: “(1) Between January and June, the shared lights used, on average, 300 kWh a month [1]. (2) Fitting sensors in the building’s corridors costs 640,000 pesos [2]. (3) Sensors cut the corridors’ consumption by up to 35% [3]. (4) Another publication reached the same result [4]. (5) The building would save 105 kWh a month. (6) The quote expires on 31 August [2]. (7) The spending should be approved on Saturday”. The kWh is the unit electricity consumption is measured in. You have the four documents in a folder and an hour to review. On paper, write what you would do, in order, and what you would note. Then note which sentence convinces you most and why, which one you would review first and what you would have to find to tell the committee that the summary is not enough to vote on. Answer without looking anything up and keep your answer: you will go back over it at the end."
     },
     "repaso": {
       "titulo": "Review: the compost, the fee and the leaflet (6 min)"

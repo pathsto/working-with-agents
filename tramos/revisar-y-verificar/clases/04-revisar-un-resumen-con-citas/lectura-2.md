@@ -1,19 +1,19 @@
 # Un documento mira al otro
 
-## Lo que no se ve frase por frase
+## Cuando el documento citado no alcanza
 
-Cada paso de la lista compara una frase con su documento. Cuando hay varios documentos, hay errores que no están ni en la frase ni en el documento que cita: aparecen al poner **un documento al lado de otro**.
+Cada paso de la lista compara una frase con su documento. Cuando hay varios documentos, eso a veces deja una pista y no alcanza para resolverla: hay que ver de dónde sacó el dato ese documento, o poner **un documento al lado de otro**.
 
 ## Dos citas, una sola medición
 
 **Frase 4. «Otra publicación llegó al mismo resultado [4].»**
 
-El boletín existe, y dice «hasta un 35 %». El paso 2 y el paso 3 la dejan pasar. Ahora mirá de dónde sacó el boletín ese número:
+El boletín existe, y el paso 2 la deja pasar. El paso 3 te hace copiar la oración entera, y ahí hay un «según» que es fácil pasar de largo, porque el número coincide. Mirá de dónde lo sacó el boletín:
 
 - N1: «**Según la Guía de la Red Albor**, los sensores bajan el consumo de los pasillos hasta un 35 %».
 - N2: «No hicimos mediciones propias».
 
-El boletín no llegó a ningún resultado: repitió el de la Guía. Las citas [3] y [4] son dos publicaciones y **una sola medición**. Si la Guía se equivocó, el boletín se equivoca con ella. La frase 4 no queda como está: se saca, o se cambia por «el boletín cuenta lo que dice la Guía», que no agrega apoyo.
+El boletín no llegó a ningún resultado: repitió el de la Guía. Las citas [3] y [4] son dos publicaciones y **una sola medición**. Si la Guía se equivocó, el boletín se equivoca con ella. La frase 4 va como **no como está**: se saca, o se cambia por «el boletín cuenta lo que dice la Guía», que no agrega apoyo.
 
 Pasa también entre especialistas. Un investigador siguió las citas de una afirmación sobre una enfermedad muscular en 242 artículos médicos. Encontró que el apoyo crecía a través de artículos que la repetían sin traer datos propios, que los trabajos con datos en contra casi no se citaban y que una hipótesis había terminado contada como un hecho, solo de citarla. Es el estudio de una sola afirmación: no dice que en cualquier tema pase lo mismo. La costumbre que deja sirve igual: **contá mediciones, no citas**.
 
@@ -27,7 +27,7 @@ Que dos documentos digan lo mismo tampoco los hace copias. Si los dos midieron p
 
 **Frase 2. «Poner sensores en los pasillos del edificio cuesta 640.000 pesos [2].»**
 
-En el registro quedó «por ahora, se sostiene». El presupuesto dice eso, y T1 habla de 8 pisos. Quien lee solo el presupuesto no tiene por qué dudar. Pero P1, en otro documento, dice que **el edificio tiene 9**.
+En el registro quedó «por ahora, se sostiene». T1 habla de 8 pisos, y la frase dice «del edificio». Con el presupuesto solo no se sabe si 8 son todos. P1, en otro documento, dice que **el edificio tiene 9**.
 
 Puede que la electricista haya contado mal. Puede que un piso no necesite sensores. Los documentos no lo dicen, y elegir la explicación que suena mejor sería agregar un dato. La frase 2 pasa a **no como está**: se puede decir «los pasillos de 8 de los 9 pisos», y se le pregunta a la electricista por el que falta.
 
@@ -35,7 +35,7 @@ Cuando dos documentos no coinciden, mirá cuál de estos casos es:
 
 | Qué ves | Qué hacés |
 | --- | --- |
-| Uno dice que cambia o reemplaza lo que decía el otro | Usás el que vale ahora, y citás ese |
+| Uno dice que cambia lo que decía el otro, o es posterior, habla de lo mismo y dice desde cuándo vale | Usás el que vale ahora, y citás ese |
 | Hablan de cosas distintas: otro año, otro total, otro lugar | Van los dos, cada uno con lo suyo |
 | No podés saber cuál vale | Escribís qué dice cada uno y le preguntás a quien pueda saberlo |
 
@@ -43,7 +43,7 @@ Lo que no se hace es elegir uno y callarse. Quien lee el resumen no se entera de
 
 ## El paso que faltaba
 
-La lista prestada tenía seis pasos y dejó pasar la 2 y la 4. Se agrega uno:
+La lista prestada tenía seis pasos. Con la 2 y la 4 dejaba una pista a la vista, y ningún paso pedía seguirla. Se agrega uno:
 
 > 7. **Entre documentos.** Por cada cita, anotá si ese documento midió o si tomó el dato de otro, y de cuál. Por cada dato que figure en dos documentos (una cantidad, una fecha, un precio), anotá si coinciden.
 

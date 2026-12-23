@@ -28,8 +28,8 @@
       "id": "c1-3",
       "tipo": "abierta",
       "enunciado": "Pasale al resumen del edificio el paso 1 de la lista prestada: recorré los cuatro documentos y buscá algo que pueda cambiar el voto del sábado y que el resumen no cuente. Escribí qué falta, dónde está y por qué importa.",
-      "respuesta_modelo": "Falta que los sensores mal regulados no bajaron el consumo (G3): si se compran, hay que pedir que los regulen y controlarlo. También falta que conviene contar antes cuántas horas está prendida cada luz (G4) y que nadie lo anotó (P3): sin eso no se sabe cuánto se puede ahorrar.",
-      "explicacion": "Con una de las dos alcanza. También vale que el presupuesto no incluye la escalera ni la entrada (T2): el resumen habla de pasillos y no lo contradice, pero quien vota puede creer que está todo. El error más común es buscar qué frase está mal, y acá no hay ninguna frase para mirar: se llega saliendo de los documentos. Fijate que no todo lo que falta entra. Que el boletín se llame *Pasillo y Portería* tampoco está, y no le cambia el voto a nadie."
+      "respuesta_modelo": "Falta que, en los 2 edificios en los que el consumo no cambió, los sensores habían quedado mal regulados (G3): si se compran, hay que controlar cómo quedan. También falta que conviene contar antes cuántas horas está prendida cada luz (G4) y que nadie lo anotó (P3): sin eso no se sabe cuánto se puede ahorrar.",
+      "explicacion": "Con una de las dos alcanza. También vale que el presupuesto no incluye la escalera ni la entrada (T2): el resumen habla de pasillos y no lo contradice, pero quien vota puede creer que está todo. Si viste que el presupuesto es para 8 pisos y el edificio tiene 9, o que en 2 edificios el consumo no cambió, también vale. Lo de los pisos vuelve en el bloque que sigue. El error más común es buscar qué frase está mal, y acá no hay ninguna frase para mirar: se llega saliendo de los documentos. Fijate que no todo lo que falta entra. Que el boletín se llame *Pasillo y Portería* tampoco está, y no le cambia el voto a nadie."
     }
   ]
 }

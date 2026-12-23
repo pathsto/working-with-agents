@@ -1,5 +1,5 @@
 ---
-original: cc08ac5449fc
+original: 7d130c2fcb78
 ---
 # Marta’s notes: solution
 
@@ -7,7 +7,7 @@ The wrong ones are **3**, **5** and **8**.
 
 ## The three wrong ones
 
-**3. “That makes it checked”.** Comparing with the cited document is necessary, and here it is not enough. The quote talks about the corridors of 8 floors, and nothing in it warns that one is missing.
+**3. “That makes it checked”.** Comparing with the cited document is necessary, and here it is not enough. The quote talks about the corridors of 8 floors, and with it alone you cannot tell whether that is all of them.
 Evidence that refutes it: P1, in another document, says that the building has 9 floors. The sentence talks about “the building’s corridors”.
 How I would write it: “I compared it with the quote and then with the log: the price is for 8 of the 9 floors. We have to ask about the missing one”.
 

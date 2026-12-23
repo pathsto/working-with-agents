@@ -18,7 +18,7 @@ La segunda parece un detalle. Un resumen con citas invita a revisar las citas, y
 
 Caso propio y ficticio. Toda la clase usa estos datos. Las personas, las organizaciones y las publicaciones no existen.
 
-Estás en el consejo de un edificio. Las luces de los pasillos quedan prendidas toda la noche, y alguien propone poner sensores que las prendan cuando pasa una persona. El sábado se vota si se hace el gasto. En la carpeta hay cuatro documentos:
+Estás en el consejo de un edificio. Las luces de los pasillos quedan prendidas toda la noche, y alguien propone poner sensores que las prendan cuando pasa una persona. Es la primera semana de agosto de 2025, y el sábado se vota si se hace el gasto. En la carpeta hay cuatro documentos:
 
 | N.º | [1] Administración del edificio, *Planilla de luz*, 2025 |
 | --- | --- |
@@ -50,7 +50,7 @@ El kWh es la unidad en la que se mide el consumo de luz. Este es el resumen, esc
 
 ## La lista prestada
 
-Si guardaste tu lista, usá la tuya. Si no, esta alcanza para toda la clase. Está hecha con errores de las clases 1 y 2:
+Si guardaste tu lista, usá la tuya. Si no, usá esta: está hecha con errores de las clases 1 y 2. En las lecturas se le agregan dos pasos.
 
 > **Lista prestada, para resúmenes con citas, versión 1**
 >
@@ -66,17 +66,31 @@ Al compararla con el resumen aparece un hueco. La frase 5 no lleva cita. El paso
 
 ## El registro
 
-Lo que vas anotando es el **registro de la revisión**. Tiene una fila por afirmación y tres resultados posibles: **se sostiene**, **no como está** y **no lo pude saber**. Así quedan cuatro frases:
+Lo que vas anotando es el **registro de la revisión**. Tiene una fila por afirmación y tres resultados posibles:
+
+| Resultado | Cuándo va |
+| --- | --- |
+| **Se sostiene** | Lo que dice está en los documentos o sale de ellos con una cuenta o una comparación |
+| **No como está** | Miraste lo que había que mirar, y la frase dice otra cosa, dice más o calla algo que cambia la decisión. También va acá si presenta algo como un hecho y ningún documento la apoya |
+| **No lo pude saber** | Te falta ver algo que puede apoyarla: un acta que guarda otra persona, una obra que no podés abrir, o una cita que no encontraste y que no tiene una lista completa donde mirar |
+
+Lo que en la clase 1 era fuente o inferencia, acá se sostiene; el relleno va como «no como está». «No lo pude saber» viene de la clase 2: allá contestaba si una **cita** existe, y acá, si una **frase** se sostiene. Si buscaste la cita donde tendría que estar y no está, ya lo sabés: la frase que dependía de ella va como «no como está».
+
+El resultado dice qué viste. Si la frase se corrige, se saca o se pregunta, se decide después. Una recomendación se deja para el final: se sostiene si se sostienen sus razones y si alcanzan para lo que recomienda.
+
+Así quedan cuatro frases:
 
 | Frase | Paso y lo que se vio | Resultado |
 | --- | --- | --- |
 | 1. 300 kWh por mes | Paso 4: P2, 1.800 ÷ 6 meses = 300. De todas las luces comunes, de enero a junio | Se sostiene |
-| 2. 640.000 pesos | Paso 3: T1, «los pasillos de 8 pisos». T2, sin escalera ni entrada; la frase habla solo de pasillos | Por ahora, se sostiene |
+| 2. 640.000 pesos | Paso 3: T1, «los pasillos de 8 pisos». T2, sin escalera ni entrada; la frase habla solo de pasillos | Por ahora, se sostiene. Queda anotado «8 pisos»: la frase dice «del edificio» |
 | 3. Hasta un 35 % | Paso 4: G2, «En 4 bajó entre un 20 % y un 35 %. **En los otros 2 no cambió**» | No como está: cuenta solo el mejor resultado |
 | 6. Vence el 31 de agosto | Paso 3: T3 | Se sostiene |
 
 La 3 no trae ningún número falso. «Hasta» es cierto, y deja afuera que en dos edificios se gastó la plata y no pasó nada. Quien vota el sábado tendría que saberlo.
 
 La 2 dice «por ahora» por algo: uno de estos cuatro resultados cambia en el bloque que viene. Las frases 4 y 5 también quedan para después.
+
+Acá los cuatro documentos están en la carpeta. Si faltara el presupuesto y te lo tuviera que mandar la electricista, la 2 y la 6 irían como «no lo pude saber» hasta que llegue.
 
 > **Fuente:** el caso, la lista y el registro son propios de esta clase.

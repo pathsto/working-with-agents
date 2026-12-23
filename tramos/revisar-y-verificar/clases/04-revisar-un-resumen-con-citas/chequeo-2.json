@@ -3,7 +3,7 @@
     {
       "id": "c2-1",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Un texto dice que cierto burlete para puertas baja un 30 % el gasto de calefacción, y pone tres citas: el informe de un laboratorio, una nota de un diario que dice «según el informe del laboratorio» y un folleto que dice «como publicó el diario». Querés saber si el 30 % se sostiene. ¿Qué hacés?",
+      "enunciado": "Caso propio y ficticio. Un texto dice que cierto burlete para puertas baja un 30 % el gasto de calefacción, y pone tres citas: el informe de un laboratorio que lo probó en diez puertas, una nota de un diario que dice «según el informe del laboratorio» y un folleto que dice «como publicó el diario». Querés saber si el 30 % se sostiene. ¿Qué hacés?",
       "opciones": [
         "Abro el informe del laboratorio: es el único que midió, y las otras dos citas repiten lo que él dice",
         "Abro cualquiera de las tres: si las tres dan la misma cifra, con comprobar una quedan comprobadas",
@@ -22,14 +22,14 @@
         "La cambio por lo que dice cada papel, con su cita, y pregunto cuál de los dos vale ahora"
       ],
       "correcta": 2,
-      "explicacion": "Con dos papeles sin fecha no podés saber cuál vale: uno puede ser de antes de que se empezara a apagar, o al revés. Elegir al encargado es el error más probable, porque es quien está ahí, y quizá tenga razón. Pero no sabés de cuándo es su papel. La formalidad tampoco dice cuál es el último. Preguntar lleva un minuto, y mientras tanto quien lee ve que hay dos versiones."
+      "explicacion": "Con dos papeles sin fecha no podés saber cuál vale: uno puede ser de antes de que se empezara a apagar, o al revés. Elegir al encargado es el error más probable, porque es quien está ahí, y quizá tenga razón. Pero no sabés de cuándo es su papel. La formalidad tampoco dice cuál es el último. Preguntar lleva un minuto, y mientras tanto quien lee ve que hay dos versiones. En el registro va como «no como está», porque la frase calla que hay otro papel; cuál vale se anota entre lo que no se sabe."
     },
     {
       "id": "c2-3",
       "tipo": "abierta",
       "enunciado": "Completá la frase 5: «El edificio ahorraría 105 kWh por mes». Los 105 son el 35 % de 300. Escribí de qué luces es cada número, qué dato haría falta y qué hacés con la frase.",
       "respuesta_modelo": "Los 300 kWh son de todas las luces comunes: pasillos, escalera y entrada (P1 y P2). El 35 % es de los pasillos, y es la baja más alta de las que midió la Guía; en 2 edificios no bajó nada (G1 y G2). Hace falta saber cuánto gastan los pasillos solos y cuánto bajarían acá. Ningún documento lo dice. No como está: la saco, y escribo que no se sabe cuánto se ahorraría.",
-      "explicacion": "La cuenta da bien y junta dos números que hablan de cosas distintas: es el total cambiado de siempre, ahora repartido en dos documentos. Con una de las dos razones alcanza para no usarla. El error más común es ponerle las citas [1] y [3] y darla por arreglada: las citas serían correctas y la frase seguiría sin sostenerse. Decir «como mucho 105, si los pasillos gastaran casi todo y bajara lo máximo que midió la Guía» respeta los documentos, pero en una votación se va a escuchar «105»."
+      "explicacion": "La cuenta da bien y junta dos números que hablan de cosas distintas: es el total cambiado de siempre, ahora repartido en dos documentos. Con una de las dos razones alcanza para no usarla. Si pusiste «no lo pude saber», fijate en que no te falta abrir nada: miraste los cuatro documentos y ninguno la apoya, aunque la frase da el ahorro como un hecho. El dato que falta se anota entre lo que no se sabe. El error más común es ponerle las citas [1] y [3] y darla por arreglada: las citas serían correctas y la frase seguiría sin sostenerse. Decir «como mucho 105, si los pasillos gastaran casi todo y bajara lo máximo que midió la Guía» respeta los documentos, pero en una votación se va a escuchar «105»."
     }
   ]
 }

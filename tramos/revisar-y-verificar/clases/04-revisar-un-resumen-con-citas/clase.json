@@ -10,7 +10,7 @@
   ],
   "entender": [
     "Por qué revisar las citas de un resumen no es lo mismo que revisar sus frases, y qué hay que preparar antes de pasar una lista.",
-    "Qué errores aparecen solo al comparar los documentos entre sí: dos citas que salen de una misma medición y dos documentos que no coinciden.",
+    "Qué hacer cuando el documento citado no alcanza: seguir un dato hasta quien lo midió y comparar documentos que no coinciden.",
     "Por qué un resumen puede tener todas sus frases con apoyo y no alcanzar para lo que recomienda."
   ],
   "construir": {
@@ -60,7 +60,7 @@
       "tipo": "pregunta_previa",
       "sin_ia": true,
       "titulo": "El resumen para el sábado (10 min)",
-      "texto": "Caso propio y ficticio. Estás en el consejo de un edificio. Las luces de los pasillos quedan prendidas toda la noche, y el sábado se vota si se ponen sensores. Un agente leyó cuatro documentos y te mandó este resumen: «(1) Entre enero y junio, las luces comunes gastaron, en promedio, 300 kWh por mes [1]. (2) Poner sensores en los pasillos del edificio cuesta 640.000 pesos [2]. (3) Los sensores bajan el consumo de los pasillos hasta un 35 % [3]. (4) Otra publicación llegó al mismo resultado [4]. (5) El edificio ahorraría 105 kWh por mes. (6) El presupuesto vence el 31 de agosto [2]. (7) Conviene aprobar el gasto el sábado». El kWh es la unidad en la que se mide el consumo de luz. Tenés los cuatro documentos en una carpeta y una hora para revisar. Escribí en un papel qué harías, en orden, y qué anotarías. Después anotá qué frase te convence más y por qué, cuál revisarías primero y qué tendrías que encontrar para decirle al consejo que el resumen no alcanza para votar. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+      "texto": "Caso propio y ficticio. Estás en el consejo de un edificio. Las luces de los pasillos quedan prendidas toda la noche, y el sábado se vota si se ponen sensores. Es la primera semana de agosto. Un agente leyó cuatro documentos y te mandó este resumen: «(1) Entre enero y junio, las luces comunes gastaron, en promedio, 300 kWh por mes [1]. (2) Poner sensores en los pasillos del edificio cuesta 640.000 pesos [2]. (3) Los sensores bajan el consumo de los pasillos hasta un 35 % [3]. (4) Otra publicación llegó al mismo resultado [4]. (5) El edificio ahorraría 105 kWh por mes. (6) El presupuesto vence el 31 de agosto [2]. (7) Conviene aprobar el gasto el sábado». El kWh es la unidad en la que se mide el consumo de luz. Tenés los cuatro documentos en una carpeta y una hora para revisar. Escribí en un papel qué harías, en orden, y qué anotarías. Después anotá qué frase te convence más y por qué, cuál revisarías primero y qué tendrías que encontrar para decirle al consejo que el resumen no alcanza para votar. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
     },
     {
       "id": "repaso",

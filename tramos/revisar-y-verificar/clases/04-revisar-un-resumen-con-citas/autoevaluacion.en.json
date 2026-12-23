@@ -1,5 +1,5 @@
 {
-  "original": "93da0055cb98",
+  "original": "61d3c34d3918",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A summary says: “In the April storm the stream rose about 40 cm [1] [2]”. Citation [1] is a school’s notebook: “Our ruler showed a rise of 40 cm”. Citation [2] is a rowing club’s log: “It rose 42 cm, measured at our jetty”. Someone reviewing says: “They are two citations of the same thing: one is not needed”. What do you do?",
@@ -30,17 +30,17 @@
     },
     "final-4": {
       "enunciado": "Variant without help. Go back to the market. (It is fictional.) The survey said that 20 of the 30 stalls answered, and that 12 of those 20 would come on Wednesdays if there is no charge for the pitch. Now the 10 that were missing have answered: 2 would come on that same condition and 8 would not. The new summary says: “Most of the stalls want to add Wednesdays [2]. So the committee can take the second day as approved”. Before doing the sum, note whether you think the first sentence holds. Then say what you do with each sentence and what data would make you change your mind.",
-      "respuesta_modelo": "I thought it held, because before it was 12 out of 20. Now the sum can be done over all of them: 12 plus 2 is 14, and 14 out of 30 is less than half. It would read: “14 of the 30 stalls would come on Wednesdays, if there is no charge for the pitch that day [2]”. The second does not hold. It lost its reason, and even if it were most of them, the stalls wanting it does not say that the committee has approved it or that there is a permit for the square. What can be said is that there are 14 stalls for a trial. What would make me change my mind is at least 2 more stalls saying yes: that would be 16 out of 30.",
+      "respuesta_modelo": "I thought it held, because before it was 12 out of 20. Now the sum can be done over all of them: 12 plus 2 is 14, and 14 out of 30 is less than half. It would read: “14 of the 30 stalls would come on Wednesdays, if there is no charge for the pitch that day [2]”. The second does not hold. It lost its reason, and even if it were most of them, the stalls wanting it does not say that the committee has approved it or that there is a permit for the square. What can be said is that there are 14 stalls for a trial. On the first, what would make me change my mind is at least 2 more stalls saying yes: that would be 16 out of 30. For the second, it would take the committee’s vote and the permit for the square.",
       "explicacion": "The total changed. With 20 answers you could not talk about “the stalls”; with 30 you can, and the result turns round. The most common mistake is keeping the 60% because you had already seen it in the solution, or adding 2 and saying “now there are more”. Another is fixing the first sentence and leaving the second, which depended on it. Notice the condition too, which was lost again. If you wrote that 16 are needed because 15 is exactly half, you did the sum right."
     },
     "final-5": {
       "enunciado": "Fictional case. A club wants to change the floor of its gym. A summary says: “Since a neighbouring club changed its floor, it has had fewer injuries [1]”, and recommends buying it. Document [1] is a letter from that club: “We changed the floor in March. This year we had fewer injuries than last year. The coach also changed”. You reviewed the citation: the letter exists and is from that club. What do you note in the record?",
       "opciones": [
         "“Holds: the letter says that they changed the floor and that there were fewer injuries, which is what the sentence says”",
-        "“None of it holds: the letter is from a single club, and one case is not enough to say that there were fewer injuries”",
+        "“Could not find out: the letter is from a single club, and one case is not enough to say that there were fewer injuries”",
         "“Not as it stands: it suggests that it was the floor. The letter gives no cause, and says that the coach also changed”"
       ],
-      "explicacion": "“Since” here does not say “because”, and in a text that recommends the purchase it reads as a cause. The letter gives both facts and another that the summary kept quiet about: the coach also changed. It would read: “A neighbouring club changed its floor and that year had fewer injuries; the coach also changed, and it does not say what it was due to”. Accepting it is the most likely mistake, because each piece is in the letter. The second goes too far the other way: that this club had fewer injuries is what the letter says, and it can be told."
+      "explicacion": "“Since” here does not say “because”, and in a text that recommends the purchase it reads as a cause. The letter gives both facts and another that the summary kept quiet about: the coach also changed. It would read: “A neighbouring club changed its floor and that year had fewer injuries; the coach also changed, and it does not say what it was due to”. Accepting it is the most likely mistake, because each piece is in the letter. The second goes too far the other way: there is nothing left for you to see to know what the letter says, and it says that this club had fewer injuries. That can be told."
     }
   }
 }

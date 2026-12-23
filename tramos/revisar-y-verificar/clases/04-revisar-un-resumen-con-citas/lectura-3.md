@@ -9,7 +9,7 @@ Revisar no termina en una tabla. Alguien espera el resumen para el sábado, y te
 | 1. ¿Se sostiene todo y no falta nada que cambie la decisión? | **Lo usás**, y decís cómo se revisó |
 | 2. ¿Los documentos traen lo que sí se puede decir en lugar de lo que falla? | **Lo corregís**, y volvés a pensar la recomendación con las frases corregidas |
 | 3. ¿Falta un dato que ningún documento trae y que decide? | **Lo decís**, junto con quién lo puede averiguar. El texto corregido sirve para contar lo que se sabe, no para decidir |
-| 4. ¿Hay que rehacer casi todo? | **Lo pedís de nuevo**, con la lista de lo que falló |
+| 4. ¿Corregirlo te da más trabajo que revisar entero uno nuevo? | **Lo pedís de nuevo**, con la lista de lo que falló |
 
 La 2 y la 3 pueden dar que sí a la vez. Es lo que pasa en el edificio.
 
@@ -19,10 +19,10 @@ La 2 y la 3 pueden dar que sí a la vez. Es lo que pasa en el edificio.
 | --- | --- |
 | 1 y 6 | Quedan |
 | 2 | «Los pasillos de 8 de los 9 pisos; no incluye la escalera ni la entrada» |
-| 3 | «En 4 de 6 edificios bajó entre un 20 % y un 35 %, y en 2 no cambió: los sensores estaban mal regulados» |
+| 3 | «En 4 de 6 edificios bajó entre un 20 % y un 35 %, y en 2 no cambió. En esos 2, los sensores estaban mal regulados» |
 | 4 | Se saca |
 | 5 | Se saca |
-| 7. Conviene aprobar el gasto | Hay que volver a pensarla |
+| 7. Conviene aprobar el gasto | Va como «no como está»: hay que volver a pensarla |
 
 La frase 7 es una recomendación. No se busca en un documento: se mira qué razones la sostienen. Eran la baja, el segundo resultado y el ahorro. Quedó una, más chica. Y falta lo que decide si el gasto vale la pena: cuánta luz gastan los pasillos solos y cuántas horas están prendidos. P3 dice que nadie lo anotó.
 
@@ -38,11 +38,11 @@ Podés corregirlo vos o pasarle al agente la lista de lo que falló. En ese caso
 
 Tu lista encuentra lo que vos sabés buscar. Para ver qué se te pasa, hace falta otra mirada, y que sea **independiente**: que revise sin ver tu registro. Si lo ve antes, es fácil que mire donde vos miraste.
 
-En los trabajos que juntan todos los estudios sobre un tema se suele hacer así: dos personas eligen por separado cuáles entran. Una revisión de 2019 comparó eso con una sola persona. A la mitad de las veces que trabajó una sola se le escapó un 5 % de los estudios o más, y entre un caso y otro la diferencia fue enorme: de ninguno a más de la mitad. Eran pocas personas, y elegían artículos: no comparaban frases con citas. No sirve para calcular cuánto se te escapa a vos. Muestra que depende mucho de quién mira.
+En los trabajos que juntan todos los estudios sobre un tema se suele hacer así: dos personas eligen por separado cuáles entran. Una revisión de 2019 comparó eso con una sola persona. A la mitad de las veces que trabajó una sola se le escapó un 5 % de los estudios o más, y entre un caso y otro la diferencia fue enorme: de ninguno a más de la mitad. Eran pocas personas, y elegían artículos: no comparaban frases con citas. A quienes tenían más experiencia se les escapó menos, y aun así hubo casos de hasta un 21 %. Los autores aceptan que revise una sola persona, con experiencia, cuando hay que hacerlo rápido. No sirve para calcular cuánto se te escapa a vos. Muestra que depende mucho de quién mira.
 
-Donde no coincidan, no se vota ni gana quien tiene más experiencia: se abre el documento.
+La experiencia ayuda a encontrar errores, y no decide quién tiene razón. Donde no coincidan, no se vota: se abre el documento.
 
-> **Fuente:** el procedimiento de dos personas y las cifras salen, resumidos y traducidos, de [Single screening versus conventional double screening for study selection in systematic reviews: a methodological systematic review](https://doi.org/10.1186/s12874-019-0782-0), de Siw Waffenschmidt, Marco Knelangen, Wiebke Sieben, Stefanie Bühn y Dawid Pieper, *BMC Medical Research Methodology*, 2019, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): mediana de 5 %, de 0 a 58 %, en 23 selecciones hechas por 9 personas. Cambios: traducción, resumen y la aclaración sobre lo que no dice.
+> **Fuente:** el procedimiento de dos personas y las cifras salen, resumidos y traducidos, de [Single screening versus conventional double screening for study selection in systematic reviews: a methodological systematic review](https://doi.org/10.1186/s12874-019-0782-0), de Siw Waffenschmidt, Marco Knelangen, Wiebke Sieben, Stefanie Bühn y Dawid Pieper, *BMC Medical Research Methodology*, 2019, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): mediana de 5 %, de 0 a 58 %, en 23 selecciones hechas por 9 personas; de 0 a 21 % en las 6 con más experiencia. Cambios: traducción, resumen y la aclaración sobre lo que no dice. Abrir el documento en lugar de votar es una regla de esta clase.
 
 ## La nota que acompaña
 
