@@ -32,7 +32,7 @@ El lunes lo probaste con una consulta: «Somos dos y queremos quedarnos 3 noches
 
 ## Qué lleva un caso
 
-Un **caso** es un pedido guardado junto con el resultado que esperás. Un conjunto de casos que se repiten, cada uno con su resultado esperado, se llama **evaluación** (en inglés, *eval*).
+Un **caso** es un pedido guardado junto con el resultado que esperás. Un conjunto de casos que se repiten, cada uno con su resultado esperado, se llama **eval** (evaluación).
 
 Cada caso va en una ficha con cuatro partes:
 

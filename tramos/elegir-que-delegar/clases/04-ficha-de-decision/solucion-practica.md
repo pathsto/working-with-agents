@@ -2,7 +2,7 @@
 
 ## Tramo 1. Lo que te costó
 
-No tiene una solución única: es tuya. Lo que la hace útil es que cada pregunta de tu lista de control nombre un error concreto que cometiste, con el caso donde te pasó. Una lista como «revisar todo bien» no ataja nada; «¿la revisión de cada fila dice contra qué compara?, porque en la clase 1 escribí "que quede bien"», sí.
+No tiene una solución única: es tuya. Lo que la hace útil es que cada pregunta de tu lista de chequeo nombre un error concreto que cometiste, con el caso donde te pasó. Una lista como «revisar todo bien» no ataja nada; «¿la revisión de cada fila dice contra qué compara?, porque en la clase 1 escribí "que quede bien"», sí.
 
 ## Tramo 2. La cooperativa de agua
 

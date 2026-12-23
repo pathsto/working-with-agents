@@ -18,7 +18,7 @@
       "url": "https://www.anthropic.com/engineering/building-effective-agents",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Distingue los flujos de pasos fijos de los agentes que deciden sus propios pasos, y recomienda empezar por la solución más simple. Escrito para quien construye sistemas: tomá la distinción y sus costos.",
+      "por_que": "En inglés. Distingue los workflows (flujos de trabajo) de pasos fijos de los agentes que deciden sus propios pasos, y recomienda empezar por la solución más simple. Escrito para quien construye sistemas: tomá la distinción y sus costos.",
       "tipo": "articulo",
       "revisado": null
     },

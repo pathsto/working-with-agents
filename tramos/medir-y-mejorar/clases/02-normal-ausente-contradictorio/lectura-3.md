@@ -22,7 +22,7 @@ Pensá en tres agentes malos.
 
 Si probás solo con normales, se te escapan el primero y el tercero. Si probás solo con ausentes como el de los escalones, el segundo y el tercero. Y solo con contradictorios no ves si resuelve bien lo más común, ni si inventa un dato que no está. Por eso hacen falta las tres, y el normal no es de relleno.
 
-La guía de Anthropic sobre evaluaciones aconseja lo mismo con otras palabras: probar los casos donde una conducta tiene que aparecer y los casos donde no. Si se prueba un solo lado, se puede terminar con un agente que hace eso casi siempre.
+La guía de Anthropic sobre evals (evaluaciones) aconseja lo mismo con otras palabras: probar los casos donde una conducta tiene que aparecer y los casos donde no. Si se prueba un solo lado, se puede terminar con un agente que hace eso casi siempre.
 
 El error del que frena no es un invento. En el estudio sobre fuentes que no coinciden, los autores revisaron 40 respuestas fallidas del modelo que mejor les había funcionado. En las preguntas donde las fuentes no se contradecían, encontraron seguido que igual mostraba dudas o daba varias respuestas posibles. Lo que esperaban ahí era una respuesta clara y directa.
 

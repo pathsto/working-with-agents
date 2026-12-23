@@ -18,7 +18,7 @@
       "url": "https://www.anthropic.com/engineering/building-effective-agents",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "En inglés. Distingue los flujos, que siguen rutas fijadas de antemano, de los agentes, que deciden sus pasos, y recomienda empezar por lo más simple. Escrito para quien construye sistemas: tomá la distinción y los costos.",
+      "por_que": "En inglés. Distingue los workflows (flujos de trabajo), que siguen rutas fijadas de antemano, de los agentes, que deciden sus pasos, y recomienda empezar por lo más simple. Escrito para quien construye sistemas: tomá la distinción y los costos.",
       "tipo": "articulo",
       "revisado": null
     },

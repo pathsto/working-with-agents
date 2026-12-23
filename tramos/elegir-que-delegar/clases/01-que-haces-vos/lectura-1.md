@@ -2,7 +2,7 @@
 
 ## Qué es un agente
 
-La guía de OpenAI sobre agentes los compara con el software de siempre: un programa común te ayuda a hacer un trabajo; un agente lo lleva adelante él, en tu lugar y con bastante autonomía. Anthropic marca una diferencia útil: un **flujo de trabajo** (*workflow*) sigue pasos fijados de antemano, mientras que un **agente** (*agent*) usa un modelo de IA para decidir él mismo qué pasos dar y qué herramientas usar.
+La guía de OpenAI sobre agentes los compara con el software de siempre: un programa común te ayuda a hacer un trabajo; un agente lo lleva adelante él, en tu lugar y con bastante autonomía. Anthropic marca una diferencia útil: un **workflow** (flujo de trabajo) sigue pasos fijados de antemano, mientras que un **agente** (*agent*) usa un modelo de IA para decidir él mismo qué pasos dar y qué herramientas usar.
 
 Un ejemplo de cada uno:
 
@@ -13,7 +13,7 @@ Las dos fuentes aconsejan lo mismo: antes de pensar en un agente, fijate si un p
 
 Lo que no cambia con ninguna herramienta: el agente trabaja **en tu nombre**. Lo que manda, lo manda tu cuenta; lo que promete, lo prometiste vos. Delegar una tarea no es delegar la responsabilidad por el resultado.
 
-> **Fuente:** la comparación con el software común y el consejo de probar primero con pasos fijos salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI; la diferencia entre flujo y agente, el costo y los errores que se suman salen de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias. Los ejemplos son propios.
+> **Fuente:** la comparación con el software común y el consejo de probar primero con pasos fijos salen de [A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/), de OpenAI; la diferencia entre workflow y agente, el costo y los errores que se suman salen de [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), de Erik S. y Barry Zhang, Anthropic. Las dos sin licencia abierta: se enlazan y se resumen con palabras propias. Los ejemplos son propios.
 
 ## El caso de esta clase
 

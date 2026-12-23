@@ -4,7 +4,7 @@
 
 En el bloque anterior quedó una palabra sin restricción: «lindas». Lo que la comisión quiere decir con eso está en la descripción de tejido: frases cortas, de vos, que dicen qué vas a hacer la primera clase y te sacan el miedo de no saber. Describirlo con adjetivos cuesta. Mostrarlo, no.
 
-Para eso sirve un **ejemplo** en un pedido. La guía de Anthropic dice que los ejemplos son una de las maneras más seguras de orientar el formato, el tono y la estructura de un resultado. La de OpenAI llama pedir con ejemplos (*few-shot*) a incluir unos pocos ejemplos de lo que entra y lo que tiene que salir: el modelo toma el patrón de esos ejemplos y lo aplica a lo nuevo.
+Para eso sirve un **ejemplo** en un pedido. La guía de Anthropic dice que los ejemplos son una de las maneras más seguras de orientar el formato, el tono y la estructura de un resultado. La de OpenAI llama **few-shot** (pedir con ejemplos) a incluir unos pocos ejemplos de lo que entra y lo que tiene que salir: el modelo toma el patrón de esos ejemplos y lo aplica a lo nuevo.
 
 Fijate en esa palabra: **el patrón**. Quien recibe no sabe qué parte del ejemplo te gustó. Toma lo que se repite y lo que parece regla, y con un solo ejemplo, todo parece regla. Por eso las dos guías aconsejan ejemplos variados: la de Anthropic, para que no se copien patrones que no querías; la de OpenAI, para mostrar distintos tipos de casos con su resultado.
 

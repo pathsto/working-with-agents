@@ -28,7 +28,7 @@ Muchas tareas se parten: una misma parte puede tener un tramo que se delega (pre
 
 ## Para llevarte
 
-- Un agente decide sus propios pasos; un flujo sigue pasos fijos. Si alcanza con pasos fijos, no hace falta un agente.
+- Un agente decide sus propios pasos; un workflow sigue pasos fijos. Si alcanza con pasos fijos, no hace falta un agente.
 - Delegar una tarea no es delegar la responsabilidad: lo que hace el agente lo hiciste vos.
 - Antes de delegar una parte, sabé cómo la vas a revisar: con sí o no, contra algo que no hizo el agente y antes de usarla.
 - Lo que no se puede deshacer espera tu aprobación. Los datos de otras personas y las decisiones sobre alguien concreto no se le dan al agente.
