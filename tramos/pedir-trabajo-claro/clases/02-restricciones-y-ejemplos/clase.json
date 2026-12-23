@@ -2,7 +2,7 @@
   "id": "pedir-trabajo-claro/02",
   "titulo": "Restricciones y ejemplos",
   "version": "0.1.2",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: escribir un pedido con las cuatro cosas que quien recibe no sabe (para qué es, para quién es, qué ya está decidido y lo que en tu lugar «todos saben»), cada instrucción con su porqué, y distinguir si un resultado malo vino del trabajo, de un contexto que faltó o de un contexto equivocado.",
     "Del tramo Elegir qué delegar: decidir qué datos se le dan a un agente y cuáles no, y pedir el resultado en una forma que se pueda comprobar."

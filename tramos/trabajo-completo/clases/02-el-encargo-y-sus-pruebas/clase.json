@@ -2,7 +2,7 @@
   "id": "trabajo-completo/02",
   "titulo": "El encargo y sus pruebas",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: tener la página con el trabajo elegido, para quién es, hasta dónde llega y qué queda afuera. Si no la tenés, la clase trae los mismos casos preparados.",
     "De los tramos Pedir trabajo claro y Herramientas y permisos: escribir un encargo de una página con condiciones de terminado, y conectar solo lo que algún paso usa.",

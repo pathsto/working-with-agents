@@ -2,7 +2,7 @@
   "id": "resolver-con-un-agente/01",
   "titulo": "El plan antes de ejecutar",
   "version": "0.1.2",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo Herramientas y permisos: distinguir lo que se deshace de lo que no, y poner la pausa donde un error no tiene vuelta atrás.",
     "Del tramo Pedir trabajo claro: escribir condiciones de terminado que se contestan con sí o no.",

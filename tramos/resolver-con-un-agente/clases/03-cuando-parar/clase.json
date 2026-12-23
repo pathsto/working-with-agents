@@ -2,7 +2,7 @@
   "id": "resolver-con-un-agente/03",
   "titulo": "Cuándo parar",
   "version": "0.1.1",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 2 de este tramo: leer una traza fila por fila, comparada con el encargo y el plan.",
     "Del tramo Pedir trabajo claro: condiciones de terminado que se contestan con sí o no.",
