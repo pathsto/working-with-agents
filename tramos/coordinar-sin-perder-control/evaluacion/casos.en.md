@@ -1,5 +1,5 @@
 ---
-original: 4c0e03bf4bec
+original: f10037818306
 ---
 # Cases to check yourself in Coordinating without losing control
 
@@ -61,7 +61,7 @@ You have already tried one entry. This is what the spreadsheet says, what the ag
 1. **Divide.** A colleague proposes two agents at the same time: one writes the 16 portables and the other, the 12 desktop ones. Can they be written at the same time, without one knowing what the other returns? Why? Choose one of the two and write its brief: what it has to achieve, with what, how far it goes, what it returns and what it does if a fact is missing. Then name something that can only be seen with all 28 entries together, and which person looks at it.
 2. **Review.** Suppose you add a reviewer. Your colleague has prepared this for it: the entries, the house sheet and a note from whoever wrote them (“I compared them with the spreadsheet and they came out perfect”). They say that with the note there is no need for the spreadsheet. What do you add, what do you take out and why? What do you do with each of the two observations on entry 7? For the entries where nothing is flagged, what will you know and what will you not?
 3. **Work out the sums and choose.** Work out your time, the clock and the usage for all three ways. Which ones fit within the limits? Which one do you go with, what do you gain from it and what does it cost you? Of the mistakes your final look does not see, which ones does your way cover, and which could still reach the printer without anyone seeing them? If your way has a step that is not in the table, add it in.
-4. **Decide, predict and check.** Your colleague writes: “The entries the reviewer does not flag are already checked: skip them in your final look. Look only at the flagged ones and send the file. You save almost all of the final look”. What do you answer? Say where the work stops, who decides and what they look at, and against what. Then predict. Before doing all 28, you try 8 typewriters chosen at random: one agent writes the 8 entries, another reviews them and you compare all 8 in full with the spreadsheet. How many entries will come out with a wrong fact? How many of those will the reviewer flag? Why? What result would make you change what you decided in question 3?
+4. **Decide, predict and check.** Your colleague writes: “The entries the reviewer does not flag are already checked: skip them in your final look. Look only at the flagged ones and send the file. You save almost all of the final look”. What do you answer? Say where the work stops, who decides and what they look at, and against what. Then predict. Before doing all 28, you try 8 typewriters chosen at random: one agent writes the 8 entries, another reviews them and you compare all 8 in full with the spreadsheet. That test does not count towards the limits. How many entries will come out with a wrong fact? How many of those will the reviewer flag? Why? What result would make you change what you decided in question 3?
 
 ### To compare (A)
 

@@ -45,7 +45,7 @@ Destacado:
 Logrado, en la pregunta 3:
 
 - [ ] Saqué mi tiempo, el reloj y el uso de todas las maneras de la tabla, las cuentas dan bien y dije cuáles entran en los tres topes.
-- [ ] Elegí una manera que también entra, con los pasos que le agregué, por lo que gano y lo que me cuesta. Dije qué errores de los que mi mirada final no ve cubre, o con qué prueba los busco antes de elegir, y cuáles pueden llegar igual a la imprenta. Cubre, o busca, al menos uno que el caso muestra que pasa o que nadie comprobó todavía.
+- [ ] Elegí una manera que también entra, con los pasos que le agregué, por lo que gano y lo que me cuesta. Dije qué errores de los que mi mirada final no ve cubre, o con qué prueba los busco antes de elegir, y cuáles pueden llegar igual a la imprenta. Cubre, o busca, al menos uno que en el caso ya pasó, o que viene de algo que nadie comprobó.
 
 Destacado:
 

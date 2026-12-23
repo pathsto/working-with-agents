@@ -1,5 +1,5 @@
 ---
-original: 56325eda5fa2
+original: 6113d63795c1
 ---
 # Checklist for Coordinating without losing control
 
@@ -48,7 +48,7 @@ Outstanding:
 Achieved, in question 3:
 
 - [ ] I worked out my time, the clock and the usage for every way in the table, the sums are right and I said which ones fit within the three limits.
-- [ ] I chose a way that also fits, with the steps I added to it, because of what I gain and what it costs me. I said which of the mistakes my final look does not see it covers, or what test I use to look for them before choosing, and which ones could still reach the printer. It covers, or looks for, at least one that the case shows does happen or that nobody has checked yet.
+- [ ] I chose a way that also fits, with the steps I added to it, because of what I gain and what it costs me. I said which of the mistakes my final look does not see it covers, or what test I use to look for them before choosing, and which ones could still reach the printer. It covers, or looks for, at least one that has already happened in the case, or that comes from something nobody has checked.
 
 Outstanding:
 
