@@ -1,5 +1,5 @@
 ---
-original: 2f6f2797e138
+original: b316674d6b35
 ---
 # Your decision, revised
 
@@ -27,5 +27,5 @@ Then answer:
 - I did on my own… I consulted…
 - For the library cards, I compared what I expected with the solution and found… I corrected…
 - I got the library’s answers by the route with an agent / without an agent. I thought the hardest case was… What came out was…
-- I got the answers for my cases from… (an agent, someone else, an old result).
+- I got the answers for my cases from… (an agent, someone else, an old result, me on another day).
 - If I used an assistant, I asked it for… I discarded this suggestion because… I checked what I accepted in this way… Do not include full conversations or personal data.

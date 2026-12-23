@@ -1,5 +1,5 @@
 {
-  "original": "b01a642ab1d9",
+  "original": "ea7eecf682a6",
   "titulo": "Cases that repeat",
   "objetivos": [
     "Make a case card with a real request, what is expected, where it comes from and a place for what came out",
@@ -9,7 +9,8 @@
   ],
   "saber_antes": [
     "From the Asking for clear work stage: writing conditions for done that are answered yes or no by looking at the result and its source.",
-    "From the Reviewing and verifying stage: telling what a source says from what someone adds to it, and checking an answer against its source."
+    "From the Reviewing and verifying stage: telling what a source says from what someone adds to it, and checking an answer against its source.",
+    "From the Tools and permissions stage: giving a permission only if a step of the task uses it."
   ],
   "entender": [
     "What an evaluation (eval) is: a set of cases that are repeated, each with its expected result.",
@@ -31,10 +32,10 @@
       "para_que": "In English, only available in that language. The reason for writing what is expected before looking comes from here. It is about scientific studies, not agents. The abstract is enough."
     },
     "tau-bench": {
-      "para_que": "In English, only available in that language. How far the result fell when the same task had to come out right eight times comes from here. They are 2024 agents on simulated tasks: take the idea, not the figure. The abstract is enough."
+      "para_que": "In English, only available in that language. How far the result fell when the same task had to come out right eight times comes from here. They are 2024 agents on simulated tasks: take the idea, not the figure. The abstract gives less than 50% in one attempt because it combines two areas; the figure for retail is in the introduction and in table 2."
     },
     "evalgen-criterios": {
-      "para_que": "In English, only available in that language. The point that people change their criteria while they grade comes from here. Nine people took part. Read the abstract and section 7.3.1."
+      "para_que": "In English, only available in that language. The point that the participants changed their criteria while they graded comes from here. They were nine professionals with programming experience. Read the abstract and section 7.3.1."
     }
   },
   "pasos": {
@@ -64,7 +65,10 @@
       "titulo": "The museum, the holiday and 11 in the morning (7 min)"
     },
     "practica": {
-      "titulo": "Your first cases (80 min)"
+      "titulo": "What is expected, before looking (25 min)"
+    },
+    "practica-2": {
+      "titulo": "Running and comparing (55 min)"
     },
     "error": {
       "titulo": "Someone else’s test notebook (20 min)",

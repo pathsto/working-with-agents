@@ -1,5 +1,5 @@
 ---
-original: 9b935294bacf
+original: 5c8d45c03ec1
 ---
 # What you can say with what came out
 
@@ -20,7 +20,7 @@ What you can write: **“On 3 December, with this prompt and these four cases, t
 
 What you cannot write: “it gets 75% right”. They are four queries that you chose, not a sample of all the ones that are going to arrive. Nor can you write that answers about dogs are now sorted: you saw one.
 
-The four cases are useful for something else, and it is a good deal. You found a mistake before a family did. You know which one it is. And you can test exactly the same thing again.
+The four cases are useful for something else, and that is quite a lot. You confirmed that Thursday’s mistake can appear again. You know in which case. And you can test exactly the same thing again.
 
 ## The same case, again
 
@@ -28,7 +28,7 @@ You run case 2 again, without touching anything, and it answers: “It is 14,000
 
 Was it a one-off mistake? You do not know. What you have is: **of two runs, one came out as expected**. Both are noted. Keeping the last one is choosing the one you like.
 
-A 2024 study measured this with agents that served simulated customers of a shop. The best one they tested solved more than 6 out of 10 tasks in one attempt. When each task was given eight attempts and all eight had to come out right, the result fell to less than 1 in 4. They are agents from that year and tasks from that study: it does not tell you how often yours fails. It tells you why it is worth running a case more than once.
+A 2024 study measured this with agents that served simulated customers of a shop. The best one they tested solved more than 6 out of 10 tasks in one attempt. When each task was given eight attempts and all eight had to come out right, the result fell to less than 1 in 4. In each attempt the simulated customer could say the same thing in other words, so what went in was not identical. They are agents from that year and tasks from that study: it does not tell you how often yours fails. It tells you why it is worth running a case more than once.
 
 And if it comes out right both times, you know it came out right twice. No number of runs promises the next one. That is why you still read every draft before sending it.
 
@@ -42,9 +42,9 @@ And if it comes out right both times, you know it came out right twice. No numbe
 
 The second one does happen, and then what is expected is corrected. The difference is **what made you correct it**. If it was the source, because you went back to the sheet and it says something else, that is fine. If it was the answer, because it sounds convincing, you have just erased the test.
 
-When you correct it, leave visible what it said before, the date and the reason. Then run the case again.
+When you correct it, leave visible what it said before, the date and the reason. Then compare the answer you already had with the corrected version, and note both results: the earlier one and the new one. You can do that because the query, the brief and the source were already the same when the answer was written. If you have a way to, run the case again.
 
-It will also happen that an answer shows you something you had not thought of asking for. It is common. In a study with nine people who graded a model’s answers, the researchers saw that grading helped them define what they were looking for, and that they changed their criteria along the way. That new criterion counts **for next time**: you add it to the brief and to the card, and run it again. It is not used to change the result of the answer you have already looked at.
+It is a different matter if an answer shows you something you would like, and that neither the query nor the brief asked for. It can happen. In one study, nine professionals with experience of programming systems with models graded answers using the authors’ tool. Grading helped them define what they were looking for, and they changed their criteria along the way. That new criterion counts **for next time**: you add it to the brief and to the card, and run it again. It is not used to change the result of the answer you have already looked at.
 
 > **Source:** the change of criteria while grading comes, summarised, from [Who Validates the Validators?](https://arxiv.org/abs/2404.12272), by Shreya Shankar and others (2024), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), which calls it *criteria drift*. Changes: summary. What to do with the new criterion is a rule of this class.
 

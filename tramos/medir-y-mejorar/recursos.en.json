@@ -1,5 +1,5 @@
 {
-  "original": "48cd221bdc82",
+  "original": "c48f74da1122",
   "recursos": {
     "o3-evals": {
       "titulo": "Evaluate agent workflows",
@@ -23,7 +23,7 @@
     },
     "evalgen-criterios": {
       "titulo": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
-      "por_que": "A study with nine people who graded a model’s answers. It shows that criteria change as you look. They are few people and they used a tool made for the study."
+      "por_que": "A study with nine professionals who program and who graded a model’s answers. It shows that their criteria changed as they looked. They are few people and they used a tool made for the study."
     }
   }
 }

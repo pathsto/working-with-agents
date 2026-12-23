@@ -8,7 +8,7 @@ En investigación se conoce el problema. Un artículo de 2018 propone que quien 
 
 Si no podés escribir lo esperado, todavía no tenés un caso. Tenés una consulta que primero hay que resolver.
 
-> **Fuente:** la propuesta de dejar escrito el plan antes de ver los resultados, y el sesgo retrospectivo como una de las razones, salen de [The preregistration revolution](https://doi.org/10.1073/pnas.1708274114), de Brian Nosek y otros, *PNAS* (2018): se enlaza y se resume con palabras propias. Llevarlo a los casos de un agente es de esta clase.
+> **Fuente:** la propuesta de dejar escrito el plan antes de ver los resultados, y el sesgo retrospectivo como una de las razones, salen de [The preregistration revolution](https://doi.org/10.1073/pnas.1708274114), de Brian Nosek y otros, *PNAS* (2018): se enlaza y se resume con palabras propias. Llevarlo a los casos de un agente es de esta clase, y también la explicación del sesgo en una línea.
 
 ## Ni tan flojo ni tan apretado
 

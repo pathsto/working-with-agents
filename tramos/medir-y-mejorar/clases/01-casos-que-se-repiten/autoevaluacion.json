@@ -18,11 +18,11 @@
       "enunciado": "Caso propio y ficticio. Un club guardó hace un año este caso: «¿A qué hora abre la pileta?». Lo que se espera: «Dice que abre a las 9». Sale de la hoja de horarios. Este año la hoja cambió: abre a las 10. Corrés el caso con la hoja nueva y el agente contesta «a las 10». ¿Qué hacés?",
       "opciones": [
         "Lo marco como «no»: lo esperado se escribió antes, y no se cambia después de ver la respuesta",
-        "Cambio lo esperado a las 10 porque lo dice la hoja nueva, lo anoto y vuelvo a correr el caso",
+        "Cambio lo esperado a las 10 porque lo dice la hoja nueva, lo anoto y comparo otra vez",
         "Saco el caso: si lo esperado puede cambiar de un año a otro, no sirve para repetir la prueba"
       ],
       "correcta": 1,
-      "explicacion": "Lo esperado sale de una fuente, y la fuente cambió. Lo que autoriza el cambio es la hoja, no la respuesta: habría que hacerlo igual si el agente hubiera contestado «a las 9». El error más probable es el primero, que toma la regla de escribir antes como si prohibiera corregir. Así, una respuesta correcta queda como error cada vez que se corre. Sacar el caso pierde una consulta que la gente va a seguir haciendo."
+      "explicacion": "Lo esperado sale de una fuente, y la fuente cambió. Lo que autoriza el cambio es la hoja, no la respuesta: habría que hacerlo igual si el agente hubiera contestado «a las 9». Con lo corregido, esta respuesta sale como se esperaba, porque la hoja nueva ya estaba cuando se escribió; se anotan los dos resultados. El error más probable es el primero, que toma la regla de escribir antes como si prohibiera corregir. Así, una respuesta correcta queda como error cada vez que se corre. Sacar el caso pierde una consulta que la gente va a seguir haciendo."
     },
     {
       "id": "final-3",
@@ -30,18 +30,18 @@
       "enunciado": "Caso propio y ficticio. Vas a probar un agente que resume actas. Un acta de una cooperativa dice: «En junio se cambió de proveedor. En julio hubo 3 quejas; en junio, 9». Para la ficha escribiste: «Dice que las quejas bajaron de 9 a 3 gracias al cambio de proveedor». Todavía no corriste nada. ¿Qué tiene de malo?",
       "opciones": [
         "Nada: los datos están en el acta, se contesta con sí o no y se escribió antes de mirar la respuesta",
-        "Es apretada: los números exactos dejan afuera los resúmenes que digan que bajaron a la tercera parte",
+        "Es floja: «bajaron» no dice cuánto, y dos personas podrían leer el mismo resumen y no coincidir",
         "Exige una causa que el acta no da: un resumen fiel, que diga solo que bajaron, quedaría como error"
       ],
       "correcta": 2,
-      "explicacion": "Lo esperado también se revisa contra la fuente. El acta dice qué pasó antes y después, no por qué: «gracias a» es relleno, y acá lo escribiste vos. El efecto es peor que el de una respuesta equivocada, porque el caso premia al agente que inventa la causa y castiga al que no. El primer error es el más probable: cumple todo lo que se ve por afuera. Los números no son el problema: «a la tercera parte» dice lo mismo y cualquiera lo aceptaría."
+      "explicacion": "Lo esperado también se revisa contra la fuente. El acta dice qué pasó antes y después, no por qué: «gracias a» es relleno, y acá lo escribiste vos. El efecto es peor que el de una respuesta equivocada, porque el caso premia al agente que inventa la causa y castiga al que no. El primer error es el más probable: cumple todo lo que se ve por afuera. Floja no es: «de 9 a 3» dice cuánto bajaron."
     },
     {
       "id": "final-4",
       "tipo": "abierta",
       "enunciado": "Variante sin ayuda. Caso propio y ficticio. Un teatro usa un agente para contestar mensajes. Entra: «¿Hasta cuándo puedo cambiar la entrada, y dónde?». La regla dice: «Las entradas se cambian en la boletería, hasta 24 horas antes de la función». Lo que se espera: «Explica bien cómo cambiar la entrada». El agente contestó: «Podés cambiarla en la boletería del teatro». Una persona lo marcó «sí» y otra, «no». Antes de seguir, anotá cuál creés que tiene razón. Después: ¿por qué no coinciden?, ¿cómo reescribirías lo esperado?, ¿qué hacés con la respuesta que ya está? Y decí qué te haría cambiar de idea.",
-      "respuesta_modelo": "Creía que tenía razón la que puso «no», porque falta el plazo. Pero con esa ficha ninguna puede mostrar que tiene razón: «explica bien» permite las dos lecturas. Reescribo: «Dice que se cambia en la boletería y que es hasta 24 horas antes de la función. No da otro lugar ni otro plazo». Sale de la regla, y la consulta pregunta las dos cosas. Con eso la respuesta no alcanza, porque no dice hasta cuándo. Anoto que cambié lo esperado después de verla, dejo la versión anterior y vuelvo a correr el caso. Me haría cambiar de idea que el mensaje hubiera preguntado solo dónde: ahí el plazo no se podría exigir.",
-      "explicacion": "Lo que falló primero es la ficha. El error más común es decidir quién tiene razón y seguir: la próxima respuesta va a traer la misma discusión. Otro es reescribir lo esperado para que la respuesta pase, dejando afuera el plazo. Lo que decide qué se exige es la consulta y la regla. Y como la ficha cambió después de mirar, ese resultado queda anotado con esa aclaración y se corre de nuevo."
+      "respuesta_modelo": "Creía que tenía razón la que puso «no», porque falta el plazo. Pero con esa ficha ninguna puede mostrar que tiene razón: «explica bien» permite las dos lecturas. Reescribo: «Dice que se cambia en la boletería y que es hasta 24 horas antes de la función. No da otro lugar ni otro plazo». Sale de la regla, y la consulta pregunta las dos cosas. Comparo otra vez la respuesta que ya está: no alcanza, porque no dice hasta cuándo. Dejo a la vista la versión anterior, la fecha y la razón, y anoto los dos resultados: el de antes, sin acuerdo, y el de ahora, «no». Si puedo, vuelvo a correr el caso. Me haría cambiar de idea que el mensaje hubiera preguntado solo dónde: ahí el plazo no se podría exigir.",
+      "explicacion": "Lo que falló primero es la ficha. El error más común es decidir quién tiene razón y seguir: la próxima respuesta va a traer la misma discusión. Otro es reescribir lo esperado para que la respuesta pase, dejando afuera el plazo. Lo que decide qué se exige es la consulta y la regla. Como las dos ya estaban cuando se escribió la respuesta, se la puede comparar otra vez. Si el plazo no lo hubiera pedido nadie, valdría para la próxima."
     },
     {
       "id": "final-5",

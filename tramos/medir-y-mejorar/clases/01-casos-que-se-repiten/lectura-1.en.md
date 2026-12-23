@@ -1,5 +1,5 @@
 ---
-original: 33d2fb3ac00a
+original: d8a8be3b15c1
 ---
 # A case is kept
 
@@ -44,7 +44,7 @@ Each case goes on a card with four parts:
 3. **Where it comes from.** The rule, the document or the sum that supports it.
 4. **What came out.** It stays empty. You fill it in after running the case, with the date.
 
-**Running** a case is giving the agent what goes in and keeping what it answers.
+**Running** a case is giving what goes in to whoever does the task, here an agent, and keeping what they answer.
 
 The two queries, on their cards:
 

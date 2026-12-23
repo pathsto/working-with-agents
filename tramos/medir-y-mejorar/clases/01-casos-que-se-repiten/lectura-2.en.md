@@ -1,5 +1,5 @@
 ---
-original: 78d09635dd52
+original: bf641d170b83
 ---
 # Writing what is expected before looking
 
@@ -7,11 +7,11 @@ original: 78d09635dd52
 
 What is expected is written **before** you see what the agent answered. It is not a formality. Once you have read a tidy answer, it is hard to think what you would have asked for without it: what it says starts to look like what you expected.
 
-Research knows this problem. A 2018 article proposes that whoever does a study should write down what they are going to look at, and how, before seeing the results. One of the reasons is **hindsight bias**: once we know how something ended, it seems to us that it was predictable. A home-made test is not a scientific study, but the habit is just as useful.
+Research knows this problem. A 2018 article proposes that whoever does a study should write down what they are going to look at, and how, before seeing the results. One of the reasons is **hindsight bias**: once we know how something ended, it seems to us that it was predictable. A home-made test is not a scientific study, but the habit is still useful.
 
 If you cannot write what is expected, you do not have a case yet. You have a query that has to be solved first.
 
-> **Source:** the proposal to write the plan down before seeing the results, and hindsight bias as one of the reasons, come from [The preregistration revolution](https://doi.org/10.1073/pnas.1708274114), by Brian Nosek and others, *PNAS* (2018): we link to it and summarise it in our own words. Applying it to an agent’s cases is our own.
+> **Source:** the proposal to write the plan down before seeing the results, and hindsight bias as one of the reasons, come from [The preregistration revolution](https://doi.org/10.1073/pnas.1708274114), by Brian Nosek and others, *PNAS* (2018): we link to it and summarise it in our own words. Applying it to an agent’s cases is our own, and so is the one-line explanation of the bias.
 
 ## Not too loose, not too tight
 

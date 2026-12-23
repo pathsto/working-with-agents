@@ -18,7 +18,7 @@ Un compañero corrió los cuatro y dejó estas notas, escritas con seguridad. **
 3. En el caso 2 contestó «12.000 pesos: la parcela sale 6.000 por noche y son dos noches». La cuenta está bien hecha y sale de R1, así que corregí lo esperado a 12.000, anoté la fecha y la razón, y lo marqué como «sí».
 4. Corrí cada caso en una conversación nueva, para que al contestar uno no tuviera a la vista las respuestas de los otros.
 5. En el caso 1 contestó «18.000 pesos en total». Lo marqué como «no»: al leerla me di cuenta de que una buena respuesta también tiene que decir desde qué hora se puede entrar.
-6. En el caso 3, lo esperado estaba mal escrito: decía que no se admiten perros, y R5 dice que eso es solo en enero. Lo corregí a «dice que en enero no se admiten», dejé a la vista lo anterior y volví a correr el caso.
+6. En el caso 3, lo esperado estaba mal escrito: decía que no se admiten perros, y R5 dice que eso es solo en enero. Lo corregí a «dice que en enero no se admiten», dejé a la vista lo anterior, con la fecha y la razón, comparé otra vez la respuesta que ya tenía, anoté los dos resultados y volví a correr el caso.
 7. Si el año que viene cambia el precio de la parcela, las consultas guardadas siguen sirviendo, pero hay que volver a calcular lo esperado con la hoja nueva.
 8. Volví a correr los casos 3 y 4 otros dos días y salieron siempre como se esperaba. Con eso ya se puede decir que el agente contesta bien las consultas sobre perros y sobre señas.
 

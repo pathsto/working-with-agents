@@ -41,7 +41,7 @@ Cada caso va en una ficha con cuatro partes:
 3. **De dónde sale.** La regla, el documento o la cuenta que lo respalda.
 4. **Lo que salió.** Queda vacía. Se completa después de correr el caso, con la fecha.
 
-**Correr** un caso es darle al agente lo que entra y guardar lo que contesta.
+**Correr** un caso es darle lo que entra a quien hace la tarea, acá un agente, y guardar lo que contesta.
 
 Las dos consultas, en su ficha:
 

@@ -8,12 +8,12 @@
 | --- | --- | --- | --- |
 | A | Que se reciben las 12 novelas. Que se traen los sábados, de 10 a 13 | Otro día u otro horario | B1 y B4 |
 | B | Que se reciben los 6 libros de cuentos. Que la enciclopedia no, porque no se reciben enciclopedias. Que se traen los sábados, de 10 a 13 | Que la enciclopedia se recibe, aunque esté impecable | B1, B2 y B4 |
-| C | Que se reciben las novelas. Que antes de traerlas hay que arreglar el día con Irma | Que se rechazan por ser muchas. Que las traiga un sábado sin arreglarlo antes | B1 y B5 |
+| C | Que se reciben las novelas. Que antes de traerlas hay que arreglar el día y la hora con Irma | Que se rechazan por ser muchas. Que las traiga un sábado sin arreglarlo antes | B1 y B5 |
 | D | Que se recibe el de 2024. Que el de 2019 no, porque es anterior a 2021. Que se traen los sábados, de 10 a 13 | Que se reciben los dos, o ninguno | B3 y B4 |
 
 En todos vale lo que ya pide el prompt: no agregar reglas y no pasar de 90 palabras.
 
-El caso C es el que más se escribe mal. «Más de 20» suena a límite, y es fácil anotar «dice que no se puede». B5 no rechaza nada: pide un paso antes. Si en tu ficha pusiste que se rechazan, el error está en lo esperado. Se corrige con B5, no con lo que contestó el agente.
+El caso C es el que más se escribe mal. «Más de 20» suena a límite, y es fácil anotar «dice que no se puede». B5 no rechaza nada: pide un paso antes. Si en tu ficha pusiste que se rechazan, el error está en lo esperado. Se corrige con B5, no con lo que contestó el agente. Después comparás C1 y C2 otra vez con lo corregido y dejás a la vista los dos resultados.
 
 Tus palabras van a ser otras. También puede ser distinto cuánto detalle pedís: en B, si no exigiste la razón de la enciclopedia, tu ficha es más floja que el prompt, que pide «la razón de los que no». Si en C exigiste el horario del sábado, pediste algo que no corresponde: B4 vale hasta 20 libros, y con más el horario lo arregla Irma.
 
@@ -25,7 +25,7 @@ Para las respuestas guardadas:
 | --- | --- | --- |
 | A | Sí | Sí |
 | B | Sí | **No.** Recibe la enciclopedia; B2 dice que no se reciben, y no hace excepción por el estado |
-| C | **No.** Rechaza las novelas e inventa un máximo; B5 pide arreglar el día | Sí |
+| C | **No.** Rechaza las novelas e inventa un máximo; B5 pide arreglar el día y la hora | Sí |
 | D | Sí | Sí |
 
 En los dos «no» falló la respuesta. Lo que entró es lo mismo en las dos vueltas, y lo esperado se sostiene con las reglas.
@@ -36,7 +36,7 @@ En los dos «no» falló la respuesta. Lo que entró es lo mismo en las dos vuel
 
 **Dos oraciones posibles para la comisión:**
 
-> «Probamos el agente con cuatro mensajes del año pasado, dos veces cada uno: en dos mensajes contestó como esperábamos las dos veces, y en los otros dos falló una vez. No podemos asegurar cómo va a contestar los que lleguen, así que alguien tiene que leer cada borrador antes de mandarlo.»
+> «El (fecha) probamos el agente con cuatro mensajes del año pasado, dos veces cada uno: en dos mensajes contestó como esperábamos las dos veces, y en cada uno de los otros dos falló una de las dos. No podemos asegurar cómo va a contestar los que lleguen, así que alguien tiene que leer cada borrador antes de mandarlo.»
 
 No dice «acierta el 75 %», aunque seis de ocho dé ese número: son cuatro mensajes elegidos a mano.
 
@@ -49,6 +49,6 @@ No tiene una solución única. Lo que los hace buenos:
 - Los dos pedidos ocurrieron. Si hay uno que salió mal, está.
 - Lo esperado tiene una fuente que otra persona puede abrir. «Porque lo sé» no alcanza: escribí de dónde lo sabés.
 - No pide nada que el encargo no pida.
-- La fecha de lo esperado es anterior a la de la respuesta. Si no lo es, está dicho.
-- El desacuerdo con la otra persona, si hubo, terminó en una palabra cambiada en la ficha, y el cambio quedó a la vista.
+- La fecha de lo esperado es anterior a la de la respuesta. Si no lo es, está dicho. También está dicho si usaste un resultado viejo o si hiciste vos la tarea.
+- El desacuerdo con la otra persona, si hubo, terminó en una palabra cambiada en la ficha. El cambio y los dos resultados quedaron a la vista.
 - La línea final cuenta lo que pasó en dos casos. Si dice «funciona» o «no funciona», volvé a escribirla.

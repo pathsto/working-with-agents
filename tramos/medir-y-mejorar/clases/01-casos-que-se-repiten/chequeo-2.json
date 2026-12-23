@@ -22,7 +22,7 @@
         "Que la ficha pide algo que el prompt no pidió, y hay que corregir una de las dos"
       ],
       "correcta": 2,
-      "explicacion": "El agente hizo lo que se le pidió. Si la duración importa, va en el prompt y en la ficha; si no importa, sale de la ficha. En los dos casos se anota el cambio y se vuelve a correr. El error más probable es el primero: escribir lo esperado antes es necesario, pero no lo vuelve correcto. La segunda acierta con la respuesta y deja la ficha rota: la próxima corrida va a dar el mismo «no» sin razón."
+      "explicacion": "El agente hizo lo que se le pidió. Si la duración importa, va en el prompt y en la ficha, y se corre de nuevo. Si no importa, sale de la ficha y se compara otra vez la respuesta que ya tenés. En los dos casos el cambio queda anotado. El error más probable es el primero: escribir lo esperado antes es necesario, pero no lo vuelve correcto. La segunda acierta con la respuesta y deja la ficha rota: la próxima corrida va a dar el mismo «no» sin razón."
     },
     {
       "id": "c2-3",

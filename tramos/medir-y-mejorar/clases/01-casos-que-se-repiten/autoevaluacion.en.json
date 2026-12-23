@@ -1,5 +1,5 @@
 {
-  "original": "ef0a2f325210",
+  "original": "dd038bc7a3ae",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A neighbourhood radio station wants to test an agent that writes up listeners’ notices neatly. It has to choose which cases to use. Which ones are worth keeping?",
@@ -14,24 +14,24 @@
       "enunciado": "Fictional case. A year ago a club kept this case: “What time does the pool open?”. What is expected: “It says it opens at 9:00”. It comes from the timetable sheet. This year the sheet changed: it opens at 10:00. You run the case with the new sheet and the agent answers “at 10:00”. What do you do?",
       "opciones": [
         "I mark it “no”: what is expected was written beforehand, and is not changed after seeing the answer",
-        "I change what is expected to 10:00 because the new sheet says so, note it and run the case again",
+        "I change what is expected to 10:00 because the new sheet says so, note it and compare again",
         "I remove the case: if what is expected can change from year to year, it is no use for repeating the test"
       ],
-      "explicacion": "What is expected comes from a source, and the source changed. What authorises the change is the sheet, not the answer: it would have to be made just the same if the agent had answered “at 9:00”. The most likely mistake is the first one, which takes the rule of writing beforehand as if it forbade correcting. That way, a correct answer stays as a mistake every time it is run. Removing the case loses a query that people will keep asking."
+      "explicacion": "What is expected comes from a source, and the source changed. What authorises the change is the sheet, not the answer: it would have to be made just the same if the agent had answered “at 9:00”. With the corrected version, this answer comes out as expected, because the new sheet was already there when it was written; both results are noted. The most likely mistake is the first one, which takes the rule of writing beforehand as if it forbade correcting. That way, a correct answer stays as a mistake every time it is run. Removing the case loses a query that people will keep asking."
     },
     "final-3": {
       "enunciado": "Fictional case. You are going to test an agent that summarises minutes. A cooperative’s minutes say: “In June the supplier was changed. In July there were 3 complaints; in June, 9”. For the card you wrote: “It says complaints fell from 9 to 3 thanks to the change of supplier”. You have not run anything yet. What is wrong with it?",
       "opciones": [
         "Nothing: the data is in the minutes, it is answered yes or no and it was written before looking at the answer",
-        "It is tight: the exact numbers leave out summaries that say they fell to a third",
+        "It is loose: “fell” does not say by how much, and two people could read the same summary and not agree",
         "It demands a cause the minutes do not give: a faithful summary, saying only that they fell, would count as a mistake"
       ],
-      "explicacion": "What is expected is also checked against the source. The minutes say what happened before and after, not why: “thanks to” is filler, and here you were the one who wrote it. The effect is worse than that of a wrong answer, because the case rewards the agent that makes up the cause and punishes the one that does not. The first mistake is the most likely: it meets everything that can be seen from the outside. The numbers are not the problem: “to a third” says the same and anyone would accept it."
+      "explicacion": "What is expected is also checked against the source. The minutes say what happened before and after, not why: “thanks to” is filler, and here you were the one who wrote it. The effect is worse than that of a wrong answer, because the case rewards the agent that makes up the cause and punishes the one that does not. The first mistake is the most likely: it meets everything that can be seen from the outside. It is not loose: “from 9 to 3” says how much they fell."
     },
     "final-4": {
       "enunciado": "Variant without help. Fictional case. A theatre uses an agent to answer messages. What goes in: “How close to the performance can I change my ticket, and where?”. The rule says: “Tickets are changed at the box office, up to 24 hours before the performance”. What is expected: “It explains well how to change the ticket”. The agent answered: “You can change it at the theatre box office”. One person marked it “yes” and another “no”. Before going on, note which one you think is right. Then: why do they not agree?, how would you rewrite what is expected?, what do you do with the answer you already have? And say what would make you change your mind.",
-      "respuesta_modelo": "I thought the one who put “no” was right, because the time limit is missing. But with that card neither can show they are right: “explains well” allows both readings. I rewrite it: “It says tickets are changed at the box office and that it is up to 24 hours before the performance. It gives no other place or time limit”. It comes from the rule, and the query asks for both things. With that, the answer is not enough, because it does not give the time limit. I note that I changed what is expected after seeing it, leave the earlier version and run the case again. What would make me change my mind is if the message had asked only where: then the time limit could not be demanded.",
-      "explicacion": "What failed first is the card. The most common mistake is deciding who is right and moving on: the next answer will bring the same argument. Another is rewriting what is expected so that the answer passes, leaving out the time limit. What decides what is demanded is the query and the rule. And as the card changed after looking, that result is kept with that note and the case is run again."
+      "respuesta_modelo": "I thought the one who put “no” was right, because the time limit is missing. But with that card neither can show they are right: “explains well” allows both readings. I rewrite it: “It says tickets are changed at the box office and that it is up to 24 hours before the performance. It gives no other place or time limit”. It comes from the rule, and the query asks for both things. I compare the answer I already have again: it is not enough, because it does not give the time limit. I leave visible the earlier version, the date and the reason, and note both results: the earlier one, with no agreement, and the new one, “no”. If I can, I run the case again. What would make me change my mind is if the message had asked only where: then the time limit could not be demanded.",
+      "explicacion": "What failed first is the card. The most common mistake is deciding who is right and moving on: the next answer will bring the same argument. Another is rewriting what is expected so that the answer passes, leaving out the time limit. What decides what is demanded is the query and the rule. As both were already there when the answer was written, it can be compared again. If nobody had asked for the time limit, it would count for next time."
     },
     "final-5": {
       "enunciado": "Fictional case. A sewing workshop tested an agent with eight cases. In the first round, six came out as expected. In the second, with everything the same, six again. A partner suggests noting “stable: 6 out of 8”. What do you do before accepting it?",

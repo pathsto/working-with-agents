@@ -5,7 +5,8 @@
   "estado": "borrador",
   "saber_antes": [
     "Del tramo Pedir trabajo claro: escribir condiciones de terminado que se contestan con sí o no mirando el resultado y su fuente.",
-    "Del tramo Revisar y verificar: distinguir lo que una fuente dice de lo que alguien le agrega, y contrastar una respuesta con su fuente."
+    "Del tramo Revisar y verificar: distinguir lo que una fuente dice de lo que alguien le agrega, y contrastar una respuesta con su fuente.",
+    "Del tramo Herramientas y permisos: dar un permiso solo si un paso de la tarea lo usa."
   ],
   "entender": [
     "Qué es una evaluación (en inglés, eval): un conjunto de casos que se repiten, cada uno con su resultado esperado.",
@@ -24,7 +25,8 @@
   ],
   "requiere": [
     "pedir-trabajo-claro/03",
-    "revisar-y-verificar/01"
+    "revisar-y-verificar/01",
+    "herramientas-y-permisos/01"
   ],
   "minutos": 200,
   "bibliografia": [
@@ -46,12 +48,12 @@
     {
       "ref": "tau-bench",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale cuánto bajó el resultado cuando la misma tarea tenía que salir bien ocho veces. Son agentes de 2024 en tareas simuladas: tomá la idea, no la cifra. Alcanza con el resumen."
+      "para_que": "En inglés, solo en ese idioma. De acá sale cuánto bajó el resultado cuando la misma tarea tenía que salir bien ocho veces. Son agentes de 2024 en tareas simuladas: tomá la idea, no la cifra. El resumen da menos del 50 % en un intento porque junta dos rubros; la cifra de comercio está en la introducción y en la tabla 2."
     },
     {
       "ref": "evalgen-criterios",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale que las personas cambian sus criterios mientras califican. Participaron nueve personas. Leé el resumen y la sección 7.3.1."
+      "para_que": "En inglés, solo en ese idioma. De acá sale que los participantes cambiaron sus criterios mientras calificaban. Fueron nueve profesionales con experiencia en programación. Leé el resumen y la sección 7.3.1."
     }
   ],
   "decision": {
@@ -117,8 +119,15 @@
       "tipo": "practica",
       "archivo": "practica.md",
       "entrega": true,
+      "titulo": "Lo esperado, antes de mirar (25 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
       "solucion": "solucion-practica.md",
-      "titulo": "Tus primeros casos (80 min)"
+      "titulo": "Correr y comparar (55 min)"
     },
     {
       "id": "error",

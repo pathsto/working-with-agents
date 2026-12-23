@@ -1,5 +1,5 @@
 {
-  "original": "9991dc3709da",
+  "original": "057b75d42d6f",
   "preguntas": {
     "c2-1": {
       "enunciado": "Go back to case 3 of the campsite: “We are coming in January with a very small dog. Can it come in?”. R5 says: “Dogs are welcome, on a lead. In January dogs are not allowed”. What do you put in what is expected?",
@@ -17,7 +17,7 @@
         "That the answer is right, and there is no need to touch or note anything on the card",
         "That the card asks for something the prompt did not, and one of the two must be corrected"
       ],
-      "explicacion": "The agent did what it was asked. If the length matters, it goes in the prompt and on the card; if it does not matter, it comes off the card. Either way, the change is noted and the case is run again. The most likely mistake is the first one: writing what is expected beforehand is necessary, but it does not make it correct. The second gets the answer right and leaves the card broken: the next run will give the same “no” for no reason."
+      "explicacion": "The agent did what it was asked. If the length matters, it goes in the prompt and on the card, and the case is run again. If it does not matter, it comes off the card and you compare the answer you already have again. Either way, the change is noted. The most likely mistake is the first one: writing what is expected beforehand is necessary, but it does not make it correct. The second gets the answer right and leaves the card broken: the next run will give the same “no” for no reason."
     },
     "c2-3": {
       "enunciado": "At the campsite, you were going to write the card for this query: “We are 6 adults and a one-year-old baby, one night. How much is it?”. But you opened the agent’s answer by accident. It says: “8,000 pesos”. The rules: 6,000 per night for up to 4 people; from the fifth on, 1,000 more per person and per night, with a maximum of 6; children under 6 do not pay and do not count. What do you do so that the case is still useful, and what do you put in what is expected?",

@@ -1,5 +1,5 @@
 ---
-original: e589960a9f9c
+original: 757d831420ed
 ---
 # Someone else’s test notebook
 
@@ -21,7 +21,7 @@ A colleague ran all four and left these notes, written with confidence. **Three 
 3. In case 2 it answered “12,000 pesos: the pitch is 6,000 per night and it is two nights”. The sum is done correctly and comes from R1, so I corrected what is expected to 12,000, noted the date and the reason, and marked it “yes”.
 4. I ran each case in a new conversation, so that when answering one it could not see the answers to the others.
 5. In case 1 it answered “18,000 pesos in total”. I marked it “no”: on reading it I realised that a good answer also has to say from what time they can arrive.
-6. In case 3, what is expected was badly written: it said dogs are not allowed, and R5 says that is only in January. I corrected it to “it says that in January they are not allowed”, left the earlier version visible and ran the case again.
+6. In case 3, what is expected was badly written: it said dogs are not allowed, and R5 says that is only in January. I corrected it to “it says that in January they are not allowed”, left the earlier version visible, with the date and the reason, compared the answer I already had again, noted both results and ran the case again.
 7. If the price of the pitch changes next year, the queries we kept are still useful, but what is expected has to be worked out again with the new sheet.
 8. I ran cases 3 and 4 again on two other days and they always came out as expected. With that we can now say that the agent answers queries about dogs and about deposits well.
 

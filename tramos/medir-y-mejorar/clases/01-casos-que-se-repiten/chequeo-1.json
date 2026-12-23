@@ -10,7 +10,7 @@
         "Junto varias consultas viejas, anoto qué habría que contestar en cada una y lo pruebo"
       ],
       "correcta": 2,
-      "explicacion": "Ayer viste una respuesta a una consulta. Para saber algo de las demás hay que probar con otras, y para saber si están bien hay que tener escrito qué se espera. El error más probable es el primero: que dos consultas nos parezcan similares no dice que el agente las resuelva igual. Repetir la misma muestra algo, si esa consulta vuelve a salir bien, pero sigue sin decir nada de las otras. Y probar con varias tampoco da una garantía: te muestra errores antes de que los vea un cliente."
+      "explicacion": "Ayer viste una respuesta a una consulta. Para saber algo de las demás hay que probar con otras, y para saber si están bien hay que tener escrito qué se espera. El error más probable es el primero: que dos consultas nos parezcan similares no dice que el agente las resuelva igual. Repetir la misma muestra algo, si esa consulta vuelve a salir bien, pero sigue sin decir nada de las otras. Y probar con varias tampoco da una garantía: puede mostrarte errores antes de que los vea un cliente."
     },
     {
       "id": "c1-2",
