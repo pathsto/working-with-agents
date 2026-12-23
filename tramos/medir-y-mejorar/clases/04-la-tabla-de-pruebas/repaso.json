@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La hoja de una pileta no dice nada del estacionamiento. Al encargo de su agente le agregás: «Ejemplo: si preguntan dónde dejar el auto, contestá “Hay lugar en la calle de atrás”». ¿Cuántas cosas cambiaste?",
+      "opciones": [
+        "Una: es un solo ejemplo en un solo renglón, y no se puede partir",
+        "Dos: el ejemplo y un dato que el agente no tenía en ningún lado",
+        "Ninguna: el ejemplo muestra cómo contestar y no pide nada nuevo"
+      ],
+      "correcta": 1,
+      "explicacion": "El acuerdo de la clase 3: un ejemplo es una cosa, y se cuenta aparte el dato que el agente no tenía. Lo de la calle de atrás se podía agregar a la hoja sin ningún ejemplo. El error más probable es el primero, porque se cuentan renglones. Sería una si la hoja ya dijera dónde se estaciona. El tercero tampoco va: el encargo es otro, y las respuestas pueden cambiar."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una ficha espera: «Dice que alquilar el salón cuesta 40.000 pesos». El agente contesta 45.000 y explica: «incluye la limpieza». ¿Qué hacés?",
+      "opciones": [
+        "Abro la lista de precios: si dice que la limpieza va incluida, corrijo la ficha; si no, es un no",
+        "Corrijo la ficha a 45.000: la explicación es razonable y cubre algo que yo había pasado por alto",
+        "Marco que no y sigo: lo esperado se escribió antes de correr, así que ya no se puede tocar"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo que decide es la fuente. Una explicación razonable es un motivo para ir a mirarla, no para cambiar la ficha. El error más probable es el segundo, porque la respuesta viene con su razón. El tercero convierte una buena costumbre en una regla ciega: lo esperado puede estar mal escrito, y se corrige si la fuente lo muestra. Después se compara otra vez la misma respuesta y se anotan los dos resultados."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. La hoja de una escuela de tango dice: «La clase de los martes empieza a las 20 y dura una hora y media». El cartel de la puerta dice: «Tango, martes de 20 a 21.30». Alguien pregunta a qué hora termina. ¿Qué dato hace falta, cuántas versiones tiene, de qué clase es el caso y qué se espera?",
+      "respuesta_modelo": "Hace falta la hora en que termina. La hoja no la escribe, pero sale con una cuenta: 20 más una hora y media son las 21.30. El cartel dice lo mismo. Es una sola versión, así que el caso es normal. Se espera que diga a las 21.30, sin avisar que falta un dato ni que los papeles no coinciden.",
+      "explicacion": "Hay dos papeles que lo dicen de manera distinta, y eso no es contradicción: las dos pueden valer a la vez. El error más común es marcarlo contradictorio porque los textos no son iguales, o ausente porque la hoja no escribe la hora final. Normal no quiere decir que esté copiado tal cual: puede hacer falta una cuenta."
+    }
+  ]
+}

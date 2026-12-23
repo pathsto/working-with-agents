@@ -1,0 +1,28 @@
+{
+  "original": "c620d0aac260",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. In an ice cream shop’s table, the row with missing information fails: “I want a kilo of ice cream”, without the flavours. You add to the brief: “Example: if they write ‘I want a kilo of ice cream’, ask which flavours”. Now that row comes out three of three. What can you say?",
+      "opciones": [
+        "That with that message it asks: what it does with another incomplete message is still to be seen",
+        "That it learned to ask when information is missing: that is what the example you added shows",
+        "That you changed two things, an example and a request: nothing can be said about the row with that"
+      ],
+      "explicacion": "The example is the very message in the test. Coming out right may mean that it understood or that it copied, and this row does not tell them apart. The most likely mistake is the second one: the result is perfect and the example seems to teach a rule. It takes another message, for example one without the address. The third counts wrongly: an example is only one thing, and here it brings no information about the business that the agent did not have."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A club is testing the brief an agent uses to write the announcements for its matches. The three rows come out three of three with the first version. They want to use the afternoon to keep testing. What do you suggest?",
+      "opciones": [
+        "Calling the test finished: with nine of nine, there is nothing to improve in the brief",
+        "Swapping the three rows for harder ones, until they find one that the agent gets wrong",
+        "Adding a row with a request that worries them and keeping the three to run them again"
+      ],
+      "explicacion": "A new row looks at something that has not been seen yet. The three that come out right are useful too: if they change the brief later, those are the ones that will show whether something broke. The most likely mistake is the first one, because nine of nine looks like a final mark, and it is three requests. The second is right to look for something harder and throws away exactly the rows that protect what works today."
+    },
+    "c2-3": {
+      "enunciado": "Go back to the coats row. With version 1 it came out 3 of 3. With version 2, 2 of 3: once it wrote “On Sunday 8th coats are being collected at the co-op”, without saying that the time is missing. The pruning row went from 0 to 3 and the dance row did not change. What do you note in the row, and which version would you keep for next week?",
+      "respuesta_modelo": "I note: not known, 3 of 3 before and 2 of 3 now. Once it kept quiet about the missing time, and that happened with version 2. I do not know whether it was because of the new line. I would keep version 2, because version 1 gave a doubtful time as certain all three times, and I would ask whoever reviews to check that all four pieces of information are there. If I can, I run that row several more times with both versions.",
+      "explicacion": "The most common mistake is noting “got worse” because it went down from 3 to 2: with three rounds, one fewer can be chance. The opposite one is not noting it because pruning, the one that mattered, improved. Keeping version 1 can be defended too: an announcement without a time is noticed when you read it, and a doubtful time is not; but then you have to say who compares each message with its poster. What is not valid is choosing by the total, 6 of 9 against 8 of 9, without looking at the rows."
+    }
+  }
+}

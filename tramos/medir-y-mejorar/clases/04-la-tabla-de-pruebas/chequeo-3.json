@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En la tabla de una inmobiliaria, la fila del dato que falta salió tres de tres. Alguien dice: «Si fallara una de cada cuatro veces, en tres vueltas lo habríamos visto». ¿Qué contestás?",
+      "opciones": [
+        "Que tiene razón: con tres aciertos seguidos, una falla tan frecuente ya queda descartada",
+        "Que no se puede saber: con tres vueltas, el resultado no dice absolutamente nada de esa fila",
+        "Que no hay que contar con eso: un agente así saca tres de tres unas cuatro de cada diez veces"
+      ],
+      "correcta": 2,
+      "explicacion": "0,75 × 0,75 × 0,75 da algo más de 0,42: verlo acertar las tres es de lo más común. El error más probable es el primero, porque «una de cada cuatro» suena a que en tres o cuatro vueltas tiene que aparecer. El segundo exagera: tres de tres sí dice algo. Un agente que no acierta nunca en esa fila no podría dar ese resultado."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una escuela probó el encargo con el que un agente resume las notas de las familias. Corrió tres notas, tres veces cada una, el 4 de mayo, y salieron todas como se esperaba. ¿Qué línea va al pie de la tabla?",
+      "opciones": [
+        "«El 4 de mayo, con estas tres notas, salió como se esperaba. De otras notas no sabemos: alguien lee cada resumen»",
+        "«El 4 de mayo acertó el 100 % de las notas. Puede fallar alguna vez, así que conviene mirar los resúmenes cada tanto»",
+        "«El 4 de mayo se comprobó que el encargo funciona con notas completas, incompletas y contradictorias»"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera cuenta lo que se corrió, dice hasta dónde llega y deja escrito quién revisa. El error más probable es el segundo: suena prudente, pero convierte tres notas elegidas a mano en un porcentaje y, apoyado en eso, afloja la revisión. El tercero pasa de una nota de cada clase a todas las notas de esa clase."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "La versión 3 de la radio es la 2 más «Antes de entregar, fijate que estén los cuatro datos». Con la 2, las filas salieron 3, 2 y 3 de 3; con la 3, 3, 3 y 3. Proponen leer los avisos al aire sin que nadie los revise. ¿Cuántas cosas cambió la 3, qué anotás en cada fila, qué contestás y qué fila agregarías?",
+      "respuesta_modelo": "Cambió una: es un solo pedido y no se puede partir. En el baile y en la poda, no se ve diferencia. En los abrigos, no se sabe: la 2 ya salía bien dos de tres. Contesto que no: son tres pedidos y tres vueltas, y una falla que ocurre una de cada cuatro veces puede no haber aparecido. Se puede usar la 3, con alguien que revise cada aviso. Agregaría un pedido al que le falte el lugar, o uno en el que no coincida el día, y lo correría con las dos versiones.",
+      "explicacion": "El error más común es anotar que los abrigos mejoraron: la cuenta subió, la línea apunta justo a eso y el total es perfecto. Por eso mismo hay que mirar que la fila ya era mezclada. El otro es rechazar la versión 3 porque «no está probado que ayude»: se puede usar, no hay nada en su contra. Lo que no se sostiene es sacar la revisión. La fila que agregues puede ser otra, si mira un error que las tres no miran."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "original": "d23828d72344",
+  "titulo": "The test table",
+  "objetivos": [
+    "Check a test table before using it, with one bad answer and one good one per row",
+    "Correct someone else’s table and show how the decision changes with the same answers",
+    "Put together three tests on a brief and make a second attempt that changes only one thing",
+    "Write a conclusion that says what was run, what was seen, what is not known and what is decided"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: making a case card, writing what is expected before looking and correcting it from the source, not from the answer.",
+    "From class 2: telling apart a normal case, one with missing information and a contradictory one, and saying what is expected in each.",
+    "From class 3: changing only one thing at a time, counting it with the split test and reading each row before and after."
+  ],
+  "entender": [
+    "Why the table has to be tested before it is used to judge an agent.",
+    "Why the same answers can lead to the opposite decision if what is expected is loose or was moved.",
+    "Why three rows that always come out right do not prove that the brief always works."
+  ],
+  "construir": {
+    "que": "A table of three tests on a brief of yours or on a prepared one, with what is expected and what was observed, a second attempt with a variant that changes only one thing and a conclusion that says what is not known.",
+    "comprobar": "Write what is expected before running each test or opening the saved output. In each row, make up a bad answer that sounds good and a good one put another way: the row has to stop the first and let the second through. Show both versions to someone else and ask them to count what changed. If you changed what is expected so that it matches what was observed, or if the variant changes two things and you do not know which one made the difference, the test measures nothing."
+  },
+  "bibliografia": {
+    "anthropic-evals": {
+      "para_que": "In English, only available in that language. The idea of checking a test with an answer known to be good, that of suspecting the test when it never comes out and the sum with three attempts come from here. Read steps 2 and 3 and the part on pass^k."
+    },
+    "o3-evals": {
+      "para_que": "In English, only available in that language. How to take the same thing to a tool: turning failures into tests that are repeated and running each case before and after a change. The part called Build a repeatable evaluation is enough; the rest assumes you program."
+    },
+    "fair-tests": {
+      "para_que": "In English, only available in that language. The same way of comparing outside agents, with a cookie recipe. Look for the part on how not to fool yourself when judging the results."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The radio station’s announcements (8 min)",
+      "texto": "Fictional case. A community radio station reads out neighbourhood announcements. People send a message and a photo of their poster, and an AI agent writes the announcement with what it is, what day, at what time and where. Yesterday you tested it with one request and it came out right. Tomorrow they want to start using it, and you have time for three more tests. On paper, write what the three requests you would choose would be like, what you would note before running them and what you would tell the people at the station if all three come out right. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review: the pool, the hall and the tango (6 min)"
+    },
+    "lectura": {
+      "titulo": "Three rows that can fail (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The diary, the ice cream shop and the film (7 min)"
+    },
+    "lectura-2": {
+      "titulo": "The first attempt and the only thing that changes (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The example, the club and the coats (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "How far a table goes (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Three of three and version 3 (7 min)"
+    },
+    "practica": {
+      "titulo": "Someone else’s table (50 min)"
+    },
+    "practica-2": {
+      "titulo": "Your table, before running it (30 min)"
+    },
+    "practica-3": {
+      "titulo": "The first attempt, and what you are going to change (20 min)"
+    },
+    "practica-4": {
+      "titulo": "The second attempt and the conclusion (30 min)"
+    },
+    "error": {
+      "titulo": "Bruno’s notes (20 min)",
+      "pista": "For each note, ask yourself what the number it gives is compared with. Then, whether the test it describes could have shown the opposite."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your test table (15 min)"
+    }
+  }
+}

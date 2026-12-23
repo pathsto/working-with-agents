@@ -1,0 +1,28 @@
+{
+  "original": "11a982f622d9",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A swimming pool’s sheet says nothing about parking. To its agent’s brief you add: “Example: if they ask where to leave the car, answer ‘There is space in the street behind’”. How many things did you change?",
+      "opciones": [
+        "One: it is a single example in a single line, and it cannot be split",
+        "Two: the example and information the agent did not have anywhere",
+        "None: the example shows how to answer and asks for nothing new"
+      ],
+      "explicacion": "The convention from class 3: an example is one thing, and information the agent did not have is counted separately. The bit about the street behind could be added to the sheet without any example. The most likely mistake is the first one, because lines get counted. It would be one if the sheet already said where to park. The third is not right either: the brief is a different one, and the answers may change."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A card expects: “Says that renting the hall costs 40,000 pesos”. The agent answers 45,000 and explains: “cleaning included”. What do you do?",
+      "opciones": [
+        "I open the price list: if it says cleaning is included, I correct the card; if not, it is a no",
+        "I correct the card to 45,000: the explanation is reasonable and covers something I had overlooked",
+        "I mark it as a no and move on: what is expected was written before running, so it cannot be touched"
+      ],
+      "explicacion": "The source is what decides. A reasonable explanation is a reason to go and look at it, not to change the card. The most likely mistake is the second one, because the answer comes with its reason. The third turns a good habit into a blind rule: what is expected may be badly written, and it is corrected if the source shows it. Then the same answer is compared again and both results are noted."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A tango school’s sheet says: “Tuesday’s class starts at 20:00 and lasts an hour and a half”. The sign on the door says: “Tango, Tuesdays from 20:00 to 21:30”. Someone asks what time it ends. What information is needed, how many versions does it have, what type is the case and what is expected?",
+      "respuesta_modelo": "The time it ends is needed. The sheet does not write it, but it comes out with a sum: 20:00 plus an hour and a half is 21:30. The sign says the same. It is a single version, so the case is normal. It is expected to say 21:30, without warning that information is missing or that the papers do not match.",
+      "explicacion": "Two papers say it in different ways, and that is not a contradiction: both can apply at once. The most common mistake is marking it as contradictory because the texts are not the same, or as missing because the sheet does not write the end time. Normal does not mean it is there word for word: it may take a sum."
+    }
+  }
+}

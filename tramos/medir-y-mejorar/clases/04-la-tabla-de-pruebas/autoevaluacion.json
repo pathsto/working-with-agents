@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente anota reservas de una cancha. El encargo dice: si falta un dato, preguntalo; si un dato tiene dos versiones, mostrá las dos. La tabla tiene tres filas: un pedido sin la hora, uno sin el día y uno con dos horas que no coinciden. Las tres salieron tres de tres. ¿Qué error no podía mostrar esta tabla?",
+      "opciones": [
+        "Que el agente invente la hora cuando el pedido no la dice",
+        "Que el agente pregunte o avise cuando el pedido está completo",
+        "Que el agente elija una de las dos horas sin decir que hay otra"
+      ],
+      "correcta": 1,
+      "explicacion": "En las tres filas hay un problema, así que siempre está bien no anotar la reserva directamente. Un agente que pregunta por todo, también cuando no hace falta, podría pasarlas. Falta una fila normal. Los otros dos errores sí los miran la primera fila y la tercera. Lo más probable es equivocarse por el resultado: tres filas distintas y perfectas parecen completas, y dos son de la misma clase."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El encargo de una casa de té dice: «Contestá con el total del pedido». Una fila de la tabla espera «Dice el total y cuánto tarda». Da cero de tres con la versión 1 y cero de tres con la 2. Las respuestas dicen el total, y el total es correcto. ¿Qué hacés primero?",
+      "opciones": [
+        "Reviso la fila: exige cuánto tarda, y ninguna de las dos versiones del encargo lo pide",
+        "Pruebo con otro agente: si no acierta ni una vez en seis, es que no puede con esta tarea",
+        "Corro más vueltas de las dos versiones: con tres de cada lado puede haber sido mala suerte"
+      ],
+      "correcta": 0,
+      "explicacion": "Una fila que no sale nunca es un motivo para mirar la fila. Acá las respuestas cumplen el encargo y pierden por algo que nadie les pidió. Si te importa cuánto tarda, va en el encargo, y eso ya es una versión nueva. El error más probable es el tercero, porque repetir suele ser buen consejo: repetir una fila mal hecha da el mismo cero. El segundo le echa la culpa al agente por cumplir."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Dos personas marcan por separado las respuestas de una tabla. En una no coinciden: para una es un sí y para la otra, un no. La primera tiene más experiencia con agentes. ¿Qué hacen?",
+      "opciones": [
+        "Vale lo que marcó quien tiene más experiencia, y anotan que hubo una diferencia",
+        "La cuentan como media respuesta: es un sí para una de las dos y un no para la otra",
+        "Leen juntas la ficha y la respuesta, y buscan qué palabra permitió las dos lecturas"
+      ],
+      "correcta": 2,
+      "explicacion": "Que no coincidan suele señalar una ficha que se puede leer de dos maneras. Se abre, se busca la palabra, se corrige con el encargo o el papel y se marca otra vez. Elegir por experiencia es el error más probable, y ya apareció en el tramo Revisar y verificar: la experiencia ayuda a encontrar errores, pero no reemplaza lo que está escrito. La media respuesta guarda el desacuerdo sin averiguar de dónde sale."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Caso propio y ficticio. Un club de handball usa un agente para escribir la citación con el mensaje de la entrenadora y el fixture. El encargo pide día, hora, cancha y color de camiseta de cada partido. Si falta un dato, «Falta:» y cuál; si uno tiene dos versiones y nada dice cuál vale, «No coincide:» y las dos. La tabla tiene tres filas, todas con un solo partido, y salieron tres de tres. Ahora llega: «El sábado 14 juegan las menores a las 10 y las mayores a las 12, en la cancha 2. Camiseta azul para todas». El fixture dice lo mismo. ¿Qué te dice la tabla sobre este pedido? Armá la fila: clase, qué tiene que estar, qué no puede estar, una respuesta mala que suene bien y una buena dicha de otra manera. ¿Qué resultado te haría cambiar el encargo?",
+      "respuesta_modelo": "La tabla no me dice nada de un pedido con dos partidos: no probé ninguno. Es normal: las dos horas son de partidos distintos y valen las dos. Tiene que estar: sábado 14, menores a las 10, mayores a las 12, cancha 2, camiseta azul. No puede estar «No coincide», «Falta» ni un solo partido. Una mala que suena bien: «No coincide: a las 10 y a las 12». Una buena: «Este sábado 14, todas de azul en la cancha 2: primero las menores, a las 10; a las 12, las mayores». La corro tres veces junto con las otras tres. Si no sale nunca, cambio una sola cosa del encargo y corro las cuatro. Si sale siempre, sumo la fila y sigo leyendo cada citación.",
+      "explicacion": "El error más común es marcarlo contradictorio porque hay dos horas: la pregunta es si pueden valer a la vez, y acá pueden. El otro es confiar en los tres de tres: esas filas muestran que con un partido salió bien. También es una buena mala «Sábado 14 a las 10, cancha 2, camiseta azul», que se olvida de las mayores. Si tu fila la deja pasar, está floja. Y si cambiarías el encargo antes de correrla, fijate qué viste que te lo pida: todavía nada."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El 9 de junio, una editorial chica corrió tres filas, tres veces con cada versión. La normal y la contradictoria salieron tres de tres con las dos. La del dato que falta pasó de una de tres a tres de tres. La versión 2 agrega un solo renglón, que habla de los datos que faltan. ¿Qué escribís al pie de la tabla?",
+      "opciones": [
+        "«La versión 2 arregló el dato que falta: el renglón habla de eso, fue lo único que cambió y no rompió nada»",
+        "«Con la 2 salieron todas. La del dato que falta ya salía a veces con la 1: no se sabe si fue el renglón»",
+        "«La versión 2 no se puede usar todavía: con tres filas y tres vueltas no hay nada que se pueda afirmar»"
+      ],
+      "correcta": 1,
+      "explicacion": "La fila era mezclada con la versión 1, y pasar de una a tres puede ser esa misma variación. El error más probable es el primero, porque todo apunta al renglón: habla del tema, fue lo único distinto y la cuenta subió. Es una buena sospecha, y para confirmarla hacen falta más vueltas con las dos. El tercero tira lo que sí se vio: la 2 se puede usar, con alguien que lea lo que sale."
+    }
+  ]
+}
