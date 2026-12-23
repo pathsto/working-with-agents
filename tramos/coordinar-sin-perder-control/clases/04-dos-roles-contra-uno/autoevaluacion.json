@@ -27,14 +27,14 @@
     {
       "id": "final-3",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio, con números inventados. Un taller de relojes comparó tres veces, con las mismas seis pruebas, dos maneras de escribir el aviso de «listo para retirar». La que importa es que avise si falta pagar algo: con uno solo salió 1 de 3; con dos roles, 3 de 3. Las otras cinco salieron siempre, de las dos maneras. La comparación fue justa, entra en los topes y decidís vos. ¿Qué hacés?",
+      "enunciado": "Caso propio y ficticio, con números inventados. Un taller de relojes comparó tres veces, con las mismas seis pruebas, dos maneras de escribir el aviso de «listo para retirar». La que importa es que avise si falta pagar algo: con uno solo salió 0 de 3; con dos roles, 3 de 3. Las otras cinco salieron siempre, de las dos maneras. La comparación fue justa, entra en los topes y decidís vos. ¿Qué hacés?",
       "opciones": [
         "Uso dos roles para estos avisos, lo cuento como «3 de 3» y sigo pasando las pruebas",
         "No cambio nada: tres veces no demuestran que dos roles sean mejores que uno solo",
         "Uso dos roles para estos avisos y también para los presupuestos, que son más delicados"
       ],
       "correcta": 0,
-      "explicacion": "No hace falta una demostración general para decidir algo propio y reversible: con lo que viste, dos roles traen algo que te hace falta y entran. Se dice con lo que se midió y se sigue mirando. La segunda opción acierta en que no demuestra nada en general, y de ahí no sale quedarse con la manera que falló 2 de 3. La tercera estira el resultado a una tarea que nadie probó. Los presupuestos llevan su propia comparación."
+      "explicacion": "No hace falta una demostración general para decidir algo propio y reversible: con lo que viste, dos roles traen algo que te hace falta y entran. Se dice con lo que se midió y se sigue mirando. La segunda opción acierta en que no demuestra nada en general, y de ahí no sale quedarse con la manera que falló las tres veces. La tercera estira el resultado a una tarea que nadie probó. Los presupuestos llevan su propia comparación."
     },
     {
       "id": "final-4",
@@ -65,7 +65,7 @@
         "Agrego el reglamento a lo que reciben, corrijo el encargo y paso las pruebas otra vez"
       ],
       "correcta": 2,
-      "explicacion": "Los dos hicieron lo que se les pidió con lo que tenían. El error entró en el encargo, y más roles con los mismos papeles no lo pueden ver. Un tercero que «piense qué falta» quizá nombre la gorra, y también cosas que nadie pide. Sacar la prueba tiene algo de cierto, porque no dice cuál de las dos maneras conviene. Pero dice algo más urgente: así, un chico llega sin gorra. Después del cambio puede que las dos salgan bien, y entonces alcanza con uno solo."
+      "explicacion": "Los dos hicieron lo que se les pidió con lo que tenían. El error entró en el encargo, y más roles con los mismos papeles no lo pueden ver. Un tercero que «piense qué falta» quizá nombre la gorra, y también cosas que nadie pide. Sacar la prueba tiene algo de cierto, porque no dice cuál de las dos maneras conviene. Pero dice algo más urgente: así, un chico llega sin gorra. Después del cambio puede que las dos salgan bien, y entonces alcanza con uno solo, si entra en los topes."
     }
   ]
 }

@@ -1,5 +1,5 @@
 ---
-original: 75a356a5ceff
+original: 5ae1e782573c
 ---
 # The framing workshop: the two versions
 
@@ -16,7 +16,8 @@ Do not connect any tools: the agent should only write.
 1. **One alone.** Open a new conversation for each test. Paste the brief, the documents and what goes in. Do not paste what is expected. Save each result with the date.
 2. **Two roles.** Open a new conversation. Paste your reviewer’s brief, the original brief, the documents, what went in for each test and the results from point 1, exactly as they came out. Save the observations.
 3. With a watch, note the minutes you work and the minutes you wait, separately. Under usage, note what your tool shows. If it shows nothing, count the messages you sent.
-4. Use minutes and limits for the same amount. The workshop’s limits are for ten requests a week, and here you test four. The briefs are written once; the rest grows with the requests: divide it by four and multiply it by ten.
+4. Use minutes and limits for the same amount. The workshop’s limits are for the ten requests of a week. The briefs are written once. Divide the rest by the number of tests you ran and multiply it by what you do in a week.
+5. As the reviewer received everything together, you measured the clock with everything at the end. Work out the other one, and note that it is an estimate.
 
 If the reviewer returns the corrected texts instead of observations, note it and ask it for only the list of differences. If the agent does not answer or cuts out, go on with the route without an agent.
 
@@ -65,14 +66,14 @@ The maker takes 1 minute per answer and uses 1 credit. The reviewer takes 1 minu
 4. **Test by test.** Note which improved, which got worse and which stayed the same.
 5. **The account.** Your time, the clock and usage for the two versions. For the two roles, do the clock both ways: with everything at the end, and reviewing each answer while the maker writes the next one. You do not get your own part done in advance.
 6. **The decision.** Take the comparison through the four questions of the second reading. If the two roles are not justified, say which of the questions decided it.
-7. **What is still wrong.** Write what you do with each test that fails in both versions, and which change you would try first.
+7. **What is still wrong.** Write what you do with each test that fails in the way you chose, and with those that fail in both. Also say which change you would try first.
 8. **What you do not know.** One thing this comparison does not show.
 
 **To pick up again:** keep the table, the account and your decision. If you stop here, next time go on from section 4.
 
 ## Section 4. Another case, without questions (15 min)
 
-Fictional case, with made-up numbers. A beekeepers’ cooperative sends out a sheet every week with its members’ honey deliveries. An agent puts it together from the messages they send. Bruna is in charge and wants to add another one to review. She ran the same four tests both times:
+Fictional case, with made-up numbers. A weavers’ cooperative sends out a sheet every week with its members’ wool deliveries. An agent puts it together from the messages they send. Bruna is in charge and wants to add another one to review. She ran the same four tests both times:
 
 | | What is expected | One alone, in March | Two roles, in April |
 | --- | --- | --- | --- |
@@ -90,9 +91,9 @@ And underneath she wrote: “We went from 2 to 4 and everything fits. In April I
 
 Answer Bruna. Justify it with what this class covered.
 
-## Section 5. Your process (15 min)
+## Section 5. Your process (10 min)
 
-Write down the process you are keeping. If you compared your own task, it is the one for your task. If you used the prepared case, first write out clean the one for the framing workshop and then start the one for something of yours that repeats, even if you do not test it today. Those who do and review can be people.
+Write down the process you are keeping. If you compared your own task, it is the one for your task. If you used the prepared case, start the one for something of yours that repeats, even if you do not test it today. You write out clean the one for the framing workshop in what you hand in for the stage. Those who do and review can be people.
 
 1. Who does and who reviews, or why one alone does it.
 2. Where it stops, who decides and what they look at.

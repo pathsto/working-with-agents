@@ -1,5 +1,5 @@
 ---
-original: 97bf13964ed3
+original: 07cbfefb5a2c
 ---
 # The framing workshop: before comparing
 
@@ -35,7 +35,7 @@ The suggestion is two specialists at once: one with Elvira’s notebook and anot
 
 **To pick up again:** keep your sums. If you stop here, next time go on from section 2.
 
-## Section 2. Preparing the comparison (20 min)
+## Section 2. Preparing the comparison (25 min)
 
 Now you are going to compare a single run with two roles: one does and another reviews. Choose what with:
 
@@ -68,7 +68,7 @@ The test table, with requests that have already been answered:
 
 Your final look, the same in both versions: you read each answer in full before sending it. It takes 2 minutes, and you do not redo the sums.
 
-The limits for the week: 50 minutes of yours, 120 on the clock and 40 credits.
+The limits for the week: 50 minutes of yours (the slot you have on Mondays before opening), 120 on the clock and 40 credits.
 
 ### What you leave written down
 

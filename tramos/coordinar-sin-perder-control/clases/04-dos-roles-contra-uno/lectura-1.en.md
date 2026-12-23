@@ -1,9 +1,9 @@
 ---
-original: 1b1f7fa28737
+original: 6ef26d30e68d
 ---
 # A fair comparison
 
-This class closes the stage and it is the longest one. It takes more than four hours, so it is best done in several sittings. There are three good places to stop: after the third check, at about 70 minutes; between the two steps of the practice, at two hours; and before “The colleague’s notes”, at three and a quarter hours.
+This class closes the stage and it is the longest one. It takes more than four hours, so it is best done in several sittings. There are three good places to stop: after the third check, at about 70 minutes; between the two steps of the practice, at a little over two hours; and before “The colleague’s notes”, at three and a quarter hours.
 
 ## What comes back
 

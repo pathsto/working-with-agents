@@ -13,7 +13,8 @@ No conectes ninguna herramienta: que el agente solo escriba.
 1. **Uno solo.** Abrí una conversación nueva por cada prueba. Pegá el encargo, los papeles y lo que entra. No pegues lo esperado. Guardá cada resultado con la fecha.
 2. **Dos roles.** Abrí una conversación nueva. Pegá tu encargo de quien revisa, el encargo original, los papeles, lo que entró en cada prueba y los resultados del punto 1, tal como salieron. Guardá las observaciones.
 3. Anotá con un reloj los minutos que trabajás y los que esperás, por separado. En el uso, anotá lo que muestre tu herramienta. Si no muestra nada, contá los mensajes que mandaste.
-4. Usá minutos y topes para la misma cantidad. Los topes del taller son para diez pedidos por semana, y acá probás cuatro. Los encargos se escriben una vez; lo demás crece con los pedidos: dividilo por cuatro y multiplicalo por diez.
+4. Usá minutos y topes para la misma cantidad. Los topes del taller son para los diez pedidos de una semana. Los encargos se escriben una vez. Lo demás, dividilo por la cantidad de pruebas que hiciste y multiplicalo por lo que hacés en una semana.
+5. Como quien revisa recibió todo junto, mediste el reloj con todo al final. El otro calculalo, y anotá que es estimado.
 
 Si quien revisa devuelve los textos corregidos en lugar de observaciones, anotalo y pedile solo la lista de diferencias. Si el agente no contesta o se corta, seguí con la vía sin agente.
 
@@ -62,14 +63,14 @@ Quien escribe tarda 1 minuto por respuesta y gasta 1 crédito. Quien revisa tard
 4. **Prueba por prueba.** Anotá cuáles mejoraron, cuáles empeoraron y cuáles quedaron igual.
 5. **La cuenta.** Tu tiempo, el reloj y el uso de las dos versiones. En los dos roles, hacé el reloj de las dos maneras: con todo al final, y revisando cada respuesta mientras el otro escribe la que sigue. Lo tuyo no lo adelantás.
 6. **La decisión.** Pasá la comparación por las cuatro preguntas de la segunda lectura. Si los dos roles no se justifican, decí cuál de las preguntas lo decidió.
-7. **Lo que queda mal.** Escribí qué hacés con cada prueba que falla en las dos versiones, y qué cambio probarías primero.
+7. **Lo que queda mal.** Escribí qué hacés con cada prueba que falla en la manera que elegiste, y con las que fallan en las dos. Decí también qué cambio probarías primero.
 8. **Lo que no sabés.** Una cosa que esta comparación no muestra.
 
 **Para retomar:** dejá guardadas la tabla, la cuenta y tu decisión. Si cortás acá, la próxima vez seguí por el tramo 4.
 
 ## Tramo 4. Otro caso, sin preguntas (15 min)
 
-Caso propio y ficticio, con números inventados. Una cooperativa de apicultores manda cada semana una hoja con las entregas de miel de sus socios. La arma un agente con los mensajes que ellos mandan. Bruna está a cargo y quiere sumar a otro que revise. Pasó las mismas cuatro pruebas las dos veces:
+Caso propio y ficticio, con números inventados. Una cooperativa de tejidos manda cada semana una hoja con las entregas de lana de sus socios. La arma un agente con los mensajes que ellos mandan. Bruna está a cargo y quiere sumar a otro que revise. Pasó las mismas cuatro pruebas las dos veces:
 
 | | Lo que se espera | Uno solo, en marzo | Dos roles, en abril |
 | --- | --- | --- | --- |
@@ -87,9 +88,9 @@ Y abajo escribió: «Pasamos de 2 a 4 y todo entra. En abril aproveché y le agr
 
 Contestale a Bruna. Justificá con lo de esta clase.
 
-## Tramo 5. Tu proceso (15 min)
+## Tramo 5. Tu proceso (10 min)
 
-Dejá escrito el proceso con el que te quedás. Si comparaste tu tarea, es el de tu tarea. Si usaste el caso preparado, primero dejá en limpio el del taller de marcos y después empezá el de algo tuyo que se repita, aunque no lo pruebes hoy. Quienes hacen y revisan pueden ser personas.
+Dejá escrito el proceso con el que te quedás. Si comparaste tu tarea, es el de tu tarea. Si usaste el caso preparado, empezá el de algo tuyo que se repita, aunque no lo pruebes hoy. El del taller de marcos lo dejás en limpio en la entrega. Quienes hacen y revisan pueden ser personas.
 
 1. Quién hace y quién revisa, o por qué lo hace uno solo.
 2. Dónde se frena, quién decide y qué mira.

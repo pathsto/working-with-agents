@@ -1,6 +1,6 @@
 # Una comparación justa
 
-Esta clase cierra el tramo y es la más larga. Pasa de las cuatro horas, así que conviene hacerla en varias veces. Hay tres buenos lugares para cortar: después del tercer chequeo, a los 70 minutos más o menos; entre los dos pasos de la práctica, a las dos horas; y antes de «Las notas del compañero», a las tres horas y cuarto.
+Esta clase cierra el tramo y es la más larga. Pasa de las cuatro horas, así que conviene hacerla en varias veces. Hay tres buenos lugares para cortar: después del tercer chequeo, a los 70 minutos más o menos; entre los dos pasos de la práctica, a las dos horas y unos minutos; y antes de «Las notas del compañero», a las tres horas y cuarto.
 
 ## Lo que vuelve
 

@@ -1,5 +1,5 @@
 ---
-original: 73066724b1dc
+original: 4ef9fe6ed187
 ---
 # Your process, compared
 
@@ -21,7 +21,7 @@ On a separate sheet, write out clean the process you compared: the framing works
 - **The tests:** what was expected and what came out with one alone and with two roles.
 - **The account:** your time, the clock and usage for each version, next to the limits. I counted the clock like this:…
 - **My decision:** two roles / one alone / not that way, and I change…, because…
-- **What is still wrong in both** is… I solve it like this:…
+- **What is still wrong in the way I chose** is… I solve it like this:…
 
 Staying with one alone meets the requirements. What cannot be missing is the reason.
 

@@ -36,12 +36,12 @@ Si el segundo rol marca **siempre la misma falla**, hay algo más barato para pr
 
 No es seguro que alcance: hay que probarlo. Y si cada semana la falla es distinta, no podés anticiparla con una línea. Ahí quien compara todo aporta algo que tu mirada corta no tiene.
 
-Quedarte con uno solo es un buen resultado. No quiere decir que la comparación haya salido mal: te ahorraste un costo que se repetía todas las semanas.
+Quedarte con uno solo, si entra en tus topes, es un buen resultado. No quiere decir que la comparación haya salido mal: te ahorraste un costo que se repetía todas las semanas.
 
 ## Para llevarte
 
 - Para comparar, cambia una sola cosa: el reparto. La tarea, el encargo de quien hace, las pruebas y tu mirada final quedan iguales. Nadie que trabaje en la tarea ve lo esperado.
-- Se mira prueba por prueba. Dos roles se justifican si traen algo que te hace falta, sin romper otra cosa, y entran en tus topes. Si no, lo hace uno solo.
+- Se mira prueba por prueba. Dos roles se justifican si traen algo que te hace falta, sin romper otra cosa, y entran en tus topes. Si no, y uno solo entra, lo hace uno solo. Si no entra ninguna de las dos maneras, cambiás algo antes de seguir.
 - Decí siempre cómo contaste el reloj: si se revisa al final, por turnos o mientras otro sigue. Tu tiempo no baja porque el trabajo se superponga.
 - La decisión final está donde el proceso se frena, una persona mira y puede decir que no.
 - Una comparación habla de esa tarea, esas pruebas y esa vez.

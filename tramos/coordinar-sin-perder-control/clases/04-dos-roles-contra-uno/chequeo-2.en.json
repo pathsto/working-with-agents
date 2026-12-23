@@ -1,5 +1,5 @@
 {
-  "original": "4df8c1cffd2f",
+  "original": "25950aa3ae29",
   "preguntas": {
     "c2-1": {
       "enunciado": "The puppets case, the loading list. The limits are 40 minutes of yours, 60 on the clock and 20 credits. What did you decide?",
@@ -8,7 +8,7 @@
         "Two roles: all three numbers fit within the limits, and the five observations show that the review was thorough",
         "Neither way: if L3 fails with one and with two, I have to make the list myself by hand"
       ],
-      "explicacion": "With one alone it is 13 minutes of yours and 19 on the clock; with two, 28 and 40. If the reviewer works while the maker carries on, the clock comes to 36, and nothing changes: the decision is made at the third question. L1 and L2 already came out right, and L3 fails both ways. The second option counts observations instead of tests, and none was a fault. The third goes too far: with the plays that are in the inventory, one alone works well. For L3, the new play has to be added to the inventory or you have to check whether the play is there."
+      "explicacion": "With one alone it is 13 minutes of yours and 19 on the clock, and it fits within the limits; with two, 28 and 40. If the reviewer works while the maker carries on, the clock comes to 36, and nothing changes: the decision is made at the third question. L1 and L2 already came out right, and L3 fails both ways. The second option counts observations instead of tests, and none was a fault. The third goes too far: with the plays that are in the inventory, one alone works well. For L3, the new play has to be added to the inventory or you have to check whether the play is there."
     },
     "c2-2": {
       "enunciado": "Fictional case. A cooperative compares two ways of writing the power cut notices for its members. With one alone, 4 out of 5 tests come out right. With one that does and another that reviews, also 4 out of 5: a missing neighbourhood was fixed, and a time that was right was broken. The reviewer had flagged that time as a mistake, and it was applied without checking. What do you do?",

@@ -1,5 +1,5 @@
 {
-  "original": "bf84c6a553c7",
+  "original": "08d0228b81fa",
   "preguntas": {
     "c3-1": {
       "enunciado": "The puppets case, the sending. The suggestion is that the reviewer sends the sheet straight to the van when it finds nothing, and saves you the 12 minutes of the final look. What do you answer?",
@@ -22,7 +22,7 @@
     "c3-3": {
       "enunciado": "The puppets case, the tour. There are twelve sheets. The briefs take the same as before (8 minutes with one alone and 15 with two roles), and everything else is multiplied by three. The limits are 60 minutes of yours, 180 on the clock and 60 credits. What do you decide? Show the sums, with the clock both ways.",
       "respuesta_modelo": "One alone: 8 + 36 + 12 = 56 minutes of mine; wait, 36; clock, 92; 24 credits. It fits. Two roles: 15 + 24 + 36 + 12 = 87 of mine. It does not fit, and it is the same whether the review is at the end or while the maker carries on. The clock comes to 87 + 36 + 24 = 147 at the end, and 87 + 38 = 125 if they overlap: it fits both ways. Usage, 48, does too. What goes over is my time. That week I do not use the two roles like that. One alone does it and I ask the schools about the socket myself, if the 4 minutes left are enough, or someone else takes on a part of mine and I decide.",
-      "explicacion": "The process that was justified with four sheets does not fit with twelve. What is gained did not change: what you have did. The most common mistake is looking for the solution on the clock, because that is where the difference between the two ways of reviewing shows. Your time does not go down by overlapping. Any way out will do if you work it out and it leaves the decision with a person: having the reviewer look only at the socket, adding someone, asking the school for the complete details. With one alone you already know what can slip through, so “one alone does it and that’s that” falls short."
+      "explicacion": "The process that was justified with four sheets does not fit with twelve. What is gained did not change: what you have did. The most common mistake is looking for the solution on the clock, because that is where the difference between the two ways of reviewing shows. Your time does not go down by overlapping. Adding the socket to your look, as in the reading, is 4 minutes times three: 12. That comes to 68 and does not fit either. A line in the brief adds almost nothing for you, and it has to be tested first. Any way out will do if you work it out and it leaves the decision with a person: having the reviewer look only at the socket, adding someone, asking the school for the complete details. With one alone you already know what can slip through, so “one alone does it and that’s that” falls short."
     }
   }
 }

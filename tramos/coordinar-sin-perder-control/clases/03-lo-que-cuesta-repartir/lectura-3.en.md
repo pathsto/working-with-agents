@@ -1,5 +1,5 @@
 ---
-original: b0c00857f69e
+original: 32b050d5a453
 ---
 # What does not show up in minutes
 
@@ -46,7 +46,7 @@ Sometimes the account depends on something you do not know. Do not put in a numb
 
 - Splitting adds briefs, information to pass on, parts to join, a whole to look at and more to decide.
 - There are three accounts: your time, the clock and usage. Working at the same time shortens the wait, and can add work for you.
-- First the limits, then the sums. If one alone fits, one alone does it, unless you have already checked that it turns out better when split and you need that. For time or usage, splitting is justified when one alone does not fit and the split does. Whether it turns out better has to be tested, and adding someone to review is decided separately.
+- First the limits, then the sums. If one alone fits, one alone does it, unless you have already checked that it turns out better when split and you need that. For time or usage, splitting is justified when one alone does not fit and the split does. If neither way fits, you change something before going on. Whether it turns out better has to be tested, and adding someone to review is decided separately.
 - One person, with a name, sees the whole and decides. If a figure that changes the decision is missing, find it out first.
 
 ## Decide it on your own

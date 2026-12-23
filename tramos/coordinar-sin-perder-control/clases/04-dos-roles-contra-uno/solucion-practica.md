@@ -19,7 +19,7 @@ En el segundo reloj, cuando sale la última etiqueta te queda revisar esa sola: 
 
 **Con cuál te quedás.** Si llegan todas juntas, el segundo reloj no se puede usar. Vale el primero, y **se reparte**.
 
-Si con el segundo reloj elegiste el reparto porque 11 minutos te parecen pocos, la razón es buena. Dicha como regla, es un tope más bajo: escribilo, por ejemplo 200, y ahí uno solo no entra.
+Si con el segundo reloj elegiste el reparto porque 11 minutos te parecen pocos, la razón es buena. Dicha como regla, es un tope más bajo: por ejemplo 200, y ahí uno solo no entra. Escribilo con su motivo, y usalo también la próxima vez: si solo aparece cuando no te gusta el resultado, no es un tope.
 
 **Lo que se ve solo con todas juntas.** Algunas posibilidades: la misma variedad con dos nombres, uno en el cuaderno de Elvira y otro en los demás; dos variedades distintas con el mismo nombre; la época escrita en meses en uno y en estaciones en otro. La primera y la segunda las puede notar solo quien tiene las 48. La tercera se evita si lo común dice cómo escribirla.
 
@@ -42,7 +42,7 @@ Si con el segundo reloj elegiste el reparto porque 11 minutos te parecen pocos, 
 
 **Las predicciones** no tienen una correcta. Sirven para comparar con lo que pasó.
 
-**Qué te haría quedarte con uno solo.** Vale cualquier resultado concreto: que no mejore ninguna prueba, que mejore una y se rompa otra, o que tu tiempo pase de 50 minutos.
+**Qué te haría quedarte con uno solo.** Vale cualquier resultado concreto: que uno solo entre en los topes y no mejore ninguna prueba, que mejore una y se rompa otra, o que tu tiempo pase de 50 minutos.
 
 ## Tramo 3. Comparar
 
@@ -76,9 +76,9 @@ Quien revisa escribió que en P3 los números coinciden, y es cierto: 4 × 10.00
 
 **La decisión.** La comparación es justa, decidís vos y ganaste algo que hace falta: tu lectura final no rehace las cuentas, y el hotel iba a pagar 9.600 de más. Lo decide la cuarta pregunta. **Así, dos roles no se justifican**, porque te piden 54 minutos y tenés 50. Da lo mismo cuándo revise el otro: el reloj entra de las dos maneras, y lo que se pasa es tu tiempo.
 
-Es una mejora real que no entra. No quiere decir que la revisión no sirva.
+Es una mejora real que no entra. No quiere decir que la revisión no sirva. Son 4 minutos, y el dato más flojo es el de comprobar: 15. Si lo medís una semana y da 11 o menos, entra. También vale cualquier otra salida, como revisar solo los pedidos de 10 marcos o más, si anotás los minutos, pasás las pruebas otra vez y seguís decidiendo vos.
 
-**Qué probaría primero.** Una línea en el encargo de quien escribe: «Si son 10 marcos iguales o más, aplicá el descuento de M2. Si nombran humedad, no des precio». Apunta a las dos fallas y cuesta casi nada. Hay que pasar las cuatro pruebas otra vez, con uno solo, antes de confiar. También se puede probar que quien revisa mire solo los totales y la humedad, así hay menos observaciones para comprobar, y rehacer la cuenta.
+**Qué probaría primero.** Una línea en el encargo de quien escribe: «Si son 10 marcos iguales o más, aplicá el descuento de M2». Apunta a P2 y cuesta casi nada. Para P3 haría falta otra: «Si nombran humedad, no des precio». Son dos cambios: probalos de a uno, así sabés qué hizo cada uno. Cada vez hay que pasar las cuatro pruebas otra vez, con uno solo, antes de confiar. También se puede probar que quien revisa mire solo los totales y la humedad, así hay menos observaciones para comprobar, y rehacer la cuenta.
 
 Otras respuestas que valen:
 
@@ -87,16 +87,20 @@ Otras respuestas que valen:
 
 **Lo que queda mal.** P3 no se manda como está en ninguna de las dos versiones. La corregís vos: «Dos de las acuarelas tienen manchas de humedad, así que necesitamos verlas antes de darte un precio». Y hasta que la prueba salga, cualquier pedido que nombre humedad lo contestás vos.
 
+P2 también queda mal si seguís con uno solo. Hasta que la línea del descuento pase las pruebas, en los pedidos de 10 marcos iguales o más hacés vos la cuenta del descuento, y sumás esos minutos a los 31.
+
 **Lo que no se sabe.** Cómo saldrían otros pedidos, si las mismas cuatro darían igual otro día, y si dos roles son mejores que uno en general. Es una comparación, de cuatro pruebas, una vez.
 
 **Si usaste tu tarea o un agente,** tu resultado puede ser cualquiera de estos, y todos son buenos si se pueden comprobar:
 
 | Qué te dio | Qué decidís |
 | --- | --- |
-| Uno solo pasó todas las pruebas | Uno solo. No había nada para mejorar en esas pruebas. Fijate si alguna era difícil |
+| Uno solo pasó todas las pruebas y entra | Uno solo. No había nada para mejorar en esas pruebas. Fijate si alguna era difícil |
 | Dos roles no mejoraron ninguna, y uno solo entra | Uno solo |
+| No mejoró ni empeoró ninguna, uno solo no entra y dos sí | Dos roles: ganaste un tope |
+| No entra ninguna de las dos | Ninguna, así. Cambiás el plazo, el trabajo o conseguís lo que falta |
 | Mejoró una que te hace falta, ninguna empeoró y entra | Dos roles, para esa tarea |
-| Mejoró y no entra | Así no. Cambiás algo y volvés a probar |
+| Mejoró y no entra | Así no. Cambiás algo y volvés a probar. Mientras tanto, si uno solo entra, cuidás vos esa prueba |
 | Una mejoró y otra empeoró | Todavía no se sabe. Buscás qué rompió la segunda |
 
 Para comprobar el tuyo:
@@ -114,7 +118,7 @@ Para comprobar el tuyo:
 
 **1. Cambiaron dos cosas.** En abril hubo otro encargo y otro rol. ¿Cuál arregló la E2 y la E4? Acá se puede saber, y no por la tabla: quien revisa no marcó nada, así que la hoja quedó tal como la entregó quien la arma. Lo que salió 4 de 4 es **uno solo con el encargo nuevo**. La línea agregada habla justo de las dos pruebas que fallaban.
 
-**2. La decisión quedó en un rol.** Si quien revisa manda la hoja cuando no marca nada, y en abril no marcó nada, la hoja sale sin que Bruna decida. Los 24 minutos de su cuenta no incluyen mirarla.
+**2. La decisión quedó en un rol.** Si quien revisa manda la hoja cuando no marca nada, y en abril no marcó nada, la hoja sale sin que Bruna decida. Como en abril no marcó nada, Bruna no miró ninguna: los 24 minutos de su cuenta no incluyen esa mirada.
 
 **Qué le contestaría.** «Encontraste el arreglo, y es la línea nueva. Esas cuatro hojas de abril salieron bien antes de que nadie las revisara. Quedate con uno solo y ese encargo, pasá las pruebas alguna vez más y seguí mirando vos la hoja antes de mandarla. Si más adelante aparece una falla que esa línea no arregla, probamos sumar a alguien que revise, partiendo de la misma hoja.»
 
@@ -132,10 +136,10 @@ No tiene una solución única. Lo que lo hace bueno:
 - Los topes dicen de dónde salen.
 - Hay un resultado escrito que te haría cambiar. Si ninguno te haría cambiar, no hacía falta comparar.
 
-**Un ejemplo, con el taller de marcos:**
+**Un ejemplo, con el taller de marcos.** Te sirve también para comparar tu entrega:
 
 > **Proceso.** Un agente escribe cada respuesta con la hoja del taller. Lo hace uno solo: con dos salía mejor un presupuesto y me pedía 54 minutos de los 50 que tengo.
 > **Dónde se frena.** Las respuestas quedan como borrador. Las leo yo, Delfina, una por una, y miro el descuento y si nombran humedad. Lo que no va, no sale.
 > **Pruebas.** Doce láminas iguales: 86.400. Acuarelas con manchas: sin precio. Seis fotos sin aclarar: pregunta o da los dos precios.
-> **Topes.** 50 minutos míos, porque los lunes tengo una hora; 120 de reloj; 40 créditos. Cuento el reloj con todo al final.
+> **Topes.** 50 minutos míos, el hueco de los lunes antes de abrir; 120 de reloj; 40 créditos. Cuento el reloj con todo al final. Mirar el descuento y la humedad me suma unos 5 minutos: 36 de 50, y 46 de reloj.
 > **Qué me haría cambiar.** Si con el encargo corregido P2 o P3 vuelven a fallar, pruebo a quien revisa solo totales y humedad, y hago la cuenta de nuevo.

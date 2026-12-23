@@ -10,7 +10,7 @@
         "Ninguna de las dos maneras: si la L3 falla con uno y con dos, la lista la tengo que hacer yo a mano"
       ],
       "correcta": 0,
-      "explicacion": "Con uno solo son 13 minutos tuyos y 19 de reloj; con dos, 28 y 40. Si quien revisa trabaja mientras el otro sigue, el reloj da 36, y no cambia nada: la decisión se toma en la tercera pregunta. L1 y L2 ya salían, y L3 falla de las dos maneras. La segunda opción cuenta observaciones en lugar de pruebas, y ninguna era una falla. La tercera se pasa: con las obras que están en el inventario, uno solo trabaja bien. Para la L3 hay que cargar la obra nueva en el inventario o mirar vos si la obra está."
+      "explicacion": "Con uno solo son 13 minutos tuyos y 19 de reloj, y entra en los topes; con dos, 28 y 40. Si quien revisa trabaja mientras el otro sigue, el reloj da 36, y no cambia nada: la decisión se toma en la tercera pregunta. L1 y L2 ya salían, y L3 falla de las dos maneras. La segunda opción cuenta observaciones en lugar de pruebas, y ninguna era una falla. La tercera se pasa: con las obras que están en el inventario, uno solo trabaja bien. Para la L3 hay que cargar la obra nueva en el inventario o mirar vos si la obra está."
     },
     {
       "id": "c2-2",

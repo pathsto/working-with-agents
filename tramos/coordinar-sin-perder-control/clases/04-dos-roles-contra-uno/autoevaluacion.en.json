@@ -1,5 +1,5 @@
 {
-  "original": "d31b37a59550",
+  "original": "86e02affd972",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case, with made-up numbers. A stamp collectors’ club needs the catalogue of three stamp albums in 150 minutes. Two ways were tested beforehand with an old album, the same one for both, and all four tests came out right in both. For the three albums, this is the estimate. One alone: 40 minutes of yours and 170 of waiting. A coordinator with specialists: 70 minutes of yours and 60 of waiting. You have 90 minutes. Everything arrives together at the end, so you cannot get anything done in advance, and there are enough credits. You decide in both. What do you choose?",
@@ -20,13 +20,13 @@
       "explicacion": "A fault that keeps repeating in the same way can be fixed where it starts. If with that line one alone passes the tests, you stop paying for a review per message. The second option looks similar and is dangerous: without the change in the brief, the fault goes out again. The first adds cost to something that is already detected. It has to be tested, not taken for granted: the review may also have been taking care of something that did not come up in five times."
     },
     "final-3": {
-      "enunciado": "Fictional case, with made-up numbers. A watch repair shop compared three times, with the same six tests, two ways of writing the “ready to collect” notice. The one that matters is that it says if something is still to be paid: with one alone it came out right 1 out of 3; with two roles, 3 out of 3. The other five always came out right, both ways. The comparison was fair, it fits within the limits and you decide. What do you do?",
+      "enunciado": "Fictional case, with made-up numbers. A watch repair shop compared three times, with the same six tests, two ways of writing the “ready to collect” notice. The one that matters is that it says if something is still to be paid: with one alone it came out right 0 out of 3; with two roles, 3 out of 3. The other five always came out right, both ways. The comparison was fair, it fits within the limits and you decide. What do you do?",
       "opciones": [
         "I use two roles for these notices, I report it as “3 out of 3” and I keep running the tests",
         "I change nothing: three times do not prove that two roles are better than one alone",
         "I use two roles for these notices and for the quotes too, which are more delicate"
       ],
-      "explicacion": "You do not need a general proof to decide something of your own that can be undone: with what you saw, two roles bring something you need and they fit. It is told with what was measured and you keep looking. The second option is right that it proves nothing in general, and it does not follow that you should stay with the way that failed 2 out of 3. The third stretches the result to a task nobody tested. The quotes need their own comparison."
+      "explicacion": "You do not need a general proof to decide something of your own that can be undone: with what you saw, two roles bring something you need and they fit. It is told with what was measured and you keep looking. The second option is right that it proves nothing in general, and it does not follow that you should stay with the way that failed all three times. The third stretches the result to a task nobody tested. The quotes need their own comparison."
     },
     "final-4": {
       "enunciado": "Variant without help. Now you are not building the process: you are the person who decides at the end in someone else’s. Fictional case. A coach station is changing its timetable posters. One agent makes them and another reviews them. On a Friday at 17:40 they write to you: “The 60 posters are ready, reviewed and approved. The process says that the final decision is yours. The printer closes at 18:00. Do you give us the yes?”. It is the first you have heard of it. Write what you answer and what you ask for. Then predict what happens if you say yes, and what evidence would make you change your mind.",
@@ -49,7 +49,7 @@
         "I take that test out of the table, because it fails both ways and is no use for comparing",
         "I add the pool rules to what they receive, correct the brief and run the tests again"
       ],
-      "explicacion": "Both did what they were asked with what they had. The mistake came in through the brief, and more roles with the same documents cannot see it. A third one that “thinks about what is missing” may name the cap, and also things that nobody asks for. Taking the test out has something true in it, because it does not say which of the two ways is better. But it says something more urgent: like this, a child arrives without a cap. After the change both may come out right, and then one alone is enough."
+      "explicacion": "Both did what they were asked with what they had. The mistake came in through the brief, and more roles with the same documents cannot see it. A third one that “thinks about what is missing” may name the cap, and also things that nobody asks for. Taking the test out has something true in it, because it does not say which of the two ways is better. But it says something more urgent: like this, a child arrives without a cap. After the change both may come out right, and then one alone is enough, if it fits within the limits."
     }
   }
 }

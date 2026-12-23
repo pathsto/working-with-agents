@@ -33,6 +33,6 @@ Un compañero escribió estas notas y las presentó con seguridad. **Tiene tres 
 5. En las hojas alcanzó con que mejorara una prueba: esa falla había que evitarla, ninguna otra empeoró y todo entra en los topes.
 6. Las hojas salieron 4 de 4 con dos roles, así que para los afiches también va a convenir que alguien revise.
 7. Si para probar con dos roles hubiéramos cambiado también el encargo y hecho hojas nuevas, la tabla sola no diría qué arregló la T2.
-8. Si quien revisa manda la hoja cuando no marca nada, te ahorrás hasta 12 minutos y esas hojas salen sin que nadie decida.
+8. Si quien revisa manda la hoja cuando no marca nada, te ahorrás la mirada final de esas hojas, y salen sin que nadie decida.
 
 Antes de razonar cada una, anotá tu primer veredicto: correcta o equivocada. Después aplicá lo de la clase: qué prueba cambió, qué cuenta toca y quién decide. Para cada afirmación equivocada, escribí qué la refuta, con el número o el caso concreto, y cómo la escribirías vos. Para cada afirmación correcta, señalá qué la respalda. Guardá tu dictamen antes de abrir la solución.

@@ -22,7 +22,7 @@ Cómo la escribiría: «En las hojas de ruta, esa vez, dos roles arreglaron una 
 - **3. De 59 a 53.** La última hoja sale a los 12 minutos y se revisa a los 14. La espera pasa de 20 a 14, y 39 + 14 = 53. Tus 39 minutos son los mismos.
 - **5. Una prueba alcanzó.** La mirada final no incluye el enchufe, y sin enchufe ni generador no hay función. T1, T3 y T4 siguieron bien, y 39, 59 y 16 están debajo de 60, 120 y 40.
 - **7. Dos cambios.** La tabla muestra un «no» y un «sí», y no el motivo. Para saberlo habría que abrir las hojas de antes de la revisión.
-- **8. El ahorro y lo que cuesta.** Los 12 minutos son los de la mirada final de las cuatro hojas: se ahorran todos si no marca nada en ninguna. Sin esa mirada, la decisión queda en quien revisa.
+- **8. El ahorro y lo que cuesta.** Son 3 minutos por hoja, 12 si no marca nada en ninguna de las cuatro, y también lo que tardabas en decidir. Sin esa mirada, la decisión queda en quien revisa.
 
 ## Qué había que mirar
 

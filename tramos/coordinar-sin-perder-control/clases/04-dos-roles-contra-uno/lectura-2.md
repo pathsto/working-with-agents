@@ -11,7 +11,7 @@
 | Sí | No | **Empeoró.** Buscá qué lo cambió. Puede ser una observación aplicada sin comprobarla |
 | No | No | No alcanza ninguna de las dos. Se arregla aparte: en el encargo, en el papel o en lo que mirás vos |
 
-En 2025, un estudio comparó así a un agente solo con sistemas de varios, caso por caso, en pruebas de programación y de matemática. Cerca del 80 % de los casos terminó en empate: acertaban las dos maneras o fallaban las dos. En el resto, a veces ganaban varios y a veces uno solo. Varios gastaron más tokens en todas las colecciones que midieron. Es código y matemática, no hojas de ruta: no dice qué te va a pasar a vos. Muestra que los empates y las pruebas que empeoran son resultados comunes, y que hay que buscarlos.
+En 2025, un estudio comparó así a un agente solo con sistemas de varios, caso por caso, en pruebas de programación y de matemática. Cerca del 80 % de los casos terminó en empate: acertaban las dos maneras o fallaban las dos. En el resto, a veces ganaban varios y a veces uno solo. Varios gastaron más tokens en todas las colecciones que midieron. La comparación caso por caso es de código y matemática, no de hojas de ruta: no dice qué te va a pasar a vos. Muestra que los empates son comunes, que a veces varios lo hacen peor, y que hay que buscarlo.
 
 > **Fuente:** resumido y traducido de [Single-agent or Multi-agent Systems? Why Not Both?](https://arxiv.org/abs/2505.18286), de Mingyan Gao y otros, 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): sección 3, figura 2 y tabla 3. Cambios: traducción, resumen y la aclaración sobre lo que no dice. La tabla de los cuatro resultados es propia; el estudio usa la misma división.
 
@@ -40,7 +40,7 @@ Decí siempre cuál de las dos usaste. Si el reloj está cerca del tope, el supu
 
 1. **¿La comparación es justa?** Si cambió algo más que el reparto, no sabés a qué se debe la diferencia. Se corrige y se compara otra vez.
 2. **¿Quién tomó la decisión final?** Una persona, con nombre, que miró antes de decidir. Si terminó en uno de los roles, el reparto no se justifica así, aunque las pruebas salgan bien.
-3. **¿Ganaste algo que te haga falta?** Puede ser **una prueba** que salía mal, ahora sale, y que dejaría mal a alguien. O puede ser **un tope**: uno solo no entraba y con dos sí. Si no ganaste nada, lo hace uno solo. Si una prueba mejoró y otra empeoró, no restes: buscá qué rompió la que empeoró, arreglalo y compará de nuevo.
+3. **¿Ganaste algo que te haga falta?** Puede ser **una prueba** que salía mal, ahora sale, y que dejaría mal a alguien. O puede ser **un tope**: uno solo no entraba y con dos sí. Si no ganaste nada y uno solo entra en los topes, lo hace uno solo. Si uno solo tampoco entra, no alcanza ninguna de las dos maneras: pedí más plazo, achicá el trabajo o conseguí lo que falta. Si una prueba mejoró y otra empeoró, no restes: buscá qué rompió la que empeoró, arreglalo y compará de nuevo.
 4. **¿Entra en los tres topes?** Si no entra, no se justifica así. Cambiás algo y volvés a probar.
 
 Las hojas de ruta, resueltas:

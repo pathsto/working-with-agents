@@ -1,5 +1,5 @@
 ---
-original: 24a34139c9d8
+original: 7ee6a414ce99
 ---
 # Who decides, and what a comparison does not say
 
@@ -39,12 +39,12 @@ If the second role **always flags the same fault**, there is something cheaper t
 
 It is not certain to be enough: it has to be tested. And if the fault is a different one each week, you cannot get ahead of it with a line. There, someone who compares everything brings something your short look does not have.
 
-Staying with one alone is a good result. It does not mean the comparison went wrong: you saved yourself a cost that was repeated every week.
+Staying with one alone, if it fits within your limits, is a good result. It does not mean the comparison went wrong: you saved yourself a cost that was repeated every week.
 
 ## To take away
 
 - To compare, only one thing changes: the split. The task, the maker’s brief, the tests and your final look stay the same. Nobody who works on the task sees what is expected.
-- You look test by test. Two roles are justified if they bring something you need, without breaking something else, and fit within your limits. If not, one alone does it.
+- You look test by test. Two roles are justified if they bring something you need, without breaking something else, and fit within your limits. If not, and one alone fits, one alone does it. If neither way fits, you change something before going on.
 - Always say how you counted the clock: whether reviewing happens at the end, in turns or while another carries on. Your time does not go down because the work overlaps.
 - The final decision is where the process stops, a person looks and can say no.
 - A comparison talks about that task, those tests and that time.

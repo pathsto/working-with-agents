@@ -32,7 +32,7 @@ Proponen dos especialistas a la vez: uno con el cuaderno de Elvira y otro con lo
 
 **Para retomar:** dejá guardadas tus cuentas. Si cortás acá, la próxima vez seguí por el tramo 2.
 
-## Tramo 2. Preparar la comparación (20 min)
+## Tramo 2. Preparar la comparación (25 min)
 
 Ahora vas a comparar una sola ejecución con dos roles: uno hace y otro revisa. Elegí con qué:
 
@@ -65,7 +65,7 @@ La tabla de pruebas, con pedidos que ya se contestaron:
 
 Tu mirada final, igual en las dos versiones: leés cada respuesta entera antes de mandarla. Son 2 minutos, y no rehacés las cuentas.
 
-Los topes de la semana: 50 minutos tuyos, 120 de reloj y 40 créditos.
+Los topes de la semana: 50 minutos tuyos (el hueco que tenés los lunes antes de abrir), 120 de reloj y 40 créditos.
 
 ### Lo que dejás escrito
 

@@ -10,12 +10,12 @@
   ],
   "entender": [
     "Qué tiene que quedar igual para que una comparación entre uno solo y dos roles diga algo.",
-    "Por qué una prueba que mejora puede no alcanzar, y por qué quedarse con uno solo es un buen resultado.",
+    "Por qué una prueba que mejora puede no alcanzar, y por qué quedarse con uno solo, si entra en los topes, es un buen resultado.",
     "Cómo se corre la decisión final a uno de los roles sin que nadie lo diga, y qué no demuestra una sola comparación."
   ],
   "construir": {
     "que": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea: las pruebas, la cuenta de cada versión, la decisión y su razón.",
-    "comprobar": "Dale a otra persona tu proceso y tu tabla, sin tu decisión. Pedile que señale dónde se frena y quién decide, y que aplique las cuatro preguntas. Si ubica la decisión en uno de los roles, o llega a otra respuesta, busquen qué fila, qué tope o qué paso leyeron distinto. Si ninguna prueba que te haga falta mejoró y uno solo entra en tus topes, el reparto no se justifica: revisá que tu decisión lo diga. Contrastá además tu cuenta del taller de marcos con la solución."
+    "comprobar": "Dale a otra persona tu proceso y tu tabla, sin tu decisión. Pedile que señale dónde se frena y quién decide, y que aplique las cuatro preguntas. Si ubica la decisión en uno de los roles, o llega a otra respuesta, busquen qué fila, qué tope o qué paso leyeron distinto. Si ninguna prueba que te haga falta mejoró y uno solo entra en tus topes, el reparto no se justifica: revisá que tu decisión lo diga. Si no entra ninguna de las dos maneras, tiene que decir qué cambiás. Contrastá además tu cuenta del taller de marcos con la solución."
   },
   "objetivos": [
     "Decidir si conviene dividir un trabajo, con el reloj contado de dos maneras",
@@ -113,7 +113,7 @@
       "tipo": "practica",
       "archivo": "practica.md",
       "entrega": true,
-      "titulo": "El taller de marcos: antes de comparar (50 min)"
+      "titulo": "El taller de marcos: antes de comparar (55 min)"
     },
     {
       "id": "practica-2",
@@ -121,7 +121,7 @@
       "archivo": "practica-2.md",
       "entrega": true,
       "solucion": "solucion-practica.md",
-      "titulo": "El taller de marcos: las dos versiones (70 min)"
+      "titulo": "El taller de marcos: las dos versiones (65 min)"
     },
     {
       "id": "error",

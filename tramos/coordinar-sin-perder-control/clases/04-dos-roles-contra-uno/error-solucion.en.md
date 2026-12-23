@@ -1,5 +1,5 @@
 ---
-original: d8a7081ae9f3
+original: 87008fcf2020
 ---
 # The colleague’s notes: solution
 
@@ -25,7 +25,7 @@ How I would write it: “On the trip sheets, that time, two roles fixed one test
 - **3. From 59 to 53.** The last sheet comes out at 12 minutes and is reviewed by 14. The wait goes from 20 to 14, and 39 + 14 = 53. Your 39 minutes are the same ones.
 - **5. One test was enough.** The final look does not include the socket, and with no socket or generator there is no show. T1, T3 and T4 stayed right, and 39, 59 and 16 are below 60, 120 and 40.
 - **7. Two changes.** The table shows a “no” and a “yes”, and not the reason. To know it you would have to open the sheets from before the review.
-- **8. The saving and what it costs.** The 12 minutes are those of the final look at the four sheets: all of them are saved if it flags nothing in any. Without that look, the decision stays with the reviewer.
+- **8. The saving and what it costs.** It is 3 minutes per sheet, 12 if it flags nothing in any of the four, and also the time you took to decide. Without that look, the decision stays with the reviewer.
 
 ## What had to be looked at
 

@@ -1,5 +1,5 @@
 {
-  "original": "f957ba6ffdca",
+  "original": "de1d854dbd14",
   "recursos": {
     "a1-agentes": {
       "titulo": "Building effective agents (2024)",
@@ -75,7 +75,7 @@
     },
     "personas-con-ia": {
       "titulo": "When combinations of humans and AI are useful: A systematic review and meta-analysis (2024)",
-      "por_que": "It brings together 106 studies and finds that, on average, a person with an artificial intelligence system did worse than the better of the two separately, with a great deal of difference between tasks. It is a reason not to take for granted that adding improves."
+      "por_que": "It brings together 106 studies and finds that, on average, a person with an artificial intelligence system did worse than the better of the two separately, although better than the person alone, with a great deal of difference between tasks. It is a reason not to take for granted that adding improves."
     }
   }
 }

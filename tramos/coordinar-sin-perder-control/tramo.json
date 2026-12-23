@@ -12,7 +12,7 @@
   ],
   "construir": {
     "que": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea.",
-    "comprobar": "Usá la tabla de pruebas del tramo anterior para las dos versiones y anotá el tiempo de cada una. Si el proceso con dos roles no mejora ninguna prueba pero cuesta más, o si la decisión final terminó en uno de los roles, el reparto no se justifica."
+    "comprobar": "Usá la tabla de pruebas del tramo anterior para las dos versiones y anotá el tiempo de cada una. Si el proceso con dos roles no mejora ninguna prueba, cuesta más y uno solo entra en tus topes, o si la decisión final terminó en uno de los roles, el reparto no se justifica."
   },
   "objetivo": "Repartir un trabajo entre roles, un coordinador con especialistas o uno que hace y otro que revisa, sin perder quién decide, y saber cuándo no conviene repartir.",
   "proyecto": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",

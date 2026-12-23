@@ -1,5 +1,5 @@
 ---
-original: 18d5210a47a9
+original: c8e3dd0c33cc
 ---
 # What you gained and what it cost you
 
@@ -14,7 +14,7 @@ original: 18d5210a47a9
 | Yes | No | **It got worse.** Look for what changed it. It may be an observation applied without checking it |
 | No | No | Neither is enough. It is fixed separately: in the brief, in the document or in what you look at |
 
-In 2025, a study compared a single agent with systems of several in this way, case by case, in programming and mathematics tests. About 80% of the cases ended in a tie: both ways got it right or both failed. In the rest, sometimes several won and sometimes one alone did. Several used more tokens in all the sets they measured. It is code and mathematics, not trip sheets: it does not say what will happen to you. It shows that ties and tests that get worse are common results, and that you have to look for them.
+In 2025, a study compared a single agent with systems of several in this way, case by case, in programming and mathematics tests. About 80% of the cases ended in a tie: both ways got it right or both failed. In the rest, sometimes several won and sometimes one alone did. Several used more tokens in all the sets they measured. The case-by-case comparison is about code and mathematics, not trip sheets: it does not say what will happen to you. It shows that ties are common, that sometimes several do worse, and that you have to look for it.
 
 > **Source:** summarised and translated from [Single-agent or Multi-agent Systems? Why Not Both?](https://arxiv.org/abs/2505.18286), by Mingyan Gao and others, 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en): section 3, figure 2 and table 3. Changes: translation, summary and the note on what it does not say. The table of the four results is our own; the study uses the same division.
 
@@ -43,7 +43,7 @@ Always say which of the two you used. If the clock is close to the limit, the as
 
 1. **Is the comparison fair?** If anything other than the split changed, you do not know what the difference is due to. You correct it and compare again.
 2. **Who made the final decision?** A person, with a name, who looked before deciding. If it ended up with one of the roles, the split is not justified that way, even if the tests come out right.
-3. **Did you gain something you need?** It may be **a test** that came out wrong, now comes out right, and would have let somebody down. Or it may be **a limit**: one alone did not fit and with two it does. If you gained nothing, one alone does it. If one test improved and another got worse, do not subtract: look for what broke the one that got worse, fix it and compare again.
+3. **Did you gain something you need?** It may be **a test** that came out wrong, now comes out right, and would have let somebody down. Or it may be **a limit**: one alone did not fit and with two it does. If you gained nothing and one alone fits within the limits, one alone does it. If one alone does not fit either, neither way is enough: ask for more time, make the job smaller or find what is missing. If one test improved and another got worse, do not subtract: look for what broke the one that got worse, fix it and compare again.
 4. **Does it fit within the three limits?** If it does not fit, it is not justified that way. You change something and test again.
 
 The trip sheets, solved:
