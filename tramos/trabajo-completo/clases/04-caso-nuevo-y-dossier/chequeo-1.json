@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Hoy es miércoles. El sábado, un grupo va a bordar a mano una frase en galés en la bandera de su fiesta. Nadie del grupo lee galés. Un agente la tradujo. La bandera también puede ir en español. ¿Qué hacés?",
+      "opciones": [
+        "Se la pido al agente tres veces: si las tres salen iguales, la bordamos tranquilos",
+        "Busco a alguien que lea galés. Si el viernes no apareció, va en español",
+        "La bordamos, y aclaramos en el programa que la tradujo un agente"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que decide este caso es que lo bordado no se corrige, y que en el grupo nadie puede ver el error. Entonces se comprueba antes, con alguien que pueda, y hay una salida con fecha si no aparece. La primera compara al agente con él mismo: puede repetir tres veces la misma equivocación. La tercera es honesta, y la bandera queda mal igual. Si pensaste en ir directo al español, también se sostiene: es la misma salida, sin esperar. Si contestaste antes de leer, es normal haber pensado en la traducción y no en el hilo."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. ¿Cuál de estos trabajos lo decide lo mismo que a los carteles de madera?",
+      "opciones": [
+        "El menú de un bar en dos idiomas, escrito con tiza en una pizarra que se cambia todos los días",
+        "Una planilla que suma los metros de diez caminatas y se corrige cuando alguien ve un error",
+        "Una carta con el precio de la cuota, que sale hoy impresa por correo para 300 socios"
+      ],
+      "correcta": 2,
+      "explicacion": "La carta no lleva metros ni inglés, y es la que más se parece: una vez que sale, no se corrige. Se puede mandar otra, y la primera ya la leyeron. El menú se parece por los dos idiomas. La planilla se parece por las sumas. Las dos se arreglan el mismo día. Es lo que engaña de un caso nuevo: el parecido está en el tema, y lo que decide es qué pasa si sale mal."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio, con números inventados. Un grupo de astronomía tiene un cuaderno de 1950 con 90 renglones escritos a mano. Quiere pasarlos a una planilla. Alguien del grupo tarda 1 minuto por renglón. Un agente los pasa todos en 5 minutos, desde fotos, y a veces confunde el 1 con el 7. Hay que comparar los 90 con el cuaderno, y comparar cada uno lleva 1 minuto. Nadie los necesita con apuro. ¿Qué pregunta decide este caso, qué hacés, y qué dato te haría cambiar?",
+      "respuesta_modelo": "Decide la primera: qué se delega. A mano son 90 minutos. Con el agente son 5, más 90 de comparar, más las correcciones. Lo paso a mano. Cambiaría si comparar llevara mucho menos que escribir, por ejemplo 15 segundos por renglón.",
+      "explicacion": "El error más común es ver un trabajo aburrido y dar por hecho que conviene delegarlo. Acá comparar cuesta lo mismo que escribir. Que haya más renglones no cambia nada, porque las dos cuentas crecen juntas. Una respuesta que delega también puede sostenerse, si da otra razón: por ejemplo, que quien escribe se cansa y también confunde el 1 con el 7, y dos versiones ayudan a encontrarlo. Fijate si tu dato, puesto al revés, cambia de verdad lo que harías."
+    }
+  ]
+}

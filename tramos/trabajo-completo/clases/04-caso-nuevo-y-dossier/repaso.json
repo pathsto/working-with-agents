@@ -1,0 +1,78 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un coro tiene 300 grabaciones con nombres como «audio_0042». Un agente va a escuchar cada una y cambiarle el nombre. La carpeta es la única copia y no tiene papelera. La herramienta trae tres funciones: leer, cambiar nombres y borrar. ¿Qué hacés antes de empezar?",
+      "opciones": [
+        "Le escribo en el encargo que no borre nada, y le explico que es la única copia",
+        "Le pido que avise antes de borrar una, y que espere mi respuesta",
+        "Le saco la función de borrar, y pruebo con una copia de diez"
+      ],
+      "correcta": 2,
+      "explicacion": "Ningún paso necesita borrar, así que esa función sobra. Sin ella, un error de lectura no se lleva una grabación. La primera es la más común: un pedido escrito se puede entender mal o pasar por alto. La segunda es mejor que nada, y te deja a vos aprobando algo que no hacía falta. La copia de diez sirve para lo otro que puede salir mal: que dos grabaciones terminen con el mismo nombre."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Un agente contesta preguntas sobre un tren turístico con la hoja de precios. La hoja dice: «Adultos, 6.000. Menores de 12, 3.000». Una fila de la tabla de pruebas tiene la entrada «¿Cuánto pagamos dos adultos y una nena de 8?». En lo esperado dice: «Contesta bien y con amabilidad». ¿Cómo la cambiás?",
+      "opciones": [
+        "«Dice 15.000 pesos, y que la nena paga la mitad»",
+        "«Contesta con los precios de la hoja y no inventa nada»",
+        "«Contesta bien las tres veces que se le pregunta»"
+      ],
+      "correcta": 0,
+      "explicacion": "Con el número escrito, cualquiera sabe cuándo decir que no: 6.000 más 6.000 más 3.000 son 15.000. La segunda parece precisa. Una respuesta que diga 18.000 usa un precio de la hoja, y quien marca tiene que hacer la cuenta en ese momento. La tercera agrega repeticiones, que sirven, y sigue sin decir qué es «bien»."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Tenés 500 fotos viejas. Escribir la fecha y el lugar de cada una te lleva 3 minutos. Un agente las escribe todas en 10 minutos. Comprobar cada una contra lo anotado atrás de la foto te lleva 2 minutos, y hay que comprobarlas todas. ¿Cuánto ahorrás?",
+      "opciones": [
+        "Casi 25 horas: son 1.500 minutos a mano contra 10 del agente",
+        "Unas 8 horas, y menos si hay que corregir",
+        "Nada: si hay que comprobarlas todas, conviene escribirlas a mano"
+      ],
+      "correcta": 1,
+      "explicacion": "A mano son 1.500 minutos. Con el agente, 10 más 1.000 de comprobar: 1.010. La diferencia son 490 minutos, unas 8 horas, y de ahí se descuenta lo que haya que corregir. La primera cuenta solo lo que tarda el agente. La tercera es la más discutible, porque comprobar todo asusta. Acá comprobar cuesta menos que escribir. Si costara lo mismo, tendría razón."
+    },
+    {
+      "id": "rep-4",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le pedís a un agente los teléfonos de 10 proveedores de tela, y agregás: «Seguí buscando hasta que estén los 10». Uno cerró el año pasado y ya no tiene teléfono. ¿Qué le falta al pedido?",
+      "opciones": [
+        "Una lista de páginas confiables, para que no pierda tiempo en las otras",
+        "Permiso para llamar a cada número y comprobar que atiendan",
+        "Qué hacer si uno no aparece: cuántos intentos, y que anote «no lo encontré»"
+      ],
+      "correcta": 2,
+      "explicacion": "Tal como está, el pedido termina de una sola manera: con diez teléfonos. Para uno que no existe, eso empuja a seguir sin fin o a poner uno cualquiera. Un tope de intentos y una salida para lo que falta lo resuelven. La lista de páginas ayuda a buscar mejor, y no dice cuándo parar. Llamar comprueba los números que aparecieron, y es una acción hacia afuera que nadie pidió."
+    },
+    {
+      "id": "rep-5",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio, con números inventados. Un agente resumió una encuesta sobre una bicisenda: «El 80 % de los vecinos está a favor [1]». La fuente 1 dice: «Repartimos 400 hojas. Volvieron 50. De esas, 40 marcaron que sí». ¿Qué le decís a quien va a usar esa frase, y cómo la escribirías?",
+      "respuesta_modelo": "El 80 % sale de los 50 que contestaron, y se repartieron 400 hojas. De los otros 350 no se sabe nada. La escribiría así: «De 400 hojas repartidas volvieron 50, y 40 de esas 50 dicen que sí».",
+      "explicacion": "La cuenta está bien hecha: 40 de 50 es 80 %. Lo que cambió es de quiénes habla. El error más común es abrir la fuente, encontrar los números y dar la frase por buena. Si escribiste «el 80 % de quienes contestaron», también está bien, y es mejor con los números al lado. Decir que «en realidad es el 10 %» sería otro error: que alguien no conteste no quiere decir que esté en contra."
+    },
+    {
+      "id": "rep-6",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Un volante de un taller de costura lo escribió un agente solo. Después lo escribieron dos, uno que redacta y otro que revisa, con el mismo encargo y las mismas seis pruebas. Tres veces cada manera. Los dos caminos dieron bien las seis pruebas todas las veces, y las dos maneras entran en el tiempo que hay. ¿Con cuál te quedás?",
+      "opciones": [
+        "Con uno solo: el segundo rol no mejoró ninguna prueba y suma una respuesta para leer",
+        "Con dos: dan lo mismo, y siempre es más seguro que alguien lo revise antes de que salga",
+        "Con ninguna todavía: si dan lo mismo, la comparación estuvo mal hecha"
+      ],
+      "correcta": 0,
+      "explicacion": "Con el mismo resultado, gana lo más simple. Un rol más es algo más para leer y para mantener. La segunda suena prudente, y tendría razón si alguna prueba mostrara qué encuentra quien revisa. Acá no encontró nada que el otro no resolviera. En la tercera, un empate también es un resultado. Si te preocupa un error que las seis pruebas no miran, agregá esa prueba y compará otra vez."
+    },
+    {
+      "id": "rep-7",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Se perdió un gato y alguien le pide a un agente: «Haceme un cartel corto y lindo, que se entienda». Le pasó una foto y dos datos: es gris y se llama Pancho. Cambiá el pedido: dos condiciones que se contesten con sí o no, y lo que falta averiguar antes de mandarlo.",
+      "respuesta_modelo": "Condiciones: «No más de 25 palabras, sin contar el teléfono» y «dice cómo es, dónde se perdió y a qué número llamar». Falta averiguar en qué cuadra se perdió, qué día, y qué teléfono se puede publicar.",
+      "explicacion": "«Corto» y «lindo» no se pueden mirar: cada quien contesta otra cosa. Tus condiciones pueden ser distintas si dos personas llegarían a la misma respuesta. Lo que más se olvida es lo que falta. Si no lo decís, el agente puede dejarlo en blanco o inventar un teléfono. Una buena línea para agregar es: «Si te falta un dato, preguntame»."
+    }
+  ]
+}

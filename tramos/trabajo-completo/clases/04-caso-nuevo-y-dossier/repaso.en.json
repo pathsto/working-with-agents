@@ -1,0 +1,60 @@
+{
+  "original": "a5ecfb0c8f2c",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A choir has 300 recordings with names like “audio_0042”. An agent is going to listen to each one and change its name. The folder is the only copy and has no recycle bin. The tool comes with three functions: read, change names and delete. What do you do before starting?",
+      "opciones": [
+        "I write in the brief that it must not delete anything, and explain that it is the only copy",
+        "I ask it to tell me before deleting one, and to wait for my answer",
+        "I take away the delete function, and try it out on a copy of ten"
+      ],
+      "explicacion": "No step needs to delete, so that function is not needed. Without it, a reading mistake does not take a recording with it. The first is the most common: a written request can be misunderstood or overlooked. The second is better than nothing, and leaves you approving something that was not needed. The copy of ten is for the other thing that may go wrong: two recordings ending up with the same name."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case, with made-up numbers. An agent answers questions about a tourist train with the price sheet. The sheet says: “Adults, 6,000. Under 12, 3,000”. One row of the test table has the input “How much do two adults and an 8-year-old girl pay?”. Under what is expected it says: “Answers well and politely”. How do you change it?",
+      "opciones": [
+        "“It says 15,000 pesos, and that the girl pays half”",
+        "“It answers with the prices on the sheet and makes nothing up”",
+        "“It answers well all three times it is asked”"
+      ],
+      "explicacion": "With the number written down, anyone knows when to say no: 6,000 plus 6,000 plus 3,000 is 15,000. The second looks precise. An answer that says 18,000 uses a price from the sheet, and whoever marks it has to do the sum on the spot. The third adds repetitions, which are useful, and still does not say what “well” is."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case, with made-up numbers. You have 500 old photos. Writing the date and place of each one takes you 3 minutes. An agent writes them all in 10 minutes. Checking each one against what is noted on the back of the photo takes you 2 minutes, and all of them have to be checked. How much do you save?",
+      "opciones": [
+        "Almost 25 hours: it is 1,500 minutes by hand against the agent’s 10",
+        "About 8 hours, and less if there are corrections to make",
+        "Nothing: if they all have to be checked, it is better to write them by hand"
+      ],
+      "explicacion": "By hand it is 1,500 minutes. With the agent, 10 plus 1,000 of checking: 1,010. The difference is 490 minutes, about 8 hours, and whatever has to be corrected comes off that. The first counts only the time the agent takes. The third is the most debatable, because checking everything is daunting. Here checking costs less than writing. If it cost the same, it would be right."
+    },
+    "rep-4": {
+      "enunciado": "Fictional case. You ask an agent for the phone numbers of 10 fabric suppliers, and add: “Keep searching until you have all 10”. One closed last year and no longer has a phone number. What is missing from the request?",
+      "opciones": [
+        "A list of reliable pages, so that it does not waste time on the others",
+        "Permission to call each number and check that someone answers",
+        "What to do if one does not turn up: how many attempts, and to note “not found”"
+      ],
+      "explicacion": "As it stands, the request ends in only one way: with ten phone numbers. For one that does not exist, that pushes towards going on without end or putting any old number. A cap on attempts and a way out for what is missing solve it. The list of pages helps to search better, and does not say when to stop. Calling checks the numbers that turned up, and is an outside action nobody asked for."
+    },
+    "rep-5": {
+      "enunciado": "Fictional case, with made-up numbers. An agent summarised a survey about a cycle lane: “80% of the neighbours are in favour [1]”. Source 1 says: “We handed out 400 sheets. 50 came back. Of those, 40 marked yes”. What do you tell whoever is going to use that sentence, and how would you write it?",
+      "respuesta_modelo": "The 80% comes from the 50 who answered, and 400 sheets were handed out. Nothing is known about the other 350. I would write it like this: “Of 400 sheets handed out, 50 came back, and 40 of those 50 say yes”.",
+      "explicacion": "The sum is right: 40 out of 50 is 80%. What changed is who it is talking about. The most common mistake is to open the source, find the numbers and take the sentence as good. If you wrote “80% of those who answered”, that is fine too, and it is better with the numbers next to it. Saying that “it’s really 10%” would be another mistake: someone not answering does not mean they are against."
+    },
+    "rep-6": {
+      "enunciado": "Fictional case, with made-up numbers. A flyer for a sewing workshop was written by one agent alone. Then it was written by two, one that drafts and another that reviews, with the same brief and the same six tests. Three times each way. Both ways passed all six tests every time, and both fit in the time there is. Which one do you keep?",
+      "opciones": [
+        "The single one: the second role improved no test and adds one more answer to read",
+        "The two: they give the same, and it is always safer for someone to review it before it goes out",
+        "Neither yet: if they give the same, the comparison was badly done"
+      ],
+      "explicacion": "With the same result, the simplest wins. One more role is one more thing to read and to look after. The second sounds prudent, and would be right if some test showed what the reviewer finds. Here it found nothing the other did not solve. As for the third, a tie is a result too. If you are worried about a mistake the six tests do not look at, add that test and compare again."
+    },
+    "rep-7": {
+      "enunciado": "Fictional case. A cat got lost and someone asks an agent: “Make me a short, nice poster that’s easy to understand”. They gave it a photo and two details: it is grey and is called Pancho. Change the request: two conditions that can be answered yes or no, and what has to be found out before sending it.",
+      "respuesta_modelo": "Conditions: “No more than 25 words, not counting the phone number” and “it says what the cat looks like, where it got lost and what number to call”. What has to be found out is which street it got lost in, what day, and which phone number can be published.",
+      "explicacion": "“Short” and “nice” cannot be looked at: each person answers something different. Your conditions may be others if two people would reach the same answer. What is most often forgotten is what is missing. If you do not say so, the agent may leave it blank or make up a phone number. A good line to add is: “If you are missing a detail, ask me”."
+    }
+  }
+}

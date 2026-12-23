@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Volvé a los carteles. Es jueves a la noche y mañana no vas a tener señal. Noemí tiene diez minutos. ¿Qué le pedís para saber si la carpeta alcanza?",
+      "opciones": [
+        "Que elija una frase de los carteles y busque sola de dónde sale, qué prueba tuvo y qué no se sabe",
+        "Que lea la carpeta de punta a punta y te diga si se entiende o si le queda alguna duda",
+        "Que controle, con la lista de las nueve partes en la mano, que no falte ninguna y que estén en orden"
+      ],
+      "correcta": 0,
+      "explicacion": "Es lo que va a tener que hacer mañana, y vos ves dónde se traba. La segunda es la más natural. Quien lee de corrido suele sentir que entendió, y descubre lo que falta recién cuando lo tiene que usar. La tercera encuentra una hoja que no está. No encuentra una hoja que está y no contesta nada. Si sobra tiempo, hacé también esa: es rápida."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En el hilo del inglés, «¿Qué se miró?» decía: «Lo leyó Sonia, que habla muy bien inglés». Los textos que se graban son los de la versión 2. ¿Con cuál de estos renglones se puede seguir el hilo?",
+      "opciones": [
+        "«Lo leyó Sonia, que vivió diez años afuera, dos veces. Las dos veces dijo que está perfecto»",
+        "«Versión 2: Sonia tradujo cada texto al español sin ver el original. Comparamos los cinco: dicen lo mismo»",
+        "«Versión 2: otro agente tradujo los cinco textos de nuevo, y le salieron casi las mismas palabras»"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda dice qué versión, qué se hizo, contra qué se comparó y qué dio. Otra persona que lea inglés puede repetirlo. La primera habla de Sonia y no del texto: cuánto sabe es una buena razón para pedírselo, y no cuenta qué miró. La tercera compara dos traducciones entre ellas, y las dos pueden tener el mismo error. En el hilo había más cortes: la prueba era de la versión 1, «Nada» no puede ser lo que no se sabe, y faltaban quién lo aceptó y qué se mira después."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente armó el programa de una feria con las notas de quien organiza. En la versión 1, dos charlas quedaron a las 8 de la mañana, porque en las notas decía «a las 8» y eran a las 20. En el dossier, alguien escribe: «La próxima vez lo revisaría mejor». Reescribilo con las tres partes: qué decidió, qué lo mostró y qué haría.",
+      "respuesta_modelo": "Decidí pasarle las notas como estaban. Lo mostró la versión 1: dos charlas quedaron a las 8 y eran a las 20. La próxima, antes de pedirlo, paso todas las horas al formato de 24 y anoto entre qué horas abre la feria.",
+      "explicacion": "«Revisar mejor» no dice qué mirar. La revisión, además, funcionó: encontró las dos. Lo que cambiarías está antes, en lo que recibió el agente. También vale agregar una línea al encargo, como «si una hora puede ser de la mañana o de la noche, preguntá». Fijate que tu «qué haría» lo pueda hacer otra persona sin hablar con vos."
+    }
+  ]
+}

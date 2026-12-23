@@ -1,0 +1,28 @@
+{
+  "original": "f4ca304aa66d",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Today is Wednesday. On Saturday, a group is going to embroider a phrase in Welsh by hand on the flag for its party. Nobody in the group reads Welsh. An agent translated it. The flag can also go in Spanish. What do you do?",
+      "opciones": [
+        "I ask the agent for it three times: if all three come out the same, we embroider it without worrying",
+        "I look for someone who reads Welsh. If nobody has turned up by Friday, it goes in Spanish",
+        "We embroider it, and explain in the programme that an agent translated it"
+      ],
+      "explicacion": "What decides this case is that what is embroidered cannot be corrected, and that nobody in the group can see the mistake. So it is checked beforehand, with someone who can, and there is a way out with a date if nobody turns up. The first compares the agent with itself: it can repeat the same mistake three times. The third is honest, and the flag is still wrong. If you thought of going straight to Spanish, that holds up too: it is the same way out, without waiting. If you answered before reading, it is normal to have thought about the translation and not about the thread."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case, with made-up numbers. Which of these jobs is decided by the same thing as the wooden signs?",
+      "opciones": [
+        "A bar’s menu in two languages, written in chalk on a board that is changed every day",
+        "A spreadsheet that adds up the metres of ten walks and is corrected when someone sees a mistake",
+        "A letter with the price of the fee, going out today in print by post to 300 members"
+      ],
+      "explicacion": "The letter has no metres and no English, and it is the one that is most alike: once it goes out, it cannot be corrected. Another one can be sent, and the first has already been read. The menu is alike because of the two languages. The spreadsheet is alike because of the sums. Both can be fixed the same day. That is what misleads you in a new case: the likeness is in the topic, and what decides is what happens if it goes wrong."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case, with made-up numbers. An astronomy group has a 1950 notebook with 90 handwritten lines. It wants to move them to a spreadsheet. Someone in the group takes 1 minute per line. An agent does them all in 5 minutes, from photos, and sometimes confuses 1 with 7. All 90 have to be compared with the notebook, and comparing each one takes 1 minute. Nobody needs them in a hurry. Which question decides this case, what do you do, and which detail would make you change?",
+      "respuesta_modelo": "The first one decides: what is delegated. By hand it is 90 minutes. With the agent it is 5, plus 90 of comparing, plus the corrections. I do it by hand. I would change if comparing took much less than writing, for example 15 seconds per line.",
+      "explicacion": "The most common mistake is to see a boring job and assume that delegating it is better. Here comparing costs the same as writing. Having more lines changes nothing, because the two totals grow together. An answer that delegates can hold up too, if it gives another reason: for example, that whoever writes gets tired and also confuses 1 with 7, and two versions help to find it. Look at whether your detail, turned round, really changes what you would do."
+    }
+  }
+}

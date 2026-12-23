@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El grupo del otro pueblo va a recibir la copia para mostrar. El mensaje que autoriza el cartel 3 dice dónde está la casa y qué días no hay nadie. Alguien quiere agregar la captura, «así se ve que es verdad». ¿Qué hacés?",
+      "opciones": [
+        "La agrego: es la única manera de mostrar que el permiso existe",
+        "La agrego con el nombre y el teléfono tapados",
+        "Dejo el renglón: qué se autorizó, para qué y qué día"
+      ],
+      "correcta": 2,
+      "explicacion": "El renglón cuenta lo que ese grupo necesita: que hay permiso y hasta dónde llega. La segunda es la más tentadora, y arregla una parte. Lo que queda a la vista dice dónde está la casa y cuándo está vacía. La primera confunde mostrar con demostrar: una captura también se puede inventar. Si alguien necesita comprobarlo de verdad, le pregunta a quien responde por el proyecto, que tiene el original."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Ciro repitió la suma de los cinco carteles, solo con la carpeta, y le dio lo mismo. Noemí todavía no leyó los riesgos. ¿Qué ponés en la portada?",
+      "opciones": [
+        "«Ciro repitió la suma el 7 de mayo y le dio lo mismo. Falta que Noemí acepte lo que no se comprobó»",
+        "«Aprobado por Ciro el 7 de mayo. Noemí lo firma cuando pueda, porque la suma ya está bien»",
+        "«Comprobado por dos personas el 7 de mayo. Listo para el grabador»"
+      ],
+      "correcta": 0,
+      "explicacion": "Dice qué pasó y qué falta, cada cosa con su nombre. Ciro repitió una prueba: eso vale, y es sobre la suma. No puede aprobar, porque la plata no es suya. La segunda deja la firma de Noemí como un trámite, y es la única que decide. La tercera toma una prueba y la estira a todo el trabajo. Ni los textos en inglés ni las medidas pasaron por ahí."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. En la presentación, alguien pregunta: «Entonces está todo comprobado, ¿no?». Los números se compararon con la planilla. Se volvió a medir uno de los cuatro pedazos del camino, y dio 905 metros en lugar de 900. Noemí lo aceptó. Escribí qué le contestás, en dos o tres frases.",
+      "respuesta_modelo": "No todo. Los números de los carteles son los de la planilla, los cinco. De las medidas repetimos una de cuatro, y dio cinco metros más. Noemí lo sabe y decidió grabar así, porque a quien camina no le cambia nada.",
+      "explicacion": "El error más común es contestar «sí, está revisado», porque la pregunta lo pide y suena mejor. El otro es ponerse a dudar de todo: «y, nunca se sabe». La respuesta útil separa qué se miró, qué no y quién decidió. Si la tuya no dice quién lo aceptó, agregalo. Se puede contestar igual de bien por escrito o con señas."
+    }
+  ]
+}

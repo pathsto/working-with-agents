@@ -1,6 +1,28 @@
 {
   "recursos": [
     {
+      "id": "uk-atrs",
+      "titulo": "Algorithmic Transparency Recording Standard - guidance for public sector bodies",
+      "autor": "Gobierno del Reino Unido",
+      "url": "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "por_que": "En inglés. Explica cómo completar una ficha pública sobre una herramienta que influye en decisiones: para qué se usa, para qué no, quién responde y qué riesgos tiene. Es para oficinas públicas; la idea sirve para un dossier chico.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "wai-presentaciones",
+      "titulo": "Making Events Accessible",
+      "autor": "W3C Web Accessibility Initiative (WAI)",
+      "url": "https://www.w3.org/WAI/teach-advocate/accessible-presentations/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Consejos para que una charla o una reunión le sirva a quien no ve, no oye o no habla. Está pensada para eventos: para una presentación de cinco minutos alcanza con la parte sobre el momento de presentar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "nist-ai-rmf",
       "titulo": "Artificial Intelligence Risk Management Framework (AI RMF 1.0) (NIST AI 100-1, 2023)",
       "autor": "NIST",
