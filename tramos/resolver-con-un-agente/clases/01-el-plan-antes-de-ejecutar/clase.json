@@ -1,7 +1,7 @@
 {
   "id": "resolver-con-un-agente/01",
   "titulo": "El plan antes de ejecutar",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "estado": "publicada",
   "saber_antes": [
     "Del tramo Herramientas y permisos: distinguir lo que se deshace de lo que no, y poner la pausa donde un error no tiene vuelta atrás.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "El plan de una tarea tuya, escrito antes de empezar: los pasos con quién los hace, de dónde sacan lo que usan y qué dejan; los controles; lo que no se deshace, y tus minutos.",
-    "comprobar": "Sacá un paso a propósito y dale el plan a otra persona con las condiciones de terminado y las fuentes, para ver si encuentra lo que falta. Contrastá además tu plan de las remeras con la solución. Si una condición o una fuente no tiene ningún paso, si un control no dice qué se compara con qué, o si el control de algo que no se deshace llega después, el plan está mal hecho aunque la tarea salga bien."
+    "comprobar": "Sacá un paso a propósito y dale el plan a otra persona con las condiciones de terminado y las fuentes, para ver si encuentra lo que falta. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Contrastá además tu plan de las remeras con la solución. Si una condición o una fuente no tiene ningún paso, si un control no dice qué se compara con qué, o si el control de algo que no se deshace llega después, el plan está mal hecho aunque la tarea salga bien."
   },
   "objetivos": [
     "Revisar cada paso de un plan con tres preguntas, y partir o precisar los que no se pueden revisar",

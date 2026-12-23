@@ -12,11 +12,11 @@
   ],
   "construir": {
     "que": "Una lista de chequeo y la revisión, afirmación por afirmación, de un resumen ficticio con citas.",
-    "comprobar": "Abrí cada documento citado y marcá si la frase está, si se infiere o si no está. Compará tus marcas con las de otra persona que haya revisado el mismo resumen por su cuenta. Si tu lista da por buena una cita que el documento no contiene, o una cifra que aparece pero con otro sentido, la lista no alcanza."
+    "comprobar": "Abrí cada documento citado y marcá si la frase está, si se infiere o si no está. Otro día, volvé a marcar sin mirar lo anterior y, donde no coincidas con vos, abrí otra vez el documento. Si tu lista da por buena una cita que el documento no contiene, o una cifra que aparece pero con otro sentido, la lista no alcanza."
   },
   "objetivo": "Revisar lo que entrega un agente antes de usarlo: distinguir lo que dice la fuente de lo que se infiere, encontrar errores que suenan bien y decidir qué se acepta.",
-  "proyecto": "Una lista de chequeo y la revisión, afirmación por afirmación, de un resumen ficticio con citas. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
-  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "proyecto": "Una lista de chequeo y la revisión, afirmación por afirmación, de un resumen ficticio con citas. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas. Lo validás vos, con un prompt para tu agente o con una lista corta: el enlace está en la página de la evaluación. No hace falta que lo apruebe nadie más.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. La corregís vos. Sirve para comprobar lo aprendido; no es un título.",
   "evaluacion": {
     "carpeta": "evaluacion",
     "casos": {

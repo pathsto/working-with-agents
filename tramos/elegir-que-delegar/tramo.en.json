@@ -1,5 +1,5 @@
 {
-  "original": "5d43843048c5",
+  "original": "56f8e8eb49d7",
   "titulo": "Choosing what to delegate",
   "saber_antes": [
     "Read an everyday task and write in a few lines what has to be done, for whom and by when."
@@ -11,11 +11,11 @@
   ],
   "construir": {
     "que": "A decision sheet for a real task, for example comparing three anonymised quotes or building a FAQ from a set of rules of your own: what you do, what you delegate and what is not delegated, with a reason for each part and how you will review what you delegate.",
-    "comprobar": "Give the sheet to someone else without explaining anything and ask them to say, for each delegated part, who decides whether the result is good enough and how. If for some delegated part nobody can say how it is reviewed, or if an action that cannot be undone ended up on the delegated side without approval, the sheet is wrong even if the task went well."
+    "comprobar": "On another day, read the sheet as if you did not know the task and say, only from what is written, who decides whether the result of each delegated part is good enough and how. If for some delegated part the sheet does not say how it is reviewed, or if an action that cannot be undone ended up on the delegated side without approval, the sheet is wrong even if the task went well."
   },
   "objetivo": "Decide, for a task of your own, which part you do, which part is worth delegating to an AI agent and which part is not delegated, with a reason for each.",
-  "proyecto": "A decision sheet for a real task, for example comparing three anonymised quotes or building a FAQ from a set of rules of your own: what you do, what you delegate and what is not delegated, with a reason for each part and how you will review what you delegate. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts.",
-  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. It is for checking what you learned; it is not a qualification.",
+  "proyecto": "A decision sheet for a real task, for example comparing three anonymised quotes or building a FAQ from a set of rules of your own: what you do, what you delegate and what is not delegated, with a reason for each part and how you will review what you delegate. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself, with a prompt for your agent or with a short checklist: the link is on the assessment page. Nobody else needs to approve it.",
+  "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. You mark it yourself. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {
       "titulo": "What you do and what the agent does"

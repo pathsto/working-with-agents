@@ -1,7 +1,7 @@
 {
   "id": "resolver-con-un-agente/02",
   "titulo": "Leer una traza",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: revisar un plan paso por paso y buscar lo que falta desde las condiciones y las fuentes.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "La lectura completa de una traza: cada fila con su paso del plan, la primera que se aparta y cada frase del mensaje final con la fila que la apoya, más la traza de una tarea tuya hecha a mano.",
-    "comprobar": "Contrastá tu tabla de los plantines con la solución. Después dale a otra persona tu traza y tu mensaje final, con una frase cambiada por algo que no hiciste, y fijate si la encuentra. Si diste por buena una frase porque sonaba bien, si dijiste que algo no pasó sin preguntar si habría quedado registrado, o si no podés señalar la primera fila que se aparta, la lectura está incompleta."
+    "comprobar": "Contrastá tu tabla de los plantines con la solución. Después dale a otra persona tu traza y tu mensaje final, con una frase cambiada por algo que no hiciste, y fijate si la encuentra. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Si diste por buena una frase porque sonaba bien, si dijiste que algo no pasó sin preguntar si habría quedado registrado, o si no podés señalar la primera fila que se aparta, la lectura está incompleta."
   },
   "objetivos": [
     "Comparar una traza con el plan, fila por fila, y señalar la primera que se aparta",

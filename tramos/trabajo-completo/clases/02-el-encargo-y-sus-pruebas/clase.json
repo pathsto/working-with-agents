@@ -1,7 +1,7 @@
 {
   "id": "trabajo-completo/02",
   "titulo": "El encargo y sus pruebas",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: tener la página con el trabajo elegido, para quién es, hasta dónde llega y qué queda afuera. Si no la tenés, la clase trae los mismos casos preparados.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "El encargo de tu trabajo, con sus líneas numeradas; una tabla con la prueba de cada línea y lo esperado escrito antes; y la primera versión del trabajo, sin tocar, con lo que salió mal y lo que no se comprobó.",
-    "comprobar": "Dale a otra persona el encargo, la fuente, la versión 1 y una fila de tu tabla que compare con la fuente, con el resultado tapado, y pedile que la haga sin tu ayuda. Tiene que llegar a lo mismo. Si no puede, a la fila le falta decir qué se mira, contra qué, qué se hace o qué cuenta como sí. Después recorré el encargo línea por línea: si una no tiene prueba y la tabla no lo dice, falta evidencia aunque el trabajo haya salido bien. Contrastá además tu corrección de la tabla de Lidia con la solución."
+    "comprobar": "Dale a otra persona el encargo, la fuente, la versión 1 y una fila de tu tabla que compare con la fuente, con el resultado tapado, y pedile que la haga sin tu ayuda. Tiene que llegar a lo mismo. Si no puede, a la fila le falta decir qué se mira, contra qué, qué se hace o qué cuenta como sí. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Después recorré el encargo línea por línea: si una no tiene prueba y la tabla no lo dice, falta evidencia aunque el trabajo haya salido bien. Contrastá además tu corrección de la tabla de Lidia con la solución."
   },
   "objetivos": [
     "Escribir el encargo de tu trabajo en líneas numeradas, con un pedido en cada una o pedidos que se miran juntos",

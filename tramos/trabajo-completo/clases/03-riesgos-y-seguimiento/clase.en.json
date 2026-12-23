@@ -1,5 +1,5 @@
 {
-  "original": "e904d007ba37",
+  "original": "13f568acbbc8",
   "titulo": "Remaining risks and follow-up",
   "objetivos": [
     "Write a risk that says what was not checked, who it affects, how serious it would be and who accepts it",
@@ -21,7 +21,7 @@
   ],
   "construir": {
     "que": "Two pages about your work, or about a prepared case: the table of remaining risks, with who accepts each one, and the follow-up plan, with signal, owner, day, trigger and what is done. They go in the dossier of the last class of the stage.",
-    "comprobar": "Give the two pages to another person, without explaining anything, and tell them a piece of news: the source changed. Ask them to say who finds out, on what day, what they do and what is used in the meantime. Then point to a risk and ask them to say who accepted it and whether that person could say no. If they have to ask you, it still has to be written. Also compare Nahuel’s note and the two book stalls with the solutions."
+    "comprobar": "Give the two pages to another person, without explaining anything, and tell them a piece of news: the source changed. Ask them to say who finds out, on what day, what they do and what is used in the meantime. Then point to a risk and ask them to say who accepted it and whether that person could say no. If they have to ask you, it still has to be written. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. Also compare Nahuel’s note and the two book stalls with the solutions."
   },
   "bibliografia": {
     "nist-ai-rmf": {

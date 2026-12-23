@@ -1,7 +1,7 @@
 {
   "id": "revisar-y-verificar/02",
   "titulo": "Citas y cifras que no están",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: partir una respuesta en afirmaciones, señalar la oración que apoya cada una o escribir la cuenta, y reconocer el relleno que agrega y el que tuerce.",
@@ -14,7 +14,7 @@
   ],
   "construir": {
     "que": "El registro de tres citas reales: para cada una, si existe y con qué lo sabés, la oración entera de la obra y, si trae una cifra, de qué es y sobre qué total.",
-    "comprobar": "Dale a otra persona una de las tres citas y tu registro, y pedile que llegue a la misma oración sin preguntarte nada. Contrastá además tus tablas del caso de la estación con la solución. Si diste por inexistente una obra solo porque no está en internet, o por buena una cifra porque la cuenta parecía hecha, tu manera de comprobar todavía falla ahí."
+    "comprobar": "Dale a otra persona una de las tres citas y tu registro, y pedile que llegue a la misma oración sin preguntarte nada. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Contrastá además tus tablas del caso de la estación con la solución. Si diste por inexistente una obra solo porque no está en internet, o por buena una cifra porque la cuenta parecía hecha, tu manera de comprobar todavía falla ahí."
   },
   "objetivos": [
     "Comprobar si una cita existe y decir con qué lo sabés, distinguiendo «no existe» de «no la encontré»",

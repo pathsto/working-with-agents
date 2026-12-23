@@ -1,9 +1,9 @@
 ---
-original: 6e0d6baaebaf
+original: 4a84c7e0ce1e
 ---
 # Checklist for Complete work and delivery
 
-It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You can tick it yourself or give it to someone else along with your answers.
+It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You tick it yourself.
 
 **How to tick.**
 
@@ -75,6 +75,10 @@ Outstanding:
 | 2. The brief and its tests | 2 · The brief and its tests |
 | 3. The risk and its follow-up | 3 · Remaining risks and follow-up |
 | 4. Cover page, prediction and data | 4 · A new case, the dossier and the delivery; for what was not checked, also 3 |
+
+## Your project
+
+This checklist is for the cases. You validate the stage’s project separately, also yourself: with a prompt for your agent or with a short checklist. Both are in [Validate your project](validar-proyecto.en.md).
 
 ## Where it comes from
 

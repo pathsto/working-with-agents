@@ -1,9 +1,9 @@
 ---
-original: 168ba117f4c2
+original: acaefe5fde54
 ---
 # Checklist for Solving with an agent
 
-It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You can tick it yourself or give it to someone else along with your answers.
+It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.md). You tick it yourself.
 
 **How to tick.**
 
@@ -75,6 +75,10 @@ Outstanding:
 | 2. Read the trace | 2 · Reading a trace |
 | 3. Decide with the time in view | 3 · When to stop |
 | 4. Predict, check and correct | 4 · A task from start to finish |
+
+## Your project
+
+This checklist is for the cases. You validate the stage’s project separately, also yourself: with a prompt for your agent or with a short checklist. Both are in [Validate your project](validar-proyecto.en.md).
 
 ## Where it comes from
 

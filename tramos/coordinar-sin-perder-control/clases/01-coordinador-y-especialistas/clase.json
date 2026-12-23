@@ -1,7 +1,7 @@
 {
   "id": "coordinar-sin-perder-control/01",
   "titulo": "Coordinador y especialistas",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "Del tramo Pedir trabajo claro: escribir un encargo con lo que quien recibe no sabe, y decir qué hacer cuando falta un dato.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "El reparto de una tarea tuya: lo común a todas las partes, el encargo de cada una con sus cuatro cosas, qué se mira al juntar y quién responde por el resultado. O la razón para no repartirla, y el reparto de otra.",
-    "comprobar": "Dale a otra persona uno de tus encargos, sin explicarle nada, y pedile que diga qué le toca, qué no le toca y qué tiene que devolver. Si te pregunta algo que vos sabías, faltaba en el encargo. Después tomá el resultado que hace falta y señalá quién tiene a cargo cada cosa: si algo no tiene a nadie, o lo tienen dos, el reparto está mal hecho aunque cada parte esté bien escrita. Contrastá además tu tabla de los campings con la solución."
+    "comprobar": "Dale a otra persona uno de tus encargos, sin explicarle nada, y pedile que diga qué le toca, qué no le toca y qué tiene que devolver. Si te pregunta algo que vos sabías, faltaba en el encargo. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Después tomá el resultado que hace falta y señalá quién tiene a cargo cada cosa: si algo no tiene a nadie, o lo tienen dos, el reparto está mal hecho aunque cada parte esté bien escrita. Contrastá además tu tabla de los campings con la solución."
   },
   "objetivos": [
     "Escribir el encargo de un especialista con cuatro cosas: qué tiene que lograr, con qué, hasta dónde y qué devuelve",

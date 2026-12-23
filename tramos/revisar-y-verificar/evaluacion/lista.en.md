@@ -1,10 +1,10 @@
 ---
-original: 9babe5b78822
+original: aec342c06f8d
 ---
 
 # Checklist for Reviewing and verifying
 
-It is the stage’s rubric, written as boxes you can observe. Use it after answering a [case](casos.en.md), based on what you wrote. You can tick it yourself, or someone else can tick it with your answers in front of them.
+It is the stage’s rubric, written as boxes you can observe. Use it after answering a [case](casos.en.md), based on what you wrote. You tick it yourself.
 
 **How to tick.**
 
@@ -80,6 +80,10 @@ Outstanding:
 If a sentence made you hesitate because two documents do not say the same, review “One document looks at the other”, in class 4. Predicting something that did not happen does not lower criterion 4. What counts is whether the prediction could fail and what you did with the data.
 
 What to do after reviewing is on the [assessment page](README.en.md), under “If a criterion ends up at ‘not yet’”.
+
+## Your project
+
+This checklist is for the cases. You validate the stage’s project separately, also yourself: with a prompt for your agent or with a short checklist. Both are in [Validate your project](validar-proyecto.en.md).
 
 ## Where it comes from
 

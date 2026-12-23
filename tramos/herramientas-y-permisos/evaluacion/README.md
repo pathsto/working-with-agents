@@ -5,7 +5,8 @@ Un kit chico para comprobar, sin profesor y sin ayuda, si podés armar el mapa d
 | Pieza | Qué es | Quién corrige |
 |---|---|---|
 | [`casos.md`](casos.md) | Un caso nuevo (A) y su variante para otro día (A2). Cada uno trae cuatro preguntas, una por criterio, y un dato nuevo para comprobar tu predicción | Vos, con la lista |
-| [`lista.md`](lista.md) | La rúbrica en casillas. Una casilla se marca solo si copiás al lado la frase tuya que la muestra, y si es correcta | Vos u otra persona |
+| [`lista.md`](lista.md) | La rúbrica en casillas. Una casilla se marca solo si copiás al lado la frase tuya que la muestra, y si es correcta | Vos |
+| [`validar-proyecto.md`](validar-proyecto.md) | Un prompt para validar tu proyecto con tu agente, y una lista corta por si no usás uno | Vos |
 
 Los criterios son cuatro, uno por clase, y los cuatro son **esenciales**:
 
@@ -25,7 +26,12 @@ Calculá alrededor de una hora y cuarto por caso, con el cotejo. Es una estimaci
 
 ### Si un criterio queda en «todavía no»
 
-La lista dice qué clase repasar. Otro día, volvé a resolver ese caso sin mirar tus respuestas. Como ya leíste la comparación, que te salga bien dice poco. Por eso, antes de darte por aprobado, resolvé también uno que no hayas visto. Pedile a otra persona que cambie, sin contártelo, los datos que deciden la respuesta y el dato nuevo, y que te dé ese dato recién cuando hayas escrito tu predicción. Si no tenés a quién pedírselo, usá una tarea tuya: escribí tu predicción, hacé una prueba chica y tomá lo que observaste como dato nuevo. Para ese caso, sea el que cambió otra persona o una tarea tuya, no sirve «Para comparar»: cotejá cada casilla con los datos del caso y, si podés, pedile a otra persona que la marque con vos.
+La lista dice qué clase repasar. Otro día, volvé a resolver ese caso sin mirar tus respuestas. Como ya leíste la comparación, que te salga bien dice poco. Por eso, antes de darte por aprobado, resolvé también uno que no hayas visto. Hay dos maneras, y valen lo mismo:
+
+- **Una tarea tuya.** Escribí tu predicción, hacé una prueba chica y tomá lo que observaste como dato nuevo.
+- **Una variante que te arma un agente.** Pegale el caso y pedile que cambie, sin contártelo, los datos que deciden la respuesta y el dato nuevo, y que te dé ese dato recién cuando hayas escrito tu predicción. Si algo de la variante no cierra, pedile otra.
+
+Para ese caso no sirve «Para comparar»: cotejá vos cada casilla con los datos del caso.
 
 En este tramo, los datos que deciden son qué acción tiene efecto afuera y cuál se puede volver atrás. Si usás una tarea tuya, elegí una con partes como las de los casos: una herramienta con más funciones de las que hacen falta, algo que no se deshace, un texto que escriben otras personas y alguien que mira antes. Hacé la prueba con datos inventados y sin que salga nada.
 
@@ -33,15 +39,15 @@ En este tramo, los datos que deciden son qué acción tiene efecto afuera y cuá
 
 Cuando los cuatro criterios quedan en «logrado» o «destacado» en el caso A y, otro día, también en la variante A2. No se promedia: un «todavía no» no se compensa con un «destacado». Sirve para saber si estás listo o lista para seguir. No es un título.
 
-Si tuviste que reintentar un caso, hace falta además un tercero, que no sea A ni A2: el que cambió otra persona o una tarea tuya. Alcanza con uno, aunque hayas reintentado los dos, y también tiene que quedar con todos los criterios en «logrado» o «destacado» (ver «Si un criterio queda en "todavía no"»). El sitio no puede comprobar ese paso: puede mostrarte el tramo como aprobado antes de que lo hagas.
+Si tuviste que reintentar un caso, hace falta además un tercero, que no sea A ni A2: una tarea tuya o la variante que te armó un agente. Alcanza con uno, aunque hayas reintentado los dos, y también tiene que quedar con todos los criterios en «logrado» o «destacado» (ver «Si un criterio queda en "todavía no"»). El sitio no puede comprobar ese paso: puede mostrarte el tramo como aprobado antes de que lo hagas.
 
-**«Aprobado para vos» no es aprobar el tramo en el camino.** Para eso falta además el proyecto del tramo, revisado por dos pares y por quien mantiene el camino, como dice la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1. Todavía no está publicado cómo pedir esa revisión, así que hoy nadie puede aprobar todavía el tramo. Este camino no prevé desafíos ni oral.
+**El proyecto también lo validás vos.** Es tu mapa de permisos. Pegalo en tu agente con el [prompt para validarlo](validar-proyecto.md), o usá la lista corta de esa misma página. Decidís vos: no hace falta que lo apruebe nadie más. Con los casos y el proyecto terminaste el tramo. Este camino no tiene desafíos ni oral.
 
 ## Qué no muestra
 
 - Que puedas configurar una herramienta real: los casos dicen qué permite cada una, y en la vida eso hay que averiguarlo.
-- Que tu propio mapa esté bien. Ese es el proyecto, y necesita que lo mire otra persona.
-- Nadie comprueba tus casillas por vos. Si podés, pedile a alguien que las marque con tu texto a la vista.
+- Que tu propio mapa esté bien. Ese es el proyecto, y tiene su propia [validación](validar-proyecto.md).
+- Que hayas marcado bien. Las casillas las marcás vos y podés marcar de más: otro día, volvé a marcarlas con tu texto a la vista.
 
 ## De dónde sale
 

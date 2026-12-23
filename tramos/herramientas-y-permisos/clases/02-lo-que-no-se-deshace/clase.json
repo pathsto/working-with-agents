@@ -1,7 +1,7 @@
 {
   "id": "herramientas-y-permisos/02",
   "titulo": "Lo que no se deshace",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "De la clase Leer, cambiar, enviar: decir qué es distinto después de una acción y dónde, y darle a un agente solo los permisos que algún paso de la tarea usa.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Una tabla con las acciones de una tarea tuya que cambian o envían algo: si cada una se deshace y hasta cuándo, si va sola, sola con revisión o espera aprobación, y quién revisa o aprueba. Y el pedido de aprobación de la más delicada.",
-    "comprobar": "Poné un error a propósito en tu pedido de aprobación, por ejemplo una cantidad o un nombre, y dáselo a otra persona junto con su fuente. Si no lo encuentra, revisá primero si al pedido le falta algo para poder compararlo. Contrastá además tu tabla de la escuela de música con la solución. Si una acción que le llega a otra persona quedó como «se deshace», o si una revisión no dice quién ni cuándo, la tabla está mal hecha aunque la tarea haya salido bien."
+    "comprobar": "Poné un error a propósito en tu pedido de aprobación, por ejemplo una cantidad o un nombre, y dáselo a otra persona junto con su fuente. Si no lo encuentra, revisá primero si al pedido le falta algo para poder compararlo. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Contrastá además tu tabla de la escuela de música con la solución. Si una acción que le llega a otra persona quedó como «se deshace», o si una revisión no dice quién ni cuándo, la tabla está mal hecha aunque la tarea haya salido bien."
   },
   "objetivos": [
     "Clasificar una acción de un agente en se deshace, se deshace con plazo o no se deshace, con tres preguntas y sin guiarte por el nombre del botón",

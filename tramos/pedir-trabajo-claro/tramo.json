@@ -12,11 +12,11 @@
   ],
   "construir": {
     "que": "Un encargo de una página para una tarea propia, con contexto, restricciones, un ejemplo y condiciones de terminado.",
-    "comprobar": "Antes de usar el encargo, escribí vos qué resultado esperás. Dáselo a otra persona o a un agente y contrastá lo que vuelve con cada condición de terminado, una por una. Si una condición no se puede decidir con sí o no mirando el resultado, por ejemplo «claro y completo», está mal escrita aunque el resultado parezca bueno."
+    "comprobar": "Antes de usar el encargo, escribí vos qué resultado esperás. Dáselo a un agente, o hacé vos la tarea otro día siguiendo solo lo escrito, y contrastá lo que vuelve con cada condición de terminado, una por una. Si una condición no se puede decidir con sí o no mirando el resultado, por ejemplo «claro y completo», está mal escrita aunque el resultado parezca bueno."
   },
   "objetivo": "Escribir un encargo que otra persona o un agente pueda cumplir sin adivinar: con contexto, restricciones y una definición de terminado que se pueda comprobar.",
-  "proyecto": "Un encargo de una página para una tarea propia, con contexto, restricciones, un ejemplo y condiciones de terminado. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas.",
-  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. Sirve para comprobar lo aprendido; no es un título.",
+  "proyecto": "Un encargo de una página para una tarea propia, con contexto, restricciones, un ejemplo y condiciones de terminado. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas. Lo validás vos, con un prompt para tu agente o con una lista corta: el enlace está en la página de la evaluación. No hace falta que lo apruebe nadie más.",
+  "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. La corregís vos. Sirve para comprobar lo aprendido; no es un título.",
   "evaluacion": {
     "carpeta": "evaluacion",
     "casos": { "archivo": "casos.md", "pares": [{ "caso": "A", "variante": "A2" }] },

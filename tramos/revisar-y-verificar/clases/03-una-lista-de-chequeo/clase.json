@@ -1,7 +1,7 @@
 {
   "id": "revisar-y-verificar/03",
   "titulo": "Una lista de chequeo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: señalar la oración que apoya una afirmación o escribir la cuenta, y reconocer el relleno que agrega y el que tuerce.",
@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Tu propia lista de chequeo, de siete pasos como máximo, armada con errores que encontraste, con el registro de la prueba en un texto y lo que cambiaste después.",
-    "comprobar": "Dale a otra persona la lista, un texto y su fuente, sin explicarle nada, y compará sus anotaciones con las tuyas. Contrastá además tu lista del grupo de caminatas con la solución. Si después de corregirla todavía pasa por alto algo que la fuente dice y el texto calla, o hace sacar una frase que la fuente apoya, hay que ajustarla otra vez."
+    "comprobar": "Dale a otra persona la lista, un texto y su fuente, sin explicarle nada, y compará sus anotaciones con las tuyas. Si no tenés a quién, usá un agente en una conversación nueva o hacé la prueba vos otro día, y anotá cuál de las dos fue. Contrastá además tu lista del grupo de caminatas con la solución. Si después de corregirla todavía pasa por alto algo que la fuente dice y el texto calla, o hace sacar una frase que la fuente apoya, hay que ajustarla otra vez."
   },
   "objetivos": [
     "Convertir un error encontrado en un paso que dice qué frases mirar, qué hacer con la fuente y qué anotar",

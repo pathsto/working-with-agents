@@ -1,6 +1,6 @@
 # Lista para cotejar Herramientas y permisos
 
-Es la rúbrica del tramo, en casillas que se pueden observar. Se usa después de responder un [caso](casos.md). La podés marcar vos, o darle tus respuestas a otra persona para que la marque.
+Es la rúbrica del tramo, en casillas que se pueden observar. Se usa después de responder un [caso](casos.md). La marcás vos.
 
 **Cómo se marca.**
 
@@ -68,6 +68,10 @@ Destacado:
 | 2. Poner la espera donde no se deshace | 2 · Lo que no se deshace |
 | 3. Seguir una orden ajena hasta donde termina | 3 · Instrucciones que no son tuyas |
 | 4. Cruzar el mapa, predecir y comprobar | 4 · El mapa de permisos |
+
+## Tu proyecto
+
+Esta lista es para los casos. El proyecto del tramo lo validás aparte, también vos: con un prompt para tu agente o con una lista corta. Los dos están en [Validar tu proyecto](validar-proyecto.md).
 
 ## De dónde sale
 

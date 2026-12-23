@@ -1,5 +1,5 @@
 {
-  "original": "ff0c5a33991f",
+  "original": "1e291a7f73d4",
   "titulo": "A checklist",
   "objetivos": [
     "Turn an error you found into a step that says which sentences to look at, what to do with the source and what to note",
@@ -19,7 +19,7 @@
   ],
   "construir": {
     "que": "Your own checklist, of seven steps at most, built from errors you found, with the record of trying it on a text and what you changed afterwards.",
-    "comprobar": "Give someone else the list, a text and its source, without explaining anything, and compare their notes with yours. Also compare your list for the walking group with the solution. If, after correcting it, it still misses something the source says and the text keeps quiet about, or makes you take out a sentence the source supports, it needs adjusting again."
+    "comprobar": "Give someone else the list, a text and its source, without explaining anything, and compare their notes with yours. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. Also compare your list for the walking group with the solution. If, after correcting it, it still misses something the source says and the text keeps quiet about, or makes you take out a sentence the source supports, it needs adjusting again."
   },
   "bibliografia": {
     "degani-listas": {

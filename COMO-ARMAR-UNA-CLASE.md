@@ -19,7 +19,12 @@ tramos/<id>/
     error.md, error-solucion.md
     autoevaluacion.json
     entrega.md
+  evaluacion/
+    casos.md, lista.md         # la evaluación sin ayuda
+    validar-proyecto.md        # el prompt y la lista corta para validar el proyecto
 ```
+
+`validar-proyecto.md` no está declarado en `tramo.json`, así que `npm run traducir` no lo controla: si cambia, hay que actualizar a mano su traducción y la huella.
 
 Este camino no tiene laboratorios ni desafíos con contenedores: las prácticas se hacen en papel, en archivos locales o con el agente que cada persona ya tenga.
 
@@ -35,6 +40,7 @@ Reglas:
 - La consigna dice qué vía usa cada parte. Ninguna parte exige la vía con agente.
 - Lo que se evalúa no depende de qué agente tenga cada uno: la autoevaluación y la entrega preguntan por decisiones y evidencia, no por la calidad de un producto.
 - Una salida de un agente que la clase muestra como caso se guarda ya escrita, con la fecha y el contexto en que se obtuvo. Si es un caso armado para la clase, se marca como **caso propio y ficticio**.
+- Nada de una clase depende de otra persona. Si una prueba sale mejor con alguien que no conoce el trabajo, la consigna dice también cómo hacerla sin nadie.
 - Un resultado obtenido con un agente real y uno de la simulación son evidencias distintas: la entrega dice de cuál se trata.
 
 ## 3. Qué se delega en la clase misma

@@ -1,5 +1,5 @@
 {
-  "original": "47b2228e9a42",
+  "original": "80a8aca8d246",
   "titulo": "Citations and figures that are not there",
   "objetivos": [
     "Check whether a citation exists and say how you know, telling “it does not exist” from “I did not find it”",
@@ -18,7 +18,7 @@
   ],
   "construir": {
     "que": "The record of three real citations: for each one, whether it exists and how you know, the whole sentence from the work and, if it has a figure, what it is of and out of what total.",
-    "comprobar": "Give someone else one of the three citations and your record, and ask them to reach the same sentence without asking you anything. Also compare your tables for the station case with the solution. If you took a work as non-existent only because it is not on the internet, or accepted a figure because the sum looked done, your way of checking still fails there."
+    "comprobar": "Give someone else one of the three citations and your record, and ask them to reach the same sentence without asking you anything. If you have nobody to ask, use an agent in a new conversation or do the test yourself on another day, and note which of the two it was. Also compare your tables for the station case with the solution. If you took a work as non-existent only because it is not on the internet, or accepted a figure because the sum looked done, your way of checking still fails there."
   },
   "bibliografia": {
     "walters-citas": {
