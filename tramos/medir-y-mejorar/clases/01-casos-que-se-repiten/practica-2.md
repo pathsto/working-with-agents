@@ -20,7 +20,7 @@ Cada caso tiene dos respuestas, cada una de una conversación nueva. Si trabajá
 
 ### Vía con agente propio
 
-Usá una conversación **sin herramientas conectadas**. Pegá el prompt del tramo 1, las cinco reglas y un solo mensaje. Guardá la respuesta con la fecha. Hacelo con los cuatro mensajes y después repetí la vuelta completa. Todo el texto es ficticio.
+Usá una conversación **sin herramientas conectadas**. Copiá del paso anterior el prompt y los cuatro mensajes. En cada conversación pegá el prompt, las cinco reglas y un solo mensaje. Guardá la respuesta con la fecha. Hacelo con los cuatro mensajes y después repetí la vuelta completa. Todo el texto es ficticio.
 
 ### Vía sin agente
 

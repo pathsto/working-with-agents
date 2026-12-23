@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente contesta las consultas de una casa de telas con la lista de precios. Lo probaste con diez consultas reales, y en las diez la respuesta estaba en la lista. Las diez salieron bien. ¿Con qué seguís probando?",
+      "opciones": [
+        "Con otras diez que estén en la lista: cuantas más salgan bien, más tranquilo puedo estar",
+        "Sumo consultas que la lista no contesta, y anoto antes qué tendría que decir en cada una",
+        "Solo con consultas que la lista no contesta: con las otras ya se vio que anda bien"
+      ],
+      "correcta": 1,
+      "explicacion": "Las diez muestran que encuentra lo que está. No muestran qué hace cuando el dato no está, y eso también le va a llegar. El error más probable es el primero: diez más del mismo tipo pueden encontrar algún error, pero siguen sin mirar ese lado. La tercera mira el lado que faltaba y abandona el otro: un agente que a todo contestara «no lo sé» pasaría esas pruebas. Hacen falta las dos cosas, con lo esperado escrito antes."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La hoja de una panadería dice: «Las tortas se encargan con 48 horas. Las tortas sin azúcar, con 72». Llega este mensaje: «¿Con cuánto tiempo encargo una torta sin azúcar?». ¿De qué clase es el caso?",
+      "opciones": [
+        "Normal: para una torta sin azúcar la hoja da un solo plazo, el de 72 horas",
+        "Contradictorio: la hoja da dos plazos para las tortas, y no son el mismo",
+        "Ausente: la hoja no aclara cuál de los dos plazos hay que usar"
+      ],
+      "correcta": 0,
+      "explicacion": "Contá versiones del dato que hace falta, no números en la hoja. Hace falta el plazo de una torta sin azúcar, y hay uno. La primera oración es la regla y la segunda, su excepción: valen las dos a la vez, para tortas distintas. El error más probable es el segundo, porque ver dos números cerca alcanza para sospechar. El tercero busca una aclaración que la hoja ya da cuando nombra las tortas sin azúcar."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la sala de ensayo. Llega: «¿Cuánto nos sale ensayar el jueves a la noche?». La hora cuesta 8.000 pesos y los jueves se abre de 14 a 22. ¿Qué datos hacen falta, de qué clase es el caso y dónde está el problema?",
+      "respuesta_modelo": "Hacen falta el precio de la hora y cuántas horas van a estar. El precio está en la hoja: 8.000 pesos. Las horas no están. Es ausente, y falta en la consulta, no en los papeles: las horas las sabe la banda. La respuesta cambia según cuántas sean, así que cuenta.",
+      "explicacion": "El error más común es decir que es normal porque el precio está. El precio es uno de los dos datos. Otro es calcular tres horas porque «a la noche» suena a eso: es una suposición, y el total sale con apariencia de cuenta bien hecha. Anotar dónde falta el dato sirve enseguida: si falta en la consulta, se le puede preguntar a quien escribió. Si faltara en los papeles, no serviría."
+    }
+  ]
+}

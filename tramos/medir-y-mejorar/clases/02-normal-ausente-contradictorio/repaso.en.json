@@ -1,0 +1,32 @@
+{
+  "original": "66f7fc0335ef",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A card says what is expected is “It says the pottery course costs 30,000 pesos”. The agent answers 34,000 and explains: “materials included”. What do you do before touching the card?",
+      "opciones": [
+        "I correct what is expected to 34,000, because the explanation shows where the difference comes from",
+        "I mark that it did not come out as expected, because the card was written before and is not touched",
+        "I open the price list and check whether the total for the course includes the materials or not"
+      ],
+      "explicacion": "What is expected is corrected from the source, not from the answer. If the list says the materials go in the total, the card was wrong: it is corrected, the same answer is compared again and both results are noted. If it does not say so, it is a “no”. The most likely mistake is the first one, because the explanation sounds reasonable, but it was written by the very thing you are testing. The second takes the rule of writing beforehand as if it forbade correcting."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. The minutes of a school parents’ association say: “60,000 pesos were raised at the fair. How to use them is still to be decided”. An agent summarises them like this: “60,000 pesos were raised to repair the playground”. What do you do with the sentence?",
+      "opciones": [
+        "I leave it: the amount is in the minutes, and repairing the playground is a usual purpose",
+        "I cut it to “60,000 pesos”: the purpose is not in the minutes, which say it is undecided",
+        "I take it all out: if one part is not in the minutes, the rest is no use either"
+      ],
+      "explicacion": "The amount has a sentence that supports it. “To repair the playground” is filler: the minutes say that is still to be decided. The most likely mistake is the first one, because the correct number lends confidence to what comes after it. Taking everything out loses a good piece of information. In this class you are going to look at the same thing before there is an answer: which information is not there, and what the agent is expected to do with that gap."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. You asked an agent: “Write the notice for Saturday’s yoga class”. It wrote it for beginners, and the class is for people with experience. The request did not say who it was for. What failed?",
+      "opciones": [
+        "The request: it did not give the level, and whoever received it filled the gap with the most common one",
+        "The agent: it should have realised that the level was missing and not written anything",
+        "Nothing: the notice does what was asked, so it can be published as it is"
+      ],
+      "explicacion": "Whoever receives a request with a gap tends to cover it with what is most usual. You had the information and did not write it. The second is the most tempting mistake: it would be good if it asked, but the request did not say what to do if something was missing. The third confuses doing what is written with being useful. In this class the brief is going to say what to do when information is missing, and you are going to test whether it is followed."
+    }
+  }
+}

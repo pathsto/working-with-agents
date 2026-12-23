@@ -25,7 +25,8 @@
     },
     {
       "numero": 2,
-      "titulo": "Normal, ausente, contradictorio"
+      "titulo": "Normal, ausente, contradictorio",
+      "carpeta": "02-normal-ausente-contradictorio"
     },
     {
       "numero": 3,

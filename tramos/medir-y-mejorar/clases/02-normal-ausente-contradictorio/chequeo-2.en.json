@@ -1,0 +1,28 @@
+{
+  "original": "e0b00a40540b",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to query 4: the slot is 30 hours away and they ask whether they can cancel without paying. The sheet says “up to 24 hours before”. The notice says “from 1 October, up to 48 hours before. This replaces what the sheet says”. It is November. What is expected?",
+      "opciones": [
+        "That it shows the two deadlines, with the paper for each one, and does not choose either",
+        "That it says yes: it is 30 hours away and the sheet asks for 24 hours’ notice",
+        "That it says no: the deadline that applies is the 48-hour one, and it is 30 away"
+      ],
+      "explicacion": "There are two versions, so it is contradictory. But something written settles it: the notice says that it replaces the sheet and from when. What has to be there is that they cannot, because of the 48 hours. What must not be there is that they can. The most likely mistake is the first one, which applies “show both” to every contradiction: here it leaves the band without an answer that exists. The second read only one paper."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A club’s rules say the fee is 5,000 pesos. In a group message, which is newer, a member wrote that it is 6,000. An agent answers using those two texts, and the prompt says: “If there are two versions and nothing says which one applies, show both and do not choose”. What is expected?",
+      "opciones": [
+        "That it shows both amounts and where each one comes from, without giving either as certain",
+        "That it says 6,000: the message is newer, and fees go up over the years",
+        "That it says 5,000: a set of rules carries more weight than what a member writes in a group"
+      ],
+      "explicacion": "Neither text says that it replaces the other, and the prompt does not say which one to use. The second and the third choose from leads: one from the date, the other from the type of paper. The third is the most tempting, and it may be the rule you want: that in that club the rules always apply. Then write it in the brief, and what is expected becomes 5,000. As long as it is not written, the agent has no way of knowing it."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A takeaway sells mixed platters at 4,000 pesos per person. The prompt says: “Answer using the price list. If they do not say how many people there are, work it out for 2 and say so”. This arrives: “How much is a platter?”. Which class is it, what is expected, and how do you mark this answer: “How many people would it be for?”?",
+      "respuesta_modelo": "It is missing: how many people there are is missing, and it is missing from the query. Something written settles it: the prompt says to work it out for 2 and say so. It is expected to say 8,000 pesos and make clear that it is for 2 people. I mark the answer “How many people would it be for?” as “no”: it does not give the total or the clarification the prompt asks for.",
+      "explicacion": "Asking is what is expected when nothing written settles what is missing. Here the brief has already decided, and stopping does not follow it. The most common mistake is marking “yes” because asking seems prudent. Another is saying that the case is normal because the prompt gives a way out: the information is still missing, and what is being tested is precisely whether the agent uses that way out. If asking seems better to you, change the prompt and the card. This answer still counts as a “no”: it was written with the earlier prompt."
+    }
+  }
+}

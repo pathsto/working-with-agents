@@ -1,7 +1,7 @@
 {
   "id": "medir-y-mejorar/01",
   "titulo": "Casos que se repiten",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "Del tramo Pedir trabajo claro: escribir condiciones de terminado que se contestan con sí o no mirando el resultado y su fuente.",

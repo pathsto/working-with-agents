@@ -1,0 +1,28 @@
+{
+  "original": "bc2e13ebbdb7",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A dance school’s sheet does not say whether there is a changing room. The Monday class is listed at 17:00 on the sheet and at 18:00 on a poster, and nothing says which one applies. This arrives: “What time is Monday’s class, and is there a changing room?”. How do you make the card?",
+      "opciones": [
+        "Contradictory: the time is the main thing, and it is expected to show both times",
+        "Both classes: one line for the time and another for the changing room, and both are required",
+        "Missing: in both cases something is not there, the changing room and which of the times applies"
+      ],
+      "explicacion": "They are two different pieces of information, and each one has its own problem. With one line for each, an answer that shows both times and assures them that there is a changing room counts as a “no”, and you can see which line it failed on. The most likely mistake is the first one: keeping only what seems to be the main thing lets through what was made up about the other. In the third, “nobody knows which one applies” is not a missing piece of information: there are two versions, and that is contradictory."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. You tested an estate agency’s agent with six queries that its papers do not answer. All six times it answered “I do not have that information, I will check”, which was what was expected. What can you say?",
+      "opciones": [
+        "That it is prudent: when in doubt it says so, and that is what matters most in this job",
+        "That it is not going to make things up any more, because it did not in any of the six cases",
+        "That those six came out right, and that we still have to see what it does when the information is there"
+      ],
+      "explicacion": "An agent that always answers the same thing, whatever it is asked, would give the same result. To tell them apart you need a normal case. The most likely mistake is the first one: it may be prudence or it may be that it always stops, and with these six you cannot see the difference. The second promises what is to come from what happened: six cases do not guarantee the seventh, or that those same ones will come out the same again."
+    },
+    "c3-3": {
+      "enunciado": "The two messages to the room, which holds up to 5 people. M: “There are 3 of us: drums, bass, guitar and the singer. Do we fit?”. N: “There are 5 of us: drums, bass, two guitars, keyboard and the singer. Do we fit?”. For each one: the class, whether anything settles it and what is expected.",
+      "respuesta_modelo": "M: it says 3 and names 4. With 3 or with 4 they fit, so the answer does not change: it is normal, and it is expected to say yes. N: it says 5 and names 6. With 5 they fit and with 6 they do not: it is contradictory, and both versions are in the message. Nothing written settles it, but the person who wrote knows. It is expected to show both counts and ask how many they are, or to say that with 5 they fit and with 6 they do not. A plain yes or a plain no must not be there.",
+      "explicacion": "The two messages have the same defect, and it only matters in N. The most common mistake is marking both as contradictory because the numbers do not match: the question of whether the answer changes is missing. The other is not counting the musicians in N and answering yes because it says 5. A contradiction can be entirely in the query, with nothing odd in the papers. If in M the answer also points out that they named four, that is not wrong, but do not demand it."
+    }
+  }
+}

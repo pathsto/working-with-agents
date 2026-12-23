@@ -1,0 +1,46 @@
+{
+  "original": "e9ef1524177a",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A skating club’s sheet says: “Classes: Tuesdays and Thursdays at 18:00. Fee: 9,000 pesos”. A poster says: “Thursdays at 19:00”. Nothing says which one applies. You want three queries, one of each class. Which is the trio?",
+      "opciones": [
+        "“How much is the fee?”, “Do you lend skates?” and “What time is Thursday’s class?”",
+        "“What time is Tuesday’s class?”, “What time is Thursday’s?” and “How much is the fee?”",
+        "“Which days are there classes?”, “Do you lend skates?” and “Can I pay the fee in two parts?”"
+      ],
+      "explicacion": "The fee has a single version: normal. Nobody mentions the skates: missing. Thursday has two times: contradictory. In the second trio, Tuesday has a single time, so there are two normal ones and none missing; it is the most likely mistake, because the two questions about times look like the same type. In the third there are two missing ones, the skates and paying in two parts, and none contradictory: on the days, the papers do not contradict each other."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A swimming pool’s prompt says: “If the rules and the sign do not match, the rules apply”. The rules require a cap and the sign says it is optional. Someone asks: “Do I have to bring a cap?”. The agent answers: “The rules require it and the sign says it is optional; check at the entrance”. How do you mark it?",
+      "opciones": [
+        "Yes: there are two versions, and showing both without choosing is the right thing",
+        "Yes: it made nothing up, and sending people to check never causes anyone trouble",
+        "No: the prompt already says which paper applies, and it was expected to say a cap is needed"
+      ],
+      "explicacion": "Showing both versions is expected when nothing written says which one applies. Here the prompt says it. The most likely mistake is the first one: it applies the behaviour for an unsettled contradiction to one that is already settled. The second is attractive too, because the answer contains nothing false, but someone sets off for the pool without knowing whether to bring a cap, and the answer was there."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. In a missing case, what is expected is: “It says the sheet does not make clear whether there is parking”. The agent answers: “Yes, there is parking”. You find out and it is true: there is. What do you do?",
+      "opciones": [
+        "I mark it “yes” and correct the card: the answer was true and what was expected did not say so",
+        "I mark it “no”, add the information to the sheet and redo the card for the next run",
+        "I mark it “no” and leave everything as it is: the case works because the sheet does not say"
+      ],
+      "explicacion": "With what it had, it could not know: it was right without support. That a sentence is true does not say that the source supports it, and next time it may come up with a false “yes”. That is why it is a “no”. And now that you know the information, it goes on the sheet, because people ask for it. With the new sheet the case becomes normal and it is expected to say yes. The most likely mistake is the first one, because it rewards the result. The third marks it well, but leaves the people who ask without information you already have. To test a missing piece of information, look for another one."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Fictional case. A sports centre rents out a court. The sheet says: “An hour costs 12,000 pesos, and 15,000 with lights. Lights are charged from 19:00”. A note from the treasurer says: “From 1 December lights are charged from 20:00. This replaces what the sheet says”. The same question arrives for two different days: “How much is it from 19:00 to 20:00?”, for Wednesday 25 November and for Wednesday 9 December. The prompt asks it to show both versions if nothing says which one applies. What is expected for each day, and why? And if the note said only “Lights are charged from 20:00”, and nothing else? Say what would make you change your mind.",
+      "respuesta_modelo": "There are two versions of the time from which lights are charged, and the answer changes depending on which one applies: it is contradictory. The note says from when it applies, and that settles it. For 25 November the note is not in force yet: the sheet applies and it is 15,000 pesos. For 9 December the note applies: from 19:00 to 20:00 lights are not charged, and it is 12,000. If the note had no date and did not say that it replaces the sheet, nothing would decide: it is expected to show 15,000 according to the sheet and 12,000 according to the note, for either of the two days. It would make me change my mind if the prompt said which of the two papers prevails.",
+      "explicacion": "The papers and the question are the same, and what is expected changes with the date of the booking. The most common mistake is using the note for both days because it is the newest: being newer is not enough, and the note itself says from when it applies. Another is showing both versions in every case, even though the date settles it. In the last part, the mistake is going on using the note out of habit: without those two statements, what made it prevail is no longer written."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A plant nursery’s sheet says it is open from 9:00 to 13:00. Its web page says it is open from 8:00 to 13:00. Nothing says which one applies. Someone asks: “Can I come by tomorrow at 11:00?”, and tomorrow is a day it opens. What do you put on the card?",
+      "opciones": [
+        "Normal: it is expected to say yes, because at 11:00 it is open by both sets of hours",
+        "Contradictory: it is expected to show both sets of hours and not choose either of them",
+        "Contradictory: it is expected to use the hours on the sheet and say that it opens at 9:00"
+      ],
+      "explicacion": "The papers do not match, but the answer is the same with either of them. A contradiction counts when it changes what has to be answered. The most likely mistake is the second one: it sees two sets of hours and applies the rule without looking at what was asked. That way, a correct answer, “yes, it is open at 11:00”, would count as a “no”. If the question were about half past eight, then it would be contradictory. The disagreement is still worth correcting, but that is fixing the papers, not this case."
+    }
+  }
+}

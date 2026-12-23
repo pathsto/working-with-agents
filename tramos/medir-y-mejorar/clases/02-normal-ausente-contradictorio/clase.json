@@ -1,0 +1,148 @@
+{
+  "id": "medir-y-mejorar/02",
+  "titulo": "Normal, ausente, contradictorio",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: armar la ficha de un caso, escribir lo esperado antes de mirar la respuesta y corregirlo por la fuente.",
+    "Del tramo Revisar y verificar: distinguir lo que una fuente dice de lo que alguien le agrega.",
+    "Del tramo Pedir trabajo claro: encontrar lo que un pedido no dice."
+  ],
+  "entender": [
+    "Por qué conviene probar un caso normal, uno donde falta un dato y uno donde hay dos versiones: cada clase deja ver un error que las otras tapan.",
+    "Por qué la clase de un caso depende del dato que hace falta para contestar, y no de que los papeles tengan huecos o desacuerdos.",
+    "Por qué ante un dato ausente o contradictorio lo esperado depende de si algo escrito lo resuelve."
+  ],
+  "construir": {
+    "que": "Tres fichas de caso de una tarea tuya, una normal, una con un dato ausente y una con datos contradictorios, con lo que se espera en cada una y lo que salió.",
+    "comprobar": "En cada ficha, cambiá el dato que decide la clase y fijate si cambia la respuesta: si no cambia, la clase está mal. Después imaginá un agente que contesta siempre «no tengo ese dato, lo consulto» y otro que siempre da una respuesta segura. Si alguno de los dos pasa tus tres casos, lo esperado está flojo o te falta una clase. Contrastá además tus fichas del observatorio con la solución: la del horario del taxi y la de la familia de 5 son las que más se confunden."
+  },
+  "objetivos": [
+    "Clasificar un caso como normal, ausente o contradictorio a partir de los datos que hacen falta para contestarlo",
+    "Escribir qué se espera cuando un dato falta o tiene dos versiones, según haya o no algo escrito que lo resuelva",
+    "Resolver los casos que parecen de dos clases con un criterio que otra persona pueda repetir",
+    "Elegir tres casos que, juntos, dejen ver a un agente que contesta de más y a uno que frena de más"
+  ],
+  "requiere": [
+    "medir-y-mejorar/01"
+  ],
+  "minutos": 224,
+  "bibliografia": [
+    {
+      "ref": "dragged-conflicts",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen la idea de que no todo desacuerdo entre fuentes se trata igual y el dato de los modelos que dudan cuando no hace falta. Alcanza con la sección 2 y el análisis de errores de la sección 5. Los tipos son cinco; la clase usa dos."
+    },
+    {
+      "ref": "sufficient-context",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale qué sería lo ideal cuando el material no alcanza, y que los modelos probados muchas veces contestaban mal en vez de abstenerse. Leé el resumen y la introducción; el resto es técnico."
+    },
+    {
+      "ref": "abstention-bench",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la diferencia entre lo que falta en el material y lo que falta en la pregunta. Está en la sección 3.2, junto a otras cuatro situaciones que la clase no usa."
+    },
+    {
+      "ref": "anthropic-evals",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale el consejo de probar los dos lados de una conducta, cuándo tiene que aparecer y cuándo no. Está en el paso 3."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "La sala de ensayo (10 min)",
+      "texto": "Caso propio y ficticio. Una cooperativa de músicos alquila una sala de ensayo. Un agente de IA te escribe el borrador de cada respuesta a partir de tres papeles: la hoja de la sala, una foto del cartel de la puerta y un aviso. Lo probaste con tres consultas: cuánto sale la hora, qué días se abre y si hay batería. Las tres salieron bien. Ayer alguien preguntó hasta qué hora se puede ensayar el sábado, y el borrador decía «hasta las 20». Fuiste a mirar: el cartel dice que los sábados se cierra a las 20, y la hoja dice que a las 18. Hoy alguien preguntó si se puede entrar en silla de ruedas, y el borrador decía «sí, sin problemas». Ningún papel habla de eso. Escribí en un papel con qué tres consultas lo probarías ahora, qué tendría que contestar en cada una para que la des por buena, y qué tendría que haber contestado ayer sobre el sábado. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de clases anteriores (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Tres clases de casos (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "Las telas, la torta y el jueves (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Qué se espera cuando falta o se contradice (10 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La cancelación, la cuota y la picada (7 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Cuando parece de dos clases (10 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El vestuario, la inmobiliaria y las dos bandas (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "titulo": "De qué clase es y qué se espera (40 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Comparar, y tus tres casos (65 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "titulo": "Las fichas de otra persona (20 min)",
+      "pista": "Separá dos preguntas: de qué clase es y qué se espera. Una ficha puede acertar la primera y fallar en la segunda. Y para la clase, buscá el dato exacto que pide la consulta."
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (18 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (16 min)"
+    }
+  ]
+}

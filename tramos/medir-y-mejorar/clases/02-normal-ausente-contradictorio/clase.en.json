@@ -1,0 +1,81 @@
+{
+  "original": "5723d5322330",
+  "titulo": "Normal, missing, contradictory",
+  "objetivos": [
+    "Classify a case as normal, missing or contradictory from the information needed to answer it",
+    "Write what is expected when a piece of information is missing or has two versions, depending on whether something written settles it",
+    "Resolve the cases that look like two classes with a criterion someone else can repeat",
+    "Choose three cases that, together, show up an agent that answers too much and one that stops too much"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: making a case card, writing what is expected before looking at the answer and correcting it from the source.",
+    "From the Reviewing and verifying stage: telling what a source says from what someone adds to it.",
+    "From the Asking for clear work stage: finding what a request does not say."
+  ],
+  "entender": [
+    "Why it helps to test a normal case, one where information is missing and one where there are two versions: each class shows a mistake that the others hide.",
+    "Why the class of a case depends on the information needed to answer, and not on whether the papers have gaps or disagreements.",
+    "Why, with missing or contradictory information, what is expected depends on whether something written settles it."
+  ],
+  "construir": {
+    "que": "Three case cards for a task of yours, one normal, one with missing information and one with contradictory information, with what is expected in each one and what came out.",
+    "comprobar": "On each card, change the piece of information that decides the class and see whether the answer changes: if it does not, the class is wrong. Then imagine an agent that always answers “I do not have that information, I will check” and another that always gives a confident answer. If either of them passes your three cases, what is expected is loose or you are missing a class. Also compare your observatory cards with the solution: the one about the time for the taxi and the one about the family of 5 are the easiest to get wrong."
+  },
+  "bibliografia": {
+    "dragged-conflicts": {
+      "para_que": "In English, only available in that language. The idea that not every disagreement between sources is handled the same way, and the finding about models that show doubts when there is no need, come from here. Section 2 and the error analysis in section 5 are enough. There are five types; the class uses two."
+    },
+    "sufficient-context": {
+      "para_que": "In English, only available in that language. What would be ideal when the material is not enough, and the finding that the models tested often answered wrongly instead of abstaining, come from here. Read the abstract and the introduction; the rest is technical."
+    },
+    "abstention-bench": {
+      "para_que": "In English, only available in that language. The difference between what is missing from the material and what is missing from the question comes from here. It is in section 3.2, together with four other situations the class does not use."
+    },
+    "anthropic-evals": {
+      "para_que": "In English, only available in that language. The advice to test both sides of a behaviour, when it has to appear and when it does not, comes from here. It is in step 3."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The rehearsal room (10 min)",
+      "texto": "Fictional case. A musicians’ cooperative rents out a rehearsal room. An AI agent writes you a draft of each reply from three papers: the room sheet, a photo of the sign on the door and a notice. You tested it with three queries: how much an hour costs, which days it is open and whether there is a drum kit. All three came out right. Yesterday someone asked until what time you can rehearse on Saturday, and the draft said “until 20:00”. You went to look: the sign says it closes at 20:00 on Saturdays, and the sheet says 18:00. Today someone asked whether you can get in with a wheelchair, and the draft said “yes, no problem”. No paper mentions that. On paper, write which three queries you would test it with now, what it would have to answer to each one for you to accept it, and what it should have answered yesterday about Saturday. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes (6 min)"
+    },
+    "lectura": {
+      "titulo": "Three classes of cases (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The fabrics, the cake and Thursday (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "What is expected when something is missing or contradictory (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The cancellation, the fee and the platter (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "When it looks like two classes (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The changing room, the estate agency and the two bands (7 min)"
+    },
+    "practica": {
+      "titulo": "Which class it is and what is expected (40 min)"
+    },
+    "practica-2": {
+      "titulo": "Comparing, and your three cases (65 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s cards (20 min)",
+      "pista": "Separate two questions: which class it is and what is expected. A card can get the first one right and fail on the second. And for the class, look for the exact piece of information the query asks for."
+    },
+    "final": {
+      "titulo": "New cases (18 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (16 min)"
+    }
+  }
+}
