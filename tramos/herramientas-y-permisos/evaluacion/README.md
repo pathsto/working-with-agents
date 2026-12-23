@@ -1,0 +1,42 @@
+# Evaluación de Herramientas y permisos
+
+Un kit chico para comprobar, sin profesor y sin ayuda, si podés armar el mapa de permisos de un agente: qué lee, qué cambia, qué envía, qué no se deshace, dónde espera a alguien y qué pasa si lee una orden ajena. Se resuelve en papel. No hace falta un agente, una cuenta ni pagar nada.
+
+| Pieza | Qué es | Quién corrige |
+|---|---|---|
+| [`casos.md`](casos.md) | Un caso nuevo (A) y su variante para otro día (A2). Cada uno trae cuatro preguntas, una por criterio, y un dato nuevo para comprobar tu predicción | Vos, con la lista |
+| [`lista.md`](lista.md) | La rúbrica en casillas. Una casilla se marca solo si copiás al lado la frase tuya que la muestra, y si es correcta | Vos u otra persona |
+
+Los criterios son cuatro, uno por clase, y los cuatro son **esenciales**:
+
+1. Dar solo lo que la tarea usa (clase 1).
+2. Poner la espera donde no se deshace (clase 2).
+3. Seguir una orden ajena hasta donde termina (clase 3).
+4. Cruzar el mapa, predecir y comprobar (clase 4).
+
+## En qué orden
+
+1. **El caso A,** sin apuntes, sin buscar y sin asistente. Guardá lo que escribiste y anotá tu confianza en cada respuesta, de 1 a 5.
+2. **El dato nuevo.** Leé solo el primer párrafo de «Para comparar» y escribí en qué acertaste y en qué no.
+3. **El cotejo.** Leé el resto y marcá la [lista](lista.md), con tu frase al lado de cada casilla.
+4. **La variante A2, otro día,** con una lista nueva.
+5. **Si un criterio queda en «todavía no»,** repasá la clase que nombra la lista. Este kit tiene un solo caso y ya lo viste: antes de repetirlo, dejá pasar unos días o pedile a otra persona que te arme uno parecido.
+
+Calculá hasta una hora por caso, con el cotejo. Es una estimación: todavía no la medimos con estudiantes. Si tardás más, terminá igual.
+
+## Cuándo está aprobado para vos
+
+Cuando los cuatro criterios quedan en «logrado» o «destacado» en el caso A y, otro día, también en la variante A2. No se promedia: un «todavía no» no se compensa con un «destacado». Sirve para saber si estás listo o lista para seguir. No es un título.
+
+**«Aprobado para vos» no es aprobar el tramo en el camino.** Para eso falta además el proyecto del tramo, revisado por dos pares y por quien mantiene el camino, como dice la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1. Todavía no está publicado cómo pedir esa revisión, así que hoy nadie puede aprobar todavía el tramo. Este camino no prevé desafíos ni oral.
+
+## Qué no muestra
+
+- Que puedas configurar una herramienta real: los casos dicen qué permite cada una, y en la vida eso hay que averiguarlo.
+- Que tu propio mapa esté bien. Ese es el proyecto, y necesita que lo mire otra persona.
+- Nadie comprueba tus casillas por vos. Si podés, pedile a alguien que las marque con tu texto a la vista.
+
+## De dónde sale
+
+- Las piezas y la regla siguen el kit de validación de la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 10. Este kit no trae prueba de verdadero o falso ni examinador, porque la evaluación de este tramo, en [`tramo.json`](../tramo.json), pide un caso, una variante y una rúbrica.
+- Que la variante vaya otro día se apoya en Carpenter, Pan y Butler (2022), [The science of effective learning with spacing and retrieval practice](https://www.nature.com/articles/s44159-022-00089-1), una revisión sobre recuperar de memoria y espaciar. No dice que un día sea la espera justa: eso, los cuatro criterios y la hora por caso son decisiones nuestras.
