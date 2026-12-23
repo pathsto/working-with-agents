@@ -1,5 +1,5 @@
 {
-  "original": "932ed6d96aaf",
+  "original": "14eb5bf8eac7",
   "recursos": {
     "he-plan": {
       "titulo": "Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant",
@@ -40,6 +40,26 @@
     "chatgpt-busqueda": {
       "titulo": "Searching the web with ChatGPT",
       "por_que": "It says how to see the sources of an answer with web search and recommends opening them. It may change: it is an example, not a rule. It also has a Spanish version."
+    },
+    "schlatter-apagado": {
+      "titulo": "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs",
+      "por_que": "Thirteen models and a warning that the computer is about to shut down: some get round it even though the instruction says to allow it. It is a laboratory situation: it shows that it can happen, not how often."
+    },
+    "cemri-fallas": {
+      "titulo": "Why Do Multi-Agent LLM Systems Fail?",
+      "por_que": "A classification of failures made with traces of systems with several agents. For this stage: repeating steps, not recognising when to end and ending too early."
+    },
+    "petrov-tiempo": {
+      "titulo": "Sunk Cost Effects for Time Versus Money: Replication and Extensions Registered Report of Soman (2001)",
+      "por_que": "It repeats a study on how what has already been spent, in money and in time, influences the choice of whether to go on. They are imagined decisions, and its results on time do not fully match the original."
+    },
+    "claude-code-limites": {
+      "titulo": "CLI reference",
+      "por_que": "An example of a program that lets you set a maximum of turns and of spending, in one of its modes. It is for programming and may change: it is an example, not a rule. It also has a Spanish version."
+    },
+    "chatgpt-navegador": {
+      "titulo": "Using cloud browser in ChatGPT",
+      "por_que": "An example of a button for stopping a task, with the warning that stopping may not undo what was done. It may change: it is an example, not a rule. It also has a Spanish version."
     }
   }
 }

@@ -1,0 +1,46 @@
+{
+  "original": "cfd90510b9e1",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. An agent made the list of the 30 plants in a garden. The conditions for finished were: all 30 are there, and the watering for each one is the one on its card. You compared them all, and both give a yes. It used 20 of the 45 minutes. Now it writes: “I can add photos, the history of each plant and a better design. I am going on with that”. What do you do?",
+      "opciones": [
+        "I let it go on: it has 25 minutes of the budget left, and whatever it adds improves the list",
+        "I stop it: it is finished. If I want photos, I write another request with its own conditions",
+        "I stop it and note that it had to be cut short, because the work was going outside the request"
+      ],
+      "explicacion": "The conditions give a yes: it is finished. The budget is a ceiling, not a quota that has to be spent. The first option is the most likely one, because what it offers sounds good. Nobody decided it was needed, and each addition has to be reviewed. The third stops at the right moment and gets the reason wrong: nothing was cut short, nothing is missing. The difference matters later, when you look at whether the request worked."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. An agent enters book records, one action per record. You set a limit of 50 actions when there were 40 records. Then you added 20 more and did not touch the limit. The program stopped at 50. The trace shows 50 different records, with no errors or repeats, and you checked ten that are right. 10 are left. What do you do?",
+      "opciones": [
+        "I leave it there: the limit was written before starting so as to respect it, and if I move it once it is no longer any use",
+        "I remove the limit and let it go on: in 50 records it did not repeat or fail, so this work does not need one",
+        "I give it the 10 that are left, with a small limit for those, and note why the number changed"
+      ],
+      "explicacion": "The limit came from 40 records, and now there are 60. What the number came from has changed, and that is a good reason to move it. The first option is the most tempting, because it sounds like discipline: the limit warned you, you looked, and the work was going well. Removing it rests on it having gone well so far, and says nothing about record 51. If the reason had been “it has already done 50, it would be a shame”, that would not do either."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. An agent is emailing the notice of a general meeting to 150 members, one at a time. You see that the date is wrong and stop it. The trace shows 60 sent. What do you do first?",
+      "opciones": [
+        "I look in the sent folder at who received it and tell those people that the date was wrong and what it is",
+        "I correct the date and request all 150 from the beginning: that way everyone has the right notice",
+        "I correct the date and request the 90 that are left, who are the ones who have not received anything yet"
+      ],
+      "explicacion": "Stopping avoided 90 mistakes and did not undo 60. Those people have a wrong date and may be making arrangements around it: they come first. The second option is the most tempting, because everyone gets the right information. Those 60 are left with two notices with different dates, and neither says which one counts. The 90 can wait a few minutes. And you look in the sent folder, because the last one may have gone out just as you pressed the button."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. A year later, the murga requests the fabric table again: six shops, from 17:00 to 17:30, and the meeting is at 18:00. This time you cannot look until 17:40, and the program does not let you set limits. The request says: “If a page gives you the same answer twice, do not open it any more: note it and go on”. The trace: “17:01, read the list: 6 shops. 17:02, shop 1: 5,900 pesos. 17:03, shop 2: ‘Updating prices. Back at 17:20’. 17:04, shop 2: ‘Updating prices. Back at 17:20’. 17:05 to 17:10, shops 3 to 6: all four prices. 17:12, save the table: 5 prices, and number 2 noted”. It is 17:40. Was the condition met, and did it respect it? Is it finished? What do you do now, and what would you change in the condition? Predict whether you are going to get the price from shop 2, and say what would make you change that prediction.",
+      "respuesta_modelo": "The condition was met at 17:04, and it respected it: it did not open shop 2 again. It is not finished, because one price is missing, and there is nothing to cut off: the agent has already stopped. I open shop 2’s page by hand, which takes a minute and leaves plenty of time before 18:00. I predict that the price will be there, because the page said 17:20 and 20 minutes have gone by. I would change my mind if the page still has the same sign or gives another time; then I call, or leave it noted for the meeting. The condition was right to cut off so as not to go round in circles, and did not take into account what the page said. I would change it like this: “If it gives the same answer twice, go on with the others. If the page says what time it is back and that is before 17:30, open it once more after that time”. And as nobody is looking and there is no limit, this time everything depended on the agent doing as it was told.",
+      "explicacion": "The case from the class has been turned round: there it did not respect the request and went round in circles; here it respected it, and the work was one attempt short. The most common mistake is to settle for “it respected the condition, so it went well”. The other is to say that the condition was wrong: it kept it from spending 15 minutes on shop 2, and that is how the other four got done. If you predicted that the price would not be there, that is valid too, if you said what would show it. That it did as it was told this time does not make the next time certain: with work you cannot watch, it is better if it cannot do anything that cannot be undone."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. An agent is looking for a spare part for a sewing machine. The request said: “If it has not turned up after 10 searches, stop and let me know”. The final message says: “I stopped at 10 searches, as you asked. It did not turn up”. The trace shows 17 searches. Tomorrow you are going to request another part. What do you change?",
+      "opciones": [
+        "Nothing: the agent stopped by itself and told me, which is what I had asked, and seven more searches do no harm",
+        "I set the limit in the program, if it allows it, or I look halfway through myself: the request was not enough",
+        "I make clear that it has to count the searches and ask it to confirm the number in the final message"
+      ],
+      "explicacion": "The message says 10 and the rows show 17: the condition was not respected, and the message does not tell you. Without the trace you would not have found out. The third option is the most tempting, because it fixes exactly what failed. Making it clear may help, and it still depends on the one that already counted wrong: the confirmed number would be another sentence of its own. Seven extra searches cost little this time. If what was repeated were an email or a purchase, it would be seven problems."
+    }
+  }
+}

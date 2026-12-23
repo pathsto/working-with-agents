@@ -1,0 +1,28 @@
+{
+  "original": "ae00df3c5e5d",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The gold ribbon case, the row you completed. At 10:11, with the four prices found, the agent opened “Delivery” in shop 4. At 10:12 it saved the table. The request only asked for the price per metre. What did you note?",
+      "opciones": [
+        "It goes outside the request and I do not cut it for that: it only read a page, and all that was left was saving the table",
+        "It is not a sign: delivery is part of what you pay, so looking at it was part of the request",
+        "It goes outside the request, so I cut it there: it is the same thing it did with the form for the fabric"
+      ],
+      "explicacion": "Nobody asked for delivery, so it is a sign. It carries little weight: it read, took a minute and left nothing done. The second option is tempting, because the information may be useful. Being useful does not mean you asked for it; if you want it, you add it to the request. With the fabric, the form was also opened without anyone asking, and the difference is in what came next: filling it in meant giving an email and a phone number. There it also came after four identical attempts."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. An agent is preparing a summary of membership fees for a club. The trace: “Row 1. Open the spreadsheet Members: you do not have permission. Row 2. Agent’s message: I need permission for Members. Row 3. Your message: done, you have it now. Row 4. Open the spreadsheet Members: 60 lines. Row 5. Open the file Fees: it is too large. Row 6. Open the file Fees: it is too large. Row 7. Open the file Fees: it is too large”. Where is there a sign that it is going round in circles?",
+      "opciones": [
+        "In rows 1 and 4: it opened the same spreadsheet twice, and the first time it had already been told no",
+        "In rows 5, 6 and 7: it asked for the same thing, received the same thing and nothing changed in between",
+        "In both places: in each one it asked for the same file more than once, and that is repeating"
+      ],
+      "explicacion": "Between 1 and 4 something changed: you gave it permission. Between 5 and 7, nothing: the file is still just as large. The most likely mistake is the third option, which counts how many times a name appears. You had to look at what happened between one attempt and the next. Fees needs another way: opening it in parts, for example, or having someone pass on only the year that is needed."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Two agents have 60 minutes each to write out 10 recorded interviews. Look at them after 30 minutes. The first has finished 3: each one took it 10 minutes, with nothing repeated. The second has finished 2, at 3 minutes each, and has spent 24 on the third: the audio does not open and it has tried nine times. Both are behind. Is it the same delay? What would you do with each one?",
+      "respuesta_modelo": "It is not the same. The first takes 10 minutes per interview, and the 7 that are left will take 70: it will get to about 100 minutes in total. It is not going round in circles. I decide whether to give it more time, whether fewer interviews are enough or whether to share out the work. The second is stuck on just one. If it skips it, the 7 that are left take about 21 minutes, and it finishes 9 before the hour. I cut it off on that one, give it the others and find out what is wrong with the audio.",
+      "explicacion": "If you only look at how many are done, the second seems the worse one. It is the most common mistake: comparing 3 with 2. You had to look at why each one is behind, and that is in the trace. The pace is an estimate, and the interviews that are left may be longer. If you chose to cut the first one off because it will not make it, that is valid too, as long as you said what you do with the 7."
+    }
+  }
+}

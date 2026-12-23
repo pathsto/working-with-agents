@@ -1,0 +1,28 @@
+{
+  "original": "fbc76b9fc35c",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An agent is going to look up prices while you are away. You do not want it to go over 30 actions in any case. Your program lets you set a limit. What do you count on to keep it from going over?",
+      "opciones": [
+        "On a very clear request: “Do not take more than 30 actions, and count them as you go along”",
+        "On the limit of 30 set in the program, even though it may cut the work off in the middle of something",
+        "On the agent telling me when it reaches 30 actions and waiting for my answer before going on"
+      ],
+      "explicacion": "The first and the third depend on the agent counting correctly and doing what you say. It often does, and it is worth asking anyway. But “in any case” needs something that does not depend on it. The most likely mistake is the first option, because the request is clear and has a number: clarity helps, and does not turn it into a brake. The limit has its cost: it cuts off on reaching the number, without looking at whether there was little left."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. At 15:00, an agent starts entering 80 record cards in a spreadsheet. You are going to be nearby and can stop it. Which of these works as a stopping condition?",
+      "opciones": [
+        "If I see that the agent gets stuck or goes round too many times with one card, I stop it",
+        "If the work stops moving at a reasonable pace for the amount that is left, I stop it",
+        "At 16:00 I look at the spreadsheet. If there are fewer than 30 cards entered, I stop it"
+      ],
+      "explicacion": "The last one says what is looked at, what the number is, at what time and by whom. Two people give the same answer. The other two describe the problem well, and that is why they are tempting, but “too many” and “reasonable” are decided on the spot, just when you feel like waiting a bit longer. They help you know what worries you. They still have to be turned into something that is answered with yes or no."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. An agent is going to copy 200 old record cards into a spreadsheet. Nothing it does is sent outside, and the spreadsheet keeps versions. In a trial with 50 cards, 3 gave an error because they were stained, and the other 47 came out fine. Someone proposes: “At the first error, the program stops everything”. What is going to happen? Write a better condition. For what kind of work would the first one be a good idea?",
+      "respuesta_modelo": "In the trial, about 1 in 17 failed. It will most likely be cut off many times, because of stained cards that have nothing to do with the others. My condition: “A card that gives an error is noted and the work goes on. At card 50 I look at the list of errors: if there are more than 8, I stop everything and see what is happening”. The 8 comes from the trial: I expected 3, and with more than double something has changed. The first condition would be a good idea if a single error cost a lot and could not be undone: for example, if an email were sent or a payment made with each card.",
+      "explicacion": "The proposed condition is clear and is answered with yes or no. The problem is the number: it cuts off work that was going well. It is the most common mistake when writing the first one, because strict looks safer. Your number can be a different one if you can say where it comes from. Look also at who is watching: if you only left “the agent notes the errors”, someone to decide is missing."
+    }
+  }
+}

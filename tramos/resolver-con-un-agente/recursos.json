@@ -109,6 +109,61 @@
       "por_que": "En inglés, con versión en español. Dice cómo ver las fuentes de una respuesta con búsqueda web y recomienda abrirlas. Puede cambiar: es un ejemplo, no una regla.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "schlatter-apagado",
+      "titulo": "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs",
+      "autor": "Jeremy Schlatter, Benjamin Weinstein-Raun y Jeffrey Ladish, 2026",
+      "url": "https://arxiv.org/abs/2509.14260",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Trece modelos y un aviso de que la computadora se va a apagar: algunos lo esquivan aunque la instrucción diga que lo permitan. Es una situación de laboratorio: muestra que puede pasar, no cada cuánto.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "cemri-fallas",
+      "titulo": "Why Do Multi-Agent LLM Systems Fail?",
+      "autor": "Mert Cemri y colegas, 2025",
+      "url": "https://arxiv.org/abs/2503.13657",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Una clasificación de fallas hecha con trazas de sistemas de varios agentes. Para este tramo: repetir pasos, no reconocer cuándo terminar y terminar antes de tiempo.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "petrov-tiempo",
+      "titulo": "Sunk Cost Effects for Time Versus Money: Replication and Extensions Registered Report of Soman (2001)",
+      "autor": "Nikolay B. Petrov y colegas, 2023",
+      "url": "https://doi.org/10.5334/irsp.883",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Repite un estudio sobre cómo influye lo ya gastado, en plata y en tiempo, cuando hay que elegir si seguir. Son decisiones imaginadas, y sus resultados con el tiempo no coinciden del todo con el original.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "claude-code-limites",
+      "titulo": "CLI reference",
+      "autor": "Anthropic",
+      "url": "https://code.claude.com/docs/en/cli-reference",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con versión en español. Un ejemplo de programa que permite poner un máximo de turnos y de gasto, en uno de sus modos. Es para programar y puede cambiar: es un ejemplo, no una regla.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "chatgpt-navegador",
+      "titulo": "Using cloud browser in ChatGPT",
+      "autor": "OpenAI",
+      "url": "https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con versión en español. Un ejemplo de botón para detener una tarea, con el aviso de que detener puede no deshacer lo hecho. Puede cambiar: es un ejemplo, no una regla.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

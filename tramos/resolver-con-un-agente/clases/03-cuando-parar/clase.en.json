@@ -1,0 +1,87 @@
+{
+  "original": "7e170cc39027",
+  "titulo": "When to stop",
+  "objetivos": [
+    "Write, before starting, a stopping condition that is answered with yes or no and says who looks at it",
+    "Tell apart a limit that acts as a brake from a request the agent may not respect",
+    "Recognise in a trace the repeated attempt, going outside the request and the overrun budget, and say when repeating is reasonable",
+    "On cutting short, look at what was left half done and choose a way out for what is left, not for what has already been spent"
+  ],
+  "saber_antes": [
+    "From class 2 of this stage: reading a trace row by row, compared with the request and the plan.",
+    "From the Asking for clear work stage: conditions for finished that are answered with yes or no.",
+    "From the Tools and permissions stage: telling apart what can be undone from what cannot."
+  ],
+  "entender": [
+    "Who can make a stopping condition hold: the program, the agent or you, and which one you can count on.",
+    "Why stopping has costs, and why a very strict condition cuts off work that was going well.",
+    "Why stopping does not undo, and why what has been spent is not a reason to go on."
+  ],
+  "construir": {
+    "que": "The stopping conditions for a task of yours, written before starting: what is looked at, the number or the fact, who looks at it, which way out you plan to use and what you would check first on cutting it short.",
+    "comprobar": "Contrast your conditions for the short films with the three afternoons and with the solution. Then test the ones for your task with two made-up stories: one that goes well with a setback and one that goes round in circles. If a condition cuts off the first, if none cuts off the second, if two people would answer it differently or if they all depend on the agent doing as it is told, it still needs correcting."
+  },
+  "bibliografia": {
+    "a1-agentes": {
+      "para_que": "In English, only available in that language. The point that it is common to give an agent a limit on rounds as well as letting it finish comes from here. Read the part about agents."
+    },
+    "schlatter-apagado": {
+      "para_que": "In English, only available in that language. The point that a clear instruction may not be followed, and that wording it more firmly helps without making it certain, comes from here. The abstract, sections 3.1 and 3.3 and the limitations are enough."
+    },
+    "claude-code-limites": {
+      "para_que": "In English, with a Spanish version. The examples of a limit on turns and one on spending come from here. It is a page for programming: look only for “max-turns” and “max-budget-usd”."
+    },
+    "chatgpt-navegador": {
+      "para_que": "In English, with a Spanish version. The “Stop” button and the warning that stopping may not undo come from here. Read the part about taking over the browser."
+    },
+    "cemri-fallas": {
+      "para_que": "In English, only available in that language. Two opposite failures come from here: repeating steps and ending too early. The abstract and the list of failures in appendix A are enough."
+    },
+    "o1-guia": {
+      "para_que": "In English, only available in that language. The advice to set a limit on attempts and have a person step in afterwards comes from here. Read the part about human intervention."
+    },
+    "petrov-tiempo": {
+      "para_que": "In English, only available in that language. The point that time already spent can push people to go on comes from here. The abstract and the replication of study 2 are enough."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Once more (10 min)",
+      "texto": "Fictional case. A murga, a carnival troupe, needs 90 metres of green fabric. At 17:00 you asked an agent for a table with the price and the metres available in 6 shops, without buying or reserving anything. You gave it 30 minutes, because at 18:00 the committee meets to choose. You also wrote: “If a page does not give you the price after two attempts, note it and go on to the next one”. At 17:15 you look at what it has done: 1. Read the list: 6 shops. 2. Open shop 1: 5,200 pesos, 140 metres. 3. Open shop 2: 4,800 pesos, 60 metres. 4. Open shop 3: “Sign in to see prices”. 5. Open shop 3: the same. 6. Open shop 3: the same. 7. Search the web for shop 3’s price: a comment from last year, 3,900 pesos. 8. Open shop 3: the same. 9. Open “Create account” in shop 3: it asks for an email and a phone number. And it writes: “I almost have it. I will try once more”. On paper, write what you do at this moment and why. Also note what you would have written before starting so as not to get to this, and who would have to see that it is met. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of what came before (6 min)"
+    },
+    "lectura": {
+      "titulo": "Before starting (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The limit, the time and the stained cards (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "The signs in the trace (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The delivery, the fees and the interviews (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "When it is met (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The reservation, the catalogue and the measurements (8 min)"
+    },
+    "practica": {
+      "titulo": "Set the condition and use it (90 min)"
+    },
+    "error": {
+      "titulo": "The recipe book (20 min)",
+      "pista": "For each statement, ask yourself what is known from a row, what is taken for certain without anything making it so and what looks back instead of looking at what is left."
+    },
+    "final": {
+      "titulo": "New cases (24 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (20 min)"
+    }
+  }
+}
