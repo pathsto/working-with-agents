@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Atendés una ferretería. Alguien te entrega una lista de precios que armó con ayuda de un agente, y te dice qué puede estar mal. ¿Cuál de estas frases te sirve más?",
+      "opciones": [
+        "«La revisé con mucho cuidado y en todas las pruebas salió muy bien. Igual, puede haber algún error menor»",
+        "«Está hecha con inteligencia artificial, que puede equivocarse. Verificá siempre los precios antes de usarla»",
+        "«Los precios de las pinturas no los comparé, porque me faltaba esa lista. Si vendés una, miralo en la lata»"
+      ],
+      "correcta": 2,
+      "explicacion": "Con la tercera sabés qué parte está floja, por qué y qué hacer. La primera tranquiliza: después de leerla vas a hacer lo mismo que antes. La segunda parece más prudente, y te pide que revises todo, que es como no decirte nada. Además, te pasa a vos el trabajo de quien la hizo. Si contestaste antes de leer, es común desconfiar de la tercera porque es la única que confiesa algo que falta. Las otras dos también tienen partes sin comprobar: no dicen cuáles."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En una hora entregás una hoja con los horarios de cinco canchas. Dos teléfonos los copiaste de un papel viejo y no sabés si andan. Llamar lleva cinco minutos. ¿Qué hacés con eso?",
+      "opciones": [
+        "Llamo ahora. Si andan, no los nombro en la tabla de riesgos",
+        "Los anoto en la tabla: para eso está, y quien la recibe decide si llama",
+        "Los dejo como están: un teléfono equivocado no es un riesgo que valga una fila"
+      ],
+      "correcta": 0,
+      "explicacion": "La tabla es para lo que no se pudo comprobar, no para lo que no se comprobó por apuro. La segunda es la más tentadora, porque suena transparente. Le pasa cinco minutos tuyos a cada persona que use la hoja. La tercera acierta en que es poca cosa y saca la conclusión equivocada: justo porque cuesta poco, se hace. Si llamás y no atienden, ahí sí se anota, o se saca el teléfono."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio, con números inventados. Hiciste la guía de una caminata por 12 lugares históricos. La van a usar el domingo 25 personas mayores. Recorriste 10 lugares. A los otros dos no pudiste llegar: la calle estaba cortada por una obra, y nadie sabe cuándo termina. Escribiste: «La guía fue recorrida y verificada; puede haber pequeñas diferencias». Escribila de nuevo contestando las cuatro preguntas. Quien organiza la caminata se llama Beatriz.",
+      "respuesta_modelo": "No comprobé las paradas 7 y 8: el martes la calle estaba cortada por una obra y nadie sabe cuándo termina. Si sigue cortada, el grupo tiene que dar un rodeo que no medí. Para alguien a quien le cuesta caminar puede ser mucho, y quedarse a mitad de camino es difícil de arreglar en el momento. Le propongo a Beatriz que alguien pase el sábado, o que la guía saltee esas dos. Lo acepta Beatriz, y todavía no lo vio.",
+      "explicacion": "La frase original dice «verificada», y faltan dos de doce. Lo más común es arreglar la primera pregunta y olvidarse de la segunda: decir que hay una obra, y no qué le pasa a quien camina. Fijate también en la gravedad. Para vos es un rodeo; para alguien de 80 años, no. Si propusiste una salida además de contarlo, mejor: quien decide necesita algo para elegir. Los números de las paradas son inventados; vale cualquier manera de decir cuáles son."
+    }
+  ]
+}

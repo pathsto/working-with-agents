@@ -1,0 +1,28 @@
+{
+  "original": "2613f9197c60",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A plant nursery wanted an agent to answer on its own, without anyone looking, which remedy to use on each plant. To make it smaller, someone suggests that it goes on answering on its own, but only about roses. What do you think?",
+      "opciones": [
+        "It works: with a single plant there is less to get wrong, and it can be extended later",
+        "It does not work like that: the answer still goes out without anyone looking at it",
+        "It works if it is first tested with ten questions about roses and they all come out right"
+      ],
+      "explicacion": "The number of plants was made smaller and the problem stayed the same: if it gets it wrong, someone has already used the remedy. The third is the most tempting, because testing always helps. Ten good answers say what happened with those ten, and nobody would find out about the one that comes out wrong later. What would work is a draft that a person at the nursery compares before sending, if that person needs it. Making it smaller is valid when the problem disappears and someone still needs what is left."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. At a library, one agent writes the due-date notices and another reviews them. The process says: “The head librarian decides”. The notices go out on their own when the reviewer does not mark anything, and only the marked ones reach her. Who decides that an unmarked notice goes out?",
+      "opciones": [
+        "The reviewer: if it does not mark anything, the notice goes out without anyone else looking at it",
+        "The head librarian: the process names her, and she can ask to be shown any notice",
+        "Nobody: if there was nothing to mark, there was nothing to decide"
+      ],
+      "explicacion": "The decision is where the process stops and someone can say no. With those notices it never stops, so it is made by whoever did not mark them. The second is tempting because her name is written down, and she could ask for them. But she does not see them, and you cannot decide on what you do not see. In the third, letting a notice go out is a decision too. In this class you are going to look for something similar: not who is named, but who can say no."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An agent put together the programme for a neighbourhood cinema. The brief asked for each time to come from the official listings. The test says: “All the films have a time”, and it gave “yes”. Someone delivers the programme with a note: “Times checked”. What is known about the times, and what would you do before delivering it?",
+      "respuesta_modelo": "It is known that none is missing. It is not known whether they are the ones in the listings: a made-up time passes that test too. Before delivering it I open the listings and compare each film with its day and time, and then I look for any showing in the listings that is not in the programme. If I do not make it in time, the note says so: “All the times are there; I did not compare them with the listings”.",
+      "explicacion": "A test checks only what it looks at, and this one looks at whether something is written. The most common mistake is to answer that it has to be tested more times: the same test will give “yes” again. The note is the other problem. “Checked” makes the person receiving it stop looking at exactly what nobody looked at. In this class you are going to write that part: what was left unchecked, said in a way that is useful."
+    }
+  }
+}

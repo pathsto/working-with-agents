@@ -1,0 +1,71 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Para un centro cultural armaste el programa del mes con ayuda de un agente. Tu tabla de riesgos tiene 19 filas. En la 14 dice que nadie confirmó si la sala del sábado tiene rampa, y hay gente que va en silla de ruedas. ¿Qué hacés con la tabla?",
+      "opciones": [
+        "La entrego así: están todos, y sacar alguno sería esconder información",
+        "Saco los que me parecen poco probables y dejo los demás en el mismo orden que tenían",
+        "Pongo primero los pocos que cambian lo que hace quien la recibe, con la rampa arriba"
+      ],
+      "correcta": 2,
+      "explicacion": "Antes que nada, llamá a la sala: quizá la fila desaparezca. Si queda, tiene que verse. Con 19 filas, quien lee va a mirar las tres primeras. La primera opción es la más tentadora, porque nada quedó afuera. Que esté escrito no alcanza si nadie lo va a encontrar. En la segunda, «poco probable» no es lo mismo que «poco grave», y por ahí podrías sacar justo ese. El resto puede ir en una hoja aparte: no se esconde, se ordena."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un coro alquila 40 trajes. Iván usó un agente para pasar los talles de 40 mensajes a una planilla y comparó todos. Tres mensajes no se entendían, y las tres personas no contestan. Rosa organiza el alquiler, lo paga con la caja del coro y responde si falta algo. ¿Quién acepta el riesgo de esos tres talles?",
+      "opciones": [
+        "Rosa, con los tres casos a la vista y la posibilidad de pedir trajes de más o de esperar",
+        "Iván, porque leyó los mensajes y es el único que sabe cuáles son dudosos",
+        "Las tres personas, porque no contestaron y son las que se quedarían sin traje"
+      ],
+      "correcta": 0,
+      "explicacion": "Rosa lo conoce si se lo muestran, puede cambiar el pedido y responde. Iván hizo lo suyo: comparó todo y dice cuáles son los dudosos. La tercera es la más discutible, porque les toca a ellas y tuvieron la oportunidad. Que no contesten no quiere decir que sepan qué se está por decidir, y no pueden cambiar el pedido. Lo que se les debe es avisarles una vez más: «Si no confirmás el jueves, te pedimos un M»."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En una cooperativa de agua, un agente separa los reclamos en «urgente» y «puede esperar». Una persona atiende primero los urgentes. ¿Qué señal encuentra antes un reclamo urgente que quedó en el grupo equivocado?",
+      "opciones": [
+        "Cuántos reclamos separa el agente por día, comparado con la semana anterior",
+        "Que cada tarde alguien abra los que quedaron en «puede esperar» y busque alguno urgente",
+        "Que la persona que reclamó vuelva a escribir porque nadie le contestó"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda mira donde el error se esconde y el mismo día. Si son demasiados para abrirlos todos, se abre una parte, y se anota que el resto no se miró. La primera cuenta trabajo hecho: puede separar cien y poner mal diez. La tercera es una señal de verdad, y conviene tenerla. Llega tarde, y no todo el mundo insiste. Una buena señal no espera a que la encuentre quien ya sufrió el error."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Ahora te toca aceptar a vos. Caso propio y ficticio, con números inventados. Organizás una salida de un día con 22 personas jubiladas. Un compañero armó con un agente la tabla de los micros y te trae esto: «Son 6 micros. Comparé 5 con la página de la terminal. El de la vuelta, el último de la noche, no figura en la página: el horario lo sacó el agente de un folleto del año pasado. Seguro que es el mismo. Firmame acá que lo aceptás, así lo cierro hoy». Escribí qué le contestás. Después predecí qué puede pasar si firmás, y qué te haría cambiar de idea.",
+      "respuesta_modelo": "No lo firmo así. Le agradezco que me diga cuál falta, porque es el que más me importa. Le pido que llame hoy a la terminal: es una llamada, y si se comprueba no hay nada que aceptar. Si no atienden, prefiero cambiar el plan: volver en el anterior, que sí está comprobado, aunque nos quedemos menos. Predigo que, si firmo, lo más probable es que salga bien. Si no sale bien, hay 22 personas mayores de noche en una terminal sin manera de volver, y yo no puedo arreglarlo en el momento. Cambiaría de idea si la terminal lo confirma por escrito, o si tengo otra manera de volver ya hablada, por ejemplo una combi.",
+      "explicacion": "La relación se dio vuelta: ahora sos quien puede decir que no. Cumplís las tres condiciones, y que puedas aceptar no quiere decir que te convenga. El error más común es firmar porque 5 de 6 parece mucho. La que falta es la única que no tiene otra después. El otro error es rechazar la tabla entera: cinco están bien, y tu compañero fue claro sobre la sexta. «Seguro que es el mismo» es la frase que tranquiliza. Tu salida puede ser otra: vale si dice qué comprobás primero y qué hacés si no se puede."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente contesta precios de una imprenta. En marzo armaste una eval de 10 preguntas con el precio que se esperaba en cada una, y salió 10 de 10. En agosto cambió la lista de precios, y nadie se la pasó al agente. En septiembre repetís la misma eval y vuelve a salir 10 de 10. ¿Qué muestra?",
+      "opciones": [
+        "Que todo sigue bien: las mismas diez preguntas, dos veces, con seis meses en el medio",
+        "Que el agente no cambió, así que se puede seguir usando mientras no toquen el prompt",
+        "Que sigue contestando los precios de marzo, y la eval espera los precios de marzo"
+      ],
+      "correcta": 2,
+      "explicacion": "La eval compara con lo que escribiste en marzo. Si la fuente cambia y lo esperado no, un 10 de 10 quiere decir que los diez están viejos. La segunda empieza bien: el agente contesta igual. Pero lo que cambió no fue él. Hay que hacerlo en orden: pasar lo esperado a la lista nueva, darle la lista nueva al agente y repetir. Por eso en el plan conviene mirar la fuente por separado: una eval que sale bien no avisa que quedó vieja."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente cambia los precios en la página de una librería: escribe los nuevos encima de los anteriores. El plan dice: «Los martes, Ema compara 20 precios con la lista. Si hay más de uno mal, Ema vuelve atrás ese mismo día». La lista del proveedor llega cada semana y reemplaza a la otra. ¿Qué falta antes de entregarlo?",
+      "opciones": [
+        "Guardar una copia de los precios antes de cada cambio, y probar una vez que se recuperan",
+        "Decir quién decide volver atrás, y qué día, para que no quede en manos de cualquiera",
+        "Subir de 20 a 50 los precios que compara Ema, para encontrar los errores más seguido"
+      ],
+      "correcta": 0,
+      "explicacion": "El plan promete volver atrás, y no hay adónde: los precios anteriores se borran al escribir los nuevos. La segunda ya está: Ema, ese mismo día. La tercera mejora la señal, y con una señal mejor va a descubrir antes que no puede volver. Mirá también si la versión guardada todavía vale. Si los precios viejos están vencidos, lo que corresponde es sacar esos libros de la página hasta corregirlos, y eso también se escribe."
+    }
+  ]
+}

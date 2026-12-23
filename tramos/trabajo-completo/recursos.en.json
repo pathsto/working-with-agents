@@ -1,6 +1,22 @@
 {
   "original": "79cd0fcc7308",
   "recursos": {
+    "nist-ai-rmf": {
+      "titulo": "Artificial Intelligence Risk Management Framework (AI RMF 1.0) (NIST AI 100-1, 2023)",
+      "por_que": "NIST’s general framework for AI risks: what residual risk is, why it is put in writing and what to plan for after something is put into use. It is voluntary and written for organisations: take the questions, not the procedures."
+    },
+    "ncsc-metodo-riesgos": {
+      "titulo": "A basic risk assessment and management method (2023)",
+      "por_que": "A step-by-step method: how to tell the person who decides about a risk, what ways out there are, what accepting it means and when to look at it again. It is about cyber security, and the questions work for other jobs."
+    },
+    "orange-book": {
+      "titulo": "The Orange Book: Management of Risk – Principles and Concepts",
+      "por_que": "The British government’s risk guide. Section D says what options there are for a risk and what to note for each measure: who answers for it, with which indicators and when. It is long: for this class that section is enough."
+    },
+    "chen-cambios-modelo": {
+      "titulo": "How is ChatGPT's behavior changing over time? (2023)",
+      "por_que": "It compares the answers of two OpenAI models to the same questions in March and in June 2023: in some tasks they got worse and in others they got better. It does not say what today’s models are like. The abstract is enough."
+    },
     "nasa-matriz": {
       "titulo": "Appendix D: Requirements Verification Matrix (NASA Systems Engineering Handbook)",
       "por_que": "A model table where each thing requested has its number, its origin, the way of checking it and the result. It is for space projects; the idea works for a one-page brief."

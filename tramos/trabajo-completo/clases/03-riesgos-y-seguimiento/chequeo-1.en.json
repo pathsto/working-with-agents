@@ -1,0 +1,28 @@
+{
+  "original": "4588866f81e4",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. You work at the counter of a hardware shop. Someone gives you a price list they put together with an agent’s help, and tells you what may be wrong. Which of these sentences is the most useful to you?",
+      "opciones": [
+        "“I reviewed it very carefully and it did very well in all the tests. Even so, there may be some minor mistake”",
+        "“It is made with artificial intelligence, which can make mistakes. Always verify the prices before using it”",
+        "“I did not compare the paint prices, because I did not have that list. If you sell one, look at the tin”"
+      ],
+      "explicacion": "With the third you know which part is weak, why and what to do. The first reassures: after reading it you are going to do the same as before. The second seems more careful, and it asks you to review everything, which is like telling you nothing. It also passes on to you the job of whoever made it. If you answered before reading, it is common to distrust the third because it is the only one that admits something is missing. The other two have unchecked parts too: they do not say which."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. In an hour you deliver a sheet with the opening times of five sports courts. You copied two phone numbers from an old piece of paper and do not know whether they work. Calling takes five minutes. What do you do about it?",
+      "opciones": [
+        "I call now. If they work, I do not mention them in the table of risks",
+        "I note them in the table: that is what it is for, and whoever receives it decides whether to call",
+        "I leave them as they are: a wrong phone number is not a risk worth a row"
+      ],
+      "explicacion": "The table is for what could not be checked, not for what was not checked because of the rush. The second is the most tempting, because it sounds transparent. It passes five minutes of yours on to each person who uses the sheet. The third is right that it is a small thing and draws the wrong conclusion: precisely because it costs little, it is done. If you call and nobody answers, then it is noted, or the number is taken out."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case, with made-up numbers. You made the guide for a walk around 12 historic places. On Sunday 25 older people are going to use it. You walked to 10 places. You could not get to the other two: the street was closed by roadworks, and nobody knows when they will finish. You wrote: “The guide was walked and verified; there may be small differences”. Write it again answering the four questions. The person organising the walk is called Beatriz.",
+      "respuesta_modelo": "I did not check stops 7 and 8: on Tuesday the street was closed by roadworks and nobody knows when they will finish. If it is still closed, the group has to take a detour I did not measure. For someone who finds walking hard it may be a lot, and being stuck halfway is difficult to put right at the time. I suggest to Beatriz that someone goes by on Saturday, or that the guide skips those two. Beatriz accepts it, and she has not seen it yet.",
+      "explicacion": "The original sentence says “verified”, and two out of twelve are missing. The most common thing is to fix the first question and forget the second: saying there are roadworks, and not what happens to the person walking. Look at how serious it is too. For you it is a detour; for someone aged 80, it is not. If you suggested a way out as well as telling it, better: whoever decides needs something to choose from. The numbers of the stops are made up; any way of saying which ones they are is valid."
+    }
+  }
+}
