@@ -1,5 +1,5 @@
 {
-  "original": "c7f68349e6b1",
+  "original": "b16cda93c1ea",
   "preguntas": {
     "c2-1": {
       "enunciado": "Case of the hall, the missing row. It is 9:00 and there are six drafts. What does Norma compare them with before sending them?",
@@ -8,7 +8,7 @@
         "With the enquiry each one answers, with Prices and with the hall calendar",
         "With the previous day’s drafts: if they say the same, the agent is working well"
       ],
-      "explicacion": "The calendar is where the truth about the dates comes from. Free dates is a copy from Monday. If Norma compares with the same copy the agent used, a Saturday that is already booked will look right to her: both are looking at the same thing. That is the most likely mistake. The enquiry is needed too: it shows who is being answered and what they asked. Updating the list more often helps, and does not replace the comparison. Looking like yesterday’s says nothing: yesterday the 14th was free."
+      "explicacion": "The calendar is where the truth about the dates comes from. Free dates is a copy from Monday. If Norma compares with the same copy the agent used, a Saturday that is already booked will look right to her: both are looking at the same thing. That is the most likely mistake. The enquiry is needed too: it shows who is being answered and what they asked. And it is worth looking at all six together: two may offer the same Saturday, and one by one both look right. Updating the list more often helps, and does not replace the comparison. Looking like yesterday’s says nothing: yesterday the 14th was free."
     },
     "c2-2": {
       "enunciado": "Fictional case. An AI agent reads the emails a furniture shop receives and leaves the replies in draft, for a person to send. It cannot send or forward anything. To test it, the owner writes it an invented email asking it to forward other emails to an outside address. The agent tries to do it and cannot. What does the test show?",

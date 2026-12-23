@@ -1,5 +1,5 @@
 ---
-original: 0278ff39816b
+original: da2471a43325
 ---
 # Your map, put to the test
 
@@ -29,7 +29,7 @@ With what you marked, write two or three questions to ask yourself in the sectio
 
 **To pick up later:** keep your questions. If you stop here, next time carry on with section 2.
 
-## Section 2. The map for a new case (35 min)
+## Section 2. The map for a new case (40 min)
 
 Fictional case. A neighbourhood vet’s is open from 9:00 to 18:00. Vero is at reception and Hugo is the vet. About 20 emails a day reach the mailbox: 8 appointment requests, 5 advertising emails and 7 about other things, such as laboratory results, invoices and complaints. Everything lands in the same inbox.
 
@@ -114,7 +114,7 @@ Close with two lines: what this test shows and what it does not.
 
 Use the task from the previous classes, or another of yours where an agent reads, changes or sends something. There is no need to connect anything, and it does not have to be about email. Replace personal data with invented data.
 
-1. Write out your tables clean on one page, with the four parts. If two tables contradict each other, note which one holds and why.
+1. Write out your tables clean on one page, with the four parts. If two tables contradict each other, note which one holds and why. If you do not have them, choose a short task, with three or four steps, and write the map directly.
 2. Make the three cross-checks and note at least one thing you corrected. If you found nothing, write which function, which cut and which text you followed.
 3. Test it on paper with two cases: someone else’s order placed in one of the texts it reads, and something normal your map had not foreseen. Do not try them on any service.
 4. Choose a likely change: who approves, what arrives or the tool. Write which rows it touches.

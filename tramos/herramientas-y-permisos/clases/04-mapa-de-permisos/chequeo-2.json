@@ -10,7 +10,7 @@
         "Con los borradores del día anterior: si dicen lo mismo, el agente está trabajando bien"
       ],
       "correcta": 1,
-      "explicacion": "El calendario es de donde sale la verdad sobre las fechas. Fechas libres es una copia del lunes. Si Norma compara con la misma copia que usó el agente, un sábado ya reservado le va a dar bien: los dos miran lo mismo. Ese es el error más probable. También hace falta la consulta: muestra a quién se le contesta y qué preguntó. Actualizar la lista más seguido ayuda, y no reemplaza la comparación. Parecerse a lo de ayer no dice nada: ayer el 14 estaba libre."
+      "explicacion": "El calendario es de donde sale la verdad sobre las fechas. Fechas libres es una copia del lunes. Si Norma compara con la misma copia que usó el agente, un sábado ya reservado le va a dar bien: los dos miran lo mismo. Ese es el error más probable. También hace falta la consulta: muestra a quién se le contesta y qué preguntó. Y conviene mirar los seis juntos: dos pueden ofrecer el mismo sábado, y de a uno los dos dan bien. Actualizar la lista más seguido ayuda, y no reemplaza la comparación. Parecerse a lo de ayer no dice nada: ayer el 14 estaba libre."
     },
     {
       "id": "c2-2",

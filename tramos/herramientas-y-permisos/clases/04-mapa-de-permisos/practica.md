@@ -26,7 +26,7 @@ Con lo que marcaste, escribí dos o tres preguntas para hacerte en los tramos qu
 
 **Para retomar:** dejá guardadas tus preguntas. Si cortás acá, la próxima vez seguí por el tramo 2.
 
-## Tramo 2. El mapa de un caso nuevo (35 min)
+## Tramo 2. El mapa de un caso nuevo (40 min)
 
 Caso propio y ficticio. Una veterinaria de barrio atiende de 9 a 18. Vero está en la recepción y Hugo es el veterinario. A la casilla llegan unos 20 correos por día: 8 pedidos de turno, 5 de publicidad y 7 de otras cosas, como resultados de laboratorio, facturas y reclamos. Todo cae en la misma bandeja.
 
@@ -111,7 +111,7 @@ Cerrá con dos líneas: qué muestra esta prueba y qué no.
 
 Usá la tarea de las clases anteriores, u otra tuya donde un agente lea, cambie o envíe algo. No hace falta conectar nada ni que sea de correos. Reemplazá los datos personales por datos inventados.
 
-1. Pasá en limpio tus tablas en una página, con las cuatro partes. Si dos tablas se contradicen, anotá cuál vale y por qué.
+1. Pasá en limpio tus tablas en una página, con las cuatro partes. Si dos tablas se contradicen, anotá cuál vale y por qué. Si no las tenés, elegí una tarea corta, de tres o cuatro pasos, y escribí el mapa directamente.
 2. Hacé los tres cruces y anotá al menos una cosa que hayas corregido. Si no encontraste nada, escribí qué función, qué recorte y qué texto seguiste.
 3. Probalo en papel con dos casos: una orden ajena metida en uno de los textos que lee, y algo normal que tu mapa no haya previsto. No los pruebes en ningún servicio.
 4. Elegí un cambio probable: quién aprueba, lo que llega o la herramienta. Escribí qué filas toca.

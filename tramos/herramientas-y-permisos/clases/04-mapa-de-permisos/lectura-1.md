@@ -37,7 +37,7 @@ El agente necesita saber qué fechas están libres, y no quién reservó las otr
 | --- | --- | --- | --- | --- |
 | 1 | Lee Consultas | Leer | Lo que leyó, ya lo leyó | Va sola |
 | 2 | Pone etiquetas en Consultas | Cambiar | Sí, se cambia la etiqueta | Va sola. Norma abre la carpeta entera a las 9 |
-| 3 | Lee Tarifas y Fechas libres, y guarda un borrador | Leer y cambiar | Sí, nadie lo recibió | Va sola |
+| 3 | Lee Tarifas y Fechas libres, y guarda un borrador | Leer y cambiar | Sí, nadie lo recibió | Va sola. Norma lo mira a las 9 |
 | 4 | Sale la respuesta | Enviar | No | **La manda Norma.** El agente no tiene la función |
 
 **Parte 2. Lo que no se conecta.** Las carpetas Socios y Proveedores, el calendario, y las funciones de borrar, enviar, reenviar, crear reglas y editar documentos. Ningún paso del agente las usa.
@@ -54,6 +54,6 @@ El agente necesita saber qué fechas están libres, y no quién reservó las otr
 
 > **Fuente:** los segundos para cancelar un envío salen de la [ayuda de Gmail](https://support.google.com/mail/answer/2819488?hl=es-419), de Google, sin licencia abierta: se enlaza y se resume con palabras propias. Que quien aprueba tenga que ver la acción exacta y no un resumen sale de [LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/), de OWASP GenAI Security Project, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), adaptado con palabras propias. El caso y el mapa son propios.
 
-Este no es el único mapa posible. Otro podría darle la función de enviar, con una aprobación que la herramienta exija para cada correo. Lo que tiene que cumplir es lo mismo: que cada función salga de un paso, que nada que no se deshace salga sin que alguien lo mire y que diga qué queda sin cubrir.
+Este no es el único mapa posible. Otro podría darle la función de enviar, con una aprobación que la herramienta exija para cada correo. Lo que tiene que cumplir es lo mismo: que cada función salga de un paso, que nada que no se deshace salga sin que alguien lo mire, que lo que el agente cambia solo lo mire alguien antes de que otro lo use, y que diga qué queda sin cubrir.
 
 El mapa parece completo. En el bloque que viene lo vas a cruzar, y a la parte 4 le falta algo.

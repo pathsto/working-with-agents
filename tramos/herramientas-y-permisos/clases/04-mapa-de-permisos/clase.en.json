@@ -1,5 +1,5 @@
 {
-  "original": "815d76cd0a08",
+  "original": "7acccbcc773a",
   "titulo": "The permission map",
   "objetivos": [
     "Build, on one page, the permission map for an email agent, with its four parts and a reason for each decision",
@@ -65,7 +65,7 @@
       "titulo": "Three pieces of news at the hall (7 min)"
     },
     "practica": {
-      "titulo": "Your map, put to the test (95 min)"
+      "titulo": "Your map, put to the test (100 min)"
     },
     "error": {
       "titulo": "The map as someone else explains it (20 min)",

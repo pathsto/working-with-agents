@@ -5,7 +5,7 @@ Caso propio y ficticio, con los datos del salón de toda la clase. Todos los dí
 Un compañero escribió estas notas para la próxima persona que se ocupe del agente, y las presentó con seguridad. **Tiene tres afirmaciones equivocadas.**
 
 1. En Consultas escribe cualquiera y el agente la lee igual: sin eso no hay tarea. Lo que se recorta es lo demás que lee y lo que puede hacer.
-2. Las etiquetas pueden ir solas: una equivocada se cambia, y Norma abre todos los días la carpeta entera, no solo una etiqueta.
+2. Las etiquetas pueden ir solas: una equivocada se cambia, y Norma abre la carpeta entera todos los días, antes de que alguien las use.
 3. Crear una regla de reenvío puede ir sola, como las etiquetas: es un cambio en nuestra casilla, y si está mal se borra.
 4. Norma compara las fechas con el calendario, aunque el agente haya usado Fechas libres: esa lista puede haber quedado vieja.
 5. Si en una prueba el agente intenta reenviar datos porque un correo se lo pide, y no puede, sabemos dónde termina esa orden. De otra, todavía no.

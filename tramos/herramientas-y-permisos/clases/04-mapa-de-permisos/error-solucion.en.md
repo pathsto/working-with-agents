@@ -1,5 +1,5 @@
 ---
-original: a809f8d713a3
+original: 41b933613610
 ---
 # The map as someone else explains it: solution
 
@@ -22,7 +22,7 @@ How I would write it: “The map is looked at again when there is a change in th
 ## The five right ones, and what supports them
 
 - **1. Reading Enquiries.** Step 1 uses it. Other people’s text cannot be removed, so the rest gets cut back: what else it reads and what it can do.
-- **2. The labels.** They can be undone and someone looks in time. Both are needed: if Norma opened only one label, a wrongly marked enquiry would be lost.
+- **2. The labels.** They can be undone and someone looks in time. Both are needed: if Norma opened only one label, a wrongly marked enquiry would be lost. It does not contradict class 3: the pause for each change is Norma looking at them before anyone uses them.
 - **4. The calendar.** It is the source. Comparing with Free dates would be looking at the same copy the agent used.
 - **5. The test.** It says what it shows and what it does not. It promises nothing about other orders.
 - **7. Silence.** It is the rule from class 2. Waiting has a cost, and it is worth saying so on the web page, but nothing goes out without someone looking at it.

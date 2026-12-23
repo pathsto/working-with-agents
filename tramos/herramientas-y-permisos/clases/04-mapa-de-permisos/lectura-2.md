@@ -32,13 +32,15 @@ La primera es la que más asusta y la que menos llega. La segunda llega hasta la
 
 ## Por qué el envío no puede ir solo
 
-En el salón están las tres cosas de la clase 3: texto de afuera, datos que no tienen que salir y una respuesta que sale. En un correo cuesta sacar alguna, porque vienen juntas: hasta en Consultas hay nombres y teléfonos. Se achica cada una, y cada envío espera a una persona.
+En el salón están las tres cosas de la clase 3: texto de afuera, datos que no tienen que salir y una respuesta que sale. En un correo cuesta sacar alguna, porque vienen juntas: hasta en Consultas hay nombres y teléfonos. Se achica cada una.
+
+La clase 3 pedía una pausa en cada envío y en cada cambio. Acá el agente no puede enviar. Los dos cambios que le quedan, la etiqueta y el borrador, se deshacen y no salen de la casilla. Norma los mira a las 9, antes de que alguien haga algo por ellos: esa mirada es la pausa. Si otra persona usara las etiquetas a las 8:30, ya no podrían ir solas.
 
 ## Cuántas veces mira
 
 Norma mira unos 6 correos por día, uno por uno. Es una cantidad que se puede leer. Si fueran 200, el mismo mapa estaría mal, porque terminaría aprobando sin leer. En ese caso convendría cambiar la tarea: publicar los precios en un lugar más visible, por ejemplo, para que lleguen menos consultas.
 
-> **Fuente:** los tres cruces, las órdenes de ejemplo y sus recorridos son propios de esta clase. Seguir un texto ajeno suponiendo que el agente le hizo caso retoma la clase 3, que se apoya en [Prompt injection is not SQL injection (it may be worse)](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection), del National Cyber Security Centre, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Que con las tres cosas juntas cada acción lleve aprobación sale de [LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/), de OWASP GenAI Security Project, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), adaptado con palabras propias.
+> **Fuente:** los tres cruces, las órdenes de ejemplo y sus recorridos son propios de esta clase. Seguir un texto ajeno suponiendo que el agente le hizo caso retoma la clase 3, que se apoya en [Prompt injection is not SQL injection (it may be worse)](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection), del National Cyber Security Centre, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Que con las tres cosas juntas cada acción lleve aprobación sale de [LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/), de OWASP GenAI Security Project, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), adaptado con palabras propias. Contar como pausa la mirada de Norma, cuando el cambio se deshace y nadie lo usó todavía, es una decisión de esta clase.
 
 ## La fila que falta
 

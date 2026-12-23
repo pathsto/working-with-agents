@@ -33,7 +33,7 @@ A veces, al escribirla, lo que queda es demasiado. El centro de ciberseguridad d
 
 - El mapa va en una página y antes de conectar: los pasos, lo que no se conecta, el texto ajeno y lo que queda sin cubrir.
 - Cruzá las filas: cada función con su paso, cada recorte con quien lo cubre, cada texto ajeno hasta donde termina.
-- Quien aprueba compara con la fuente, no con la misma copia que usó el agente.
+- Quien aprueba compara con la fuente, no con la misma copia que usó el agente. Y lo que el agente cambia solo, alguien lo mira antes de que otro lo use.
 - El mapa es de hoy. Si cambia quién aprueba, lo que llega o la herramienta, volvé a mirarlo, aunque nadie haya tocado un permiso.
 
 ## Decidilo solo

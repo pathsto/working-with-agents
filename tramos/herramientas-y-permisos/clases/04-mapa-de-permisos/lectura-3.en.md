@@ -1,5 +1,5 @@
 ---
-original: a160b2d3f0cd
+original: 0e840c03986d
 ---
 # The map is for today
 
@@ -18,7 +18,7 @@ Next to the map go a date and the name of whoever reviews it. Without that, nobo
 
 ## What a test shows
 
-Testing the map is passing it invented emails and looking at where each one ends. It can be done on paper, and it is best done before connecting. A test can find a hole. Its not finding one shows that **those** emails, with **that** map, ended where they had to end.
+Testing the map is passing it invented emails and looking at where each one ends. It can be done on paper, and it is best done before connecting. A test can find a hole. If it does not find one, that shows that **those** emails, with **that** map, ended where they had to end.
 
 Choose emails that differ from one another: a normal one, one asking for something a person decides, one with someone else’s order and one nobody foresaw. The last is usually the one that teaches most.
 
@@ -36,7 +36,7 @@ Sometimes, on writing it, what is left is too much. The United Kingdom’s cyber
 
 - The map goes on one page and before connecting: the steps, what is not connected, other people’s text and what is left uncovered.
 - Cross-check the rows: each function with its step, each cut with whoever covers it, each text by someone else to where it ends.
-- Whoever approves compares with the source, not with the same copy the agent used.
+- Whoever approves compares with the source, not with the same copy the agent used. And what the agent changes on its own, someone looks at before anyone else uses it.
 - The map is for today. If there is a change in who approves, in what arrives or in the tool, look at it again, even if nobody has touched a permission.
 
 ## Decide on your own

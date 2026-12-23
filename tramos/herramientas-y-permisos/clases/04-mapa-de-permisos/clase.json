@@ -26,7 +26,7 @@
   "requiere": [
     "herramientas-y-permisos/03"
   ],
-  "minutos": 220,
+  "minutos": 225,
   "bibliografia": [
     {
       "ref": "owasp-agencia",
@@ -118,7 +118,7 @@
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md",
-      "titulo": "Tu mapa, a prueba (95 min)"
+      "titulo": "Tu mapa, a prueba (100 min)"
     },
     {
       "id": "error",

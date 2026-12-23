@@ -1,5 +1,5 @@
 ---
-original: a6f75a0cc2f3
+original: 3a25f551a1de
 ---
 # The map on one page
 
@@ -40,7 +40,7 @@ The agent needs to know which dates are free, and not who booked the others. Tha
 | --- | --- | --- | --- | --- |
 | 1 | Reads Enquiries | Read | What it has read, it has read | Goes on its own |
 | 2 | Puts labels in Enquiries | Change | Yes, the label is changed | Goes on its own. Norma opens the whole folder at 9:00 |
-| 3 | Reads Prices and Free dates, and saves a draft | Read and change | Yes, nobody received it | Goes on its own |
+| 3 | Reads Prices and Free dates, and saves a draft | Read and change | Yes, nobody received it | Goes on its own. Norma looks at it at 9:00 |
 | 4 | The reply goes out | Send | No | **Norma sends it.** The agent does not have the function |
 
 **Part 2. What is not connected.** The Members and Suppliers folders, the calendar, and the functions for deleting, sending, forwarding, creating rules and editing documents. No step of the agent’s uses them.
@@ -57,6 +57,6 @@ The agent needs to know which dates are free, and not who booked the others. Tha
 
 > **Source:** the seconds for cancelling a sent message come from [Gmail help](https://support.google.com/mail/answer/2819488?hl=en), by Google, which has no open licence: we link to it and summarise it in our own words. The point that whoever approves has to see the exact action and not a summary comes from [LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/), by OWASP GenAI Security Project, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), adapted in our own words. The case and the map are our own.
 
-This is not the only possible map. Another one could give it the function for sending, with an approval that the tool requires for each email. What it has to meet is the same: that each function comes from a step, that nothing that cannot be undone goes out without someone looking at it, and that it says what is left uncovered.
+This is not the only possible map. Another one could give it the function for sending, with an approval that the tool requires for each email. What it has to meet is the same: that each function comes from a step, that nothing that cannot be undone goes out without someone looking at it, that what the agent changes on its own is looked at by someone before anyone else uses it, and that it says what is left uncovered.
 
 The map looks complete. In the next block you are going to cross-check it, and something is missing from part 4.

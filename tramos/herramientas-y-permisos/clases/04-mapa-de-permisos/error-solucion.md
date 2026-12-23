@@ -19,7 +19,7 @@ Cómo la escribiría: «El mapa se vuelve a mirar cuando cambia la tarea, quien 
 ## Las cinco correctas, y qué las respalda
 
 - **1. Leer Consultas.** El paso 1 la usa. El texto ajeno no se puede sacar, así que se recorta lo demás: qué otras cosas lee y qué puede hacer.
-- **2. Las etiquetas.** Se deshacen y alguien mira a tiempo. Las dos cosas hacen falta: si Norma abriera solo una etiqueta, una consulta mal marcada se perdería.
+- **2. Las etiquetas.** Se deshacen y alguien mira a tiempo. Las dos cosas hacen falta: si Norma abriera solo una etiqueta, una consulta mal marcada se perdería. No contradice la clase 3: la pausa por cada cambio está en que Norma los mira antes de que alguien los use.
 - **4. El calendario.** Es la fuente. Comparar con Fechas libres sería mirar la misma copia que usó el agente.
 - **5. La prueba.** Dice lo que muestra y lo que no. No promete nada sobre otras órdenes.
 - **7. El silencio.** Es la regla de la clase 2. Esperar tiene un costo, y conviene avisarlo en la página, pero nada sale sin que alguien lo mire.
