@@ -1,5 +1,5 @@
 ---
-original: f83fd0e2c6e4
+original: 168ba117f4c2
 ---
 # Checklist for Solving with an agent
 
@@ -23,7 +23,7 @@ Neatness and length neither add nor take away.
 
 Achieved:
 
-- [ ] I found in the plan a condition for finished that no step meets, or a step that takes its data from the wrong place, and I wrote the corrected line with what calls for it.
+- [ ] I found in the plan a condition for finished that no step meets, or a step that takes its data from the wrong place, and I wrote the corrected line with what calls for it. Spelling out a step that already works is not enough.
 - [ ] I wrote one check in full: what is compared, with what (something the agent did not make), who does it and before what. It goes before what cannot be undone.
 - [ ] I added up the agent’s minutes and mine with the times in the case, the sum is right and I said whether it fits in the 60.
 
@@ -36,6 +36,7 @@ Outstanding:
 Achieved:
 
 - [ ] I named the moment when the agent departs from the plan, with its row and with what it did instead of what was planned, and I said why the first row that failed is not that.
+- [ ] I said in which row the stopping condition in the request was met and what the agent had to do at that point.
 - [ ] For each of the three sentences in the message, I said which row shows it, which row shows something else, or that no row is enough.
 
 Outstanding:
@@ -64,7 +65,7 @@ Achieved:
 
 Outstanding:
 
-- [ ] I said something the new data does not prove.
+- [ ] I said something the new data does not prove, on top of what was already needed to answer.
 
 ## What to review if a criterion is at “not yet”
 

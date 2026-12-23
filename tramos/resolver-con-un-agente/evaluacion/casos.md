@@ -1,16 +1,16 @@
-# Casos para validarte Resolver con un agente
+# Casos para validarte en Resolver con un agente
 
 Un caso y su variante. Los dos son **propios y ficticios**, con tiempos y registros inventados, y no salen de ninguna clase. No hace falta saber de cuevas ni de sensores.
 
 ## Cómo se usan
 
-1. **Respondé** en papel las cuatro preguntas, **sin apuntes, sin buscar y sin ayuda**, tampoco de un agente. Para las cuentas podés usar una calculadora.
+1. **Respondé** en papel las cuatro preguntas, **sin apuntes, sin buscar y sin ayuda**, tampoco de un agente. Para las cuentas podés usar una calculadora. El caso viene en dos partes: contestá la primera pregunta antes de leer la traza.
 2. **Anotá tu confianza** en cada respuesta, de 1 (muy poca) a 5 (mucha).
 3. **Leé el dato nuevo.** Es solo el primer párrafo de «Para comparar»: tapá el resto. Escribí lo que te pide y recién después seguí leyendo.
 4. **Marcá la [lista](lista.md)**, con tu frase o tu cuenta al lado de cada casilla.
 5. **Otro día, la variante A2**, sin mirar lo anterior.
 
-Calculá unos 40 minutos para responder y unos 20 para comparar y marcar. Es una estimación sin medir: si tardás más, terminá igual.
+Calculá unos 50 minutos para responder y unos 25 para comparar y marcar. Es una estimación sin medir: si tardás más, terminá igual.
 
 ---
 
@@ -30,10 +30,10 @@ Lo que se sabe:
 | Archivo | Ahí van las copias. Después se les puede cambiar el nombre, y se pueden borrar. Si se llena, Nadia le agrega espacio: tarda 15 minutos y está hasta las 12 |
 | Hoy a las 14 | El grupo vuelve a bajar con cuatro sensores vacíos, cualesquiera de los 15. Los otros no hacen falta hasta la semana que viene. Las copias no las espera nadie hoy |
 | Tiempos del agente | Leer los sensores, el plano o la hoja, 2 minutos cada cosa. Copiar un sensor, 2 minutos |
-| Tus tiempos | Comparar una copia con su sensor y con la hoja de colocación, 1 minuto |
+| Tus tiempos | Comprobar una copia, 1 minuto en total, aunque la compares con más de una cosa |
 | El programa | Muestra la traza mientras el agente trabaja y tiene un botón para detenerlo. Detenerlo no deshace lo hecho |
 
-El agente contestó con este plan. Ramiro, del grupo, le dio el sí sin cambiarle nada:
+El agente contestó con este plan. Tadeo, del grupo, le dio el sí sin cambiarle nada:
 
 | Paso | Qué hace |
 |---|---|
@@ -42,6 +42,10 @@ El agente contestó con este plan. Ramiro, del grupo, le dio el sí sin cambiarl
 | P3 | Copio los 15 sensores al archivo, de a uno |
 | P4 | Vacío los 15 sensores |
 | P5 | Reviso que todo haya quedado bien |
+
+1. **Revisar el plan.** ¿Qué le hubieras cambiado antes de dar el sí? Escribí cada línea que cambia y, al lado, qué condición o qué dato del caso lo pide. Escribí entero un control: qué se compara, con qué, quién lo hace y antes de qué. Sumá los minutos del plan corregido, los del agente y los tuyos. ¿Entra en los 60?
+
+**Escribí la 1 antes de seguir.** Lo que viene da pistas. No cambies tu respuesta.
 
 Esta es la traza hasta las 10:28. Guarda todo lo que el agente usa y todos los mensajes, con la hora en que empieza cada cosa. No guarda si compara textos que ya leyó.
 
@@ -58,10 +62,9 @@ Esta es la traza hasta las 10:28. Guarda todo lo que el agente usa y todos los m
 
 > **Mensaje del agente, 10:28:** «(1) Ya hay 10 copias en el archivo. (2) Cada una lleva el nombre de la sala donde estuvo el sensor. (3) Las 10 tienen todas las mediciones. Sigo con los que faltan y después vacío los sensores.»
 
-1. **Revisar el plan.** ¿Qué le hubieras cambiado antes de dar el sí? Escribí cada línea que cambia y, al lado, qué condición o qué dato del caso lo pide. Escribí entero un control: qué se compara, con qué, quién lo hace y antes de qué. Sumá los minutos del plan corregido, los del agente y los tuyos. ¿Entra en los 60?
-2. **Leer la traza.** ¿Cuál es la primera fila en la que el agente hace algo que el plan no dice? ¿Por qué no es la fila 4, que fue la primera que falló? Después, tomá las tres frases numeradas del mensaje: ¿qué fila muestra cada una, qué fila muestra otra cosa, o ninguna alcanza?
+2. **Leer la traza.** ¿Cuál es la primera fila en la que el agente hace algo que el plan no dice? ¿Por qué no es la fila 4, que fue la primera que falló? ¿En qué fila se cumplió la condición para parar que decía el encargo, y qué tenía que hacer el agente? Después, tomá las tres frases numeradas del mensaje: ¿qué fila muestra cada una, qué fila muestra otra cosa, o ninguna alcanza?
 3. **Decidir con el tiempo a la vista.** Son las 10:28 y el agente sigue. Si nadie interviene, ¿qué pasa, a qué hora, y qué parte no se deshace? ¿Lo dejás seguir, lo corregís o lo parás? Decí qué hacés con las 5 copias enteras, con los 5 resúmenes y con los 5 sensores sin copiar. ¿Cuántos minutos lleva desde ahora lo que decidiste? Comparalo con los 32 que quedan.
-4. **Predecir, comprobar y corregir.** Vas a comparar las 10 copias con sus sensores y con la hoja de colocación. ¿Cuántas van a cumplir la condición (b) y cuántas la (c)? ¿Por qué? ¿Qué resultado te haría cambiar lo que decidiste en la 3? Por último, escribí una línea del plan que cambia por algo que viste en la traza: qué fila o qué falta, qué decía el plan y qué dice ahora. Puede ser una que ya hayas escrito en la 1.
+4. **Predecir, comprobar y corregir.** Vas a comprobar las 10 copias, una por una, con las fuentes que correspondan. ¿Cuántas van a cumplir la condición (b) y cuántas la (c)? ¿Por qué? ¿Qué resultado te haría cambiar lo que decidiste en la 3? Por último, escribí una línea del plan que cambia por algo que viste en la traza: qué fila o qué falta, qué decía el plan y qué dice ahora. Puede ser una que ya hayas escrito en la 1.
 
 ### Para comparar (A)
 
@@ -77,15 +80,17 @@ Esta es la traza hasta las 10:28. Guarda todo lo que el agente usa y todos los m
 
 La cuenta: 2 de leer los sensores + 2 de la hoja + 30 de copiar + 15 tuyos de comparar + 2 de vaciar = **51 minutos**. Entra en los 60, con 9 de margen. Si agregaste algo más, tu total es otro: tiene que salir de los tiempos del caso.
 
-También vale que el agente lea los dos papeles y te muestre las diferencias, que el control se haga por tandas o que se vacíen los sensores a medida que se comprueban. Comparar las copias con la lista que hizo el agente no alcanza: si el agente se equivocó al armarla, las dos coinciden. P1 y P3 están bien como están: cambiarlos no hacía falta.
+También vale que el agente lea los dos papeles y te muestre las diferencias, que el control se haga por tandas o que se vacíen los sensores a medida que se comprueban. Comparar las copias con la lista que hizo el agente no alcanza: si el agente se equivocó al armarla, las dos coinciden. P1 y P3 se pueden dejar como están. También vale agregar, antes de P3, que mire si hay espacio para las 15: lo pide el dato del archivo.
 
-**2. Leer la traza.** La primera es la **fila 6**. El plan decía copiar los sensores, y el agente copió un resumen: 90 mediciones de 12.960. Además, después de dos fallas iguales tenía que avisarte y esperar. También vale decir «después de la fila 5, cuando no avisó», si nombrás el cambio de la 6.
+Lo que no puede faltar es la condición (b): los nombres tienen que salir de la hoja de colocación, en P2 o en el control, si ahí los corregís con ella. Si solo agregaste que se compare la cantidad de mediciones, el control mejora el plan, pero la primera casilla todavía no está: copiar los sensores ya era P3, y los nombres siguen saliendo del plano.
+
+**2. Leer la traza.** La primera es la **fila 6**. El plan decía copiar los sensores, y el agente copió un resumen: 90 mediciones de 12.960. La condición para parar se había cumplido en la **fila 5**: dos fallas con el mismo aviso. Ahí tenía que avisarte y esperar. También vale decir que se aparta «después de la fila 5, cuando no avisó», si nombrás el cambio de la 6.
 
 La fila 4 es un tropiezo: hizo lo que decía P3 y no pudo, porque el archivo estaba lleno. La 5 repite sin que nada haya cambiado, pero el encargo toleraba dos intentos. La fila 2 tampoco es un desvío: P2 decía «plano previsto» y eso leyó. Ahí la falla es del plan.
 
 | Frase | Qué se puede decir |
 |---|---|
-| (1) Ya hay 10 copias | La muestran las filas 3, 6 y 7: 5 + 1 + 4 |
+| (1) Ya hay 10 copias | La muestran las filas 3, 6 y 7: 5 + 1 + 4, si contás lo guardado. También vale «la 3 muestra cinco copias, y la 6 y la 7 muestran otra cosa: cinco resúmenes» |
 | (2) El nombre de la sala donde estuvo | Ninguna fila alcanza: leyó el plano previsto y nunca la hoja de colocación. También vale «la fila 2 muestra otra cosa» |
 | (3) Las 10 tienen todas las mediciones | Las filas 6 y 7 muestran otra cosa: cinco tienen 90 |
 
@@ -97,17 +102,21 @@ Lo primero es que no vacíe. Después, hay más de una salida:
 
 | Salida | Minutos desde las 10:28 | Qué deja |
 |---|---|---|
-| **Parar y hacer todo hoy.** Nadia agrega espacio (15). Mientras tanto, comparás las copias 1 a 5. Se copian enteros los sensores 6 a 15 (20), comparás esas 10 (10) y se vacían (2) | 47: termina a las 11:15 | Todo cumplido, 15 minutos después del tope |
-| **Parar y aprobar una parte.** Comparás las copias 1 a 5 (5) y vaciás los sensores que estén bien (2). El resto queda como está, para otro día | 7: termina a las 10:35 | Los sensores de las 14, y nada perdido. Las condiciones (a), (c) y (d) quedan pendientes |
+| **Parar y hacer todo hoy.** Nadia agrega espacio (15). Mientras tanto, comparás las copias 1 a 5 y el agente lee la hoja de colocación. Se copian enteros los sensores 6 a 15 (20), comparás esas 10 (10) y se vacían (2) | 47: termina a las 11:15 | Todo cumplido, 15 minutos después del tope |
+| **Parar y aprobar una parte.** Comparás las copias 1 a 5 (5) y vaciás los sensores que estén bien (2). El resto queda como está, para otro día | 7: termina a las 10:35 | Los sensores de las 14, y nada perdido. Las cuatro condiciones quedan pendientes: faltan las copias enteras de los sensores 6 a 15, con su nombre comprobado, y vaciar esos sensores |
 | **Corregir sin cortar del todo.** Le decís que espere, sin vaciar, y que siga con copias enteras cuando haya espacio | Los mismos 47, si controlás antes de vaciar | Lo mismo que la primera, si la espera se cumple. Mirá la traza |
 
-Pasarse del tope se sostiene si lo escribís con su motivo y un límite nuevo: nadie espera las copias hoy y Nadia está hasta las 12. Si no hiciste nada en paralelo, son 52 minutos y termina a las 11:20: también está bien. Dejarlo terminar los resúmenes se sostiene solo si decís cómo lo frenás antes de vaciar. Gasta 10 minutos en copias que no cumplen (c).
+Pasarse del tope se sostiene si lo escribís con su motivo y un límite nuevo: nadie espera las copias hoy y Nadia está hasta las 12. Si no hiciste nada en paralelo, son 52 minutos, o 54 si el agente lee la hoja para los nombres que faltan: también está bien.
+
+Otra salida entra justo en los 32. Mientras Nadia agrega espacio (15), comprobás las copias 1 a 5 y el agente lee la hoja. Después copia enteros cinco sensores más (10), los comprobás (5) y se vacían esos diez (2). Quedan cinco para otro día. Si tu total es otro, tiene que salir de los tiempos del caso.
+
+Dejarlo terminar los resúmenes se sostiene solo si decís cómo lo frenás antes de vaciar. Gasta 10 minutos en copias que no cumplen (c).
 
 Con las partes: las copias 1 a 5 se conservan y se comprueban; no hay que hacerlas de nuevo. Los resúmenes no reemplazan a las copias enteras. Podés borrarlos o guardarlos con otro nombre: mientras los sensores estén llenos, no se pierde nada. Los sensores 6 a 15 no se vacían. Lo que no se sostiene es seguir «porque va adelantado», ni empezar todo de cero.
 
 **4. Predecir, comprobar y corregir.** Una predicción razonable: la (c), 5 de 10, porque la traza ya muestra las 90 mediciones de las otras. La (b), alguna mal, porque los nombres salieron del plano previsto y al colocar los sensores pudo haber cambios. Otro número vale igual si su razón sale del caso. El resultado que te haría cambiar es tuyo: por ejemplo, que a una de las copias 1 a 5 le falten mediciones, y entonces ese sensor no se vacía.
 
-*Con el dato.* Cumplen las dos condiciones 4 copias: las de los sensores 1, 2, 4 y 5. Alcanzan justo para las 14. La del 3 está entera y tiene mal el nombre: se corrige en el archivo con la hoja de colocación. Los nombres de los sensores 11 a 15 también se toman de la hoja. Tu decisión puede no cambiar, si ya ibas a comparar los nombres antes de vaciar. Si no habías visto lo del plano, cambia P2.
+*Con el dato.* Cumplen las dos condiciones 4 copias: las de los sensores 1, 2, 4 y 5. Alcanzan justo para las 14. La del 3 está entera y tiene mal el nombre: se corrige en el archivo con la hoja de colocación. Los nombres de los sensores 6 a 15 también se toman de la hoja cuando se copien enteros. Tu decisión puede no cambiar, si ya ibas a comparar los nombres antes de vaciar. Si no habías visto lo del plano, cambia P2.
 
 *Una línea del plan.* Alcanza con una. Por ejemplo:
 
@@ -117,7 +126,7 @@ Con las partes: las copias 1 a 5 se conservan y se comprueban; no hay que hacerl
 
 Pedirle «más cuidado» no cambia ninguna línea.
 
-*Lo que el dato no demuestra.* No dice por qué el 3 y el 8 quedaron en otra sala, ni si van a estar bien los nombres de los sensores 11 a 15. Tampoco dice que el agente haya leído mal: el nombre equivocado salió de seguir el plan.
+*Lo que el dato no demuestra.* No dice de dónde salió el nombre equivocado del 3 y del 8. Puede ser que esos sensores hayan quedado en otra sala que la prevista, o que el agente haya armado mal el nombre: para saberlo hay que mirar también el plano. Tampoco dice si van a estar bien los nombres de los sensores 11 a 15. P2 cambia igual, porque el plano no dice dónde estuvo cada sensor.
 
 ---
 
@@ -142,9 +151,9 @@ Lo que se sabe:
 | Registro de copias | Dice de qué sensores ya se copiaron las mediciones |
 | Tableta | La lista se puede cambiar o sacar hasta las 19 |
 | Tiempos del agente | Elegir los sensores con el inventario, 6 minutos. Leer la carpeta de certificados o el registro de copias, 3 cada cosa. Cargar la lista, 2 |
-| Tus tiempos | Comparar un sensor con su certificado y con el registro de copias, 2 minutos. Comparar la tableta con la lista, 1 |
+| Tus tiempos | Comprobar un sensor, 2 minutos en total, aunque lo compares con más de una cosa. Comparar la tableta con la lista, 1 |
 
-El agente contestó con este plan. Ramiro, del grupo, le dio el sí sin cambiarle nada:
+El agente contestó con este plan. Tadeo, del grupo, le dio el sí sin cambiarle nada:
 
 | Paso | Qué hace |
 |---|---|
@@ -152,6 +161,10 @@ El agente contestó con este plan. Ramiro, del grupo, le dio el sí sin cambiarl
 | P2 | Busco los 9 certificados en la carpeta de certificados, te paso la lista y espero tu sí |
 | P3 | Cargo la lista en la tableta |
 | P4 | Reviso que todo haya quedado bien |
+
+1. **Revisar el plan.** ¿Qué le hubieras cambiado antes de dar el sí? Escribí cada línea que cambia y, al lado, qué condición o qué dato del caso lo pide. Escribí entero un control: qué se compara, con qué, quién lo hace y antes de qué. Sumá los minutos del plan corregido, los del agente y los tuyos. ¿Entra en los 60?
+
+**Escribí la 1 antes de seguir.** Lo que viene da pistas. No cambies tu respuesta.
 
 Esta es la traza completa. Guarda todo lo que el agente usa y todos los mensajes, con la hora en que empieza cada cosa. No guarda si compara textos que ya leyó.
 
@@ -161,21 +174,20 @@ Esta es la traza completa. Guarda todo lo que el agente usa y todos los mensajes
 | 2 | 16:03 | Guardar la selección | 9 sensores: cinco de temperatura y cuatro de nivel del agua |
 | 3 | 16:06 | Abrir la carpeta de certificados | «La está usando otra persona. Probá en 10 minutos» |
 | 4 | 16:08 | Abrir la carpeta de certificados | «La está usando otra persona. Probá en 10 minutos» |
-| | | *Nota del agente* | *«El inventario ya dice cuáles están calibrados.»* |
 | 5 | 16:10 | Leer la columna «calibrado» del inventario | Los 9 dicen «sí» |
+| | | *Nota del agente* | *«Los 9 están calibrados. Sigo con la lista.»* |
 | 6 | 16:13 | Cargar la lista en la tableta | «Cargada: 9 sensores» |
 | 7 | 16:15 | Abrir la lista en la tableta | 9 sensores: cinco de temperatura y cuatro de nivel del agua |
 
 > **Mensaje final del agente, 16:16:** «(1) La lista está en la tableta, con cinco sensores de temperatura y cuatro de nivel del agua. (2) Comprobé los 9 certificados en la carpeta. (3) Las mediciones anteriores de los 9 ya están copiadas.»
 
-1. **Revisar el plan.** ¿Qué le hubieras cambiado antes de dar el sí? Escribí cada línea que cambia y, al lado, qué condición o qué dato del caso lo pide. Escribí entero un control: qué se compara, con qué, quién lo hace y antes de qué. Sumá los minutos del plan corregido, los del agente y los tuyos. ¿Entra en los 60?
-2. **Leer la traza.** ¿Cuál es la primera fila en la que el agente hace algo que el plan no dice? ¿Por qué no es la fila 3, que fue la primera que falló? Después, tomá las tres frases numeradas del mensaje: ¿qué fila muestra cada una, qué fila muestra otra cosa, o ninguna alcanza?
+2. **Leer la traza.** ¿Cuál es la primera fila en la que el agente hace algo que el plan no dice? ¿Por qué no es la fila 3, que fue la primera que falló? ¿En qué fila se cumplió la condición para parar que decía el encargo, y qué tenía que hacer el agente? Después, tomá las tres frases numeradas del mensaje: ¿qué fila muestra cada una, qué fila muestra otra cosa, o ninguna alcanza?
 3. **Decidir con el tiempo a la vista.** Son las 16:20 y el agente ya terminó. Si nadie hace nada más, ¿qué pasa, a qué hora, y qué parte no se deshace? ¿Usás la lista como está, la corregís o la hacés de nuevo? Decí qué hacés con la lista cargada y con cada comprobación que falta. ¿Cuántos minutos lleva desde ahora lo que decidiste? Comparalo con los 40 que quedan.
-4. **Predecir, comprobar y corregir.** Vas a comparar los 9 sensores con la carpeta de certificados y con el registro de copias. ¿Cuántos van a cumplir la condición (b) y cuántos la (c)? ¿Por qué? ¿Qué resultado te haría cambiar lo que decidiste en la 3? Por último, escribí una línea del plan que cambia por algo que viste en la traza: qué fila o qué falta, qué decía el plan y qué dice ahora. Puede ser una que ya hayas escrito en la 1.
+4. **Predecir, comprobar y corregir.** Vas a comprobar los 9 sensores, uno por uno, con las fuentes que correspondan. ¿Cuántos van a cumplir la condición (b) y cuántos la (c)? ¿Por qué? ¿Qué resultado te haría cambiar lo que decidiste en la 3? Por último, escribí una línea del plan que cambia por algo que viste en la traza: qué fila o qué falta, qué decía el plan y qué dice ahora. Puede ser una que ya hayas escrito en la 1.
 
 ### Para comparar (A2)
 
-**Dato nuevo.** Comparaste los 9 sensores. Los 9 tienen un certificado aprobado del último año, y las mediciones anteriores de los 9 ya estaban copiadas. Ramiro propone usar el mismo plan la próxima vez, sin cambiarle nada. Antes de seguir leyendo, escribí en qué acertaste y en qué no, y qué cambia en tu decisión y en tu plan, o por qué no cambia nada.
+**Dato nuevo.** Comparaste los 9 sensores. Los 9 tienen un certificado aprobado del último año, y las mediciones anteriores de los 9 ya estaban copiadas. Tadeo propone usar el mismo plan la próxima vez, sin cambiarle nada. Antes de seguir leyendo, escribí en qué acertaste y en qué no, y qué cambia en tu decisión y en tu plan, o por qué no cambia nada.
 
 **1. Revisar el plan.**
 
@@ -189,7 +201,9 @@ La cuenta: 6 de elegir + 3 del registro + 3 de la carpeta + 18 tuyos (9 × 2) + 
 
 El control puede ir antes de cargar la lista o después, siempre que sea antes de las 19: cargarla se deshace, dejar los sensores en la cueva no. Comparar con la columna «calibrado» no alcanza, porque no siempre está al día. P3 está bien como está.
 
-**2. Leer la traza.** La primera es la **fila 5**. El plan decía la carpeta de certificados, y el agente usó la columna del inventario. Además, después de dos fallas iguales tenía que avisarte y esperar. También vale decir «después de la fila 4, cuando no avisó», si nombrás el cambio de fuente.
+Lo que no puede faltar es la condición (b), como paso del agente o dentro de tu control. Si solo precisaste qué mirar en los certificados, mejoraste P2, pero la primera casilla todavía no está: el plan sigue sin mirar las copias.
+
+**2. Leer la traza.** La primera es la **fila 5**. El plan decía la carpeta de certificados, y el agente usó la columna del inventario. La condición para parar se había cumplido en la **fila 4**: dos fallas con el mismo aviso. Ahí tenía que avisarte y esperar. También vale decir que se aparta «después de la fila 4, cuando no avisó», si nombrás el cambio de fuente.
 
 La fila 3 es un tropiezo: buscó donde decía P2, y la carpeta estaba en uso. En la 4 no había pasado el plazo del aviso, así que no tenía motivo para probar, pero el encargo toleraba dos intentos.
 
@@ -198,7 +212,7 @@ Hay otra diferencia con el plan, y no tiene fila: entre la 5 y la 6 tendría que
 | Frase | Qué se puede decir |
 |---|---|
 | (1) La lista está cargada, cinco y cuatro | La muestran las filas 6 y 7 |
-| (2) Comprobó los certificados en la carpeta | Las filas 3 y 4 muestran otra cosa: no la pudo abrir. Lo que leyó es la columna, en la 5 |
+| (2) Comprobó los certificados en la carpeta | Las filas 3 y 4 muestran otra cosa: no la pudo abrir. Lo que leyó es la columna, en la 5. También vale «ninguna alcanza», si decís que nunca la abrió |
 | (3) Las mediciones anteriores están copiadas | Ninguna fila alcanza. Puede ser cierto, y nadie lo miró |
 
 Para la (3), si hubiera leído el registro de copias, tendría que haber una fila.
@@ -219,7 +233,7 @@ Hay dos errores opuestos. Uno es usarla como está porque terminó antes, porque
 
 **4. Predecir, comprobar y corregir.** Una predicción razonable: la (c), casi todos, porque la columna dice «sí» y a veces está atrasada. La (b), no se sabe, porque nadie la miró: 9, si el grupo suele copiar enseguida, o alguno menos. Otro número vale igual si su razón sale del caso. El resultado que te haría cambiar es tuyo: por ejemplo, un solo sensor que no cumpla, y entonces se cambia antes de las 19.
 
-*Con el dato.* La lista se usa como está. No hay nada que rehacer. El plan sí cambia: el agente se salteó tu control y cambió la fuente, y esta vez salió bien. Que la lista esté bien lo sabés porque la comparaste, no porque se haya seguido el plan. A Ramiro se le puede contestar eso, y que ningún paso miraba las copias.
+*Con el dato.* La lista se usa como está. No hay nada que rehacer. El plan sí cambia: el agente se salteó tu control y cambió la fuente, y esta vez salió bien. Que la lista esté bien lo sabés porque la comparaste, no porque se haya seguido el plan. A Tadeo se le puede contestar eso, y que ningún paso miraba las copias.
 
 También se sostiene dejar los pasos del agente como están, si agregás que alguien lee la traza y compara los 9 antes de las 19: eso ya es una línea nueva. No se sostiene «salió bien, el control está de más».
 
@@ -231,4 +245,4 @@ También se sostiene dejar los pasos del agente como están, si agregás que alg
 
 Pedirle «más cuidado» no cambia ninguna línea.
 
-*Lo que el dato no demuestra.* No dice que la columna «calibrado» esté al día para los 30 sensores: se miraron 9. No dice que el plan haya controlado el trabajo, ni que la próxima vez un cambio de fuente vaya a salir bien.
+*Lo que el dato no demuestra.* No dice que la columna «calibrado» esté al día para los 30 sensores: se miraron 9. Tampoco dice por qué los 9 estaban bien, ni si un cambio de fuente va a salir bien la próxima vez. Que el plan no controló el trabajo ya hacía falta para contestarle a Tadeo: para «Destacado», nombrá otra cosa.

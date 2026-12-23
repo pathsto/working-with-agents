@@ -20,7 +20,7 @@ La prolijidad y el largo no suman ni restan.
 
 Logrado:
 
-- [ ] Encontré en el plan una condición de terminado que ningún paso cumple, o un paso que saca el dato de donde no corresponde, y escribí la línea corregida con lo que la pide.
+- [ ] Encontré en el plan una condición de terminado que ningún paso cumple, o un paso que saca el dato de donde no corresponde, y escribí la línea corregida con lo que la pide. Precisar un paso que ya sirve no alcanza.
 - [ ] Escribí entero un control: qué se compara, con qué (algo que no hizo el agente), quién lo hace y antes de qué. Va antes de lo que no se deshace.
 - [ ] Sumé los minutos del agente y los míos con los tiempos del caso, la cuenta da bien y dije si entra en los 60.
 
@@ -33,6 +33,7 @@ Destacado:
 Logrado:
 
 - [ ] Nombré el momento en que el agente se aparta del plan, con su fila y con lo que hizo en lugar de lo previsto, y dije por qué la primera fila que falló no es eso.
+- [ ] Dije en qué fila se cumplió la condición para parar del encargo y qué tenía que hacer ahí el agente.
 - [ ] Para cada una de las tres frases del mensaje, dije qué fila la muestra, qué fila muestra otra cosa, o que ninguna alcanza.
 
 Destacado:
@@ -61,7 +62,7 @@ Logrado:
 
 Destacado:
 
-- [ ] Dije algo que el dato nuevo no demuestra.
+- [ ] Dije algo que el dato nuevo no demuestra, además de lo que ya hacía falta para contestar.
 
 ## Qué repasar si un criterio quedó en «todavía no»
 

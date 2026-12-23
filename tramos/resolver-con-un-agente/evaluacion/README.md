@@ -16,12 +16,12 @@ Los cuatro criterios son esenciales, uno por clase:
 
 ## En qué orden
 
-1. Resolvé el caso A sin apuntes. Guardá lo escrito y anotá tu confianza en cada respuesta, de 1 a 5.
+1. Resolvé el caso A sin apuntes, con la primera pregunta antes de leer la traza. Guardá lo escrito y anotá tu confianza en cada respuesta, de 1 a 5.
 2. Leé el dato nuevo, escribí qué cambia y recién después leé el resto de «Para comparar».
 3. Marcá la lista.
 4. Otro día, resolvé A2 y marcá una lista nueva.
 
-Calculá hasta una hora por caso, con el cotejo. Es una estimación sin medir.
+Calculá alrededor de una hora y cuarto por caso, con el cotejo. Es una estimación sin medir.
 
 ### Si un criterio queda en «todavía no»
 

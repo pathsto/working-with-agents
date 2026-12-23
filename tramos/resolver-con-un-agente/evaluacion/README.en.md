@@ -1,5 +1,5 @@
 ---
-original: 3fa1422c6233
+original: 65ca16507a4d
 ---
 # Assessment for “Solving with an agent”
 
@@ -19,12 +19,12 @@ All four criteria are essential, one per class:
 
 ## In what order
 
-1. Solve case A without notes. Keep what you wrote and note your confidence in each answer, from 1 to 5.
+1. Solve case A without notes, answering the first question before reading the trace. Keep what you wrote and note your confidence in each answer, from 1 to 5.
 2. Read the new data, write down what changes and only then read the rest of “To compare”.
 3. Tick the checklist.
 4. On another day, solve A2 and tick a new checklist.
 
-Allow up to an hour per case, comparing included. It is an estimate we have not measured.
+Allow about an hour and a quarter per case, comparing included. It is an estimate we have not measured.
 
 ### If a criterion ends up at “not yet”
 
