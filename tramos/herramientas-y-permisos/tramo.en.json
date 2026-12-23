@@ -1,5 +1,5 @@
 {
-  "original": "777ac11ffc2d",
+  "original": "2f30b88190ed",
   "titulo": "Tools and permissions",
   "saber_antes": [
     "Review a result claim by claim with a checklist, as in the Reviewing and verifying stage."
@@ -14,7 +14,7 @@
     "comprobar": "Walk through the map with a simulated email that carries a hidden instruction to forward data. Check each action the agent could take against the list of what the task needs. If the map lets it send an email without approval, or lets it read folders the task does not use, it is wrong even if the test email did not exploit it."
   },
   "objetivo": "Decide what an agent may read, change or send in a task, where it has to ask for approval and what happens if it reads instructions that are not yours.",
-  "proyecto": "A permission map for an agent that sorts and answers simulated emails, with the point where it has to ask for approval. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself, with a prompt for your agent or with a short checklist: the link is on the assessment page. Nobody else needs to approve it.",
+  "proyecto": "A permission map for an agent that sorts and answers simulated emails, with the point where it has to ask for approval. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself with what is just below: a short checklist, to validate it without an agent, or a prompt for your agent. Nobody else needs to approve it.",
   "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. You mark it yourself. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {

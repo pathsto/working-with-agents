@@ -1,5 +1,5 @@
 {
-  "original": "b4c27aed0624",
+  "original": "5c33b50ede37",
   "titulo": "Measuring and improving",
   "saber_antes": [
     "Plan and review a task with an agent and read its trace, as in the Solving with an agent stage."
@@ -14,7 +14,7 @@
     "comprobar": "Write the expected result of each test before running it or opening the saved output. If at the end you changed the expected result to match what you observed, or if the variant changed two things at once and you cannot tell which one made the difference, the test measures nothing."
   },
   "objetivo": "Test whether a request works with repeatable cases, compare what was expected with what was observed and improve one thing at a time.",
-  "proyecto": "A table of three tests built on the brief you ran in the Solving with an agent stage, with their expected and observed results, and a second attempt with a variant of that brief. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself, with a prompt for your agent or with a short checklist: the link is on the assessment page. Nobody else needs to approve it.",
+  "proyecto": "A table of three tests built on the brief you ran in the Solving with an agent stage, with their expected and observed results, and a second attempt with a variant of that brief. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself with what is just below: a short checklist, to validate it without an agent, or a prompt for your agent. Nobody else needs to approve it.",
   "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. You mark it yourself. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {

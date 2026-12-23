@@ -15,7 +15,7 @@
     "comprobar": "Usá la tabla de pruebas del tramo anterior para las dos versiones y anotá el tiempo de cada una. Si el proceso con dos roles no mejora ninguna prueba, cuesta más y uno solo entra en tus topes, o si la decisión final terminó en uno de los roles, el reparto no se justifica."
   },
   "objetivo": "Repartir un trabajo entre roles, un coordinador con especialistas o uno que hace y otro que revisa, sin perder quién decide, y saber cuándo no conviene repartir.",
-  "proyecto": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas. Lo validás vos, con un prompt para tu agente o con una lista corta: el enlace está en la página de la evaluación. No hace falta que lo apruebe nadie más.",
+  "proyecto": "Un proceso ficticio con dos roles y una decisión final humana, comparado con una sola ejecución de la misma tarea. Se hace por una de dos vías equivalentes: sin agente, con los casos preparados y la simulación del tramo, o con un agente propio. Ninguna exige pagar ni crear cuentas. Lo validás vos con lo que está acá abajo: una lista corta, para validarlo sin agente, o un prompt para tu agente. No hace falta que lo apruebe nadie más.",
   "evaluacion_sin_ia": "Sin ayuda: resolver un caso nuevo del tema del tramo, justificar cada decisión y contrastarla con la rúbrica. Otro día, una variante del mismo caso que cambia la relación entre las partes. La corregís vos. Sirve para comprobar lo aprendido; no es un título.",
   "evaluacion": {
     "carpeta": "evaluacion",

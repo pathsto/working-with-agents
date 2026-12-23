@@ -1,5 +1,5 @@
 {
-  "original": "e20090cbc415",
+  "original": "62731aecb0d4",
   "titulo": "Reviewing and verifying",
   "saber_antes": [
     "Write a request with conditions for done that are checked with yes or no, as in the Asking for clear work stage."
@@ -14,7 +14,7 @@
     "comprobar": "Open each cited document and mark whether the sentence is there, is inferred or is not there. On another day, mark it again without looking at the earlier marks and, where the two do not match, open the document again. If your list accepts a quote the document does not contain, or a figure that appears but with another meaning, the list is not enough."
   },
   "objetivo": "Review what an agent delivers before using it: tell what the source says from what is inferred, find errors that sound right and decide what to accept.",
-  "proyecto": "A checklist and the review, claim by claim, of a fictional summary with citations. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself, with a prompt for your agent or with a short checklist: the link is on the assessment page. Nobody else needs to approve it.",
+  "proyecto": "A checklist and the review, claim by claim, of a fictional summary with citations. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself with what is just below: a short checklist, to validate it without an agent, or a prompt for your agent. Nobody else needs to approve it.",
   "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. You mark it yourself. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {

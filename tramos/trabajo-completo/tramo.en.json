@@ -1,5 +1,5 @@
 {
-  "original": "0eb3d2985876",
+  "original": "20d7bd6489fe",
   "titulo": "Complete work and delivery",
   "saber_antes": [
     "Decide what to delegate, request, verify, limit permissions, execute, measure and coordinate, as in stages 1 to 7."
@@ -14,7 +14,7 @@
     "comprobar": "Cover the result of one of the tests and repeat it on another day, doing only what the dossier says, or ask an agent to repeat it with that alone. It has to give the same result. If it cannot be done, or if the dossier does not say which part of the result is unchecked, evidence is missing even if the work went well."
   },
   "objetivo": "Carry out from start to finish a real piece of work you choose, delegating parts to agents and keeping the decision, the control and the responsibility for the result.",
-  "proyecto": "A dossier of a real piece of work, for example summarising regulations or public calls for a team, or sorting repeated enquiries and drafting replies with nothing sent automatically: brief, sources, tests, limits, approval, follow-up and what you would do differently. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself, with a prompt for your agent or with a short checklist: the link is on the assessment page. Nobody else needs to approve it.",
+  "proyecto": "A dossier of a real piece of work, for example summarising regulations or public calls for a team, or sorting repeated enquiries and drafting replies with nothing sent automatically: brief, sources, tests, limits, approval, follow-up and what you would do differently. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself with what is just below: a short checklist, to validate it without an agent, or a prompt for your agent. Nobody else needs to approve it.",
   "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. You mark it yourself. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {
