@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un resumen dice: «En la tormenta de abril el arroyo subió unos 40 cm [1] [2]». La cita [1] es el cuaderno de una escuela: «Nuestra regla marcó 40 cm de subida». La [2] es el registro de un club de remo: «Subió 42 cm, medido en nuestro muelle». Alguien que revisa dice: «Son dos citas de lo mismo: sobra una». ¿Qué hacés?",
+      "opciones": [
+        "Saco la [2]: repite lo que ya dice la escuela, y dos citas para un solo dato hacen parecer que hay más apoyo",
+        "Saco la frase: si las dos mediciones no dan el mismo número, una está mal y no se puede saber cuál es",
+        "Dejo las dos: cada uno midió con lo suyo y en su lugar, y «unos 40 cm» respeta lo que dieron las dos"
+      ],
+      "correcta": 2,
+      "explicacion": "Son dos mediciones: cada documento dice con qué midió, y ninguno dice «según» el otro. Que se parezcan sin copiarse es lo que hace más fuerte la frase. Sacar la segunda es el error más probable si te quedaste con «dos citas, un solo apoyo»: esa cuenta se hace mirando de dónde sacó cada uno el dato, no viendo si coinciden. Y 40 y 42, en dos lugares del mismo arroyo, no se contradicen: por eso la frase dice «unos»."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un grupo de vecinos va a elegir el horario de una combi compartida con un resumen de diez frases con citas. Lo revisaste entero. Nueve se sostienen, entre ellas todas las de horarios y precios, y no falta nada que importe. La otra dice que la empresa empezó en 1998, y su página dice 1989. ¿Qué hacés con el resumen?",
+      "opciones": [
+        "Lo devuelvo para que lo hagan de nuevo: si un dato está mal, no puedo confiar en los otros nueve",
+        "Corrijo el año, lo entrego y anoto en la nota qué se revisó y qué se cambió en esta versión",
+        "Lo entrego igual: el año en que empezó la empresa no cambia qué horario les conviene a los vecinos"
+      ],
+      "correcta": 1,
+      "explicacion": "La falla se corrige con un documento que tenés, y no toca lo que se decide. Los otros nueve no se aceptan por confianza: ya los comprobaste. Devolverlo es el error más probable en alguien exigente, y cuesta más de lo que arregla: vuelve un texto nuevo que hay que revisar entero. Entregarlo igual acierta en que el año no decide nada, y deja a sabiendas un dato falso que se arregla en un segundo."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una biblioteca te va a pasar cada mes tres documentos para que un agente los resuma. Querés que el próximo resumen sea más fácil de revisar. ¿Qué condición agregás al pedido?",
+      "opciones": [
+        "«Cada afirmación lleva al lado el documento y la oración de donde sale. Si dos documentos no coinciden, dice qué dice cada uno»",
+        "«Cada afirmación lleva por lo menos dos citas, de documentos distintos. Si tiene una sola, se saca, porque no está confirmada»",
+        "«Cada afirmación está comprobada antes de entregar. Si dos documentos no coinciden, se usa el más confiable de los dos»"
+      ],
+      "correcta": 0,
+      "explicacion": "Con la oración al lado se revisa rápido, y las diferencias quedan a la vista en lugar de resolverse sin que te enteres. Igual te toca abrir los documentos: las oraciones también las escribió el agente. Pedir dos citas es lo más tentador después de esta clase, y cuenta citas, no mediciones: dos pueden salir del mismo lugar, y un dato bien apoyado en un solo documento se perdería. La tercera le deja al agente la comprobación y la elección, que son las dos cosas que querés ver."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Volvé a la feria. (Es ficticio.) La encuesta decía que de los 30 puestos contestaron 20, y que 12 de esos 20 vendrían los miércoles si no se cobra el lugar. Ahora contestaron los 10 que faltaban: 2 vendrían con esa misma condición y 8 no. El resumen nuevo dice: «La mayoría de los puestos quiere sumar los miércoles [2]. Por eso la comisión puede dar por aprobado el segundo día». Antes de hacer la cuenta, anotá si creés que la primera frase se sostiene. Después decí qué hacés con cada frase y qué dato te haría cambiar de idea.",
+      "respuesta_modelo": "Creía que se sostenía, porque antes eran 12 de 20. Ahora se puede hacer la cuenta sobre todos: 12 más 2 son 14, y 14 de 30 es menos de la mitad. Queda: «14 de los 30 puestos vendrían los miércoles, si ese día no se cobra el lugar [2]». La segunda no se sostiene. Perdió su razón, y aunque fuera la mayoría, que los puestos quieran no dice que la comisión lo haya aprobado ni que esté el permiso de la plaza. Lo que se puede decir es que hay 14 puestos para una prueba. Me haría cambiar de idea que al menos 2 puestos más dijeran que sí: serían 16 de 30.",
+      "explicacion": "Cambió el total. Con 20 respuestas no se podía hablar de «los puestos»; con 30 sí, y el resultado se da vuelta. El error más común es conservar el 60 % porque ya lo habías visto en la solución, o sumar 2 y decir «ahora son más». Otro es arreglar la primera frase y dejar la segunda, que dependía de ella. Fijate también en la condición, que se volvió a perder. Si pusiste que hacen falta 16 porque 15 es justo la mitad, hiciste bien la cuenta."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club quiere cambiar el piso del gimnasio. Un resumen dice: «Desde que un club vecino cambió el piso, tiene menos lesiones [1]», y recomienda hacer la compra. El documento [1] es una carta de ese club: «Cambiamos el piso en marzo. Este año tuvimos menos lesiones que el año pasado. También cambió el profesor». Revisaste la cita: la carta existe y es de ese club. ¿Qué anotás en el registro?",
+      "opciones": [
+        "«Se sostiene: la carta dice que cambiaron el piso y que hubo menos lesiones, que es lo que dice la frase»",
+        "«No se sostiene nada: la carta es de un solo club, y con un caso no se puede afirmar que hubo menos lesiones»",
+        "«No como está: da a entender que fue por el piso. La carta no dice la causa, y cuenta que cambió el profesor»"
+      ],
+      "correcta": 2,
+      "explicacion": "«Desde que» no dice «por», y en un texto que recomienda la compra se lee como una causa. La carta trae los dos hechos y otro que el resumen calló: el profesor también cambió. Quedaría: «Un club vecino cambió el piso y ese año tuvo menos lesiones; también cambió el profesor, y no dice a qué se debió». Darla por sostenida es el error más probable, porque cada pedazo está en la carta. La segunda se pasa para el otro lado: que ese club tuvo menos lesiones lo dice la carta, y se puede contar."
+    }
+  ]
+}

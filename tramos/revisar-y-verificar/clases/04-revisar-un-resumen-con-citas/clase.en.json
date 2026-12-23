@@ -1,0 +1,79 @@
+{
+  "original": "0e1b9aee8afc",
+  "titulo": "Reviewing a summary with citations",
+  "objetivos": [
+    "Prepare a review: write what is being decided with the text, number all the sentences and find which part the list does not look at",
+    "Review a summary of several documents and leave a record that someone else can check",
+    "Compare the documents with one another to detect citations that repeat a single measurement and data that does not match",
+    "Decide whether a summary is used, corrected, not enough or asked for again, and justify it",
+    "Correct your list with what got past it"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: pointing to the sentence that supports a claim or writing the sum, and recognising what does not come from the source.",
+    "From class 2: checking whether a citation exists and whether it says what is attributed to it, and asking what a figure is of, out of what total and from when.",
+    "From class 3: using a checklist in which each step says where to look, what to do and what to note. If you did not keep yours, the class brings one you can borrow."
+  ],
+  "entender": [
+    "Why reviewing a summary’s citations is not the same as reviewing its sentences, and what has to be prepared before going through a list.",
+    "Which errors appear only when you compare the documents with one another: two citations that come from a single measurement and two documents that do not match.",
+    "Why a summary can have support for all its sentences and not be enough for what it recommends."
+  ],
+  "construir": {
+    "que": "The review, claim by claim, of a fictional summary with citations, done with your checklist, with the corrected text, what is not known and a note that says what was reviewed.",
+    "comprobar": "Give someone else the documents and the summary, without your record, and compare the marks by opening the document where you do not match. Also compare your record for the market with the solution. If your review lets through a citation that does not exist, two citations that come from the same place, a figure with another total or something important that the summary does not tell, the list has to be corrected. If it makes you take out a sentence that a document supports, it has to be corrected too."
+  },
+  "bibliografia": {
+    "liu-buscadores": {
+      "para_que": "In English, only available in that language. The difference between counting how many citations support their sentence and how many sentences are fully supported comes from here. The abstract and the introduction are enough."
+    },
+    "greenberg-citas": {
+      "para_que": "In English, only available in that language. It shows, with a single medical claim, how an idea gains support through articles that repeat it without data of their own. The abstract and the discussion are enough; the rest uses network analysis."
+    },
+    "waffenschmidt-dos-personas": {
+      "para_que": "In English, only available in that language. It compares what one person alone misses with what two people working separately find. It is about choosing studies, not about reviewing citations. The abstract is enough."
+    },
+    "sift-cuatro-pasos": {
+      "para_que": "In English, only available in that language. One page on following a piece of data from the internet to the place it came from, which is what you did with the newsletter and with the newspaper. It is useful for texts that reach you without a folder of documents."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The summary for Saturday (10 min)",
+      "texto": "Fictional case. You are on the residents’ committee of a block of flats. The corridor lights stay on all night, and on Saturday there is a vote on whether to fit sensors. An agent read four documents and sent you this summary: “(1) Between January and June, the shared lights used, on average, 300 kWh a month [1]. (2) Fitting sensors in the building’s corridors costs 640,000 pesos [2]. (3) Sensors cut the corridors’ consumption by up to 35% [3]. (4) Another publication reached the same result [4]. (5) The building would save 105 kWh a month. (6) The quote expires on 31 August [2]. (7) The spending should be approved on Saturday”. The kWh is the unit electricity consumption is measured in. You have the four documents in a folder and an hour to review. On paper, write what you would do, in order, and what you would note. Then note which sentence convinces you most and why, which one you would review first and what you would have to find to tell the committee that the summary is not enough to vote on. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review: the compost, the fee and the leaflet (6 min)"
+    },
+    "lectura": {
+      "titulo": "Before going through the list (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The birthday, the time and what is missing (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "One document looks at the other (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The draught excluder, the entrance and the 105 kWh (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "From the record to the decision (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The new version (7 min)"
+    },
+    "practica": {
+      "titulo": "Your review of a summary with citations (110 min)"
+    },
+    "error": {
+      "titulo": "Marta’s notes (20 min)",
+      "pista": "For each note, ask yourself what was compared with what. Then look at whether what Marta concludes goes further than that."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your review, and how you decided (20 min)"
+    }
+  }
+}

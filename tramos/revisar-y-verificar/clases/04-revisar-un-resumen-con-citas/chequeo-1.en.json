@@ -1,0 +1,28 @@
+{
+  "original": "0379e08088ec",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A summary for choosing the venue for a birthday party has eight sentences. Six have a citation. Two do not: “It is the one that suits children best” and “It is a good idea to book as soon as possible”. What do you do with those two?",
+      "opciones": [
+        "I leave them as they are: with no citation they are the writer’s opinions, and an opinion is not reviewed",
+        "I number them with the rest: I look for which sentences or reasons they come from, and note if there are none",
+        "I ask the agent to add a citation to both and, once they have one, I count them as reviewed"
+      ],
+      "explicacion": "The first claims something about the venue, and someone may choose it for that: you have to see which document says so. The second is a recommendation: you look at the reasons. Letting them through is the most likely mistake, because reviewing a summary with citations seems to mean reviewing the citations. Asking for one to be added does not check them: the citation would also have to be opened."
+    },
+    "c1-2": {
+      "enunciado": "Your list was built for notices of outings. One step says: “For each meeting time, copy the time from the fact sheet”. Today you have to review the building summary, where there is no meeting time. What do you do with that step?",
+      "opciones": [
+        "I change it to “check that the 35% is for the corridors”, which is what this summary needs reviewed",
+        "I skip it, and count as reviewed everything that the other steps of the list do not flag as a problem",
+        "I note “there are no times”, and look at which parts of this summary no step of the list is looking at"
+      ],
+      "explicacion": "A step with nothing to look at does no harm: you note it and carry on. What matters is the opposite, what the text brings and the list does not look at. Skipping it and trusting the rest is the most likely mistake: nobody flagging something may mean that nobody looked at it. The 35% step works for a single text and already knows the answer; if percentages are needed, it is written for any of them."
+    },
+    "c1-3": {
+      "enunciado": "Put the building summary through step 1 of the borrowed list: go through the four documents and look for something that could change Saturday’s vote and that the summary does not tell. Write what is missing, where it is and why it matters.",
+      "respuesta_modelo": "What is missing is that badly adjusted sensors did not cut consumption (G3): if they are bought, you have to ask for them to be adjusted and check it. It is also missing that it is a good idea to count first how many hours each light is on (G4) and that nobody noted it (P3): without that, it is not known how much can be saved.",
+      "explicacion": "One of the two is enough. It is also valid that the quote does not include the stairs or the entrance (T2): the summary talks about corridors and does not contradict it, but whoever votes may think everything is in. The most common mistake is looking for which sentence is wrong, and here there is no sentence to look at: you get there by starting from the documents. Notice that not everything missing goes in. That the newsletter is called *Pasillo y Portería* is not there either, and it does not change anyone’s vote."
+    }
+  }
+}

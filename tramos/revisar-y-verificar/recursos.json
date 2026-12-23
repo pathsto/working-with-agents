@@ -142,6 +142,28 @@
       "por_que": "En inglés. Un experimento con 70 programadores que revisaron código con una lista, con una lista guiada o sin nada. Cada tipo de lista ayudó en una sola de las tres tareas, y los autores aclaran que no pudieron sacar conclusiones fuertes. Es sobre código y personas con poca experiencia en revisar: no se traslada sin más a otros textos.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "greenberg-citas",
+      "titulo": "How citation distortions create unfounded authority: analysis of a citation network",
+      "autor": "Steven A. Greenberg, BMJ (2009)",
+      "url": "https://doi.org/10.1136/bmj.b2680",
+      "licencia": "CC-BY-NC-2.0",
+      "idioma": "en",
+      "por_que": "En inglés. Sigue las citas de una sola afirmación médica en 242 artículos y muestra cómo ganó apoyo a través de textos que la repetían sin datos propios. Es un caso, no una medida de lo que pasa en otros temas: tomá la costumbre de buscar quién midió.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "waffenschmidt-dos-personas",
+      "titulo": "Single screening versus conventional double screening for study selection in systematic reviews: a methodological systematic review",
+      "autor": "Siw Waffenschmidt, Marco Knelangen, Wiebke Sieben, Stefanie Bühn y Dawid Pieper, BMC Medical Research Methodology (2019)",
+      "url": "https://doi.org/10.1186/s12874-019-0782-0",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Junta cuatro evaluaciones de cuánto se le escapa a una persona que elige estudios sola, comparada con dos que trabajan por separado. Los resultados van de nada a más de la mitad. Es sobre elegir artículos de medicina, con pocas personas: no dice cuánto se escapa al revisar un resumen.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

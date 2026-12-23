@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un resumen para elegir el salón de un cumpleaños tiene ocho frases. Seis llevan cita. Dos no: «Es el que mejor se adapta a los chicos» y «Conviene reservar cuanto antes». ¿Qué hacés con esas dos?",
+      "opciones": [
+        "Las dejo como están: si no llevan cita son opiniones de quien escribió, y una opinión no se revisa",
+        "Las numero con las otras: busco de qué oraciones salen, o qué razones traen, y anoto si no hay",
+        "Le pido al agente que les ponga una cita a las dos y, cuando la tengan, las doy por revisadas"
+      ],
+      "correcta": 1,
+      "explicacion": "La primera afirma algo del salón, y alguien puede elegirlo por eso: hay que ver qué documento lo dice. La segunda es una recomendación: se miran las razones. Dejarlas pasar es el error más probable, porque revisar un resumen con citas parece ser revisar las citas. Pedir que les pongan una no las comprueba: la cita también habría que abrirla."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Tu lista está hecha para avisos de salidas. Un paso dice: «Por cada hora de encuentro, copiá la hora de la ficha». Hoy tenés que revisar el resumen del edificio, donde no hay ninguna hora de encuentro. ¿Qué hacés con ese paso?",
+      "opciones": [
+        "Lo cambio por «comprobá que el 35 % sea de los pasillos», que es lo que este resumen necesita revisar",
+        "Lo salteo, y doy por revisado todo lo que los demás pasos de la lista no marquen como problema",
+        "Anoto «no hay horas», y me fijo qué partes de este resumen no está mirando ningún paso de la lista"
+      ],
+      "correcta": 2,
+      "explicacion": "Un paso sin nada que mirar no molesta: se anota y se sigue. Lo que importa es lo contrario, lo que el texto trae y la lista no mira. Saltearlo y confiar en los demás es el error más probable: que nadie marque algo puede querer decir que nadie lo miró. El paso del 35 % sirve para un solo texto y ya sabe la respuesta; si hacen falta porcentajes, se escribe para cualquiera."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Pasale al resumen del edificio el paso 1 de la lista prestada: recorré los cuatro documentos y buscá algo que pueda cambiar el voto del sábado y que el resumen no cuente. Escribí qué falta, dónde está y por qué importa.",
+      "respuesta_modelo": "Falta que los sensores mal regulados no bajaron el consumo (G3): si se compran, hay que pedir que los regulen y controlarlo. También falta que conviene contar antes cuántas horas está prendida cada luz (G4) y que nadie lo anotó (P3): sin eso no se sabe cuánto se puede ahorrar.",
+      "explicacion": "Con una de las dos alcanza. También vale que el presupuesto no incluye la escalera ni la entrada (T2): el resumen habla de pasillos y no lo contradice, pero quien vota puede creer que está todo. El error más común es buscar qué frase está mal, y acá no hay ninguna frase para mirar: se llega saliendo de los documentos. Fijate que no todo lo que falta entra. Que el boletín se llame *Pasillo y Portería* tampoco está, y no le cambia el voto a nadie."
+    }
+  ]
+}

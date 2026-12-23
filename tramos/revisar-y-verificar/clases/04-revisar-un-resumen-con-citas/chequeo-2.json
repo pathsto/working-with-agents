@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un texto dice que cierto burlete para puertas baja un 30 % el gasto de calefacción, y pone tres citas: el informe de un laboratorio, una nota de un diario que dice «según el informe del laboratorio» y un folleto que dice «como publicó el diario». Querés saber si el 30 % se sostiene. ¿Qué hacés?",
+      "opciones": [
+        "Abro el informe del laboratorio: es el único que midió, y las otras dos citas repiten lo que él dice",
+        "Abro cualquiera de las tres: si las tres dan la misma cifra, con comprobar una quedan comprobadas",
+        "Abro las tres y comparo: si las tres coinciden en el 30 %, la cifra tiene tres apoyos y se sostiene"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay tres publicaciones y una medición. Lo que decide es cómo midió el laboratorio, qué puertas y contra qué, y eso está solo en el informe. Abrir las tres y ver que coinciden es el error más probable, porque parece el trabajo más completo: van a coincidir siempre, también si el laboratorio se equivocó. Abrir cualquiera puede dejarte en el folleto, que está a dos pasos de quien midió. Distinto sería que otro laboratorio hubiera medido por su cuenta."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Volvé al edificio. Aparecen dos papeles más, los dos sin fecha. Uno, de la administración, dice: «La luz de la entrada queda prendida toda la noche». Otro, del encargado, dice: «Apago la luz de la entrada a la 1». Un resumen dice: «La luz de la entrada queda prendida toda la noche». ¿Qué hacés con la frase?",
+      "opciones": [
+        "La dejo: el papel de la administración es más formal que el del encargado, y dice eso mismo",
+        "La cambio por «queda prendida hasta la 1»: el encargado es quien la apaga y tiene que saberlo",
+        "La cambio por lo que dice cada papel, con su cita, y pregunto cuál de los dos vale ahora"
+      ],
+      "correcta": 2,
+      "explicacion": "Con dos papeles sin fecha no podés saber cuál vale: uno puede ser de antes de que se empezara a apagar, o al revés. Elegir al encargado es el error más probable, porque es quien está ahí, y quizá tenga razón. Pero no sabés de cuándo es su papel. La formalidad tampoco dice cuál es el último. Preguntar lleva un minuto, y mientras tanto quien lee ve que hay dos versiones."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Completá la frase 5: «El edificio ahorraría 105 kWh por mes». Los 105 son el 35 % de 300. Escribí de qué luces es cada número, qué dato haría falta y qué hacés con la frase.",
+      "respuesta_modelo": "Los 300 kWh son de todas las luces comunes: pasillos, escalera y entrada (P1 y P2). El 35 % es de los pasillos, y es la baja más alta de las que midió la Guía; en 2 edificios no bajó nada (G1 y G2). Hace falta saber cuánto gastan los pasillos solos y cuánto bajarían acá. Ningún documento lo dice. No como está: la saco, y escribo que no se sabe cuánto se ahorraría.",
+      "explicacion": "La cuenta da bien y junta dos números que hablan de cosas distintas: es el total cambiado de siempre, ahora repartido en dos documentos. Con una de las dos razones alcanza para no usarla. El error más común es ponerle las citas [1] y [3] y darla por arreglada: las citas serían correctas y la frase seguiría sin sostenerse. Decir «como mucho 105, si los pasillos gastaran casi todo y bajara lo máximo que midió la Guía» respeta los documentos, pero en una votación se va a escuchar «105»."
+    }
+  ]
+}

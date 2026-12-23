@@ -1,0 +1,28 @@
+{
+  "original": "2b1219db4738",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A leaflet cites “Cooperativa El Tala, *Compost at Home*, 2021”. The cooperative’s page has the complete list of its publications: there is a *Compost at Home*, from 2019, and none from 2021. What do you note?",
+      "opciones": [
+        "“It does not exist”: the list is complete and has no publication with that title and that year, so I take the citation out",
+        "“It exists, with the wrong year”: I correct the year, and I still have to open it to see if it says what the leaflet claims",
+        "“It exists, with the wrong year”: I correct the year, and the leaflet’s sentence is checked because I found the work"
+      ],
+      "explicacion": "The title and the author match, so it is the same work with one wrong detail. Taking it out because of the year throws away a citation that can be fixed. The most likely mistake is the other one: correcting the year and accepting the sentence. Finding the work answers whether it exists, not whether it says that. In this class you are going to review citations from several documents at once, and those two questions are still asked separately."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A club reviews the summary of its meetings with a list. One step says: “For each decision in the summary, copy the sentence from the minutes”. The summary did not say that the day for paying the membership fee had changed, and the step was done properly. Why did it not find it and what do you change in the list?",
+      "respuesta_modelo": "It did not find it because it starts from the summary, and in the summary there was no sentence about the fee. I add a step in the other direction: “For each decision in the minutes, copy the sentence of the summary that tells it. If there is none, note ‘missing’”.",
+      "explicacion": "What is missing is found by starting from where it is complete: the minutes. The most common mistake is asking for more care with the same step, and that step was already done properly. Another is adding “check the fee”, which works this time and not for the next decision that goes missing. The step that was already there stays: it finds what the summary changed."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. You built a checklist with five errors you found in a leaflet. You go through that same leaflet with it and it finds all five. What do you know about the list?",
+      "opciones": [
+        "That it works: it found everything there was to find and did not flag any sentence that was right",
+        "That it is no use at all: you already knew the errors, so trying it on that leaflet tells you nothing",
+        "That its steps can be used: what it finds, and what it wrongly flags, in another text is still to be seen"
+      ],
+      "explicacion": "The list was written looking at those five errors: finding them is the minimum. Saying that it works is the most likely mistake, because the result is perfect. It does not say what it does with an error you did not know or with a right sentence that looks like one. It is not useless either: if a step had not found its own error, it would be badly written. In this class you are going to use it on a case you have not seen."
+    }
+  }
+}
