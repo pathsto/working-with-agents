@@ -1,5 +1,5 @@
 ---
-original: ecc2dc64c67b
+original: da07e9a3b1c8
 ---
 # The colleague’s notes
 
@@ -36,6 +36,6 @@ A colleague wrote these notes and presented them with confidence. **They contain
 5. For the sheets it was enough for one test to improve: that fault had to be avoided, no other got worse and everything fits within the limits.
 6. The sheets came out 4 out of 4 with two roles, so for the posters it will also be worth having someone review.
 7. If to test two roles we had also changed the brief and made new sheets, the table alone would not say what fixed T2.
-8. If the reviewer sends the sheet when it flags nothing, you save the final look at those sheets, and they go out without anyone deciding.
+8. If the reviewer sends the sheet when it flags nothing, you save the final look at those sheets, and they go out without you deciding.
 
 Before reasoning through each one, note your first verdict: correct or wrong. Then apply what the class covered: which test changed, which account it touches and who decides. For each wrong statement, write what refutes it, with the number or the specific case, and how you would write it. For each correct statement, point out what supports it. Keep your verdict before opening the solution.
