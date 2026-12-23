@@ -1,0 +1,142 @@
+{
+  "id": "revisar-y-verificar/04",
+  "titulo": "Revisar un resumen con citas",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: señalar la oración que apoya una afirmación o escribir la cuenta, y reconocer lo que no sale de la fuente.",
+    "De la clase 2: comprobar si una cita existe y si dice lo que se le atribuye, y preguntar de qué es una cifra, sobre qué total y de cuándo.",
+    "De la clase 3: usar una lista de chequeo en la que cada paso dice dónde mirar, qué hacer y qué anotar. Si no guardaste la tuya, la clase trae una prestada."
+  ],
+  "entender": [
+    "Por qué revisar las citas de un resumen no es lo mismo que revisar sus frases, y qué hay que preparar antes de pasar una lista.",
+    "Qué hacer cuando el documento citado no alcanza: seguir un dato hasta quien lo midió y comparar documentos que no coinciden.",
+    "Por qué un resumen puede tener todas sus frases con apoyo y no alcanzar para lo que recomienda."
+  ],
+  "construir": {
+    "que": "La revisión, afirmación por afirmación, de un resumen ficticio con citas, hecha con tu lista de chequeo, con el texto corregido, lo que no se sabe y una nota que dice qué se revisó.",
+    "comprobar": "Dales a otra persona los documentos y el resumen, sin tu registro, y comparen las marcas abriendo el documento donde no coincidan. Contrastá además tu registro de la feria con la solución. Si tu revisión deja pasar una cita que no existe, dos citas que salen del mismo lugar, una cifra con otro total o algo importante que el resumen no cuenta, hay que corregir la lista. Si hace sacar una frase que un documento apoya, también."
+  },
+  "objetivos": [
+    "Preparar una revisión: escribir qué se decide con el texto, numerar todas las frases y encontrar qué parte no mira la lista",
+    "Revisar un resumen de varios documentos y dejar un registro que otra persona pueda comprobar",
+    "Comparar los documentos entre sí para detectar citas que repiten una misma medición y datos que no coinciden",
+    "Decidir si un resumen se usa, se corrige, no alcanza o se pide de nuevo, y justificarlo",
+    "Corregir tu lista con lo que se le escapó"
+  ],
+  "requiere": [
+    "revisar-y-verificar/03"
+  ],
+  "minutos": 233,
+  "bibliografia": [
+    {
+      "ref": "liu-buscadores",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale la diferencia entre contar cuántas citas apoyan su frase y cuántas frases quedan apoyadas del todo. Alcanza con el resumen y la introducción."
+    },
+    {
+      "ref": "greenberg-citas",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. Muestra, con una sola afirmación médica, cómo una idea gana apoyo a través de artículos que la repiten sin datos propios. Alcanza con el resumen y la discusión; el resto usa análisis de redes."
+    },
+    {
+      "ref": "waffenschmidt-dos-personas",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. Compara lo que se le escapa a una persona sola con lo que encuentran dos que trabajan por separado. Es sobre elegir estudios, no sobre revisar citas. Alcanza con el resumen."
+    },
+    {
+      "ref": "sift-cuatro-pasos",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Una página para seguir un dato de internet hasta el lugar de donde salió, que es lo que hiciste con el boletín y con el diario. Sirve para textos que te llegan sin una carpeta de documentos."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El resumen para el sábado (10 min)",
+      "texto": "Caso propio y ficticio. Estás en el consejo de un edificio. Las luces de los pasillos quedan prendidas toda la noche, y el sábado se vota si se ponen sensores. Es la primera semana de agosto. Un agente leyó cuatro documentos y te mandó este resumen: «(1) Entre enero y junio, las luces comunes gastaron, en promedio, 300 kWh por mes [1]. (2) Poner sensores en los pasillos del edificio cuesta 640.000 pesos [2]. (3) Los sensores bajan el consumo de los pasillos hasta un 35 % [3]. (4) Otra publicación llegó al mismo resultado [4]. (5) El edificio ahorraría 105 kWh por mes. (6) El presupuesto vence el 31 de agosto [2]. (7) Conviene aprobar el gasto el sábado». El kWh es la unidad en la que se mide el consumo de luz. Tenés los cuatro documentos en una carpeta y una hora para revisar. Escribí en un papel qué harías, en orden, y qué anotarías. Después anotá qué frase te convence más y por qué, cuál revisarías primero y qué tendrías que encontrar para decirle al consejo que el resumen no alcanza para votar. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso: el compost, la cuota y el folleto (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Antes de pasar la lista (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El cumpleaños, la hora y lo que falta (6 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Un documento mira al otro (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El burlete, la entrada y los 105 kWh (7 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Del registro a la decisión (10 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "La versión nueva (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Tu revisión de un resumen con citas (110 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "titulo": "Las notas de Marta (20 min)",
+      "pista": "Para cada nota, preguntate qué se comparó con qué. Después fijate si lo que Marta concluye llega más lejos que eso."
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu revisión, y cómo decidiste (20 min)"
+    }
+  ]
+}

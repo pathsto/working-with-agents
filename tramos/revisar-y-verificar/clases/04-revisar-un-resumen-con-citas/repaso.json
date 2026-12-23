@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un folleto cita «Cooperativa El Tala, *Compost en casa*, 2021». En la página de la cooperativa está la lista completa de sus publicaciones: hay un *Compost en casa*, de 2019, y ninguno de 2021. ¿Qué anotás?",
+      "opciones": [
+        "«No existe»: la lista está completa y no trae ninguna publicación con ese título y ese año, así que saco la cita",
+        "«Existe, con el año mal»: corrijo el año, y me falta abrirla para ver si dice lo que el folleto le atribuye",
+        "«Existe, con el año mal»: corrijo el año, y la frase del folleto queda comprobada porque encontré la obra"
+      ],
+      "correcta": 1,
+      "explicacion": "Coinciden el título y el autor, así que es la misma obra con un dato mal. Sacarla por el año tira una cita que se arregla. El error más probable es el otro: corregir el año y dar la frase por buena. Encontrar la obra contesta si existe, no si dice eso. En esta clase vas a revisar citas de varios documentos a la vez, y esas dos preguntas se siguen haciendo por separado."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un club revisa con una lista el resumen de sus reuniones. Un paso dice: «Por cada decisión del resumen, copiá la oración del acta». El resumen no contó que se había cambiado el día de la cuota, y el paso se hizo bien. ¿Por qué no lo encontró y qué le cambiás a la lista?",
+      "respuesta_modelo": "No lo encontró porque arranca en el resumen, y en el resumen no había ninguna frase sobre la cuota. Agrego un paso en la otra dirección: «Por cada decisión del acta, copiá la frase del resumen que la cuenta. Si no hay, anotá “falta”».",
+      "explicacion": "Lo que falta se encuentra saliendo de donde está completo: el acta. El error más común es pedir más cuidado con el mismo paso, y ese paso ya se hizo bien. Otro es agregar «revisar la cuota», que sirve para esta vez y no para la próxima decisión que falte. El paso que ya estaba se queda: encuentra lo que el resumen cambió."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Armaste una lista de chequeo con cinco errores que encontraste en un folleto. La pasás por ese mismo folleto y encuentra los cinco. ¿Qué sabés de la lista?",
+      "opciones": [
+        "Que funciona: encontró todo lo que había para encontrar y no marcó ninguna frase que estuviera bien",
+        "Que no sirve de nada: los errores ya los conocías, así que pasarla por ese folleto no te dice nada",
+        "Que sus pasos se pueden usar: falta ver qué encuentra, y qué marca de más, en un texto distinto"
+      ],
+      "correcta": 2,
+      "explicacion": "La lista se escribió mirando esos cinco errores: que los encuentre es lo mínimo. Decir que funciona es el error más probable, porque el resultado es perfecto. No dice qué hace con un error que no conocías ni con una frase buena que se le parezca. Tampoco es inútil: si un paso no hubiera encontrado su propio error, estaría mal escrito. En esta clase la vas a usar en un caso que no viste."
+    }
+  ]
+}

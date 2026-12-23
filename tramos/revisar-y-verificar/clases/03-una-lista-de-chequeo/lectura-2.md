@@ -22,7 +22,7 @@ Así quedan los errores del refugio:
 | E3, la frase cortada, y E5, las chapas | Se juntan | Los dos se ven copiando la oración entera y comparando |
 | E2, la causa | Paso propio | Los dos números estaban bien. Lo que falta es una oración que diga por qué |
 | E6, el cierre | Paso propio | No hay ninguna frase de la hoja para mirar |
-| E7, las letras cambiadas | Queda afuera | No perjudicó a nadie ni cambió lo que hizo, y lo marca el corrector ortográfico |
+| E7, las letras cambiadas | Queda afuera | No perjudicó a nadie ni hizo que alguien actuara distinto, y lo marca el corrector ortográfico |
 
 E6 merece una vuelta más. Los otros pasos arrancan en una frase de la hoja y van al registro. Así nunca se encuentra **lo que la hoja ni menciona**: no hay frase de donde arrancar. Ese paso va al revés, del registro a la hoja.
 

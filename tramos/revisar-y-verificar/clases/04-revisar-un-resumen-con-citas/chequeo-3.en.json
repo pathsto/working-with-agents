@@ -1,0 +1,28 @@
+{
+  "original": "cb3f868282d8",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Sentence A of the new version says: “The corridor lights used, on average, 300 kWh a month [1]”. In the first version it said “the shared lights”, and you had not asked to change it. What do you do?",
+      "opciones": [
+        "I leave it: the 300 was already checked, the citation is the same and the sum from P2 still comes out",
+        "I correct it: that meter also counts the stairs and the entrance, so the 300 is for all three of them",
+        "I take it out: if it changed without my asking, there is no longer any way to know where the 300 comes from"
+      ],
+      "explicacion": "The figure is the same and now it talks about something else: P1 says that the meter adds up corridors, stairs and entrance. It goes back to “the shared lights”. Leaving it is the most likely mistake, because you remember having reviewed it and see the same number. What you reviewed was another sentence. Taking it out throws away data that has support: where the 300 comes from is known, it is P2."
+    },
+    "c3-2": {
+      "enunciado": "Sentence C says: “If the sensors are left well adjusted, consumption always falls [3]”. The Guide measured 6 buildings: in 4 it fell, and in the 2 where it did not change the sensors had been left badly adjusted. What do you do?",
+      "opciones": [
+        "I change it to what was seen: in the 2 buildings where it did not fall, the sensors were badly adjusted",
+        "I leave it with its citation: if it failed only where they were badly adjusted, good adjustment always works",
+        "I leave it without the citation: it is a reasonable conclusion of its own, and the Guide need not say it"
+      ],
+      "explicacion": "“Always” talks about every building, and the Guide covers 6. Nor does it say how the other 4 were adjusted, or that it tried adjusting the 2 that failed. Leaving it with the citation is the most likely mistake: the conclusion fits neatly and uses true data. Taking the citation off does not fix it: the sentence claims the same and on top of that hides where it came from. What was seen is useful to the committee: the adjustment has to be checked."
+    },
+    "c3-3": {
+      "enunciado": "It is Friday. Write what you tell the committee about the recommendation, sentence F, in four or five sentences: what is known, what is not known and what you propose doing.",
+      "respuesta_modelo": "“In the 6 buildings Red Albor measured, sensors cut the corridors’ consumption in 4, by between 20% and 35%, and in 2 nothing changed. In those 2, the sensors were badly adjusted. Fitting them on 8 of the 9 floors costs 640,000 pesos, and the price is valid until 31 August. We do not know how much our corridors use on their own or how many hours they are lit, so we do not know how much we would save. I propose counting the hours for a week, asking about the missing floor and voting before the quote expires”.",
+      "explicacion": "In the record, B, D and E hold; A, C and F go down as “not as it stands”. For what you tell the committee, look at three things: that it says what is not known, that it does not promise a saving and that the proposal comes from what is missing. Voting yes on Saturday is also a possible decision, if the committee knows it is doing so without knowing the saving: what cannot be done is presenting it as what the documents show. The most common mistake is the opposite of the summary’s: writing “the sensors should not be fitted”. Data being missing does not show that."
+    }
+  }
+}

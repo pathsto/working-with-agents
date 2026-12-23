@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "La frase A de la versión nueva dice: «Las luces de los pasillos gastaron, en promedio, 300 kWh por mes [1]». En la primera versión decía «las luces comunes», y no habías pedido cambiarla. ¿Qué hacés?",
+      "opciones": [
+        "La dejo: los 300 ya estaban comprobados, la cita es la misma y la cuenta de P2 sigue dando igual",
+        "La corrijo: ese medidor cuenta también la escalera y la entrada, así que los 300 son de las tres",
+        "La saco: si cambió sin que lo pidiera, ya no hay manera de saber de dónde salen esos 300 kWh"
+      ],
+      "correcta": 1,
+      "explicacion": "La cifra es la misma y ahora habla de otra cosa: P1 dice que el medidor suma pasillos, escalera y entrada. Se vuelve a «las luces comunes». Dejarla es el error más probable, porque uno recuerda haberla revisado y ve el mismo número. Lo que revisaste fue otra frase. Sacarla tira un dato con apoyo: de dónde sale el 300 se sabe, es P2."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "La frase C dice: «Si los sensores quedan bien regulados, el consumo baja siempre [3]». La Guía midió 6 edificios: en 4 bajó, y en los 2 en los que no cambió los sensores habían quedado mal regulados. ¿Qué hacés?",
+      "opciones": [
+        "La cambio por lo que se vio: en los 2 edificios en los que no bajó, los sensores estaban mal regulados",
+        "La dejo con su cita: si falló solo donde estaban mal regulados, con una buena regulación baja siempre",
+        "La dejo sin la cita: es una conclusión propia y razonable, y no hace falta que la Guía la diga"
+      ],
+      "correcta": 0,
+      "explicacion": "«Siempre» habla de todos los edificios, y la Guía cuenta 6. Tampoco dice cómo estaban regulados los otros 4, ni que haya probado regular los 2 que fallaron. Dejarla con la cita es el error más probable: la conclusión cierra bien y usa datos ciertos. Sacarle la cita no la arregla: la frase afirma lo mismo y encima esconde de dónde salió. Lo que se vio sí le sirve al consejo: hay que controlar la regulación."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Es viernes. Escribí lo que le decís al consejo sobre la recomendación, frase F, en cuatro o cinco oraciones: qué se sabe, qué no se sabe y qué proponés hacer.",
+      "respuesta_modelo": "«En los 6 edificios que midió la Red Albor, los sensores bajaron el consumo de los pasillos en 4, entre un 20 % y un 35 %, y en 2 no cambió nada. En esos 2, los sensores estaban mal regulados. Ponerlos en 8 de los 9 pisos cuesta 640.000 pesos, y el precio vale hasta el 31 de agosto. No sabemos cuánto gastan nuestros pasillos solos ni cuántas horas están prendidos, así que no sabemos cuánto ahorraríamos. Propongo contar las horas durante una semana, preguntar por el piso que falta y votar antes de que venza el presupuesto».",
+      "explicacion": "En el registro, la B, la D y la E se sostienen; la A, la C y la F van como «no como está». Para lo que le decís al consejo, fijate en tres cosas: que diga lo que no se sabe, que no prometa un ahorro y que la propuesta salga de lo que falta. Votar que sí el sábado también es una decisión posible, si el consejo sabe que lo hace sin conocer el ahorro: lo que no se puede es presentarlo como lo que muestran los documentos. El error más común es el contrario al del resumen: escribir «no hay que poner sensores». Que falte un dato no demuestra eso."
+    }
+  ]
+}

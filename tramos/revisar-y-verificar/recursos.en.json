@@ -1,5 +1,5 @@
 {
-  "original": "5f20626e1ad3",
+  "original": "4f8d4c3b9aef",
   "recursos": {
     "nist-genai": {
       "titulo": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1, 2024)",
@@ -52,6 +52,14 @@
     "goncalves-listas-codigo": {
       "titulo": "Do explicit review strategies improve code review performance? Towards understanding the role of cognitive load",
       "por_que": "An experiment with 70 programmers who reviewed code with a checklist, with a guided checklist or with nothing. Each type of checklist helped in only one of the three tasks, and the authors make clear that they could not draw strong conclusions. It is about code and people with little experience in reviewing: it does not carry over just like that to other texts."
+    },
+    "greenberg-citas": {
+      "titulo": "How citation distortions create unfounded authority: analysis of a citation network",
+      "por_que": "It follows the citations of a single medical claim through 242 articles and shows how it gained support through texts that repeated it without data of their own. It is one case, not a measure of what happens on other topics: take the habit of looking for who measured."
+    },
+    "waffenschmidt-dos-personas": {
+      "titulo": "Single screening versus conventional double screening for study selection in systematic reviews: a methodological systematic review",
+      "por_que": "It brings together four evaluations of how much one person choosing studies alone misses, compared with two working separately. The results go from nothing to more than half. It is about choosing medical articles, with few people: it does not say how much gets past when reviewing a summary."
     }
   }
 }

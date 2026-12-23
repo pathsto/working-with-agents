@@ -18,7 +18,7 @@ Cómo la escribiría: «En el paso 3 se copia la oración. Si queremos ahorrar t
 
 ## Las cinco correctas, y qué las respalda
 
-- **2. Sin paso de ortografía.** E7 no perjudicó a nadie ni cambió lo que hizo, y otra herramienta lo marca. Rubén dice por qué queda afuera, no que la ortografía no importe.
+- **2. Sin paso de ortografía.** E7 no perjudicó a nadie ni hizo que alguien actuara distinto, y otra herramienta lo marca. Rubén dice por qué queda afuera, no que la ortografía no importe.
 - **3. Las 4 adopciones.** 15 − 11 da 4, y el paso 3 acepta la cuenta. Marcarla sería marcar de más. Distinto habría sido «4 más gracias al cartel»: eso lo mira el paso 4.
 - **5. «La lista no encontró nada».** Es lo que se sabe. Puede haber un error que ningún paso busca, o puede estar mal el registro. Es lo contrario de la 1, que toma un buen resultado por una demostración.
 - **7. El paso 5 se queda.** Se parece a la 2, porque las dos deciden qué entra. El criterio es el mismo, qué pasa si se escapa, y da resultados distintos: una letra cambiada no le hizo nada a nadie y un teléfono publicado no se puede deshacer.

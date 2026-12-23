@@ -8,7 +8,7 @@
 | R2, apta para chicos, y R5, el micro | Se juntan | Los dos se ven copiando la oración entera: falta «si no llovió» y falta «falta confirmar» |
 | R3, el agua | Paso propio | No hay ninguna frase del aviso para mirar. Va de la ficha al aviso |
 | R7, los incendios | Paso propio | Hay que buscar una oración que diga la causa |
-| R6, «cendero» | Queda afuera | No perjudicó a nadie ni cambió lo que hizo, y lo marca el corrector |
+| R6, «cendero» | Queda afuera | No perjudicó a nadie ni hizo que alguien actuara distinto, y lo marca el corrector |
 
 > **Lista para los avisos de salidas, versión 1**
 >

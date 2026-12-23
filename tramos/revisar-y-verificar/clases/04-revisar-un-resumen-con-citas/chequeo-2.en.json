@@ -1,0 +1,28 @@
+{
+  "original": "4d5b5c5fbc98",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A text says that a certain draught excluder for doors cuts heating costs by 30%, and gives three citations: the report of a laboratory that tested it on ten doors, a newspaper article that says “according to the laboratory’s report” and a leaflet that says “as the newspaper published”. You want to know whether the 30% holds. What do you do?",
+      "opciones": [
+        "I open the laboratory’s report: it is the only one that measured, and the other two repeat what it says",
+        "I open any of the three: if all three give the same figure, checking one of them checks them all",
+        "I open all three and compare: if they agree on the 30%, the figure has three supports and it holds"
+      ],
+      "explicacion": "There are three publications and one measurement. What decides is how the laboratory measured, which doors and against what, and that is only in the report. Opening all three and seeing that they agree is the most likely mistake, because it seems the most thorough work: they will always agree, even if the laboratory got it wrong. Opening any of them may leave you with the leaflet, which is two steps away from whoever measured. It would be different if another laboratory had measured on its own."
+    },
+    "c2-2": {
+      "enunciado": "Go back to the building. Two more papers turn up, neither with a date. One, from the management, says: “The entrance light stays on all night”. Another, from the caretaker, says: “I turn off the entrance light at 1:00”. A summary says: “The entrance light stays on all night”. What do you do with the sentence?",
+      "opciones": [
+        "I leave it: the management’s paper is more formal than the caretaker’s, and it says exactly that",
+        "I change it to “stays on until 1:00”: the caretaker is the one who turns it off and must know",
+        "I change it to what each paper says, with its citation, and ask which of the two is valid now"
+      ],
+      "explicacion": "With two undated papers you cannot tell which is valid: one may be from before the light began to be turned off, or the other way round. Choosing the caretaker is the most likely mistake, because they are the one who is there, and they may be right. But you do not know when their paper is from. Formality does not say which is the latest either. Asking takes a minute, and meanwhile the reader sees that there are two versions. In the record it goes down as “not as it stands”, because the sentence keeps quiet about the other paper; which one is valid is noted among what is not known."
+    },
+    "c2-3": {
+      "enunciado": "Complete sentence 5: “The building would save 105 kWh a month”. The 105 is 35% of 300. Write which lights each number is about, what data would be needed and what you do with the sentence.",
+      "respuesta_modelo": "The 300 kWh is for all the shared lights: corridors, stairs and entrance (P1 and P2). The 35% is for the corridors, and it is the biggest fall of those the Guide measured; in 2 buildings nothing fell (G1 and G2). What is needed is how much the corridors use on their own and how much they would fall here. No document says so. Not as it stands: I take it out, and write that it is not known how much would be saved.",
+      "explicacion": "The sum comes out right and it joins two numbers that talk about different things: it is the usual changed total, now spread over two documents. Either of the two reasons is enough not to use it. If you put “could not find out”, notice that there is nothing left for you to open: you looked at the four documents and none supports it, although the sentence gives the saving as a fact. The missing data is noted among what is not known. The most common mistake is adding citations [1] and [3] to it and counting it as fixed: the citations would be correct and the sentence would still not hold. Saying “105 at most, if the corridors used almost all of it and it fell by the most the Guide measured” respects the documents, but in a vote what people will hear is “105”."
+    }
+  }
+}
