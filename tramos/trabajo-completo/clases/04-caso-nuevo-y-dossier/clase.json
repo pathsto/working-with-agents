@@ -1,0 +1,180 @@
+{
+  "id": "trabajo-completo/04",
+  "titulo": "Un caso nuevo, el dossier y la entrega",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De este tramo: tener tu trabajo elegido, su encargo con las pruebas, y la tabla de riesgos con el seguimiento. Si te falta algo, la clase trae un caso completo que lo reemplaza.",
+    "De los siete tramos anteriores: decidir qué delegar, pedir, comprobar contra la fuente, limitar permisos, poner un punto donde parar, escribir lo esperado antes y saber cuándo alcanza con uno solo."
+  ],
+  "entender": [
+    "Por qué el tema de un caso nuevo no dice qué lo decide, y qué pregunta lo encuentra.",
+    "Por qué un dossier con todas sus partes puede no contestar nada, y cómo se prueba.",
+    "Qué diferencia hay entre repetir una prueba, aprobar un trabajo y mostrarlo."
+  ],
+  "construir": {
+    "que": "Un caso nuevo resuelto de punta a punta, y el dossier de tu trabajo: elección, encargo, fuentes, las dos versiones, pruebas, límites, aprobación, seguimiento y lo que harías distinto. Con sus constancias y una copia que se puede mostrar.",
+    "comprobar": "Dale a otra persona el dossier, con el resultado de una prueba tapado, y pedile que la repita sin tu ayuda. Tiene que llegar a lo mismo. Si no puede, o si el dossier no dice qué parte del resultado no está comprobada, falta evidencia aunque el trabajo haya salido bien. Si no tenés a nadie cerca, repetila vos otro día con el resultado tapado y anotá que es una prueba más débil. Contrastá además tu lista del club de remo con la solución."
+  },
+  "objetivos": [
+    "Identificar, en un caso que no viste, qué dato cambia el plan",
+    "Resolver sin ayuda un caso de punta a punta, y justificar qué se delega y qué no",
+    "Seguir una frase del trabajo hasta su fuente, su prueba, lo que no se sabe y quién lo aceptó",
+    "Preparar un dossier con el que otra persona repita una prueba y llegue al mismo resultado",
+    "Separar lo que se entrega de lo que se muestra, sin exponer datos ni a quien dio un permiso"
+  ],
+  "requiere": [
+    "trabajo-completo/03"
+  ],
+  "minutos": 319,
+  "bibliografia": [
+    {
+      "ref": "uk-atrs",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen la comparación con una ficha pública, mostrarle el borrador a gente que no trabajó en eso, nombrar el cargo y no a la persona, y explicar lo que se tapa. Alcanza con las partes 3, 4, 6 y 7. Es para oficinas públicas del Reino Unido."
+    },
+    {
+      "ref": "wai-presentaciones",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen los consejos para presentar a un grupo donde alguien puede no ver, no oír o no hablar. Leé la parte sobre lo que se hace durante la presentación."
+    },
+    {
+      "ref": "turing-reproducible",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Agrega nombres para algo que hacés en la práctica: repetir con los mismos datos y pasos no es lo mismo que hacerlo con datos nuevos. Mirá la tabla de definiciones."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "Mañana no vas a estar (8 min)",
+      "texto": "Caso propio y ficticio, con números inventados. Un grupo de vecinos cuida un camino de 3.200 metros, de una estación a una laguna. Va a poner cinco carteles de madera grabada con las distancias, en español y en inglés. Lo que se graba no se corrige, y hay plata para una sola tanda. Con ayuda de un agente, hiciste los textos y los comprobaste. Mañana los recibe el grabador, y vos vas a estar de viaje, sin señal. Noemí, que responde por la plata, los tiene que llevar y contestar lo que le pregunten. También los va a mostrar a gente de otro pueblo. Escribí en un papel qué le dejás en la carpeta, cómo sabés esta noche si alcanza, y qué no pondrías en lo que ve cualquiera. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final. Esta clase lleva unas cinco horas y cuarto, en cinco veces. La primera lectura dice dónde cortar."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso: siete casos mezclados (14 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Un caso nuevo, sin que te digan de qué se trata (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "La bandera, la carta y los boletos (7 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Una carpeta que se entiende sin vos (9 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La noche del jueves, el inglés y la feria (7 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Entregar no es mostrar todo (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "La captura, la portada y la pregunta (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "titulo": "Lo que más te costó (10 min)"
+    },
+    {
+      "id": "caso",
+      "tipo": "lectura",
+      "archivo": "caso.md",
+      "titulo": "El club de remo (8 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "solucion": "solucion-practica-2.md",
+      "titulo": "El club de remo: antes de tener la lista (47 min)"
+    },
+    {
+      "id": "practica-3",
+      "tipo": "practica",
+      "archivo": "practica-3.md",
+      "entrega": true,
+      "solucion": "solucion-practica-3.md",
+      "titulo": "El club de remo: la lista, a prueba (49 min)"
+    },
+    {
+      "id": "practica-4",
+      "tipo": "practica",
+      "archivo": "practica-4.md",
+      "entrega": true,
+      "solucion": "solucion-practica-4.md",
+      "titulo": "Tu dossier (36 min)"
+    },
+    {
+      "id": "practica-5",
+      "tipo": "practica",
+      "archivo": "practica-5.md",
+      "entrega": true,
+      "titulo": "Que otra persona lo repita, y presentarlo (25 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "En cada nota, separá el dato de la conclusión. El dato puede ser cierto y la conclusión pedir más. Después volvé a lo que cuenta la entrega y buscá la frase que habla de eso.",
+      "titulo": "Las notas de Selva (18 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "practica-6",
+      "tipo": "practica",
+      "archivo": "practica-6.md",
+      "entrega": true,
+      "solucion": "solucion-practica-6.md",
+      "titulo": "Otro día: tres meses después (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu entrega (15 min)"
+    }
+  ]
+}

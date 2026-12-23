@@ -1,0 +1,55 @@
+{
+  "original": "58ced28a5391",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case, with made-up numbers. An agent wrote the descriptions of the 45 trees in a square. You compared version 1 with the inventory: 43 right and 2 wrong. You asked it to correct those two and, while it was at it, to shorten all of them. You are going to deliver version 2. What do you put in the part on tests?",
+      "opciones": [
+        "“45 out of 45”: 43 were right, and the other two have already been corrected",
+        "“Version 1: 43 out of 45. Version 2: not compared yet”",
+        "“Version 2: I compared the two that were wrong in version 1, and now both are right”"
+      ],
+      "explicacion": "The agent touched all 45, so all 45 are new texts. The first adds up two things from different versions, and that is why it is convincing. The third tells the truth, and whoever reads it may think it is enough. Nothing is known about the other 43, now shortened. With 45 descriptions it is best to run the whole test before delivering. If there is no time, you deliver version 1 with the two corrected by hand, or say that version 2 was not compared."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A town gathered its neighbours’ stories in a book. One person allowed theirs to be used, and there is only one doctor in the town: that same person. You are putting together the copy to show. What line do you put about that permission?",
+      "opciones": [
+        "“Written permission to publish a story, 3 March. The original is kept by whoever coordinates the book”",
+        "“Written permission from the town’s doctor, without giving the name, to publish a story, 3 March”",
+        "None: if the permission can point to someone, I take it out of the copy and do not say it exists"
+      ],
+      "explicacion": "It says that there is permission, what for and who has the original, and points to nobody. The second took out the name and left something that is worth the same: there is only one doctor. The third protects the person, and whoever reads is left not knowing whether the story could be used. Of the last two, the third does less harm. One more thing has to be looked at: whether the story itself tells who it is."
+    },
+    "final-3": {
+      "enunciado": "Fictional case, with made-up numbers. Your dossier says that a set of rules has 12 fines. A colleague repeats the test with the folder, without asking you anything, and gets 11. What do you do first?",
+      "opciones": [
+        "I leave it at 12, and note that I know the rules better because I have read them more times",
+        "I ask a third person to count, and keep the number that comes out twice",
+        "We put the two lists side by side and look for which one does not match, and why"
+      ],
+      "explicacion": "The row that does not match tells you what happened: someone missed one, or the test does not make clear whether a surcharge counts as a fine. In the first case you correct the count. In the second, the test. The vote gives a number and does not say what the problem was. It may be useful afterwards, to try out the corrected row. The first is the most human, and leaves the dossier just as confusing for whoever comes next."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. This time the dossier comes to you. Fictional case. A community garden in the north gives you theirs: a sowing calendar for 20 vegetables, made with an agent. They compared each date with the guide for their area: 20 out of 20. Under the limits it says “valid for our area”. A colleague there repeated the test and got the same. Your garden is 900 kilometres to the south, where there is frost in winter. Someone says: “It’s all been tested, let’s print it”. Write what you use, what you do not, and what you do. Then predict what happens if they print it, and which detail would make you change your mind.",
+      "respuesta_modelo": "I do not use the dates. I use the brief and the test, which are well written, with the sowing guide for my area. I compare the 20 dates with that guide before printing. I predict that, if they print it as it is, someone will sow before the last frost and lose those plants. I would change my mind about one vegetable if the guide for my area gives the same date. That it went well for them there would not be enough for me.",
+      "explicacion": "The relationship has turned round: now you are the one who receives and has to decide. The dossier is well made, and that is exactly why it is useful: its limit warns you that it is not for your area. The most common mistake is to take “20 out of 20” as a property of the calendar. That test compared it with another guide. The other mistake is to throw it all away, when the brief and the test save you half the work. Your answer may be different if it says what you compare it against."
+    },
+    "final-5": {
+      "enunciado": "Fictional case, with made-up numbers. An agent put the 9 receipts from an outing on a spreadsheet and added up the total. The sums for two receipts came out wrong, and were corrected. Which of these notes is the most useful to whoever does the next one?",
+      "opciones": [
+        "“I would start a few days earlier, and go over everything twice more calmly”",
+        "“I asked it for the sums and two out of nine came out wrong. Next time, the spreadsheet adds up”",
+        "“I would use another agent: this one got two receipts out of nine wrong, and there is no room for error with sums”"
+      ],
+      "explicacion": "The second says what was decided, what showed it and what to do, and another person can do it tomorrow. The first is true of any work, and that is why it teaches nothing about this one. The third gives the detail, and changes a piece without knowing whether the other one adds up better. It could be a good change if someone tests it with the same nine receipts. Even so, a sum does not need an agent."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. In March, the committee of a square approved: “Point 4: dogs are on a lead all day”. In July, the same committee approved: “Point 4 is changed: from 7 to 9 they can be off the lead”. An agent made the sheet of rules and wrote: “Unresolved: point 4 and the July change do not match”. What do you put on the sheet?",
+      "opciones": [
+        "I leave it like that: when two papers do not match, it is not for me to choose",
+        "I put the March one, which is the rules, and take out the July one until someone confirms it",
+        "“On a lead, except from 7 to 9 (point 4, changed in July)”"
+      ],
+      "explicacion": "There is no doubt here: the same group, on another date, changed that rule, and says so. The last one is valid. The first is a good habit in the wrong place. It is useful when two papers are valid at once and contradict each other. Used every time, it hands people back questions that already have an answer. The second chooses, and chooses the old one. It would be different if the July text had been written by someone who cannot change the rules."
+    }
+  }
+}

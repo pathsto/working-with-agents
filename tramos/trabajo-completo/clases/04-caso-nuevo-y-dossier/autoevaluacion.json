@@ -1,0 +1,71 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Un agente escribió las fichas de los 45 árboles de una plaza. Comparaste la versión 1 con el inventario: 43 bien y 2 mal. Le pediste que corrigiera esas dos y que, de paso, acortara todas. Vas a entregar la versión 2. ¿Qué ponés en la parte de las pruebas?",
+      "opciones": [
+        "«45 de 45»: había 43 bien, y las otras dos ya están corregidas",
+        "«Versión 1: 43 de 45. Versión 2: todavía sin comparar»",
+        "«Versión 2: comparé las dos que estaban mal en la 1, y ahora las dos están bien»"
+      ],
+      "correcta": 1,
+      "explicacion": "El agente tocó las 45, así que las 45 son textos nuevos. La primera suma dos cosas de versiones distintas, y por eso convence. La tercera dice la verdad, y quien la lee puede creer que alcanza. De las otras 43, acortadas, no se sabe nada. Con 45 fichas conviene pasar la prueba completa antes de entregar. Si no hay tiempo, se entrega la 1 con las dos corregidas a mano, o se dice que la 2 no se comparó."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un pueblo juntó relatos de sus vecinos en un libro. Una persona dejó usar el suyo, y en el pueblo hay un solo médico: es él. Armás la copia para mostrar. ¿Qué renglón ponés sobre ese permiso?",
+      "opciones": [
+        "«Permiso por escrito para publicar un relato, 3 de marzo. El original lo guarda quien coordina el libro»",
+        "«Permiso por escrito del médico del pueblo, sin dar el nombre, para publicar un relato, 3 de marzo»",
+        "Ninguno: si el permiso puede señalar a alguien, lo saco de la copia y no digo que existe"
+      ],
+      "correcta": 0,
+      "explicacion": "Dice que hay permiso, para qué y quién tiene el original, y no señala a nadie. La segunda sacó el nombre y dejó algo que vale lo mismo: hay un solo médico. La tercera cuida a la persona, y quien lee se queda sin saber si el relato se podía usar. Entre las dos últimas, la tercera hace menos daño. Falta mirar una cosa más: si el propio relato no cuenta quién es."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Tu dossier dice que un reglamento tiene 12 multas. Una compañera repite la prueba con la carpeta, sin preguntarte nada, y le dan 11. ¿Qué hacés primero?",
+      "opciones": [
+        "Lo dejo en 12, y anoto que conozco mejor el reglamento porque lo leí más veces",
+        "Le pido a una tercera persona que cuente, y me quedo con el número que salga dos veces",
+        "Ponemos las dos listas lado a lado y buscamos cuál no coincide, y por qué"
+      ],
+      "correcta": 2,
+      "explicacion": "El renglón que no coincide te dice qué pasó: a alguien se le escapó una, o la prueba no aclara si un recargo cuenta como multa. En el primer caso corregís la cuenta. En el segundo, la prueba. La votación da un número y no dice cuál era el problema. Puede servir después, para probar la fila corregida. La primera es la más humana, y deja el dossier igual de confuso para quien sigue."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Esta vez el dossier te llega a vos. Caso propio y ficticio. Una huerta comunitaria del norte te pasa el suyo: un calendario de siembra de 20 verduras, hecho con un agente. Compararon cada fecha con la guía de su zona: 20 de 20. En los límites dice «vale para nuestra zona». Una compañera de allá repitió la prueba y le dio lo mismo. Tu huerta está 900 kilómetros al sur, donde hiela en invierno. Alguien dice: «Está todo probado, lo imprimimos». Escribí qué usás, qué no, y qué hacés. Después predecí qué pasa si lo imprimen, y qué dato te haría cambiar de idea.",
+      "respuesta_modelo": "No uso las fechas. Uso el encargo y la prueba, que están bien escritos, con la guía de siembra de mi zona. Comparo las 20 fechas con esa guía antes de imprimir. Predigo que, si lo imprimen así, alguien va a sembrar antes de la última helada y va a perder esas plantas. Cambiaría de idea sobre una verdura si la guía de mi zona trae la misma fecha. Que allá les haya ido bien no me alcanzaría.",
+      "explicacion": "La relación se dio vuelta: ahora sos quien recibe y tiene que decidir. El dossier está bien hecho, y justamente por eso sirve: su límite te avisa que no es para tu zona. El error más común es tomar «20 de 20» como una propiedad del calendario. Esa prueba lo comparó con otra guía. El otro error es descartar todo, cuando el encargo y la prueba te ahorran la mitad del trabajo. Tu respuesta puede ser otra si dice contra qué lo comparás vos."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Un agente pasó a una planilla los 9 recibos de una salida y sumó el total. Las sumas de dos recibos salieron mal, y se corrigieron. ¿Cuál de estas notas le sirve más a quien haga la próxima?",
+      "opciones": [
+        "«Empezaría unos días antes, y revisaría todo dos veces con más calma»",
+        "«Le pedí las sumas y dos de nueve salieron mal. La próxima, suma la planilla»",
+        "«Usaría otro agente: este se equivocó en dos recibos de nueve, y con las cuentas no se puede fallar»"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda dice qué se decidió, qué lo mostró y qué hacer, y otra persona lo puede hacer mañana. La primera es cierta en cualquier trabajo, y por eso no enseña nada de este. La tercera trae el dato, y cambia una pieza sin saber si la otra suma mejor. Podría ser un buen cambio si alguien lo prueba con los mismos nueve recibos. Aun así, una suma no necesita un agente."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En marzo, la comisión de una plaza aprobó: «Punto 4: los perros van con correa todo el día». En julio, la misma comisión aprobó: «Se cambia el punto 4: de 7 a 9 pueden ir sueltos». Un agente hizo la hoja de reglas y escribió: «Sin resolver: el punto 4 y el cambio de julio no coinciden». ¿Qué ponés en la hoja?",
+      "opciones": [
+        "Lo dejo así: cuando dos papeles no coinciden, no me toca elegir",
+        "Pongo lo de marzo, que es el reglamento, y saco lo de julio hasta que alguien lo confirme",
+        "«Con correa, salvo de 7 a 9 (punto 4, cambiado en julio)»"
+      ],
+      "correcta": 2,
+      "explicacion": "No hay una duda: el mismo grupo, en otra fecha, cambió esa regla, y lo dice. Vale la última. La primera es un buen hábito fuera de lugar. Sirve cuando dos papeles valen a la vez y se contradicen. Usado siempre, le devuelve a la gente preguntas que ya tienen respuesta. La segunda elige, y elige la vieja. Sería distinto si lo de julio lo hubiera escrito alguien que no puede cambiar el reglamento."
+    }
+  ]
+}

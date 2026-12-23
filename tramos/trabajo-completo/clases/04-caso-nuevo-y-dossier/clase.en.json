@@ -1,0 +1,93 @@
+{
+  "original": "e842909709f9",
+  "titulo": "A new case, the dossier and the delivery",
+  "objetivos": [
+    "Identify, in a case you have not seen, which detail changes the plan",
+    "Solve a case from start to finish without help, and justify what is delegated and what is not",
+    "Follow a sentence of the work to its source, its test, what is not known and who accepted it",
+    "Prepare a dossier with which another person repeats a test and reaches the same result",
+    "Separate what is delivered from what is shown, without exposing details or whoever gave permission"
+  ],
+  "saber_antes": [
+    "From this stage: having your work chosen, its brief with the tests, and the table of risks with the follow-up. If something is missing, the class includes a complete case that replaces it.",
+    "From the seven earlier stages: deciding what to delegate, asking, checking against the source, limiting permissions, setting a point to stop at, writing what is expected beforehand and knowing when one agent is enough."
+  ],
+  "entender": [
+    "Why the topic of a new case does not say what decides it, and which question finds it.",
+    "Why a dossier with all its parts can answer nothing, and how that is tested.",
+    "What the difference is between repeating a test, approving a piece of work and showing it."
+  ],
+  "construir": {
+    "que": "A new case solved from start to finish, and the dossier of your work: choice, brief, sources, both versions, tests, limits, approval, follow-up and what you would do differently. With its records of permission and approval and a copy that can be shown.",
+    "comprobar": "Give another person the dossier, with the result of one test covered, and ask them to repeat it without your help. They have to reach the same result. If they cannot, or if the dossier does not say which part of the result is unchecked, evidence is missing even if the work went well. If you have nobody nearby, repeat it yourself on another day with the result covered and note that it is a weaker test. Also compare your list for the rowing club with the solution."
+  },
+  "bibliografia": {
+    "uk-atrs": {
+      "para_que": "In English, only available in that language. This is where the comparison with a public record, showing the draft to people who did not work on it, naming the role and not the person, and explaining what is covered come from. Parts 3, 4, 6 and 7 are enough. It is for UK public offices."
+    },
+    "wai-presentaciones": {
+      "para_que": "In English, only available in that language. This is where the advice on presenting to a group where someone may not see, hear or speak comes from. Read the part about what is done during the presentation."
+    },
+    "turing-reproducible": {
+      "para_que": "In English, only available in that language. It adds names for something you do in the practice: repeating with the same data and steps is not the same as doing it with new data. Look at the table of definitions."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Tomorrow you will not be there (8 min)",
+      "texto": "Fictional case, with made-up numbers. A group of neighbours looks after a 3,200-metre path, from a station to a lake. They are going to put up five engraved wooden signs with the distances, in Spanish and in English. What is engraved cannot be corrected, and there is money for a single batch. With an agent’s help, you wrote the texts and checked them. Tomorrow the engraver receives them, and you will be travelling, with no signal. Noemí, who answers for the money, has to take them and answer whatever is asked. Noemí is also going to show them to people from another town. Write on paper what you leave in the folder, how you know tonight whether it is enough, and what you would not put in what just anyone sees. Answer without looking anything up and keep your answer: you will go back over it at the end. This class takes about five and a quarter hours, in five sittings. The first reading says where to stop."
+    },
+    "repaso": {
+      "titulo": "Review: seven mixed cases (14 min)"
+    },
+    "lectura": {
+      "titulo": "A new case, without being told what it is about (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The flag, the letter and the tickets (7 min)"
+    },
+    "lectura-2": {
+      "titulo": "A folder that can be understood without you (9 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Thursday night, the English and the fair (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "Delivering is not showing everything (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The screenshot, the cover and the question (7 min)"
+    },
+    "practica": {
+      "titulo": "What was hardest for you (10 min)"
+    },
+    "caso": {
+      "titulo": "The rowing club (8 min)"
+    },
+    "practica-2": {
+      "titulo": "The rowing club: before you have the list (47 min)"
+    },
+    "practica-3": {
+      "titulo": "The rowing club: the list, put to the test (49 min)"
+    },
+    "practica-4": {
+      "titulo": "Your dossier (36 min)"
+    },
+    "practica-5": {
+      "titulo": "Having another person repeat it, and presenting it (25 min)"
+    },
+    "error": {
+      "titulo": "Selva’s notes (18 min)",
+      "pista": "In each note, separate the fact from the conclusion. The fact may be true and the conclusion may ask for more. Then go back to what the delivery says and look for the sentence that talks about that."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "practica-6": {
+      "titulo": "Another day: three months later (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your delivery (15 min)"
+    }
+  }
+}

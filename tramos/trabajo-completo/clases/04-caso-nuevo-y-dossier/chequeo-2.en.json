@@ -1,0 +1,28 @@
+{
+  "original": "a0a059cf4987",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. Go back to the signs. It is Thursday night and tomorrow you will have no signal. Noemí has ten minutes. What do you ask for, to know whether the folder is enough?",
+      "opciones": [
+        "That Noemí picks a sentence from the signs and looks alone for where it comes from, what test it had and what is not known",
+        "That Noemí reads the folder from start to finish and tells you whether it is clear or any doubt is left",
+        "That Noemí checks, with the list of the nine parts in hand, that none is missing and that they are in order"
+      ],
+      "explicacion": "It is what Noemí will have to do tomorrow, and you see where the trouble comes. The second is the most natural. Someone who reads straight through usually feels they have understood, and only discovers what is missing when they have to use it. The third finds a sheet that is not there. It does not find a sheet that is there and answers nothing. If there is time left over, do that one too: it is quick."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. In the thread for the English, “What was looked at?” said: “Sonia read it, and she speaks very good English”. The texts to be engraved are the ones in version 2. With which of these lines can the thread be followed?",
+      "opciones": [
+        "“Sonia, who lived abroad for ten years, read it twice. Both times she said it is perfect”",
+        "“Version 2: Sonia translated each text into Spanish without seeing the original. We compared all five: they say the same”",
+        "“Version 2: another agent translated the five texts again, and got almost the same words”"
+      ],
+      "explicacion": "The second says which version, what was done, what it was compared against and what it gave. Another person who reads English can repeat it. The first talks about Sonia and not about the text: how much she knows is a good reason to ask her, and does not say what she looked at. The third compares two translations with each other, and both may have the same mistake. There were more breaks in the thread: the test was for version 1, “Nothing” cannot be what is not known, and who accepted it and what is looked at afterwards were missing."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. An agent put together the programme for a fair from the organiser’s notes. In version 1, two talks were left at 8 in the morning, because the notes said “at 8” and they were at 20:00. In the dossier, someone writes: “Next time I would review it better”. Rewrite it with the three parts: what was decided, what showed it and what would be done.",
+      "respuesta_modelo": "I decided to hand over the notes as they were. Version 1 showed it: two talks were left at 8:00 and were at 20:00. Next time, before asking, I put all the times in the 24-hour format and note between what times the fair is open.",
+      "explicacion": "“Review better” does not say what to look at. Besides, the review worked: it found both. What you would change comes earlier, in what the agent received. Adding a line to the brief is valid too, such as “if a time could be morning or evening, ask”. Make sure another person can carry out your “what I would do” without talking to you."
+    }
+  }
+}

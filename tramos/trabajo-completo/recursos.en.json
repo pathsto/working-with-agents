@@ -1,6 +1,14 @@
 {
-  "original": "db71e39d4b35",
+  "original": "efa5ed5a0a77",
   "recursos": {
+    "uk-atrs": {
+      "titulo": "Algorithmic Transparency Recording Standard - guidance for public sector bodies",
+      "por_que": "It explains how to fill in a public record about a tool that influences decisions: what it is used for, what not, who answers for it and what risks it has. It is for public offices; the idea works for a small dossier."
+    },
+    "wai-presentaciones": {
+      "titulo": "Making Events Accessible",
+      "por_que": "Advice for making a talk or a meeting work for people who cannot see, hear or speak. It is meant for events: for a five-minute presentation, the part about the moment of presenting is enough."
+    },
     "nist-ai-rmf": {
       "titulo": "Artificial Intelligence Risk Management Framework (AI RMF 1.0) (NIST AI 100-1, 2023)",
       "por_que": "NIST’s general framework for AI risks: what residual risk is, why it is put in writing and what to plan for after something is put into use. It is voluntary and written for organisations: take the questions, not the procedures."
