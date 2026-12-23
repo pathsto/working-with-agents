@@ -50,7 +50,7 @@ Lo que se sabe. Los tiempos los calculó el grupo; nadie los midió.
 
 ### Para comparar (A)
 
-**Dato nuevo.** Comprobaste las 30 anotaciones. En el cuaderno 1 no hubo ninguna mal; en el 2, una; en el 3, seis. Antes de seguir leyendo, escribí en qué acertaste y en qué no, y qué cambia en tu ficha, o por qué no cambia nada.
+**Dato nuevo.** Comprobaste las 30 anotaciones. En el cuaderno 1 no hubo ninguna mal; en el 2, una; en el 3, seis. En las siete, el ave no era la del cuaderno. Antes de seguir leyendo, escribí en qué acertaste y en qué no, y qué cambia en tu ficha, o por qué no cambia nada.
 
 **1. Repartir las partes.**
 
@@ -61,7 +61,7 @@ Lo que se sabe. Los tiempos los calculó el grupo; nadie los midió.
 | e | El agente busca y compara. Los correos a los talleres los aprobás vos. El taller lo elige el grupo | Un correo enviado desde la cuenta del grupo no se retira |
 | f | La orden la das vos, o la aprobás antes de que salga | El taller empieza apenas la recibe y no acepta devoluciones |
 
-También vale buscar vos el taller, escribir vos los correos o darle al agente solo los nombres que se van a imprimir, sin el resto de la planilla, aunque una vez filtrados ya casi no queda nada que delegar. No se sostiene que el agente elija las aves «porque están ordenadas»: el orden dice cuáles se anotaron más, no cuáles quiere mostrar el grupo. Tampoco, mandar la orden y revisarla después.
+También vale buscar vos el taller, escribir vos los correos o darle al agente solo los nombres que se van a imprimir, sin el resto de la planilla, aunque una vez filtrados ya casi no queda nada que delegar. Sacar solo los teléfonos y los correos no alcanza: el agente recibiría igual los nombres de quienes dijeron «no». No se sostiene que el agente elija las aves «porque están ordenadas»: el orden dice cuáles se anotaron más, no cuáles quiere mostrar el grupo. Tampoco, mandar la orden y revisarla después.
 
 Antes de aprobar la orden, por ejemplo, alguien compara el archivo, la cantidad y el precio con lo que votó el grupo y con el presupuesto del taller.
 
@@ -88,23 +88,25 @@ Vale otro tope, de cantidad, de tiempo o de gasto. «Hasta encontrar un taller»
 | a | 390 × 1 = 390 min | Con una muestra de 39: 30 + 39 + 15 = 84 min | Conviene delegarla |
 | c | 26 × 14 = 364 min | Con todos: 20 + 26 × 17 + 25 = 487 min | No conviene así: revisar un texto lleva más que escribirlo |
 
-En **a** alcanza una muestra: la planilla solo sirve para ordenar, unos pocos errores casi no mueven el orden y después vota el grupo. Vale otro tamaño de muestra, si tu cuenta lo usa. Conviene que tenga anotaciones de los tres cuadernos. Revisar las 390 llevaría 30 + 390 + 15 = 435 minutos, más que hacerlo a mano.
+En **a** alcanza una muestra: la planilla solo sirve para ordenar, unos pocos errores casi no mueven el orden y después vota el grupo. Vale otro tamaño de muestra, si tu cuenta lo usa. Conviene que tenga anotaciones de los tres cuadernos. Revisar las 390 llevaría 30 + 390 + 15 = 435 minutos, más que hacerlo a mano. También se sostiene pasar desde el principio el cuaderno 3 a mano, porque se mojó, y delegar los otros dos con una muestra: 130 + 30 + 26 + 15 = 201 minutos.
 
 En **c** se revisan todos: cada texto se imprime y puede fallar por su cuenta. Con una muestra la cuenta baja, pero los errores de los textos que no miraste llegan a 650 ejemplares.
 
-Algo que abarataría la revisión de c: que alguien del grupo escriba antes una ficha corta por ave, para comparar cada texto con ella y no con los libros. Hay que sumar lo que lleva escribir las fichas.
+Algo que abarataría la revisión de c: que alguien del grupo escriba antes una ficha corta por ave, para comparar cada texto con ella y no con los libros. Hay que sumar lo que lleva escribir las fichas. También, darle fotos de las páginas de cada ave y pedir cada dato con su página. Hay que sumar lo que lleva fotografiar y volver a medir cuánto lleva comprobar.
 
 **4. Escribir la ficha, predecir y comprobar.** Una fila posible:
 
 | Parte | Columna | Por qué | Cómo se revisa |
 |---|---|---|---|
-| a. Pasar los cuadernos | Delegás y revisás | No decide nada, y la planilla se corrige | Vos, antes de llevarle la lista al grupo: ¿la fecha, el ave y la cantidad son las del cuaderno?, contra la foto de la página, en 39 anotaciones al azar, 13 de cada cuaderno |
+| a. Pasar los cuadernos | Delegás y revisás | No decide nada, y la planilla se corrige | Vos, antes de llevarle la lista al grupo: ¿la fecha, el ave y la cantidad son las del cuaderno?, contra la foto de la página, en 39 anotaciones al azar, 13 de cada cuaderno. Y otra que encuentra lo que falta: ¿hay 130 filas por cuaderno? |
 
 También vale una fila sobre la búsqueda de talleres: «vos, antes de escribirles: ¿el papel y el precio son los que dice la página de cada taller?». No alcanza con «se revisa bien» ni con que el agente confirme su propio trabajo.
 
 *La predicción.* Una razonable: ninguna o una mal en el cuaderno 1, porque antes salieron mal 2 de 50; algo parecido en el 2; y más en el 3, porque la tinta se corrió. Otra predicción vale igual si tiene números y una razón del caso. El resultado que te haría cambiar también es tuyo: por ejemplo, tres o más mal en un cuaderno.
 
-*Con el dato.* Los errores se juntan en el cuaderno 3. Una salida es pasar ese cuaderno a mano y delegar los otros dos: 130 + 30 + 26 de muestra + 15 = 201 minutos, todavía menos que 390. Otra es comprobar entero lo que salió del cuaderno 3: lleva lo mismo o algo más, porque hay más que corregir. Si ya habías decidido pasar ese cuaderno a mano, no cambia nada. Seguir igual con los tres no se sostiene: el cuaderno 3 es un tercio de las anotaciones, y con tantas mal el orden que va a mirar el grupo puede cambiar.
+*Con el dato.* Los errores se juntan en el cuaderno 3. Una salida es pasar ese cuaderno a mano y delegar los otros dos: 130 + 30 + 26 de muestra + 15 = 201 minutos, todavía menos que 390. Otra es comprobar entero lo que salió del cuaderno 3: lleva lo mismo o algo más, porque hay más que corregir. Si ya habías decidido pasar ese cuaderno a mano, no cambia nada. También se sostiene comprobar más anotaciones del cuaderno 3 antes de decidir, porque 10 son pocas.
+
+Si tu límite era más alto y no se alcanzó, puede no cambiar nada: decí por qué ese orden te alcanza igual para votar. Lo que no se sostiene es seguir igual sin mirar que seis de las siete están en el mismo cuaderno: es un tercio de las anotaciones, y un ave mal copiada sí puede mover el orden.
 
 *Lo que el dato no demuestra.* No dice por qué falló el cuaderno 3: puede ser la tinta corrida, la letra u otra cosa. Tampoco dice que seis de cada diez estén mal en todo el cuaderno: son solo 10 anotaciones. Y ninguna mal en 10 no prueba que el cuaderno 1 no tenga errores.
 
@@ -134,7 +136,7 @@ Lo que se sabe. Los tiempos los calculó el grupo; nadie los midió.
 | Parte a, a mano | 1 minuto por anotación, con la relectura incluida |
 | Parte a, con el agente | Fotografiar las páginas y pedirla, 30 minutos en total. Comprobar una anotación contra la foto de su página, 1 minuto. Corregir lo que se encuentre, unos 15 minutos en total |
 | Textos | El grupo ya escribió y aprobó una ficha por ave, con cinco renglones: tamaño, colores, dónde se la ve, qué come y en qué meses está. Nadie comprobó si las 26 están completas. Cada texto se imprime tal como queda |
-| Parte c, a mano | 14 minutos por texto |
+| Parte c, a mano | 14 minutos por texto, con la ficha a la vista |
 | Parte c, con el agente | Pedirlos con las fichas, 20 minutos en total. Comprobar un texto contra su ficha, 3 minutos. Corregir, unos 25 minutos en total |
 | Observadores | 34. Una planilla tiene su nombre, su teléfono, su correo y la fecha de cada salida que hicieron |
 | Fotos que faltan | Nadie sabe quién las tiene. El grupo no puede pagar por ellas. Hace falta el permiso escrito de quien sacó cada una. El grupo elige las que van |
@@ -153,14 +155,14 @@ Lo que se sabe. Los tiempos los calculó el grupo; nadie los midió.
 
 | Parte | Una respuesta que se sostiene | Por qué |
 |---|---|---|
-| b | La decide el grupo. El agente puede señalar qué anotaciones nombran un nido | Qué se muestra y qué no es del grupo, que se hace cargo de lo que publica |
+| b | La decide el grupo. Quien pasa los cuadernos a mano marca las anotaciones que nombran un nido. Si las señala el agente, una persona lee también las que no señaló | Qué se muestra y qué no es del grupo, que se hace cargo de lo que publica |
 | d | La hacés vos en la planilla: contás las salidas de cada fila y filtrás las que llegan a 8 | La planilla tiene nombres, teléfonos, correos y fechas de 34 personas, y nada dice que hayan aceptado que se le pasen a un agente |
 | e | El agente busca. Los correos para pedir permiso los aprobás vos. Las fotos las elige el grupo | Un correo enviado desde la cuenta del grupo no se retira |
 | f | Publicás vos, o lo aprobás antes. Va después de b y de revisar la planilla | Las copias no se pueden retirar |
 
 También vale pedir vos los permisos, o darle al agente las fechas con un número en lugar de cada persona, aunque contar en la planilla lleva menos. No se sostiene publicar y corregir después: lo corregido no llega a las copias. Tampoco, que el agente saque los nidos «peligrosos» por su cuenta.
 
-Antes de aprobar la publicación, por ejemplo, alguien comprueba que ninguno de los nidos que el grupo sacó esté en la planilla, contra la lista que aprobó el grupo.
+Antes de aprobar la publicación, por ejemplo, alguien lee la planilla que va a salir y comprueba dos cosas: que no esté ninguno de los nidos que el grupo sacó, contra la lista que aprobó, y que no quede ningún nido que el grupo no haya visto. Comparar solo con la lista no encuentra el que nadie señaló.
 
 **2. Elegir la forma.**
 
@@ -203,6 +205,8 @@ También vale una fila sobre la búsqueda de fotos: «vos, antes de escribirle a
 
 *La predicción.* Una razonable: unos 4 minutos cada uno, porque comprobar lleva 3 y corregir los 26, unos 25; y alguno más largo, si su ficha está incompleta. Otra predicción vale igual si tiene números y una razón del caso. El resultado que te haría cambiar también es tuyo. Una guía: a mano son 364 minutos; si se restan los 20 de pedir y se reparten los 344 entre 26, da unos 13 minutos por texto. Si comprobar y corregir lleva más que eso en promedio, delegar ya no ahorra.
 
-*Con el dato.* Los cuatro suman 32 minutos: 8 en promedio. Si los 26 llevaran eso, serían 20 + 26 × 8 = 228 minutos, menos que 364. Delegar c se sostiene, pero cambia la fila: antes de pedir los textos, se buscan los renglones en blanco y los completa el grupo. También se sostiene escribir a mano los de las fichas incompletas, o no tocar las fichas y mantener la decisión, porque la pregunta de la revisión ya encuentra lo que el texto agrega. Lo que no se sostiene es dar por buenos los datos agregados «porque suenan bien»: no están en la ficha, así que alguien los tiene que buscar.
+*Con el dato.* Los cuatro suman 32 minutos: 8 en promedio. Si los 26 llevaran eso, serían 20 + 26 × 8 = 228 minutos, menos que 364. Delegar c se sostiene, pero cambia la fila: antes de pedir los textos, se buscan los renglones en blanco y los completa el grupo. También se sostiene escribir a mano los de las fichas incompletas, o no tocar las fichas y mantener la decisión, porque la pregunta de la revisión ya encuentra lo que el texto agrega. O probar con más textos antes de decidir, porque 4 son pocos.
+
+Si tu límite era más bajo y se pasó, puede que vuelvas a mano: decí por qué, aunque en promedio delegar siga llevando menos. Lo que no se sostiene es mirar solo el promedio, sin ver qué pasó con el cuarto, ni dar por buenos los datos agregados «porque suenan bien»: no están en la ficha, así que alguien los tiene que buscar.
 
 *Lo que el dato no demuestra.* No dice cuántas de las 26 fichas tienen renglones en blanco, ni que el agente vaya a agregar datos cada vez que falten: se vio una sola vez. Tampoco dice que lo agregado sea falso, solo que la ficha no lo respalda.

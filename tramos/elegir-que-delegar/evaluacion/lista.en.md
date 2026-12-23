@@ -1,5 +1,5 @@
 ---
-original: 79dc0fce00f4
+original: a9ee61f8949c
 ---
 # Checklist for Choosing what to delegate
 
@@ -29,7 +29,7 @@ Achieved:
 
 Outstanding:
 
-- [ ] I said what that person would check before approving the action in e or f, and against what.
+- [ ] I said what that person would check in the email in e or in the action in f before approving them, and against what, on top of the row question 4 asks for.
 
 ## 2. Choose the form · essential
 
@@ -60,7 +60,7 @@ Achieved:
 
 - [ ] I wrote the row of a delegated part with who reviews, what yes-or-no question they ask, against what (something the agent did not make) and before what.
 - [ ] I wrote, before reading the new data, a prediction with numbers and a reason taken from the case, and what result would make me change the decision.
-- [ ] With the new data, and before reading on, I said what I got right and what I did not, and what changes in the sheet or why nothing changes.
+- [ ] With everything the new data says, not just the total or the average, and before reading on, I said what I got right and what I did not, and what changes in the sheet or why nothing changes.
 
 Outstanding:
 

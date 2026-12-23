@@ -26,7 +26,7 @@ Logrado:
 
 Destacado:
 
-- [ ] Dije qué comprobaría esa persona antes de aprobar la acción de e o de f, y contra qué.
+- [ ] Dije qué comprobaría esa persona en el correo de e o en la acción de f antes de aprobarlos, y contra qué, además de la fila que pide la pregunta 4.
 
 ## 2. Elegir la forma · esencial
 
@@ -57,7 +57,7 @@ Logrado:
 
 - [ ] Escribí la fila de una parte delegada con quién revisa, qué pregunta de sí o no hace, contra qué (algo que no hizo el agente) y antes de qué.
 - [ ] Escribí, antes de leer el dato nuevo, una predicción con números y una razón tomada del caso, y qué resultado me haría cambiar la decisión.
-- [ ] Con el dato nuevo, y antes de seguir leyendo, dije en qué acerté y en qué no, y qué cambia en la ficha o por qué no cambia nada.
+- [ ] Con todo lo que dice el dato nuevo, no solo el total o el promedio, y antes de seguir leyendo, dije en qué acerté y en qué no, y qué cambia en la ficha o por qué no cambia nada.
 
 Destacado:
 

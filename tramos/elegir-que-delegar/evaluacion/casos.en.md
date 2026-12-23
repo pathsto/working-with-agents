@@ -1,5 +1,5 @@
 ---
-original: d45fb0b9a6d7
+original: 2cc278ea1354
 ---
 # Cases to check yourself in Choosing what to delegate
 
@@ -53,7 +53,7 @@ What is known. The group estimated the times; nobody measured them.
 
 ### To compare (A)
 
-**New data.** You checked the 30 entries. In notebook 1 none was wrong; in 2, one; in 3, six. Before reading on, write down what you got right and what you did not, and what changes in your sheet, or why nothing changes.
+**New data.** You checked the 30 entries. In notebook 1 none was wrong; in 2, one; in 3, six. In all seven, the bird was not the one in the notebook. Before reading on, write down what you got right and what you did not, and what changes in your sheet, or why nothing changes.
 
 **1. Split up the parts.**
 
@@ -64,7 +64,7 @@ What is known. The group estimated the times; nobody measured them.
 | e | The agent searches and compares. You approve the emails to the printers. The group chooses the printer | An email sent from the group’s account cannot be recalled |
 | f | You give the order, or you approve it before it goes out | The printer starts as soon as it gets it and does not accept returns |
 
-It is also fine to look for the printer yourself, to write the emails yourself or to give the agent only the names that will be printed, without the rest of the spreadsheet, although once they are filtered there is hardly anything left to delegate. It does not hold up for the agent to choose the birds “because they are in order”: the order says which were noted most, not which the group wants to show. Nor does sending the order and reviewing it afterwards.
+It is also fine to look for the printer yourself, to write the emails yourself or to give the agent only the names that will be printed, without the rest of the spreadsheet, although once they are filtered there is hardly anything left to delegate. Taking out only the phone numbers and email addresses is not enough: the agent would still get the names of those who said “no”. It does not hold up for the agent to choose the birds “because they are in order”: the order says which were noted most, not which the group wants to show. Nor does sending the order and reviewing it afterwards.
 
 Before approving the order, for example, someone compares the file, the quantity and the price with what the group voted for and with the printer’s quote.
 
@@ -91,23 +91,25 @@ Another cap is fine, whether of quantity, time or spending. “Until you find a 
 | a | 390 × 1 = 390 min | With a sample of 39: 30 + 39 + 15 = 84 min | Worth delegating |
 | c | 26 × 14 = 364 min | With all of them: 20 + 26 × 17 + 25 = 487 min | Not worth it this way: reviewing a text takes longer than writing it |
 
-In **a** a sample is enough: the spreadsheet is only used for ordering, a few mistakes hardly move the order and then the group votes. Another sample size is fine, if your sum uses it. It is best for it to include entries from all three notebooks. Reviewing all 390 would take 30 + 390 + 15 = 435 minutes, more than doing it by hand.
+In **a** a sample is enough: the spreadsheet is only used for ordering, a few mistakes hardly move the order and then the group votes. Another sample size is fine, if your sum uses it. It is best for it to include entries from all three notebooks. Reviewing all 390 would take 30 + 390 + 15 = 435 minutes, more than doing it by hand. It also holds up to copy notebook 3 by hand from the start, because it got wet, and delegate the other two with a sample: 130 + 30 + 26 + 15 = 201 minutes.
 
 In **c** all of them are reviewed: each text is printed and can go wrong on its own. With a sample the sum goes down, but the mistakes in the texts you did not look at reach 650 copies.
 
-Something that would make reviewing c cheaper: having someone in the group first write a short fact sheet per bird, to compare each text with that and not with the books. The time it takes to write the fact sheets has to be added.
+Something that would make reviewing c cheaper: having someone in the group first write a short fact sheet per bird, to compare each text with that and not with the books. The time it takes to write the fact sheets has to be added. Also, giving it photos of the pages about each bird and asking for each fact with its page. You have to add the time it takes to photograph them and measure again how long checking takes.
 
 **4. Write the sheet, predict and check.** A possible row:
 
 | Part | Column | Why | How it is reviewed |
 |---|---|---|---|
-| a. Copying the notebooks | Delegate and review | It decides nothing, and the spreadsheet can be corrected | You, before taking the list to the group: are the date, the bird and the number the ones in the notebook?, against the photo of the page, in 39 entries at random, 13 from each notebook |
+| a. Copying the notebooks | Delegate and review | It decides nothing, and the spreadsheet can be corrected | You, before taking the list to the group: are the date, the bird and the number the ones in the notebook?, against the photo of the page, in 39 entries at random, 13 from each notebook. And another that finds what is missing: are there 130 rows per notebook? |
 
-A row about the search for printers is also fine: “you, before writing to them: are the paper and the price the ones given on each printer’s page?”. “It gets a good review” is not enough, and neither is the agent confirming its own work.
+A row about the search for printers is also fine: “you, before writing to them: are the paper and the price the ones given on each printer’s page?”. “It is reviewed properly” is not enough, and neither is the agent confirming its own work.
 
 *The prediction.* A reasonable one: none or one wrong in notebook 1, because 2 out of 50 came out wrong before; something similar in 2; and more in 3, because the ink ran. Another prediction is just as good if it has numbers and a reason from the case. The result that would make you change is also up to you: for example, three or more wrong in one notebook.
 
-*With the data.* The mistakes gather in notebook 3. One way out is to copy that notebook by hand and delegate the other two: 130 + 30 + 26 for the sample + 15 = 201 minutes, still less than 390. Another is to check everything that came out of notebook 3: it takes the same or a bit more, because there is more to correct. If you had already decided to copy that notebook by hand, nothing changes. Carrying on as before with all three does not hold up: notebook 3 is a third of the entries, and with so many wrong the order the group is going to look at may change.
+*With the data.* The mistakes gather in notebook 3. One way out is to copy that notebook by hand and delegate the other two: 130 + 30 + 26 for the sample + 15 = 201 minutes, still less than 390. Another is to check everything that came out of notebook 3: it takes the same or a bit more, because there is more to correct. If you had already decided to copy that notebook by hand, nothing changes. It also holds up to check more entries from notebook 3 before deciding, because 10 is not many.
+
+If your limit was higher and was not reached, it may be that nothing changes: say why that order is still good enough for the vote. What does not hold up is carrying on as before without noticing that six of the seven are in the same notebook: it is a third of the entries, and a bird copied wrong can move the order.
 
 *What the data does not prove.* It does not say why notebook 3 went wrong: it could be the ink that ran, the handwriting or something else. Nor does it say that six out of every ten are wrong in the whole notebook: it is only 10 entries. And none wrong out of 10 does not prove that notebook 1 has no mistakes.
 
@@ -137,7 +139,7 @@ What is known. The group estimated the times; nobody measured them.
 | Part a, by hand | 1 minute per entry, rereading included |
 | Part a, with the agent | Photographing the pages and asking for it, 30 minutes in total. Checking an entry against the photo of its page, 1 minute. Correcting what turns up, about 15 minutes in total |
 | Texts | The group has already written and approved a fact sheet per bird, with five lines: size, colours, where it is seen, what it eats and in which months it is there. Nobody checked whether all 26 are complete. Each text is printed just as it is left |
-| Part c, by hand | 14 minutes per text |
+| Part c, by hand | 14 minutes per text, with the fact sheet in front of you |
 | Part c, with the agent | Asking for them with the fact sheets, 20 minutes in total. Checking a text against its fact sheet, 3 minutes. Correcting, about 25 minutes in total |
 | Observers | 34. A spreadsheet has their name, phone number, email address and the date of each outing they went on |
 | Missing photos | Nobody knows who has them. The group cannot pay for them. Written permission is needed from whoever took each one. The group chooses the ones that go in |
@@ -156,14 +158,14 @@ What is known. The group estimated the times; nobody measured them.
 
 | Part | An answer that holds up | Why |
 |---|---|---|
-| b | The group decides. The agent can point out which entries mention a nest | What is shown and what is not is up to the group, which is responsible for what it publishes |
+| b | The group decides. Whoever copies the notebooks by hand marks the entries that mention a nest. If the agent points them out, a person also reads the ones it did not point out | What is shown and what is not is up to the group, which is responsible for what it publishes |
 | d | You do it in the spreadsheet: you count the outings in each row and filter the ones that reach 8 | The spreadsheet has the names, phone numbers, email addresses and dates of 34 people, and nothing says they have agreed to have them passed to an agent |
 | e | The agent searches. You approve the emails asking for permission. The group chooses the photos | An email sent from the group’s account cannot be recalled |
 | f | You publish, or you approve it beforehand. It comes after b and after reviewing the spreadsheet | The copies cannot be withdrawn |
 
 It is also fine to ask for the permissions yourself, or to give the agent the dates with a number in place of each person, although counting in the spreadsheet takes less time. Publishing and correcting afterwards does not hold up: the correction does not reach the copies. Nor does having the agent take out the “dangerous” nests on its own.
 
-Before approving publication, for example, someone checks that none of the nests the group took out is in the spreadsheet, against the list the group approved.
+Before approving publication, for example, someone reads the spreadsheet that is going out and checks two things: that none of the nests the group took out is there, against the list it approved, and that no nest is left that the group has not seen. Comparing only with the list does not find one that nobody pointed out.
 
 **2. Choose the form.**
 
@@ -206,6 +208,8 @@ A row about the search for photos is also fine: “you, before writing to anyone
 
 *The prediction.* A reasonable one: about 4 minutes each, because checking takes 3 and correcting all 26, about 25; and perhaps one that takes longer, if its fact sheet is incomplete. Another prediction is just as good if it has numbers and a reason from the case. The result that would make you change is also up to you. A guide: by hand it is 364 minutes; if you take off the 20 for asking and share the remaining 344 among 26, you get about 13 minutes per text. If checking and correcting takes longer than that on average, delegating no longer saves time.
 
-*With the data.* The four add up to 32 minutes: 8 on average. If all 26 took that long, it would be 20 + 26 × 8 = 228 minutes, less than 364. Delegating c holds up, but the row changes: before asking for the texts, someone looks for the blank lines and the group fills them in. It also holds up to write by hand the ones with incomplete fact sheets, or to leave the fact sheets alone and keep the decision, because the review question already finds what the text adds. What does not hold up is accepting the added facts “because they sound right”: they are not in the fact sheet, so someone has to look them up.
+*With the data.* The four add up to 32 minutes: 8 on average. If all 26 took that long, it would be 20 + 26 × 8 = 228 minutes, less than 364. Delegating c holds up, but the row changes: before asking for the texts, someone looks for the blank lines and the group fills them in. It also holds up to write by hand the ones with incomplete fact sheets, or to leave the fact sheets alone and keep the decision, because the review question already finds what the text adds. Or to test more texts before deciding, because 4 is not many.
+
+If your limit was lower and was exceeded, you may go back to doing it by hand: say why, even though on average delegating still takes less time. What does not hold up is looking only at the average, without seeing what happened with the fourth, or accepting the added facts “because they sound right”: they are not in the fact sheet, so someone has to look them up.
 
 *What the data does not prove.* It does not say how many of the 26 fact sheets have blank lines, nor that the agent will add facts every time some are missing: it was seen only once. Nor does it say that what was added is false, only that the fact sheet does not back it up.
