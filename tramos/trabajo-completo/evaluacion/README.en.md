@@ -1,5 +1,5 @@
 ---
-original: d0791e82cfb2
+original: 74e1277534f8
 ---
 # Assessment for “Complete work and delivery”
 
@@ -28,7 +28,7 @@ Allow up to an hour per case, comparing included. It is an estimate we have not 
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. That case has no “To compare” section: check each box against the facts of the case and, if you can, ask someone else to mark it with you.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. For that case, whether someone else changed it or it is a task of your own, “To compare” does not apply: compare each box with the facts of the case and, if you can, ask someone else to tick it with you.
 
 In this stage, the facts that decide are what day each piece of work is needed, which paper counts as the source and who answers for it if something goes wrong. If you use a task of your own, pick one with three possible pieces of work, a short source you can have in front of you and someone who is going to use the result without you. The small test can be that person using it once while you watch, without helping them. In the checklist, read “Ovidio’s test” as a weak test that someone would take as good enough, and “the sheet” as your work.
 
