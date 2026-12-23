@@ -1,5 +1,5 @@
 {
-  "original": "d38813ee1566",
+  "original": "f3b57c739141",
   "titulo": "Coordinating without losing control",
   "saber_antes": [
     "Build a test table with expected and observed results, as in the Measuring and improving stage."
@@ -14,7 +14,7 @@
     "comprobar": "Use the test table from the previous stage for both versions and write down the time each takes. If the two-role process improves no test, costs more and one alone fits within your limits, or if the final decision ended up with one of the roles, the split is not justified."
   },
   "objetivo": "Split a piece of work between roles, a coordinator with specialists or one that does and another that reviews, without losing who decides, and know when splitting is not worth it.",
-  "proyecto": "A fictional process with two roles and a final human decision, compared with a single run of the same task. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself, with a prompt for your agent or with a short checklist: the link is on the assessment page. Nobody else needs to approve it.",
+  "proyecto": "A fictional process with two roles and a final human decision, compared with a single run of the same task. You do it by one of two equivalent routes: without an agent, with the stage’s prepared cases and simulation, or with an agent of your own. Neither requires paying or creating accounts. You validate it yourself with what is just below: a short checklist, to validate it without an agent, or a prompt for your agent. Nobody else needs to approve it.",
   "evaluacion_sin_ia": "Without help: solve a new case on the stage’s topic, justify each decision and check it against the rubric. On another day, a variant of the same case that changes how the parts relate. You mark it yourself. It is for checking what you learned; it is not a qualification.",
   "clases": {
     "1": {
