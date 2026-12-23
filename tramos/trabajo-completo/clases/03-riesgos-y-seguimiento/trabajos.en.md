@@ -1,5 +1,5 @@
 ---
-original: efe237aafe95
+original: 12964157a455
 ---
 # The three pieces of work, already done
 
@@ -25,7 +25,7 @@ On Friday the 20th Olga decides whether she wants to work with drafts. If she sa
 | 4 | A locker without a booking | For a person | “I’ll check and get back to you.” |
 | 5 | The printer | For a person | “I’ll check and get back to you.” |
 | 6 | Holding the place until 11 | Booking and payments | “Hi! From Monday to Friday we hold it until 10:00. If you get here at 11, someone else can use it for the day. (5)” |
-| 7 | The wifi and a video call | Using the room | “Hi! Yes, the wifi is free to use. The password is on the board at the entrance (9). Video calls are made in the courtyard (8).” |
+| 7 | The wifi and a video call | Using the room | “Hi! Yes, the wifi is free to use. The password is on the board at the entrance. Video calls are made in the courtyard. (9 and 8)” |
 | 8 | A refund halfway through the month | For a person | “I’ll check and get back to you.” |
 | 9 | Coming at the age of 15 | Hours and age | “Hi! The room is for people aged 16 or over. Your friend can come, and you can’t yet. (2)” |
 | 10 | The booking on Saturdays | Booking and payments | “Hi! No, there are no bookings on Saturdays: places are in order of arrival. (10)” |
@@ -67,10 +67,11 @@ The committee uses it, and tomorrow it chooses who to buy 24 chairs from.
 | Guarantee | 12 months. It covers the frame and not the seat | 24 months for the frame and 6 for the upholstery | Does not say |
 | Payment | Half when ordering and half on receipt | Everything when ordering. If cancelled after payment, 80% is returned | On receipt, by bank transfer only |
 | Valid until | 20 March | 31 March | 17 March |
-| **Total, from the spreadsheet** | **1,022,000 pesos** | **900,000 pesos, for 20 chairs** | **1,045,440 pesos** |
 
 > Note: company B quotes 20 chairs and not 24.
 >
 > Note: company C’s quote is valid until 17 March, before Thursday the 19th.
 
-**Record.** *Tuesday the 10th:* version 1. C’s guarantee and delivery time failed, and the spreadsheet was missing its VAT. *Thursday the 12th:* I corrected the three things by hand and took the whole table through all the tests: each box against its quote, each quote against the table and the three sums again. **What was not checked:** whether it is useful for choosing and whether it can be understood without opening the quotes, because nobody on the committee has read it. I did not speak to any company. I did not ask whether there are stairs up to the room.
+**The spreadsheet, separately.** It is not part of the table: the agent did not make it, and it was tested on its own. A, 1,022,000 pesos. B, 900,000 pesos, for 20 chairs. C, 1,045,440 pesos.
+
+**Record.** *Tuesday the 10th:* version 1. C’s guarantee and delivery time failed, and the spreadsheet was missing its VAT. *Thursday the 12th:* I corrected the three things by hand and took the whole table through all the tests: each box against its quote, and each quote against the table. I did the three sums in the spreadsheet again. Everything gave what was expected. **What was not checked:** whether it is useful for choosing and whether it can be understood without opening the quotes, because nobody on the committee has read it. I did not speak to any company. I did not ask whether there are stairs up to the room.

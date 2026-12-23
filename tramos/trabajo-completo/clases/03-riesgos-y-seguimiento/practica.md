@@ -28,7 +28,7 @@ Para cada una, escribí si queda o no, qué le falta y cómo la escribirías. Si
 
 1. **Hacé dos listas.** En una, lo que el trabajo promete, renglón por renglón. En la otra, lo que se comprobó, contra qué y qué día. Lo que la nota de la versión 1 daba por no comprobado sigue ahí, salvo que ya lo hayas mirado.
 2. **Cruzalas.** Marcá lo que se promete y no tiene comprobación. Marcá también lo que se comprobó en unas condiciones y se va a usar en otras: otra gente, otros textos, otro día.
-3. **Sacá lo que se puede comprobar ya.** Si lleva un rato, comprobalo hoy. En los casos preparados no podés llamar a nadie: anotá a quién le preguntarías y qué, y poné «se comprueba antes de entregar».
+3. **Sacá lo que se puede comprobar ya.** Si lleva un rato, comprobalo hoy. En los casos preparados no podés llamar a nadie: anotá a quién le preguntarías y qué, y poné «se comprueba antes de entregar». El rato de comprobar no está contado en estos 35 minutos.
 4. **Escribí una fila por cada riesgo que quede,** con las cuatro columnas. Entre dos y cinco filas alcanzan. Si tenés más, quedate con las que podrían cambiar lo que hace quien recibe el trabajo.
 
 | Qué no se comprobó | A quién afecta, y cómo | Qué tan grave | Quién lo acepta |
@@ -36,7 +36,7 @@ Para cada una, escribí si queda o no, qué le falta y cómo la escribirías. Si
 | | | | |
 
 5. **Para la última columna,** pasá a cada candidato por las tres condiciones: lo conoce, puede decir que no, responde si pasa. Si no hay nadie que pueda aceptarlo, esa parte no se hace: escribilo.
-6. **Escribí el pedido** para la fila más grave: qué queda, qué proponés y qué otras respuestas valen. Si tu trabajo es propio, llevaselo a esa persona. Si todavía no contestó, la fila dice «sin aceptar».
+6. **Escribí el pedido** para la fila más grave: qué queda, qué proponés y qué otras respuestas valen. Si tu trabajo es propio, llevaselo a esa persona: hablar con ella tampoco está contado en los 35 minutos. Si todavía no contestó, la fila dice «sin aceptar».
 
 **Si no encontrás ninguno,** volvé al punto 2. Buscá qué pasa si la fuente cambia mañana, y quién lo va a usar que no participó.
 

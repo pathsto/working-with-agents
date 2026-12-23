@@ -1,5 +1,5 @@
 ---
-original: e086029e6425
+original: c83a033de739
 ---
 # Your table of risks
 
@@ -31,7 +31,7 @@ For each one, write whether it stays or not, what is missing and how you would w
 
 1. **Make two lists.** In one, what the work promises, line by line. In the other, what was checked, against what and on what day. Whatever the note on version 1 gave as not checked is still there, unless you have already looked at it.
 2. **Cross them.** Mark what is promised and has no check. Also mark what was checked in some conditions and is going to be used in others: other people, other texts, another day.
-3. **Take out what can be checked now.** If it takes a short while, check it today. In the prepared cases you cannot call anyone: note who you would ask and what, and put “checked before delivering”.
+3. **Take out what can be checked now.** If it takes a short while, check it today. In the prepared cases you cannot call anyone: note who you would ask and what, and put “checked before delivering”. The time for checking is not counted in these 35 minutes.
 4. **Write a row for each risk that is left,** with the four columns. Between two and five rows is enough. If you have more, keep the ones that could change what the person receiving the work does.
 
 | What was not checked | Who it affects, and how | How serious | Who accepts it |
@@ -39,7 +39,7 @@ For each one, write whether it stays or not, what is missing and how you would w
 | | | | |
 
 5. **For the last column,** take each candidate through the three conditions: they know about it, they can say no, they answer for it if it happens. If there is nobody who can accept it, that part is not done: write it down.
-6. **Write the request** for the most serious row: what is left, what you suggest and which other answers are valid. If the work is your own, take it to that person. If they have not answered yet, the row says “not accepted”.
+6. **Write the request** for the most serious row: what is left, what you suggest and which other answers are valid. If the work is your own, take it to that person: talking to them is not counted in the 35 minutes either. If they have not answered yet, the row says “not accepted”.
 
 **If you do not find any,** go back to point 2. Look for what happens if the source changes tomorrow, and who is going to use it that did not take part.
 

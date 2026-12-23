@@ -22,7 +22,7 @@ Olga decide el viernes 20 si quiere trabajar con borradores. Si dice que sí, em
 | 4 | Un casillero sin reserva | Para una persona | «Lo consulto y te contesto.» |
 | 5 | La impresora | Para una persona | «Lo consulto y te contesto.» |
 | 6 | Guardar el lugar hasta las 11 | Reserva y pagos | «¡Hola! De lunes a viernes lo guardamos hasta las 10. Si llegás a las 11, ese día lo puede usar otra persona. (5)» |
-| 7 | El wifi y una videollamada | Uso de la sala | «¡Hola! Sí, el wifi es libre. La clave está en el pizarrón de la entrada (9). Las videollamadas se hacen en el patio (8).» |
+| 7 | El wifi y una videollamada | Uso de la sala | «¡Hola! Sí, el wifi es libre. La clave está en el pizarrón de la entrada. Las videollamadas se hacen en el patio. (9 y 8)» |
 | 8 | Una devolución a mitad de mes | Para una persona | «Lo consulto y te contesto.» |
 | 9 | Venir con 15 años | Horarios y edad | «¡Hola! La sala es desde los 16 años. Tu amiga puede venir, y vos todavía no. (2)» |
 | 10 | La reserva los sábados | Reserva y pagos | «¡Hola! No, los sábados no hay reservas: los lugares son por orden de llegada. (10)» |
@@ -64,10 +64,11 @@ La usa la comisión, que mañana elige a quién comprarle 24 sillas.
 | Garantía | 12 meses. Cubre la estructura y no el asiento | 24 meses la estructura y 6 el tapizado | No dice |
 | Pago | Mitad al encargar y mitad al recibir | Todo al encargar. Si se cancela después de pagar, devuelven el 80 % | Al recibir, solo por transferencia |
 | Vale hasta | 20 de marzo | 31 de marzo | 17 de marzo |
-| **Total, de la planilla** | **1.022.000 pesos** | **900.000 pesos, por 20 sillas** | **1.045.440 pesos** |
 
 > Ojo: la empresa B cotiza 20 sillas y no 24.
 >
 > Ojo: el presupuesto de la empresa C vale hasta el 17 de marzo, antes del jueves 19.
 
-**Registro.** *Martes 10:* versión 1. Fallaron la garantía y la entrega de C, y a la planilla le faltaba su IVA. *Jueves 12:* corregí las tres cosas a mano y pasé la tabla entera por todas las pruebas: cada casillero contra su presupuesto, cada presupuesto contra la tabla y las tres cuentas de nuevo. **Lo que no se comprobó:** si sirve para elegir y si se entiende sin abrir los presupuestos, porque nadie de la comisión la leyó. No hablé con ninguna empresa. No pregunté si a la sala se sube por escalera.
+**La planilla, aparte.** No es parte de la tabla: no la hizo el agente, y se probó por separado. A, 1.022.000 pesos. B, 900.000 pesos, por 20 sillas. C, 1.045.440 pesos.
+
+**Registro.** *Martes 10:* versión 1. Fallaron la garantía y la entrega de C, y a la planilla le faltaba su IVA. *Jueves 12:* corregí las tres cosas a mano y pasé la tabla entera por todas las pruebas: cada casillero contra su presupuesto, y cada presupuesto contra la tabla. Rehíce las tres cuentas de la planilla. Todo dio lo esperado. **Lo que no se comprobó:** si sirve para elegir y si se entiende sin abrir los presupuestos, porque nadie de la comisión la leyó. No hablé con ninguna empresa. No pregunté si a la sala se sube por escalera.

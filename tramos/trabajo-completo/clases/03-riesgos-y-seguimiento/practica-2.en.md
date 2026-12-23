@@ -1,5 +1,5 @@
 ---
-original: f0dacdad714a
+original: 1866400d6966
 ---
 # Your follow-up plan
 
@@ -23,7 +23,7 @@ In the next step you are going to get news of what happened after delivering. Th
 
 4. **For each “what is done”,** say whether it is going back or stopping its use. If it is going back, note where the previous version is saved and why it would still be valid. If it is stopping its use, note what is used in the meantime.
 5. **Think about what has already gone out.** Are there copies, answers or decisions that a change does not reach? Write how you would tell people.
-6. **Ask each person you named.** If they do not know it is their job, it has no owner. In the prepared cases, put “suggested to…”.
+6. **Ask each person you named.** If they do not know it is their job, it has no owner. In the prepared cases, put “suggested to…”. If you work alone on something of your own and have no backup, do not make one up: put your name and what happens if you cannot look one week. For example, the work is not used until you are back.
 
 Then read each row as if you were that person, on a Monday at 9. What do you open? What do you look for? When do you act? If you have to ask something, it still has to be written.
 

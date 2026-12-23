@@ -1,5 +1,5 @@
 ---
-original: 2d44920b8bdc
+original: 0df34434522c
 ---
 # What was left unchecked
 
@@ -61,8 +61,8 @@ The second one does:
 
 | What was not checked | Who it affects, and how | How serious | Who accepts it |
 | --- | --- | --- | --- |
-| The income limit. The grant rules refer to a by-law I did not find. I asked on 1 April and they answer in about ten days | Anyone close to the limit: they may not apply although they are entitled to, or gather the papers for nothing | The first is serious. Whoever does not apply loses this year’s grant, and does not find out | Celia. She has not seen it yet |
+| The income limit. The grant rules refer to a by-law I did not find. I asked on 1 April and they answer in about ten days | Anyone close to the limit: they may not apply although they are entitled to, or gather the papers for nothing | The first is serious. Whoever does not apply loses this year’s grant, and does not find out. I do not know how many people it may happen to | Celia. She has not seen it yet |
 
 Compare it with “some minor mistake”. Now Celia can do something: put on the sheet “confirm the limit at the grants office”, or wait the ten days.
 
-Look at the third column too. **Serious is not the same as likely.** Perhaps it happens to a single person. You do not know how many, and that is why you do not write it.
+Look at the third column too. **Serious is not the same as likely.** Perhaps it happens to a single person. Do not make up a number: write “I do not know how many people it may happen to”. That is useful to Celia too.

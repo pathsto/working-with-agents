@@ -7,17 +7,17 @@ Queda **una** como está: la **d**.
 | Frase | ¿Queda? | Por qué | Cómo la escribiría |
 | --- | --- | --- | --- |
 | **a** | No | Tranquiliza y no dice nada. Además esconde lo que Nahuel sabe: comparó 7 de 8 | «Comparé 7 de las 8 pastas con la hoja del fabricante. Falta la negra» |
-| **b** | No | Está bien contada, y la acepta quien no puede. Las piezas son de los estudiantes y el horno es de Graciela | «…Propongo sacar la pasta negra de la tabla hasta que conteste el fabricante. Decide Graciela» |
-| **c** | No | No dice quién, qué mira ni cuándo. «Entre todos» es nadie | «El primer lunes de cada mes, Nahuel compara la fecha de cada hoja del fabricante con la de la tabla. Si una cambió, tacha esa pasta y la corrige. Si se deforma una pieza, quien la sacó lo anota al lado del horno, y esa pasta no se usa hasta que Graciela diga». El día y el lugar son una propuesta |
+| **b** | No | Dice a quién le pasa, y calla lo principal: el número es de otra pasta. Además la acepta quien no puede. Las piezas son de los estudiantes y el horno es de Graciela | «La hoja de la pasta negra no dice la temperatura máxima, y en la tabla puse la de la roja. Si está mal, se arruinan las piezas de quien la use y se puede dañar un estante. Propongo sacarla hasta que conteste el fabricante. Decide Graciela» |
+| **c** | No | No dice quién, qué mira ni cuándo. «Entre todos» es nadie | «El primer lunes de cada mes, Nahuel compara cada hoja del fabricante con la tabla; si falta, lo hace Graciela. Si una cambió, quien compara tacha esa pasta, y no se usa hasta que Nahuel la corrija. Si se deforma una pieza, quien la sacó lo anota al lado del horno, y esa pasta no se usa hasta que Graciela diga». El día y el lugar son una propuesta |
 | **d** | Sí | La tarde es suya: lo conoce, puede decir que no y se hace cargo | |
 
-La **b** es la que más engaña, porque es la más honesta. «Son pocas piezas» puede ser cierto, y no cambia de quién son. Fijate además que hay una salida mejor que aceptar: mientras la temperatura no esté, la fila de la pasta negra es un dato supuesto, y sacarla no cuesta casi nada. Si propusiste marcarla como «sin confirmar, no usar», también vale.
+La **b** es la que más engaña, porque parece la más honesta: admite que algo falta. «Son pocas piezas» puede ser cierto, y no cambia de quién son. Fijate además que hay una salida mejor que aceptar: mientras la temperatura no esté, la fila de la pasta negra es un dato supuesto, y sacarla no cuesta casi nada. Si propusiste marcarla como «sin confirmar, no usar», también vale. Si pusiste que cada estudiante, con el aviso, decide sobre su pieza y Graciela sobre el horno, también.
 
 ## Parte 2. Los riesgos de tu trabajo
 
 Si el trabajo es propio, no hay una respuesta única. La tabla está bien si alguien que no estuvo puede contestar: qué parte no está comprobada, a quién le puede pasar algo, si tiene arreglo y quién dijo que sí. Y si nada de lo que figura se podía comprobar en un rato.
 
-Para los casos preparados, compará con el que corresponda. Puede que hayas encontrado otros, y que valgan.
+Para los casos preparados, compará con el que corresponda. Puede que hayas encontrado otros, y que valgan. El nombre de la última columna es a quién se lo pedís: la fila dice «sin aceptar» hasta que esa persona diga que sí, y ahí va la fecha.
 
 Los tres errores de la versión 1 **no van**: se corrigieron y se volvió a probar. Un error arreglado va en el registro. Va a la tabla lo que todavía no se sabe.
 
@@ -29,6 +29,8 @@ Los tres errores de la versión 1 **no van**: se corrigieron y se volvió a prob
 | --- | --- | --- | --- |
 | Cómo salen los mensajes de verdad. Los doce los inventó una sola persona, y el encargo se corrigió mirando esos mismos doce | A quien escribe: puede recibir una respuesta equivocada si Olga no la nota | Casi siempre bajo, porque se corrige con otro mensaje. Con un pago o un lugar, no | Olga, que decide el viernes si trabaja así y es quien manda cada respuesta |
 | Si Olga va a leer cada borrador cuando esté apurada | A quien escribe, igual que arriba | Igual que arriba, y sin nadie que lo note | Olga |
+
+Olga no está en el lugar de Mabel. Acá es ella quien decide si se trabaja así, y en la escuela eso lo decidía Celia.
 
 **Nadie lo puede aceptar:** pegar en el agente mensajes con el nombre, el número o la historia de alguien. No se hace. Olga copia solo la pregunta, y la que no se entiende sin esos datos la contesta ella.
 
@@ -58,9 +60,9 @@ Si las empresas no contestan antes de mañana, quedan así:
 
 | Qué no se comprobó | A quién afecta, y cómo | Qué tan grave | Quién lo acepta |
 | --- | --- | --- | --- |
-| Si C mantiene su precio, que venció ayer | A la sala: puede elegir un precio que ya no existe | Medio. Se nota al llamar para encargar, y A vence el 20: puede no haber tiempo de volver a elegir | La comisión, el 19, con «vencido, sin confirmar» a la vista |
-| Cuánto cuestan las 4 sillas que le faltan a B | A la sala: compra 20 y le faltan 4, o paga más de lo previsto | Medio. Se arregla con plata, y B se paga todo al encargar | La comisión |
-| Qué garantía da C, que no dice nada | A la sala, si una silla se rompe | Bajo por silla. Son 24 | La comisión |
+| Si C mantiene su precio, que venció ayer | A la sala: puede elegir un precio que ya no existe | Medio. Se nota al llamar para encargar, y A vence el 20: puede no haber tiempo de volver a elegir | La comisión, con «vencido, sin confirmar» a la vista. Queda en el acta del 19 |
+| Cuánto cuestan las 4 sillas que le faltan a B | A la sala: compra 20 y le faltan 4, o paga más de lo previsto | Medio. Se arregla con plata, y B se paga todo al encargar | La comisión, en la misma acta |
+| Qué garantía da C, que no dice nada | A la sala, si una silla se rompe | Bajo por silla. Son 24 | La comisión, en la misma acta |
 
 Acepta la comisión, y no Ramiro: él lleva la tabla, y la que elige y paga es la comisión.
 
@@ -78,7 +80,7 @@ Acepta la comisión, y no Ramiro: él lleva la tabla, y la que elige y paga es l
 | **2. La fuente puede cambiar** | **Entra,** con nombre. En las preguntas, el reglamento, que la comisión puede cambiar. En las sillas, los precios. Si ya la tenías, copiá tu fila |
 | **3. Es responsabilidad de quien lo usa** | **No va.** Un aviso al pie no le pasa el riesgo a nadie. Avisar está bien, si dice qué hacer |
 | **4. Sumar los veinte más comunes** | **No va.** Entre veinte filas, la que importa no se ve |
-| **5. Un uso no previsto** | **Entra,** si podés imaginar uno concreto. Por ejemplo, que otro centro use la tabla de sillas para comprar en junio |
+| **5. Un uso no previsto** | **Entra,** si podés imaginar uno concreto. Por ejemplo, que alguien use la hoja de preguntas para resolver un reclamo |
 
 La 2 y la 5 llegaron igual de vagas que la 1. La diferencia es que se pueden volver concretas con datos de tu trabajo.
 

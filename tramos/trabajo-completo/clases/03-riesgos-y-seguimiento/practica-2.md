@@ -20,7 +20,7 @@ En el próximo paso vas a recibir noticias de lo que pasó después de entregar.
 
 4. **Para cada «qué se hace»,** decí si es volver atrás o dejar de usarlo. Si es volver atrás, anotá dónde está guardada la versión anterior y por qué todavía valdría. Si es dejar de usarlo, anotá qué se usa mientras tanto.
 5. **Pensá en lo que ya salió.** ¿Hay copias, respuestas o decisiones que un cambio no alcanza? Escribí cómo avisarías.
-6. **Preguntale a cada persona que nombraste.** Si no sabe que le toca, no tiene dueño. En los casos preparados, poné «propuesto a…».
+6. **Preguntale a cada persona que nombraste.** Si no sabe que le toca, no tiene dueño. En los casos preparados, poné «propuesto a…». Si trabajás solo en algo propio y no hay reemplazo, no lo inventes: poné tu nombre y qué pasa si una semana no podés mirar. Por ejemplo, el trabajo no se usa hasta que vuelvas.
 
 Después leé cada fila como si fueras esa persona, un lunes a las 9. ¿Qué abrís? ¿Qué buscás? ¿Cuándo actuás? Si tenés que preguntar algo, falta escribirlo.
 

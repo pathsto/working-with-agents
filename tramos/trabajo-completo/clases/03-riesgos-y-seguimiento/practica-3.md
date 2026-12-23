@@ -4,7 +4,7 @@
 
 ## Parte 5. Tres noticias (20 min)
 
-Caso propio y ficticio: es una simulación. Buscá las noticias de tu caso. **Antes de contestar cada una,** anotá qué fila de tu plan debería verla.
+Caso propio y ficticio: es una simulación. Buscá las noticias de tu caso. **Antes de contestar cada una,** anotá qué fila de tu plan debería verla. Cada noticia se contesta por separado, como si la anterior ya estuviera resuelta.
 
 ### Los mensajes
 
@@ -14,7 +14,7 @@ Olga dijo que sí, y trabaja con borradores desde el lunes 23.
 >
 > **b. Viernes 24 de abril.** Olga anotó cuántos borradores corrigió. La primera semana, 2 de 10. Esta semana, 6 de 10.
 >
-> **c. Lunes 4 de mayo.** Olga se va dos semanas. Quien la reemplaza cuenta que los manda sin leerlos, «porque ya vienen bien».
+> **c. Lunes 4 de mayo.** Olga cambia de turno. Quien contesta desde hoy cuenta que los manda sin leerlos, «porque ya vienen bien».
 
 ### Las preguntas
 
@@ -53,7 +53,7 @@ Una noticia que tu plan no vio no quiere decir que esté mal hecho. Decidí si h
 
 Caso propio y ficticio, con números inventados. En una feria, dos puestos venden libros usados por internet. Cada uno hizo con un agente una ficha por libro, con el título, el autor y el año. Los libros se venden con el año a la vista. Te mandan las dos entregas y te preguntan cuál puede usarse así y qué le falta a la otra.
 
-> **Puesto de Delia.** «Son 300 fichas. Comparé 40 con el libro, elegidas al azar, y 2 tenían mal el año. Puede haber más. Antes de despachar cada venta, Delia compara la ficha con el libro: si el año está mal, le avisa a quien compró y le devuelve la plata si no lo quiere. Le mostré esto el 3 de abril y lo aceptó por escrito. Delia anota cada corrección. Si en un mes hay más de 5, se frena la venta y se comparan todas».
+> **Puesto de Delia.** «Son 300 fichas. Comparé 40 con el libro, elegidas al azar, y 2 tenían mal el año. Puede haber más. Antes de despachar cada venta, Delia compara la ficha con el libro: si el año está mal, le avisa a quien compró y le devuelve la plata si no lo quiere. Le mostré esto el 3 de abril y lo aceptó por escrito. Delia anota cada corrección y los viernes las cuenta. Si en el mes van más de 5, frena la venta y las compara todas. Si ella falta, no se despacha. Lo revisamos el 3 de julio».
 
 > **Puesto de Rubén.** «Son 300 fichas. Las comparé todas con el libro, una por una, y corregí 14. No quedó ninguna mal. El agente sigue haciendo la ficha de cada libro que entra, unos 20 por semana, y la publica. Como la revisión fue completa, no queda ningún riesgo y no hace falta seguimiento».
 

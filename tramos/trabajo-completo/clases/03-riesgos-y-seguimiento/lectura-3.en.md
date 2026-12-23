@@ -1,5 +1,5 @@
 ---
-original: 3a40e4cb7bdd
+original: b5c1f1e3572f
 ---
 # What is looked at afterwards, and by whom
 
@@ -27,22 +27,23 @@ It sounds responsible. Now imagine it is Monday at 9 and Mabel wants to carry it
 
 | Part | Question | At the school |
 | --- | --- | --- |
-| **Signal** | What is looked at, and where? | The date of the grant rules on the municipality’s page |
+| **Signal** | What is looked at, and where? | The grant’s page, on the municipality’s site: the date of the grant rules and whether there are new notices or clarifications |
 | **Who** | Who looks, and who does if they are away? | Mabel. If she is away, Celia |
 | **How often** | On what day? | On Mondays, before opening |
-| **What triggers it** | What has to happen for someone to act? | The date is not the one shown on the sheet |
-| **What is done** | What is done then, and by whom? | Mabel takes the sheet away, gives out the grant rules and tells me. I redo it and compare it before it comes back |
+| **What triggers it** | What has to happen for someone to act? | The date is not the one shown on the sheet, or there is a clarification that was not there |
+| **What is done** | What is done then, and by whom? | Mabel takes the sheet away, stops the drafts, answers with the grant rules and whatever is new, and tells me. I correct the sheet and compare it before it comes back. Then I repeat the eval |
 
 The test is similar to the one for risks: **could another person do it on Monday without asking you anything?**
 
 The British risk guide for public offices asks for something very similar for each measure: what is going to be done, who answers for it, with which indicators and when. The cyber security one adds that you look again **every so often and also as soon as something important changes**. Both are needed: the calendar finds what nobody announced, and the announcement does not wait for the calendar.
 
-## The other two rows
+## The other three rows
 
 | Signal | Who | How often | What triggers it | What is done |
 | --- | --- | --- | --- | --- |
-| The three eval questions, twice | Me. If I am away, Celia | The first Monday of each month, and the day the prompt or the tool changes | An answer that is not the expected one | Mabel answers with the sheet, without drafts. If what changed was the prompt, I go back to the previous one and test again |
-| The corrections Mabel makes. She notes them in a ***log***, a record where each thing that happens leaves a line with its date | Mabel notes. I read | Her, at the time. Me, on Fridays | Three corrections in the week, or a single one in a requirement or a date | The drafts are stopped until we know what happened |
+| The answer about the income limit, in the front office’s email | Me. If I am away, Mabel | Every day until they answer | They answer, or 13 April comes with no answer | If they answer, I correct the sheet and compare it. If not, I call and tell Celia. In the meantime, the sheet still sends people to confirm it at the office |
+| The three eval questions, twice | Me. If I am away, Celia | The first Monday of each month, and the day the prompt or the tool changes | An answer that is not the expected one | Mabel answers with the sheet, without drafts. If what changed was the prompt, I go back to the previous one and test again. If it was the tool, I adjust the prompt and test before it is used again |
+| The corrections Mabel makes. She notes them in a ***log***, a record where each thing that happens leaves a line with its date | Mabel notes. I read. If Mabel is away, no drafts are used. If I am away, Celia reads | Mabel, at the time, and she tells me that day if it is a requirement or a date. Me, on Fridays | Three corrections in the week, or a single one in a requirement or a date | Mabel stops using the drafts and answers with the sheet. I find out what happened |
 
 The “three” is a choice for this case, not a general measure. Write it before starting: once the number is in front of you, it is easy to say that four is not that many either.
 
@@ -72,9 +73,9 @@ The plan has an end. On 30 June applications close: Mabel throws away the sheets
 
 ## Decide on your own
 
-Five weeks have gone by. It is Monday 11 May, and there are three pieces of news:
+Five weeks have gone by. The grants office answered in time, and the limit has already been compared and corrected on the sheet. It is Monday 11 May, and there are three pieces of news:
 
-- **The clarification.** On Friday the municipality published a change to requirement 4. Last week, 14 people took the sheet. Someone suggests going back to the March version.
+- **The clarification.** On Friday the municipality published a change to requirement 4. Since 6 April, 14 people have taken the sheet. Someone suggests going back to the March version.
 - **The announcement.** The tool announces that from today it uses a new model. Nobody touched the prompt.
 - **The silence.** Mabel says: “In five weeks nobody has complained. Let’s stop noting the corrections”.
 

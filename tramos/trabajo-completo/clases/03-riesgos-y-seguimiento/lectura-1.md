@@ -58,8 +58,8 @@ La segunda sí:
 
 | Qué no se comprobó | A quién afecta, y cómo | Qué tan grave | Quién lo acepta |
 | --- | --- | --- | --- |
-| El tope de ingresos. Las bases remiten a una ordenanza que no encontré. Pregunté el 1 de abril y contestan en unos diez días | A quien está cerca del tope: puede no anotarse aunque le corresponda, o juntar los papeles para nada | Lo primero es grave. Quien no se anota pierde la beca de este año, y no se entera | Celia. Todavía no lo vio |
+| El tope de ingresos. Las bases remiten a una ordenanza que no encontré. Pregunté el 1 de abril y contestan en unos diez días | A quien está cerca del tope: puede no anotarse aunque le corresponda, o juntar los papeles para nada | Lo primero es grave. Quien no se anota pierde la beca de este año, y no se entera. No sé a cuántas puede pasarle | Celia. Todavía no lo vio |
 
 Compará con «algún error menor». Ahora Celia puede hacer algo: poner en la hoja «el tope, confirmalo en la oficina de becas», o esperar los diez días.
 
-Mirá también la tercera columna. **Grave no es lo mismo que probable.** Quizá le pase a una sola persona. No sabés a cuántas, y por eso no lo escribís.
+Mirá también la tercera columna. **Grave no es lo mismo que probable.** Quizá le pase a una sola persona. No inventes un número: escribí «no sé a cuántas puede pasarle». Eso también le sirve a Celia.

@@ -1,5 +1,5 @@
 ---
-original: 0dfd66038eb0
+original: 342522cb4e94
 ---
 # What happened afterwards
 
@@ -7,7 +7,7 @@ original: 0dfd66038eb0
 
 ## Part 5. Three pieces of news (20 min)
 
-Fictional case: it is a simulation. Look for the news for your case. **Before answering each one,** note which row of your plan should see it.
+Fictional case: it is a simulation. Look for the news for your case. **Before answering each one,** note which row of your plan should see it. Answer each piece of news separately, as if the one before had already been settled.
 
 ### The messages
 
@@ -17,7 +17,7 @@ Olga said yes, and has been working with drafts since Monday the 23rd.
 >
 > **b. Friday 24 April.** Olga noted how many drafts she corrected. The first week, 2 out of 10. This week, 6 out of 10.
 >
-> **c. Monday 4 May.** Olga goes away for two weeks. The person covering for her says they send them without reading, “because they come out fine anyway”.
+> **c. Monday 4 May.** Olga changes shift. The person answering from today says they send them without reading, “because they come out fine anyway”.
 
 ### The questions
 
@@ -56,7 +56,7 @@ A piece of news your plan did not see does not mean it is badly made. Decide whe
 
 Fictional case, with made-up numbers. At a market, two stalls sell used books online. Each one used an agent to make a record card for each book, with the title, the author and the year. The books are sold with the year in plain sight. You are sent the two deliveries and asked which one can be used as it is and what the other is missing.
 
-> **Delia’s stall.** “There are 300 cards. I compared 40 with the book, chosen at random, and 2 had the wrong year. There may be more. Before sending out each sale, Delia compares the card with the book: if the year is wrong, she tells the buyer and gives them their money back if they do not want it. I showed her this on 3 April and she accepted it in writing. Delia notes each correction. If there are more than 5 in a month, sales are stopped and all of them are compared”.
+> **Delia’s stall.** “There are 300 cards. I compared 40 with the book, chosen at random, and 2 had the wrong year. There may be more. Before sending out each sale, Delia compares the card with the book: if the year is wrong, she tells the buyer and gives them their money back if they do not want it. I showed her this on 3 April and she accepted it in writing. Delia notes each correction and counts them on Fridays. If there are more than 5 in the month, she stops the sales and compares all of them. If she is away, nothing is sent out. We review it on 3 July”.
 
 > **Rubén’s stall.** “There are 300 cards. I compared all of them with the book, one by one, and corrected 14. None was left wrong. The agent goes on making the card for each book that comes in, about 20 a week, and publishes it. As the review was complete, no risk is left and no follow-up is needed”.
 

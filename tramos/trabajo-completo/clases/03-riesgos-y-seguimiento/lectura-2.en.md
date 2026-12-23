@@ -1,5 +1,5 @@
 ---
-original: 65df3e10e86a
+original: 0c26ca15492d
 ---
 # Who accepts it?
 
@@ -32,7 +32,7 @@ A person can accept a risk if **all three things** are true:
 
 You did the work. You know the risk better than anyone, and that is why it is tempting to put your name. But if a student loses the grant, she is not going to come looking for you: she will go to the school. You meet the first condition and lack the other two. Your part is **writing the row and suggesting a way out**. Accepting falls to someone else.
 
-There are risks that are yours. “I do not know how long it will take me to redo the sheet if the grant rules change. If it is long, I lose an afternoon”. The afternoon is yours. You accept it yourself.
+There are risks that are yours. “I do not know how long it will take me to redo the sheet if the grant rules change. If it is long, I lose an afternoon”. The afternoon is yours. You accept it yourself. And if only you use the work and it affects nobody else, the risks are yours.
 
 ## The person it may happen to cannot always accept it
 

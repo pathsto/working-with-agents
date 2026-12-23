@@ -10,7 +10,7 @@
         "Le pasan la aclaración al agente, reparten la hoja nueva en el momento y la comparan a la tarde"
       ],
       "correcta": 0,
-      "explicacion": "La versión de marzo se comparó con las bases de marzo, y también trae el requisito 4 viejo. Volver atrás sirve cuando la versión anterior todavía vale. La tercera es la más tentadora, porque a la tarde ya estaría comparada. Todo lo que se reparta a la mañana sale sin comprobar, y no hace falta: las bases y la aclaración ya se pueden dar. La única que se acuerda de las 14 personas es la primera. Cambiar la hoja de la mesa no cambia la que está en una mochila."
+      "explicacion": "La versión de marzo se comparó con las bases de marzo, y también trae el requisito 4 viejo. Volver atrás sirve cuando la versión anterior todavía vale. La tercera es la más tentadora, porque a la tarde ya estaría comparada. Todo lo que se reparta a la mañana sale sin comprobar, y no hace falta: las bases y la aclaración ya se pueden dar. La única que se acuerda de las 14 personas es la primera. Cambiar la hoja de la mesa no cambia la que está en una mochila. También se frenan los borradores, porque Mabel los compara con esa hoja, y se revisan los que ya mandó sobre el requisito 4."
     },
     {
       "id": "c3-2",
@@ -18,11 +18,11 @@
       "enunciado": "El aviso. La herramienta anuncia que desde hoy usa un modelo nuevo. Nadie tocó el prompt. ¿Qué hacés?",
       "opciones": [
         "Nada por ahora: el prompt es el mismo, y las seis respuestas de la eval habían salido bien",
-        "Repito las tres preguntas de la eval hoy. Hasta ver qué sale, Mabel contesta con la hoja",
+        "Repito las tres preguntas de la eval hoy. Hasta ver qué sale, Mabel contesta sin borradores",
         "Vuelvo al prompt anterior, que ya estaba probado, y reviso los borradores de la semana"
       ],
       "correcta": 1,
-      "explicacion": "Las seis respuestas eran de otro modelo. No quiere decir que ahora vaya a salir mal: quiere decir que no lo sabés, y averiguarlo lleva un rato. La tercera suena a plan, y vuelve atrás lo que no cambió. El prompt es el mismo; lo que es otro es quien lo lee. Fijate en la segunda mitad de la respuesta correcta: dice qué se usa mientras tanto. Si las tres salen bien, tampoco es para siempre. Vale para esas tres, desde hoy."
+      "explicacion": "Las seis respuestas eran de otro modelo. No quiere decir que ahora vaya a salir mal: quiere decir que no lo sabés, y averiguarlo lleva un rato. La tercera suena a plan, y vuelve atrás lo que no cambió. El prompt es el mismo; lo que es otro es quien lo lee. Fijate en la segunda mitad de la respuesta correcta: dice qué se hace mientras tanto. Otro día, Mabel contestaría con la hoja. Hoy la hoja salió de uso, así que contesta con las bases y la aclaración. Antes de repetir la eval, mirá si el requisito 4 cambia alguna de las tres respuestas esperadas. Si las tres salen bien, tampoco es para siempre. Vale para esas tres, desde hoy."
     },
     {
       "id": "c3-3",

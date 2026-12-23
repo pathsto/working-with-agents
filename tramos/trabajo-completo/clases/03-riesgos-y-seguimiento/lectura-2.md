@@ -29,7 +29,7 @@ Una persona puede aceptar un riesgo si pasan **las tres cosas**:
 
 Vos hiciste el trabajo. Conocés el riesgo mejor que nadie, y por eso tienta poner tu nombre. Pero si una estudiante pierde la beca, no te va a buscar a vos: va a ir a la escuela. Cumplís la primera condición y te faltan las otras dos. Tu parte es **escribir la fila y proponer una salida**. Aceptar le toca a otra persona.
 
-Hay riesgos que sí son tuyos. «No sé cuánto me va a llevar rehacer la hoja si cambian las bases. Si es mucho, pierdo una tarde». La tarde es tuya. Lo aceptás vos.
+Hay riesgos que sí son tuyos. «No sé cuánto me va a llevar rehacer la hoja si cambian las bases. Si es mucho, pierdo una tarde». La tarde es tuya. Lo aceptás vos. Y si el trabajo lo usás solo vos y no afecta a nadie más, los riesgos son tuyos.
 
 ## A quien le puede pasar no siempre puede aceptarlo
 
