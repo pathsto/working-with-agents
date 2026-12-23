@@ -57,11 +57,11 @@ Destacado:
 Logrado:
 
 - [ ] Mis partes 1 y 2 dicen para qué es el resultado y quién lo va a usar, y dan o adjuntan los datos que hacen falta para la cuenta.
-- [ ] Dije qué no se puede cumplir hoy y por qué, y qué se hace con eso, sin que nadie invente el dato.
+- [ ] Dije qué no se puede cumplir hoy y por qué, y qué se hace con eso, sin que nadie invente el dato ni saque algo que hace falta.
 
 Destacado:
 
-- [ ] Tomé una línea de mi encargo y mostré qué condición da no si esa línea sale mal, o agregué la condición que faltaba.
+- [ ] Tomé una línea de las partes 1 o 2 de mi encargo y dije qué condición da no si esa línea sale mal. Si ninguna da no, escribí la que la cubre.
 
 ## Qué repasar si un criterio quedó en «todavía no»
 
@@ -72,7 +72,7 @@ Destacado:
 | 3. Decir cuándo está terminado | 3 · Cuándo está terminado |
 | 4. Armar la página | 4 · Un encargo de una página |
 
-Después de repasar, probá con un caso que te escriba otra persona, o volvé a este cuando ya no te acuerdes de las respuestas.
+Cómo volver a intentarlo está en la [página de la evaluación](README.md), en «Si un criterio queda en “todavía no”».
 
 ## De dónde sale
 

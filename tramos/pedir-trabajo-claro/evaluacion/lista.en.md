@@ -1,5 +1,5 @@
 ---
-original: 04abb635268a
+original: 5f6dd4b4d57a
 ---
 
 # Checklist for Asking for clear work
@@ -61,11 +61,11 @@ Outstanding:
 Achieved:
 
 - [ ] My parts 1 and 2 say what the result is for and who will use it, and give or attach the facts needed for the sum.
-- [ ] I said what can't be met today and why, and what is done about it, without anyone making up the fact.
+- [ ] I said what can't be met today and why, and what is done about it, without anyone making up the fact or taking out something that is needed.
 
 Outstanding:
 
-- [ ] I took a line from my request and showed which condition gives no if that line goes wrong, or added the condition that was missing.
+- [ ] I took a line from part 1 or 2 of my request and said which condition gives no if that line goes wrong. If none does, I wrote one that covers it.
 
 ## What to review if a criterion was left at “not yet”
 
@@ -76,7 +76,7 @@ Outstanding:
 | 3. Say when it is done | 3 · When it is done |
 | 4. Put the page together | 4 · A one-page request |
 
-After reviewing, try a case that someone else writes for you, or come back to this one when you no longer remember the answers.
+How to try again is on the [assessment page](README.en.md), under “If a criterion ends up at ‘not yet’”.
 
 ## Where it comes from
 
