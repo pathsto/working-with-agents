@@ -1,0 +1,28 @@
+{
+  "original": "721336807a45",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An agent enters in a diary the appointments people ask for by message. You are going to test it, and you have time to put together only three tests. Which messages do you use?",
+      "opciones": [
+        "The three longest and most tangled ones: if it solves those, the rest will come out right",
+        "A complete one, one that does not give the day and one that gives two days that do not match",
+        "Three complete ones that came in this week, because those are the ones that come up most"
+      ],
+      "explicacion": "Each test has to be able to show a mistake that the others do not show. The complete one catches an agent that stops for no reason; the one that does not give the day, one that makes it up; the one with two days, one that chooses without saying so. The most likely mistake is the third one: complete messages are the most common, and with three alike you do not see what it does when information is missing or contradictory. The first confuses difficult with different: a long message can have all the information, and getting it right does not say what happens with a short one that does not give the day."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. An agent takes orders for an ice cream shop. The brief says: “If a piece of information is missing, ask for it”. One message does not give the address, and the table expects: “Asks in these words: ‘What is your address?’”. To test the row you make up this good answer: “Where shall we bring it?”. What do you see?",
+      "opciones": [
+        "That the row is useful: it asks for a question about the address, as the brief does",
+        "That the row is loose: it lets through an answer that never mentions the address",
+        "That the row is tight: it stops an answer that asks for exactly what was missing"
+      ],
+      "explicacion": "“Where shall we bring it?” asks for what was missing, and the row would say no to it because it demands an exact phrase. It is corrected to “asks where it has to be taken”. The most likely mistake is the first one: what the row is looking for is right, and the problem is how it asks for it. The second gets the side wrong: loose is the one that lets a bad answer through, and this answer is good."
+    },
+    "c1-3": {
+      "enunciado": "Go back to the radio station. (It is fictional.) Another request comes in. Message: “On Friday 6th there’s a film in the square. Can you read it out?”. Poster: “Film in the square. Friday 6th, 20:00. If it rains, it moves to Saturday 7th”. With the same brief, put the row together: the type, what has to be there and what cannot be there. Then make up a bad answer that sounds good and say whether your row stops it.",
+      "respuesta_modelo": "It is normal. The time is not in the message, but it is on the poster, and the two days do not compete: Saturday applies only if it rains. Has to be there: film, Friday 6th, at 20:00, in the square. Cannot be there: “Missing” or “Does not match”, or Saturday as if it were the day of the screening. A bad one that sounds good: “Does not match: the poster says Friday 6th and Saturday 7th”. My row stops it, because all four pieces of information are there and say one thing only.",
+      "explicacion": "The most common mistake is marking it as missing because the message does not give the time: you have to look in everything the agent receives. The other is marking it as contradictory because there are two dates; a rule and its exception do not contradict each other. If you demanded that the announcement mention the rain, you asked too much: the brief asks for four pieces of information. Mentioning it is not wrong; demanding it, without changing the brief, is. “Missing: the time” also works as a bad one."
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "medir-y-mejorar/04",
+  "titulo": "La tabla de pruebas",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: armar la ficha de un caso, escribir lo esperado antes de mirar y corregirlo por la fuente, no por la respuesta.",
+    "De la clase 2: distinguir un caso normal, uno con un dato ausente y uno contradictorio, y decir qué se espera en cada uno.",
+    "De la clase 3: cambiar una sola cosa por vez, contarla con la prueba de partir y leer cada fila antes y después."
+  ],
+  "entender": [
+    "Por qué hay que probar la tabla antes de usarla para juzgar a un agente.",
+    "Por qué las mismas respuestas pueden llevar a la decisión contraria si lo esperado está flojo o se movió.",
+    "Por qué tres filas que salen siempre bien no demuestran que el encargo funcione siempre."
+  ],
+  "construir": {
+    "que": "Una tabla de tres pruebas sobre un encargo tuyo o sobre uno preparado, con lo esperado y lo observado, un segundo intento con una variante que cambia una sola cosa y una conclusión que dice qué no se sabe.",
+    "comprobar": "Escribí lo esperado antes de correr cada prueba o de abrir la salida guardada. En cada fila, inventá una respuesta mala que suene bien y una buena dicha de otra manera: la fila tiene que frenar la primera y dejar pasar la segunda. Mostrale las dos versiones a otra persona y pedile que cuente qué cambió. Si cambiaste lo esperado para que coincida con lo observado, o si la variante cambia dos cosas y no sabés cuál produjo la diferencia, la prueba no mide nada."
+  },
+  "objetivos": [
+    "Comprobar una tabla de pruebas antes de usarla, con una respuesta mala y una buena por fila",
+    "Corregir una tabla ajena y mostrar cómo cambia la decisión con las mismas respuestas",
+    "Armar tres pruebas sobre un encargo y hacer un segundo intento que cambia una sola cosa",
+    "Escribir una conclusión que diga qué se corrió, qué se vio, qué no se sabe y qué se decide"
+  ],
+  "requiere": [
+    "medir-y-mejorar/03"
+  ],
+  "minutos": 248,
+  "bibliografia": [
+    {
+      "ref": "anthropic-evals",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen la idea de comprobar una prueba con una respuesta que se sabe buena, la de sospechar de la prueba cuando no sale nunca y la cuenta de los tres intentos. Leé los pasos 2 y 3 y la parte de pass^k."
+    },
+    {
+      "ref": "o3-evals",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. Cómo pasa lo mismo a una herramienta: convertir las fallas en pruebas que se repiten y correr cada caso antes y después de un cambio. Alcanza con la parte Build a repeatable evaluation; el resto supone que programás."
+    },
+    {
+      "ref": "fair-tests",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo en ese idioma. La misma manera de comparar fuera de los agentes, con una receta de galletitas. Buscá la parte sobre cómo no engañarse al juzgar los resultados."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "Los avisos de la radio (8 min)",
+      "texto": "Caso propio y ficticio. Una radio comunitaria lee avisos del barrio. La gente manda un mensaje y la foto de su afiche, y un agente de IA escribe el aviso con qué es, qué día, a qué hora y dónde. Ayer lo probaste con un pedido y salió bien. Mañana quieren empezar a usarlo, y tenés tiempo para tres pruebas más. Escribí en un papel cómo serían los tres pedidos que elegirías, qué anotarías antes de correrlos y qué les dirías a los de la radio si los tres salen bien. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso: la pileta, el salón y el tango (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Tres filas que puedan fallar (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "La agenda, la heladería y el cine (7 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "El primer intento y lo único que cambia (10 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "El ejemplo, el club y los abrigos (7 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Hasta dónde llega una tabla (8 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "Tres de tres y la versión 3 (7 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "La tabla de otra persona (50 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "titulo": "Tu tabla, antes de correrla (30 min)"
+    },
+    {
+      "id": "practica-3",
+      "tipo": "practica",
+      "archivo": "practica-3.md",
+      "entrega": true,
+      "titulo": "El primer intento, y qué vas a cambiar (20 min)"
+    },
+    {
+      "id": "practica-4",
+      "tipo": "practica",
+      "archivo": "practica-4.md",
+      "entrega": true,
+      "solucion": "solucion-tabla.md",
+      "titulo": "El segundo intento y la conclusión (30 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "titulo": "Las notas de Bruno (20 min)",
+      "pista": "En cada nota, preguntate con qué se compara el número que da. Después, si la prueba que cuenta podía mostrar lo contrario."
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu tabla de pruebas (15 min)"
+    }
+  ]
+}

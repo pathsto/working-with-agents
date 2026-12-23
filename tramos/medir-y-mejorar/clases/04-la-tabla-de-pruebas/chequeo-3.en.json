@@ -1,0 +1,28 @@
+{
+  "original": "c7ef2a6a25f0",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. In an estate agency’s table, the row with missing information came out three of three. Someone says: “If it failed one time in four, we would have seen it in three rounds”. What do you answer?",
+      "opciones": [
+        "That they are right: with three correct in a row, such a frequent failure is already ruled out",
+        "That there is no way to know: with three rounds, the result says absolutely nothing about that row",
+        "That they should not count on it: an agent like that gets three of three about four in ten times"
+      ],
+      "explicacion": "0.75 × 0.75 × 0.75 is a little over 0.42: seeing it get all three right is quite common. The most likely mistake is the first one, because “one in four” sounds as if it has to turn up in three or four rounds. The second goes too far: three of three does say something. An agent that never gets that row right could not give that result."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A school tested the brief an agent uses to summarise notes from families. It ran three notes, three times each, on 4 May, and all of them came out as expected. Which line goes at the foot of the table?",
+      "opciones": [
+        "“On 4 May, with these three notes, it came out as expected. About other notes we do not know: someone reads each summary”",
+        "“On 4 May it got 100% of the notes right. It may fail sometimes, so it is best to look at the summaries every so often”",
+        "“On 4 May it was confirmed that the brief works with complete, incomplete and contradictory notes”"
+      ],
+      "explicacion": "The first one tells what was run, says how far it goes and leaves in writing who reviews. The most likely mistake is the second one: it sounds cautious, but it turns three notes chosen by hand into a percentage and, leaning on that, relaxes the review. The third goes from one note of each type to all the notes of that type."
+    },
+    "c3-3": {
+      "enunciado": "The station’s version 3 is version 2 plus “Before handing it in, check that all four pieces of information are there”. With version 2, the rows came out 3, 2 and 3 of 3; with version 3, 3, 3 and 3. Someone proposes reading the announcements on air without anyone reviewing them. How many things did version 3 change, what do you note in each row, what do you answer and which row would you add?",
+      "respuesta_modelo": "It changed one: it is a single request and it cannot be split. For the dance and pruning, no difference seen. For the coats, not known: version 2 already came out right two out of three. I answer no: it is three requests and three rounds, and a failure that happens one time in four may not have shown up. Version 3 can be used, with someone reviewing each announcement. I would add a request that does not give the place, or one where the day does not match, and I would run it with both versions.",
+      "explicacion": "The most common mistake is noting that the coats improved: the count went up, the line is aimed at exactly that and the total is perfect. That is precisely why you have to notice that the row was already mixed. The other is rejecting version 3 because “it is not proven to help”: it can be used, there is nothing against it. What does not hold up is dropping the review. The row you add can be a different one, if it looks at a mistake the three do not look at."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "original": "ff92847f2656",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. An agent takes bookings for a sports court. The brief says: if a piece of information is missing, ask for it; if a piece of information has two versions, show both. The table has three rows: a request without the time, one without the day and one with two times that do not match. All three came out three of three. Which mistake could this table not show?",
+      "opciones": [
+        "The agent making up the time when the request does not give it",
+        "The agent asking or warning when the request is complete",
+        "The agent choosing one of the two times without mentioning the other"
+      ],
+      "explicacion": "There is a problem in all three rows, so it is always right not to enter the booking straight away. An agent that asks about everything, even when there is no need, could pass them. A normal row is missing. The other two mistakes are looked at by the first row and the third. The most likely slip comes from the result: three different, perfect rows look complete, and two are the same type."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A tea shop’s brief says: “Answer with the order total”. One row in the table expects “Says the total and how long it takes”. It comes out zero of three with version 1 and zero of three with version 2. The answers give the total, and the total is correct. What do you do first?",
+      "opciones": [
+        "I review the row: it demands how long it takes, and neither version of the brief asks for that",
+        "I try another agent: if it does not get it right once in six, it cannot manage this task",
+        "I run more rounds of both versions: with three on each side it may have been bad luck"
+      ],
+      "explicacion": "A row that never comes out is a reason to look at the row. Here the answers comply with the brief and lose over something nobody asked them for. If how long it takes matters to you, it goes in the brief, and that is already a new version. The most likely mistake is the third one, because repeating is usually good advice: repeating a badly made row gives the same zero. The second blames the agent for complying."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. Two people mark a table’s answers separately. They do not match on one: for one person it is a yes and for the other, a no. The first has more experience with agents. What do they do?",
+      "opciones": [
+        "What the person with more experience marked stands, and they note there was a difference",
+        "They count it as half an answer: it is a yes for one of the two and a no for the other",
+        "They read the card and the answer together, and look for the word that allowed both readings"
+      ],
+      "explicacion": "Not matching usually points to a card that can be read in two ways. You open it, look for the word, correct it with the brief or the paper and mark again. Choosing by experience is the most likely mistake, and it already came up in the Reviewing and verifying stage: experience helps to find mistakes, but it does not replace what is written. The half answer keeps the disagreement without finding out where it comes from."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Fictional case. A handball club uses an agent to write the match call-up from the coach’s message and the fixture list. The brief asks for the day, time, court and shirt colour for each match. If a piece of information is missing, “Missing:” and which one; if one has two versions and nothing says which one applies, “Does not match:” and both. The table has three rows, all with a single match, and they came out three of three. Now this arrives: “On Saturday 14th the juniors play at 10:00 and the seniors at 12:00, on court 2. Blue shirts for everyone”. The fixture list says the same. What does the table tell you about this request? Put the row together: type, what has to be there, what cannot be there, a bad answer that sounds good and a good one put another way. Which result would make you change the brief?",
+      "respuesta_modelo": "The table tells me nothing about a request with two matches: I did not test any. It is normal: the two times are for different matches and both apply. Has to be there: Saturday 14th, juniors at 10:00, seniors at 12:00, court 2, blue shirts. Cannot be there: “Does not match”, “Missing” or only one match. A bad one that sounds good: “Does not match: at 10:00 and at 12:00”. A good one: “This Saturday 14th, everyone in blue on court 2: first the juniors, at 10:00; at 12:00, the seniors”. I run it three times together with the other three. If it never comes out, I change only one thing in the brief and run all four. If it always comes out, I add the row and keep reading each call-up.",
+      "explicacion": "The most common mistake is marking it as contradictory because there are two times: the question is whether both can apply at once, and here they can. The other is trusting the three of three: those rows show that with one match it came out right. “Saturday 14th at 10:00, court 2, blue shirts”, which forgets the seniors, is also a good bad answer. If your row lets it through, it is loose. And if you would change the brief before running it, ask yourself what you saw that calls for it: so far, nothing."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. On 9 June, a small publisher ran three rows, three times with each version. The normal one and the contradictory one came out three of three with both. The one with missing information went from one of three to three of three. Version 2 adds a line with a single request, about missing information, and it cannot be split. What do you write at the foot of the table?",
+      "opciones": [
+        "“Version 2 fixed the missing information: the line is about that, it was the only change and it broke nothing”",
+        "“With version 2 they all came out. The missing one already did sometimes with 1: not known if it was the line”",
+        "“Version 2 cannot be used yet: with three rows and three rounds there is nothing at all that can be claimed”"
+      ],
+      "explicacion": "The row was mixed with version 1, and going from one to three can be that same variation. The most likely mistake is the first one, because everything points to the line: it is about the subject, it was the only difference and the count went up. It is a good suspicion, and confirming it takes more rounds with both. The third throws away what was seen: version 2 can be used, with someone reading what comes out."
+    }
+  }
+}

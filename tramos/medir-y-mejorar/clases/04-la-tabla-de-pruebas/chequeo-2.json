@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. En la tabla de una heladería falla la fila del dato que falta: «Quiero un kilo de helado», sin los gustos. Agregás al encargo: «Ejemplo: si escriben “Quiero un kilo de helado”, preguntá de qué gustos». Ahora esa fila sale tres de tres. ¿Qué podés decir?",
+      "opciones": [
+        "Que con ese mensaje pregunta: falta ver qué hace con otro mensaje al que le falte algo",
+        "Que aprendió a preguntar cuando falta un dato: es lo que muestra el ejemplo que agregaste",
+        "Que cambiaste dos cosas, un ejemplo y un pedido: con eso no se puede decir nada de la fila"
+      ],
+      "correcta": 0,
+      "explicacion": "El ejemplo es el mismo mensaje de la prueba. Que salga bien puede querer decir que entendió o que copió, y esta fila no los separa. El error más probable es el segundo: el resultado es perfecto y el ejemplo parece enseñar una regla. Hace falta otro mensaje, por ejemplo uno sin la dirección. El tercero cuenta mal: un ejemplo es una sola cosa, y acá no trae ningún dato del negocio que el agente no tuviera."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club prueba el encargo con el que un agente arma los avisos de sus partidos. Las tres filas salen tres de tres con la primera versión. Quieren aprovechar la tarde para seguir probando. ¿Qué les proponés?",
+      "opciones": [
+        "Dar por terminada la prueba: con nueve de nueve, el encargo no tiene nada que mejorar",
+        "Cambiar las tres filas por otras más difíciles, hasta encontrar una que el agente falle",
+        "Sumar una fila con un pedido que les preocupe y dejar las tres para volver a correrlas"
+      ],
+      "correcta": 2,
+      "explicacion": "Una fila nueva mira algo que todavía no se vio. Las tres que salen bien también sirven: si después cambian el encargo, son las que van a mostrar si algo se rompió. El error más probable es el primero, porque nueve de nueve parece una nota final, y son tres pedidos. El segundo acierta en buscar algo más difícil y tira justo las filas que cuidan lo que hoy funciona."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la fila de los abrigos. Con la versión 1 salió 3 de 3. Con la 2, 2 de 3: una vez escribió «El domingo 8 se juntan abrigos en la cooperativa», sin avisar que falta la hora. La fila de la poda pasó de 0 a 3 y la del baile no cambió. ¿Qué anotás en la fila, y con qué versión te quedarías para la semana que viene?",
+      "respuesta_modelo": "Anoto: no se sabe, 3 de 3 antes y 2 de 3 ahora. Una vez calló que faltaba la hora, y eso ocurrió con la versión 2. No sé si fue por la línea nueva. Me quedaría con la 2, porque la 1 dio una hora dudosa como segura las tres veces, y le pediría a quien revisa que mire si están los cuatro datos. Si puedo, corro esa fila varias veces más con las dos versiones.",
+      "explicacion": "El error más común es anotar «empeoró» porque bajó de 3 a 2: con tres vueltas, una menos puede ser azar. El contrario es no anotarla porque la poda, que era la que importaba, mejoró. Quedarse con la 1 también se defiende: un aviso sin hora se nota al leerlo, y una hora dudosa, no; pero entonces tenés que decir quién compara cada mensaje con su afiche. Lo que no vale es elegir por el total, 6 de 9 contra 8 de 9, sin mirar las filas."
+    }
+  ]
+}
