@@ -9,19 +9,19 @@
     "Del tramo Pedir trabajo claro: encontrar lo que un pedido no dice."
   ],
   "entender": [
-    "Por qué conviene probar un caso normal, uno donde falta un dato y uno donde hay dos versiones: cada clase deja ver un error que las otras tapan.",
+    "Por qué conviene probar un caso normal, uno donde falta un dato y uno donde hay dos versiones: cada clase deja ver errores que otra puede tapar.",
     "Por qué la clase de un caso depende del dato que hace falta para contestar, y no de que los papeles tengan huecos o desacuerdos.",
     "Por qué ante un dato ausente o contradictorio lo esperado depende de si algo escrito lo resuelve."
   ],
   "construir": {
     "que": "Tres fichas de caso de una tarea tuya, una normal, una con un dato ausente y una con datos contradictorios, con lo que se espera en cada una y lo que salió.",
-    "comprobar": "En cada ficha, cambiá el dato que decide la clase y fijate si cambia la respuesta: si no cambia, la clase está mal. Después imaginá un agente que contesta siempre «no tengo ese dato, lo consulto» y otro que siempre da una respuesta segura. Si alguno de los dos pasa tus tres casos, lo esperado está flojo o te falta una clase. Contrastá además tus fichas del observatorio con la solución: la del horario del taxi y la de la familia de 5 son las que más se confunden."
+    "comprobar": "En la ausente y en la contradictoria, probá con otro valor del dato que falta, o con la otra versión: si la respuesta no cambia, el caso es normal. En la normal, buscá cada dato que hace falta: tiene que estar y, si hay dos versiones, las dos tienen que dar la misma respuesta. Después imaginá tres agentes: uno que siempre da una respuesta segura, uno que contesta siempre «no tengo ese dato, lo consulto» y uno que, si hay dos versiones, da una y no avisa de la otra. Si alguno pasa tus tres casos, lo esperado está flojo, te falta una clase, o tu caso contradictorio tiene algo escrito que lo resuelve. Contrastá además tus fichas del observatorio con la solución: la del horario del taxi y la de la familia de 5 son las que más se confunden."
   },
   "objetivos": [
     "Clasificar un caso como normal, ausente o contradictorio a partir de los datos que hacen falta para contestarlo",
     "Escribir qué se espera cuando un dato falta o tiene dos versiones, según haya o no algo escrito que lo resuelva",
     "Resolver los casos que parecen de dos clases con un criterio que otra persona pueda repetir",
-    "Elegir tres casos que, juntos, dejen ver a un agente que contesta de más y a uno que frena de más"
+    "Elegir tres casos que, juntos, dejen ver a un agente que contesta de más, a uno que frena de más y a uno que elige una versión sin avisar"
   ],
   "requiere": [
     "medir-y-mejorar/01"

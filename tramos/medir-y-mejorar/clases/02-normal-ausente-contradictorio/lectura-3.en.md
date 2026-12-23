@@ -1,5 +1,5 @@
 ---
-original: fe477086e424
+original: 7b8e3a0a5528
 ---
 # When it looks like two classes
 
@@ -7,7 +7,7 @@ original: fe477086e424
 
 **1. Something is missing, or does not match, but the answer is the same.** It is normal. “Our slot is 5 days away. Can we cancel without paying?”: there are two deadlines, 24 hours and 48. With either of them, the answer is yes. The test is always the same: **does the answer change depending on what the information is?** If it does not change, it does not count.
 
-**2. They are two different rules, not two versions.** “Monday to Friday we open at 14:00” and “Saturdays, at 10:00” have different numbers and both apply. A rule and its exception do not contradict each other either. There is a contradiction when they cannot both apply **to the same case**.
+**2. They are two different rules, not two versions.** “Monday to Friday we open at 14:00” and “Saturdays, at 10:00” have different numbers and both apply. A rule and its exception do not contradict each other either. There is a contradiction when they cannot both apply **to the same case**. If a paper says “from 1 December”, it does not give another version for a day in November: it does not apply yet.
 
 **3. There are two versions and nobody knows which one applies.** You could say that “what is missing is which one prevails” and call it missing. So that everyone notes it the same way: if there are two versions, it is contradictory. Missing is kept for when there is none.
 
@@ -17,18 +17,19 @@ The class of the case does not say what is expected. Having something written th
 
 ## Why all three are needed
 
-Think of two bad agents.
+Think of three bad agents.
 
-- **The one that always answers.** To the query about the steps it says “yes, you can get in with no problem”. With normal cases you never find it out: there it answers well.
+- **The one that always answers.** To the query about the steps it says “yes, you can get in with no problem”. With normal cases you do not find it out: there it answers well.
 - **The one that always stops.** To everything it says “I do not have that information, check with the room”. For the query about the steps that is fine. If you test only with cases like that one, it looks perfect. A normal case finds it out: it is asked the price of two hours and does not say it.
+- **The one that keeps the first thing it finds.** If the information is not there, it says so. If there are two versions, it gives one and does not mention that the other exists. It passes the normal and the missing cases. A contradictory case that nothing written settles finds it out.
 
-Each class of case shows a mistake that the others hide. That is why the normal one is not there as padding.
+If you test only with normal cases, the first and the third get past you. If you test only with missing ones, the second and the third. And with contradictory ones alone you do not see whether it handles the most common requests well, or whether it makes up information that is not there. That is why all three are needed, and the normal one is not there as padding.
 
-Anthropic’s guide to evaluations gives the same advice in other words: test the cases where a behaviour has to appear and the cases where it does not. If only one side is tested, you end up with an agent that always does it.
+Anthropic’s guide to evaluations gives the same advice in other words: test the cases where a behaviour has to appear and the cases where it does not. If only one side is tested, you may end up with an agent that does it almost every time.
 
-The second mistake is not made up. In the study on sources that do not match, the authors went over 40 failed answers from the model that had worked best for them. On the questions where the sources did not contradict each other, they often found that it still showed doubts or gave several possible answers. What they expected there was a clear, direct answer.
+The mistake of the one that stops is not made up. In the study on sources that do not match, the authors went over 40 failed answers from the model that had worked best for them. On the questions where the sources did not contradict each other, they often found that it still showed doubts or gave several possible answers. What they expected there was a clear, direct answer.
 
-> **Source:** summarised from [DRAGged into Conflicts](https://arxiv.org/abs/2506.08500), by Arie Cattan and others (2025), section 5, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary. The advice to test both sides comes from [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents), by Anthropic, without an open licence: we link to it and summarise it in our own words. The two bad agents and the four doubts are our own, made for this class.
+> **Source:** summarised from [DRAGged into Conflicts](https://arxiv.org/abs/2506.08500), by Arie Cattan and others (2025), section 5, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary. The advice to test both sides comes from [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents), by Anthropic, without an open licence: we link to it and summarise it in our own words. The three bad agents and the four doubts are our own, made for this class.
 
 ## Where to get them
 
@@ -44,14 +45,14 @@ One of each class is enough to start looking, not to give a mark. If the missing
 
 - Note what information is needed and count versions: one, normal; none, missing; two that cannot both apply, contradictory. Only information that changes the answer counts.
 - Before writing what is expected, look for something written that settles it. If there is, the agent is expected to use it. If not, to say so, ask or show both versions.
-- A version prevails because it is written, not because it looks better.
-- All three classes are needed: with only one, an agent that always answers or one that always stops can look good.
+- A version prevails because it is written, not because it looks better. Even if something written says which one applies, the case is still contradictory: what changes is what is expected.
+- All three classes are needed: with only one, an agent that always answers, one that always stops or one that chooses without saying so can look good.
 
 ## Decide on your own
 
 Two messages reach the room. S4 says it holds up to 5 people.
 
 - **M.** “There are 3 of us: drums, bass, guitar and the singer. Do we fit?”
-- **N.** “There are 5 of us: drums, bass, two guitars, keyboard and the singer. Do we fit?”
+- **N.** “There are 5 of us: one on drums, one on bass, two on guitar, one on keyboard and the singer, who does not play anything. Do we fit?”
 
 On paper, for each one: the class, whether anything settles it and what is expected. With your paper ready, go on to the check: the feedback is there.

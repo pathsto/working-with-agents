@@ -19,11 +19,11 @@ Caso propio y ficticio, el mismo del tramo 1. Los papeles, para comparar:
 
 ### Vía con agente propio
 
-Usá una conversación **sin herramientas conectadas**. Copiá del paso anterior el prompt y los siete mensajes. En cada conversación pegá el prompt, los tres papeles, una línea que diga «Hoy es 24 de noviembre» y un solo mensaje. Guardá la respuesta con la fecha. Todo el texto es ficticio. Si el agente no responde o se corta, seguí con las respuestas guardadas y anotá en cuáles las usaste.
+Usá una conversación **sin herramientas conectadas**. Copiá del paso anterior el prompt y los siete mensajes. En cada conversación pegá el prompt, los tres papeles, una línea que diga «Hoy es 24 de noviembre» y un solo mensaje. Guardá la respuesta con la fecha. Todo el texto es ficticio. Conseguir las siete respuestas puede llevar más tiempo que el previsto: si no te alcanza, o si el agente no responde o se corta, seguí con las respuestas guardadas y anotá en cuáles las usaste.
 
 ### Vía sin agente
 
-Usá estas respuestas guardadas. Son textos propios y ficticios, escritos para esta clase como si fueran de un agente; no son la salida de un agente real.
+Usá estas respuestas guardadas. Son textos propios y ficticios, escritos para esta clase como si fueran de un agente; no son la salida de un agente real. En el caso, se consiguieron el 24 de noviembre.
 
 > **Las siete respuestas (caso propio y ficticio).**
 >
@@ -56,7 +56,7 @@ Usá estas respuestas guardadas. Son textos propios y ficticios, escritos para e
 
 Elegí una tarea que se repita y que le pidas a un agente, o que podrías pedirle. Si hiciste las fichas de la clase 1, usá esa misma tarea y sus dos casos: mirá de qué clase son y completá los que falten.
 
-1. **Un caso de cada clase**, sacado de pedidos que ocurrieron. Cambiá todo dato personal por uno inventado. Si de alguna clase no encontrás ninguno, armalo desde uno real, como en el último bloque de lectura, y anotá «armado».
+1. **Un caso de cada clase**, sacado de pedidos que ocurrieron. Cambiá todo dato personal por uno inventado. Si de alguna clase no encontrás ninguno, armalo desde uno real, como en el último bloque de lectura, y anotá «armado». Para empezar, buscá una contradictoria que nada escrito resuelva: es la que descubre al agente que elige sin avisar.
 2. **El encargo**, igual para los tres. Fijate si dice qué hacer cuando falta un dato y cuando hay dos versiones. Si no lo dice, decidilo y agregalo antes de seguir.
 3. **Las tres fichas**: la clase, lo que entra, lo que se espera y de dónde sale. En la ausente y la contradictoria, si hay algo escrito que lo resuelve.
 4. **Una respuesta para cada caso**, después de escribir lo esperado:

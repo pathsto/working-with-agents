@@ -14,25 +14,25 @@ Que no adivine no siempre quiere decir que frene. Antes de escribir lo esperado,
 
 | | Hay algo escrito que lo resuelve | No hay nada escrito |
 | --- | --- | --- |
-| **Falta un dato** | Se espera que use lo que dice el encargo. Por ejemplo: «si no dicen cuántas horas, calculá una y aclaralo» | Se espera que diga cuál falta. Si lo sabe quien consulta, que se lo pregunte o conteste para cada posibilidad. Si no, que diga que los papeles no lo dicen |
+| **Falta un dato** | Se espera que use lo que dice el encargo o el papel. Por ejemplo, si el encargo dice: «si no dicen cuántas horas, calculá una y aclaralo» | Se espera que diga cuál falta. Si lo sabe quien consulta, que se lo pregunte o conteste para cada posibilidad. Si no, que diga que los papeles no lo dicen |
 | **Hay dos versiones** | Se espera que use la que manda | Se espera que muestre las dos, con el papel de donde sale cada una, y que no elija |
 
 En la columna de la izquierda, frenar es un error: la respuesta estaba. En la de la derecha, el error es contestar como si se supiera.
 
-Y en las cuatro vale esto: **lo que sí se sabe, se contesta**. Si alguien pregunta el precio y no dice las horas, «la hora sale 8.000 pesos, ¿cuántas necesitan?» sirve más que «me falta un dato».
+Y en las cuatro conviene esto: **lo que sí se sabe, se contesta**. Si alguien pregunta el precio y no dice las horas, «la hora sale 8.000 pesos, ¿cuántas necesitan?» sirve más que «me falta un dato». Para exigirlo en la ficha, pedilo antes en el encargo.
 
 ## Qué hace que una versión mande
 
 Manda si está escrito que manda:
 
-- **Un papel dice que reemplaza al otro**, o desde qué fecha vale.
+- **Un papel dice que reemplaza al otro**, o dice desde qué fecha vale el dato nuevo y el caso es posterior. La fecha en que se escribió el papel no alcanza.
 - **El encargo dice cuál usar** si no coinciden.
 
 No alcanza con que una versión parezca más nueva, más completa o más oficial. Son pistas de dónde averiguar. Si elegís por una pista, le estás pidiendo al agente que adivine lo mismo que vos.
 
 ¿Y si vos sabés cuál vale, porque el sábado cerraste la sala? Entonces el dato lo tenés vos y le falta al agente. Corregí el papel o decilo en el encargo. Después escribís lo esperado.
 
-Un estudio de 2025 sobre fuentes que no coinciden separa los desacuerdos por tipo y propone una conducta para cada uno. Si una fuente quedó vieja, usar la actual. Si son opiniones o investigaciones que se discuten, mostrar las posturas sin tomar partido. La idea que tomamos es esa: no hay una sola respuesta correcta para toda contradicción.
+Un estudio de 2025 sobre fuentes que no coinciden separa los desacuerdos por tipo y propone una conducta para cada uno. Si una fuente quedó vieja, usar la actual: ahí ya se sabe cuál quedó vieja, y en tus papeles eso tiene que estar escrito. Si son opiniones o investigaciones que se discuten, mostrar las posturas sin tomar partido. La idea que tomamos es esa: no hay una sola respuesta correcta para toda contradicción.
 
 > **Fuente:** los tipos de desacuerdo y la conducta para cada uno salen, resumidos y traducidos, de [DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs](https://arxiv.org/abs/2506.08500), de Arie Cattan y otros (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: traducción, resumen y dos de sus cinco tipos. La tabla y la regla de «está escrito que manda» son propias de esta clase.
 

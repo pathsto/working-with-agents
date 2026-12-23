@@ -1,5 +1,5 @@
 ---
-original: dd398e6d360f
+original: 3d12ed88dc41
 ---
 # Comparing, and your three cases
 
@@ -22,11 +22,11 @@ Fictional case, the same one as in part 1. The papers, for comparing:
 
 ### Route with your own agent
 
-Use a conversation **with no tools connected**. Copy the prompt and the seven messages from the previous step. In each conversation paste the prompt, the three papers, a line that says “Today is 24 November” and a single message. Keep the answer with the date. All the text is fictional. If the agent does not respond or cuts off, go on with the saved answers and note which ones you used them for.
+Use a conversation **with no tools connected**. Copy the prompt and the seven messages from the previous step. In each conversation paste the prompt, the three papers, a line that says “Today is 24 November” and a single message. Keep the answer with the date. All the text is fictional. Getting the seven answers may take longer than planned: if you run out of time, or if the agent does not respond or cuts off, go on with the saved answers and note which ones you used them for.
 
 ### Route without an agent
 
-Use these saved answers. They are our own fictional texts, written for this class as if they came from an agent; they are not the output of a real agent.
+Use these saved answers. They are our own fictional texts, written for this class as if they came from an agent; they are not the output of a real agent. In the case, they were obtained on 24 November.
 
 > **The seven answers (fictional case).**
 >
@@ -59,7 +59,7 @@ Use these saved answers. They are our own fictional texts, written for this clas
 
 Choose a task that repeats and that you ask an agent to do, or could ask one to do. If you made the cards in class 1, use that same task and its two cases: see which class they are and complete the ones you need.
 
-1. **One case of each class**, taken from requests that happened. Replace all personal data with invented data. If you do not find any for some class, build it from a real one, as in the last reading block, and note “built”.
+1. **One case of each class**, taken from requests that happened. Replace all personal data with invented data. If you do not find any for some class, build it from a real one, as in the last reading block, and note “built”. To begin with, look for a contradictory one that nothing written settles: it is the one that finds out the agent that chooses without saying so.
 2. **The brief**, the same for all three. Check whether it says what to do when something is missing and when there are two versions. If it does not, decide it and add it before going on.
 3. **The three cards**: the class, what goes in, what is expected and where it comes from. In the missing and the contradictory ones, whether there is something written that settles it.
 4. **An answer for each case**, after writing what is expected:

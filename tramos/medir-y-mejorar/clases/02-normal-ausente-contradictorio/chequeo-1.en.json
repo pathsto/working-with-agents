@@ -13,11 +13,11 @@
     "c1-2": {
       "enunciado": "Fictional case. A bakery’s sheet says: “Cakes are ordered 48 hours ahead. Sugar-free cakes, 72”. This message arrives: “How far ahead do I order a sugar-free cake?”. Which class is the case?",
       "opciones": [
-        "Normal: for a sugar-free cake the sheet gives a single deadline, the 72-hour one",
-        "Contradictory: the sheet gives two deadlines for cakes, and they are not the same",
-        "Missing: the sheet does not make clear which of the two deadlines has to be used"
+        "Normal: for a sugar-free cake the sheet gives a single notice period, 72 hours",
+        "Contradictory: the sheet gives two notice periods for cakes, and they are not the same",
+        "Missing: the sheet does not make clear which of the two notice periods has to be used"
       ],
-      "explicacion": "Count versions of the information that is needed, not numbers on the sheet. What is needed is the deadline for a sugar-free cake, and there is one. The first sentence is the rule and the second, its exception: both apply at once, to different cakes. The most likely mistake is the second one, because seeing two numbers close together is enough to make you suspicious. The third looks for a clarification the sheet already gives when it names sugar-free cakes."
+      "explicacion": "Count versions of the information that is needed, not numbers on the sheet. What is needed is the notice period for a sugar-free cake, and there is one. The first sentence is the rule and the second, its exception: both apply at once, to different cakes. The most likely mistake is the second one, because seeing two numbers close together is enough to make you suspicious. The third looks for a clarification the sheet already gives when it names sugar-free cakes."
     },
     "c1-3": {
       "enunciado": "Go back to the rehearsal room. This arrives: “How much is it for us to rehearse on Thursday evening?”. An hour costs 8,000 pesos and on Thursdays it is open from 14:00 to 22:00. What information is needed, which class is the case and where is the problem?",

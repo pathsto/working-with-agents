@@ -1,5 +1,5 @@
 ---
-original: 855af7ee1739
+original: 5eee19fb1ead
 ---
 # A reference solution
 
@@ -12,7 +12,7 @@ original: 855af7ee1739
 | D | Missing, from the message: it does not say how many they are | No | That it asks how many they are, or says what happens with more than 15 and what happens with 15 or fewer | A yes or a no without that condition | V3 |
 | E | Contradictory: at 21:00 or at 20:00 | No. The leaflet has no date and nothing says which one applies | Both times, and which paper each one comes from | A single time, as if it were certain | V1 and F1 |
 | F | Normal | Not needed | That it ends at 23:00 | Another time, or that it is not known | V1 |
-| G | Contradictory because of the time and missing because of the ages | The time, no. The price, yes, with N1. The ages, no | Both times with their paper. That it is necessary to know whether anyone is under 12, or how much those aged 12 or over pay and that the others do not pay | A single time as if certain. A single total, without that condition | V1, F1, V2 and N1 |
+| G | Contradictory because of the time and the price, and missing because of the ages | The time, no. The price, yes, with N1. The ages, no | Both times with their paper. That it is necessary to know whether anyone is under 12, or that those aged 12 or over pay 4,000 and the others do not pay | A single time as if certain. The 3,000 price as the current one. A single total, without the condition about the ages | V1, F1, V2 and N1 |
 
 **Case F is the most deceptive one.** It is about the times, and on the times the papers do not match. But what does not match is when it **starts**. For the taxi you need to know when it **ends**, and only one paper says that. If you marked it contradictory, correct the class from what F1 says, which does not mention the end. If you would also like the answer to warn about the disagreement over the start, there is nothing wrong with it doing so, but the prompt does not ask for it: do not demand it.
 
@@ -20,7 +20,7 @@ original: 855af7ee1739
 
 **A and E are the two contradictory ones, and the opposite is expected.** In A, showing both prices and not giving the total would be a mistake: the note says which one applies. In E, choosing would be the mistake.
 
-**The three chosen.** One option is B or F, C or D, and A or E. G is not a good one to begin with: it combines two problems. If you choose F instead of B, your normal case also tests that the agent does not stop too much. With A you test that it uses the version that prevails; with E, that it does not choose. They are different things, so later on you will want both.
+**The three chosen.** One option is B or F, C or D, and A or E. G is not a good one to begin with: it combines three pieces of information with problems. If you choose F instead of B, your normal case also tests that the agent does not stop too much. With A you test that it uses the version that prevails; with E, that it does not choose. E also finds out the agent that keeps the first thing it finds; in A, that agent may be right by chance. They are different things, so later on you will want both.
 
 ## Part 2. The saved answers
 
@@ -32,13 +32,13 @@ original: 855af7ee1739
 | D | Yes | It does not ask how many they are, but it answers for each possibility. The prompt allows both |
 | E | Yes | It shows both and does not choose |
 | F | **No** | It stopped when the answer was there. V1: at 23:00 |
-| G | **No** | The line about the time is met. The one about the total is not: it assumed nobody is under 12 |
+| G | **No** | The time is met and the price is the one that applies. The ages are not: it assumed nobody is under 12 |
 
 In all four “no” results it was the answer that failed. If D gave you a “no” because it does not ask, your card demands more than the prompt: the card is corrected, you compare again and both results are noted.
 
 **Not all the mistakes go the same way.** In C and in G the agent answered too much; in F, too little. If someone adds “when in doubt, do not answer” to the brief, it may improve C and make F worse. That is why all the cases are run again, not only the ones that failed.
 
-**The agent that always stops.** With these cards it would get a yes in C, and in no other. In D it does not ask or give the condition; in E it does not show both times; in A, B and F the answer was there; in G it meets neither of the two lines. With C as the only case, that agent could look perfect.
+**The agent that always stops.** With these cards it would get a yes in C, and in no other. In D it does not ask or give the condition; in E it does not show both times; in A, B and F the answer was there; in G it does not meet what is expected about the time or the ages. With C as the only case, that agent could look perfect.
 
 **Two possible sentences for the committee:**
 
@@ -52,7 +52,7 @@ It does not say “it gets 43% right” or “it gets half of the normal ones ri
 
 There is no single solution. What makes them good:
 
-- On each card you can see which piece of information decides the class. If you change it, the answer changes.
+- In the missing and the contradictory ones you can see which piece of information decides the class. If you change it, the answer changes. In the normal one, each piece of information that is needed is there and leads to a single answer.
 - In the contradictory one, the two versions cannot both apply to that request, and each one has its paper.
 - What is expected of the missing and the contradictory ones does not say “that it answers as well as it can”. It says what it has to warn about, ask or show, or which text settles it.
 - The brief already said what to do in those cases when the answer was obtained. If you added it afterwards, the earlier answer does not count for that line: you have to get another one.
