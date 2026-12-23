@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. Una biblioteca prueba cómo escribir los avisos de vencimiento. Con un agente solo salieron bien 4 de 5. Después lo repartió entre dos, uno que escribe y otro que revisa, y de paso mejoró el encargo: salieron bien 5 de 5. ¿Qué sabe la biblioteca?",
+      "opciones": [
+        "Que repartir entre dos mejora los avisos: pasaron de 4 a 5, y con las mismas pruebas",
+        "Que la segunda manera salió bien esa vez, y no por cuál de los dos cambios",
+        "Que el encargo nuevo era lo que faltaba, porque quien revisa no escribe los avisos"
+      ],
+      "correcta": 1,
+      "explicacion": "Cambiaron dos cosas a la vez: el reparto y el encargo. La mejora puede venir de cualquiera de las dos, o de la suerte de esa vez. Falta probar uno solo con el encargo nuevo. La primera es tentadora porque los números son ciertos, pero la causa es una suposición. En esta clase no vas a comparar pruebas, y sirve la misma idea: para comparar candidatos, las preguntas tienen que ser las mismas para todos."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un club tiene que elegir quién da el taller de verano. Hay 14 propuestas. Alguien sugiere: «Que el agente le ponga un puntaje a cada una, y la comisión contrata a la primera de la lista. Así decide la comisión». ¿Quién decide?",
+      "opciones": [
+        "El agente: el puntaje ordena, y la comisión contrata a la que quedó primera",
+        "La comisión: es la que contrata y la que firma",
+        "Los dos: el agente aporta el orden y la comisión, la firma"
+      ],
+      "correcta": 0,
+      "explicacion": "Si la comisión contrata siempre a la primera, la elección se hizo al poner el puntaje. Firmar no es decidir. La segunda es la más tentadora porque nombra a quien responde, y es cierto que responde: por eso le conviene decidir de verdad. El agente podría pasar los datos de las 14 a una tabla, sin orden ni puntaje, y la comisión elige con sus criterios."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente leyó el contrato de alquiler de un galpón, de 9 páginas, y te dio una lista con las 6 cosas que el inquilino tiene que hacer. Cada una trae su número de página. ¿Cómo revisás la lista antes de usarla? Pensá en dos errores distintos.",
+      "respuesta_modelo": "Hago dos recorridos. De la lista al contrato: abro cada página y miro si dice eso, por si algo está mal copiado. Y del contrato a la lista: leo las 9 páginas buscando obligaciones y miro si cada una está, por si falta alguna. Lo hago antes de firmar o de pasarle la lista a alguien.",
+      "explicacion": "El primer recorrido es el que sale solo, porque la lista trae las páginas. Encuentra lo que está mal y nunca lo que falta: una obligación que el agente se salteó no tiene renglón ni página. Para eso hay que partir del contrato. Si contestaste solo «comparo con el contrato», fijate en qué dirección lo ibas a hacer."
+    }
+  ]
+}

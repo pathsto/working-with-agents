@@ -1,0 +1,28 @@
+{
+  "original": "bf38e6e2a988",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case, with made-up numbers. A library is testing how to write its due-date notices. With a single agent, 4 out of 5 came out right. Then it split the work between two, one that writes and one that reviews, and improved the brief while it was at it: 5 out of 5 came out right. What does the library know?",
+      "opciones": [
+        "That splitting it between two improves the notices: they went from 4 to 5, and with the same tests",
+        "That the second way came out right that time, and not which of the two changes did it",
+        "That the new brief was what was missing, because the one that reviews does not write the notices"
+      ],
+      "explicacion": "Two things changed at once: the split and the brief. The improvement may come from either of them, or from luck that time. What is missing is testing one alone with the new brief. The first is tempting because the numbers are true, but the cause is an assumption. In this class you will not compare tests, and the same idea is useful: to compare candidates, the questions have to be the same for all of them."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A club has to choose who runs the summer workshop. There are 14 proposals. Someone suggests: “Let the agent give each one a score, and the committee hires the first on the list. That way the committee decides”. Who decides?",
+      "opciones": [
+        "The agent: the score sets the order, and the committee hires whoever came first",
+        "The committee: it is the one that hires and signs",
+        "Both: the agent provides the order and the committee, the signature"
+      ],
+      "explicacion": "If the committee always hires the first one, the choice was made when the score was given. Signing is not deciding. The second is the most tempting because it names who answers for it, and it is true that it does: that is why it should really decide. The agent could put the details of the 14 into a table, with no order or score, and the committee chooses with its own criteria."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An agent read the 9-page rental contract for a warehouse and gave you a list of the 6 things the tenant has to do. Each one has its page number. How do you review the list before using it? Think of two different mistakes.",
+      "respuesta_modelo": "I go through it twice. From the list to the contract: I open each page and see if it says that, in case something is copied wrongly. And from the contract to the list: I read the 9 pages looking for obligations and see if each one is there, in case one is missing. I do it before signing or passing the list on to anyone.",
+      "explicacion": "The first pass is the one that comes naturally, because the list has the pages. It finds what is wrong and never what is missing: an obligation the agent skipped has no line and no page. For that you have to start from the contract. If you only answered “I compare it with the contract”, look at which direction you were going to do it in."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un hostel te pide un trabajo hecho con ayuda de un agente. Tenés 5 horas, y después lo vas a mostrar. ¿Por cuál empezás?",
+      "opciones": [
+        "Que el agente conteste por su cuenta los mensajes de los huéspedes: llegan 40 por día y es lo que más tiempo les lleva",
+        "Un informe sobre el turismo en la zona: hay muchísima información y va a quedar muy completo",
+        "Comparar tres presupuestos de colchones: el viernes la dueña elige uno"
+      ],
+      "correcta": 2,
+      "explicacion": "Los colchones tiene a alguien que lo necesita, una decisión, un día y tres papeles contra los que comparar. Falta preguntar si se pueden mostrar: es un «todavía no sé», no un «no». La primera es la más tentadora, porque el problema es real y grande. Pero contesta sin que nadie mire, con datos de huéspedes, y un error ya le llegó a alguien. Se podría achicar, y así como está no. La segunda es linda de mostrar, y nadie dijo para qué la quiere. Si contestaste antes de leer, es normal haber mirado primero cuánto tiempo ahorra."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Tres personas defienden su candidato contestando la primera pregunta: quién lo necesita y para qué. ¿Cuál de las tres la contesta?",
+      "opciones": [
+        "«Nora elige el martes qué dos cursos repite, y para eso hoy lee 60 encuestas de a una»",
+        "«A todos los vecinos les va a servir tener la información del barrio ordenada y en un solo lugar»",
+        "«Lo hablé con la comisión y a todos les pareció una idea muy buena y muy necesaria»"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera nombra a una persona, lo que va a decidir, el día y cómo lo hace ahora. Podés ir a preguntarle. En la segunda, «todos los vecinos» no es nadie a quien preguntarle, y no dice qué harían con eso. La tercera es la más fácil de creer: hay gente de verdad que dijo que sí. Que les guste la idea no dice que vayan a usarla. Faltaría preguntar qué decidirían con ella y cuándo."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Una escuela de circo tiene 48 fichas de inscripción escritas a mano, con el talle de remera de cada persona, y hay que encargar las remeras. Las fichas ya están pasadas a una planilla, con una columna para el talle. Alguien propone: «Que el agente cuente cuántas hay de cada talle». Armá la lista de partes, con quién hace cada una. ¿Hace falta un agente?",
+      "respuesta_modelo": "Contar por talle: la planilla, con un filtro o una fórmula. Comparar la planilla con las fichas: una persona. Decidir cuántas de más se piden: quien paga las remeras. Hacer el pedido: una persona. No hace falta un agente. Haría falta pensarlo si los talles estuvieran escritos de muchas maneras, como «mediano», «M» o «el de siempre».",
+      "explicacion": "Contar es una cuenta: una planilla la hace siempre igual y no interpreta nada. El error más común es buscarle una parte al agente porque el ejercicio habla de agentes. «En este trabajo, ninguna» es una respuesta completa. Si propusiste un agente para leer las fichas a mano, mirá de nuevo: ya están pasadas. Y si dijiste que la planilla ya se puede usar sin comparar, faltó una parte: alguien la copió a mano."
+    }
+  ]
+}

@@ -21,6 +21,61 @@
       "por_que": "En inglés. Para las pruebas del dossier: casos repetibles que otra persona pueda volver a correr. La parte de código es opcional.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "uk-ai-playbook",
+      "titulo": "AI Playbook for the UK Government (2025)",
+      "autor": "Government Digital Service",
+      "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "por_que": "En inglés. Para elegir: diez principios para usar IA en oficinas públicas. Pide partir de lo que la gente necesita, admite que a veces la IA no es la mejor solución y nombra usos que conviene evitar. No está escrita para trabajos personales: tomá las preguntas, no los trámites.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "uk-necesidades",
+      "titulo": "Learning about users and their needs (Service Manual)",
+      "autor": "User research community, GOV.UK",
+      "url": "https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "por_que": "En inglés. Cómo averiguar qué necesita alguien y cómo escribirlo en una frase, antes de pensar en la solución. Habla de servicios públicos, y la forma sirve para un pedido chico.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "nz-primera-tarea",
+      "titulo": "How to implement AI in your business",
+      "autor": "business.govt.nz",
+      "url": "https://www.business.govt.nz/operations/getting-started-with-ai/how-to-implement-ai-in-your-business",
+      "licencia": "CC-BY-NC-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Una guía corta para empresas chicas, con un paso para elegir la primera tarea: simple, fácil de revisar y con poco daño si falla. Nombra productos y planes pagos: no hacen falta para esta clase.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "aepd-anonimizacion",
+      "titulo": "10 malentendidos relacionados con la anonimización (2021)",
+      "autor": "Agencia Española de Protección de Datos y Supervisor Europeo de Protección de Datos",
+      "url": "https://www.aepd.es/guias/10-malentendidos-anonimizacion.pdf",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "es",
+      "por_que": "En español, con edición en inglés. Explica por qué sacar el nombre no vuelve anónimo un dato, qué es seudonimizar y por qué puede quedar un riesgo. Usa la ley europea: la de tu país puede decir otra cosa.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "rocher-reidentificacion",
+      "titulo": "Estimating the success of re-identifications in incomplete datasets using generative models (2019)",
+      "autor": "Luc Rocher, Julien M. Hendrickx e Yves-Alexandre de Montjoye",
+      "url": "https://www.nature.com/articles/s41467-019-10933-3",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Calcula cuántos datos comunes alcanzan para señalar a una persona. Es un modelo probado con datos de población de Estados Unidos y otras encuestas, y no dice qué pasa con una planilla chica. Es técnico: alcanza con el resumen.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

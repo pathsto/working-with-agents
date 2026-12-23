@@ -1,0 +1,55 @@
+{
+  "original": "eac214801787",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case, with made-up numbers. At a neighbourhood print shop you have 4 hours and three candidates. A table with what each of the 5 invoice templates they use asks for, so that Aldo can choose on Thursday which one stays: 3 hours. A reply to each customer who owes money, sent by the agent: 2 hours. A complete manual for all the machines: 25 hours, and the owner asked for it “for when it’s needed”. Which do you choose?",
+      "opciones": [
+        "The table of invoice templates",
+        "The replies to those who owe: it is the shortest and it brings money in",
+        "The manual, made smaller to the first machine on the list"
+      ],
+      "explicacion": "Aldo decides something on Thursday, there are five templates to compare and it fits in 4 hours. In the second, getting paid matters, and for that very reason one message too many to someone who does not owe does harm and does not come back. The third is the most debatable: making it smaller is well thought out and it may fit. But “the first on the list” cuts the hours and does not say who needs it. If someone were going to use that machine on Monday without knowing it, it would be a good candidate."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. To show how you sort orders at a haberdashery, you need an example. At the haberdashery, each customer has a number on a list. The real order says: “I’m the nursery teacher who’s on leave. I need 6 metres of red ribbon for the event on the 25th, will it arrive on the 20th?”. Which do you show?",
+      "opciones": [
+        "“I’m a teacher on leave. I need 6 metres of red ribbon for an event, will it arrive on the 20th?”",
+        "“Customer 14: 6 metres of red ribbon for the event on the 25th, will it arrive on the 20th?”",
+        "“I need 8 metres of blue ribbon. Will it arrive before Friday?”"
+      ],
+      "explicacion": "The third asks the same thing, is written from scratch and does not talk about anyone. The first touches up the original: it takes out “nursery” and leaves the leave, which is enough in the neighbourhood. The second is the tidiest. It took out the part about the leave, and leaves a number that someone can look up in the customer list, as well as the event and the date. If the date of the event were needed for sorting, it is made up all the same."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A vet’s practice wanted an agent to answer on its own, without anyone looking, the enquiries from people who write because their dog ate something odd. To make it smaller, three versions are suggested. Which one no longer has the problem and is still useful to somebody?",
+      "opciones": [
+        "It answers on its own only at night, when nobody is there, and in the morning a vet reviews what it answered",
+        "A list of questions for the receptionist, taken from the protocol, with the vet deciding",
+        "It answers on its own only the most common enquiries, and leaves the rest to the vet"
+      ],
+      "explicacion": "The problem is that someone may do something bad with a sick dog before anyone looks. In the second, the agent works on the practice’s own document, a person compares the list before using it and the one who decides is the vet. The first adds a review that comes too late. The third makes the amount smaller and leaves the harm the same: a common enquiry can be serious too. Making it smaller is not doing less of the same."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Now you are not the one choosing. Fictional case. You coordinate a bookbinding workshop. A colleague writes to you: “I chose my piece of work with you in mind: I’m making you a summary of everything that was said in the group this year, about 2,000 messages, so you have it all to hand. I’ve already taken the names out. I’m starting today”. Nobody had asked you anything. Write what you answer. Then predict what will happen if they do it anyway, and what would make you change your mind.",
+      "respuesta_modelo": "I thank them and say that like that I am not going to use it: I do not have to decide anything with it. I tell them what I really need: before the 20th I have to decide which materials to restock, and for that it helps me to know what was asked for in the group and was not there. I ask them not to give the messages to the agent: people wrote them for the group, and taking the names out is not enough if they say who was away or why. They could search the group for the word “missing” and note the materials by hand, without copying messages. I predict that, if they do it anyway, it will take them longer than they think, I will skim it and nobody will notice if something is missing. I would change my mind if there were a decision that depends on the whole year and the group agreed to its being used.",
+      "explicacion": "The relationship has turned round: now you are the person in the first question. Someone assumed what you needed and did not ask you. The most common mistake is to say “sure, thanks”, because it is a kind gesture and costs nothing. It does cost: your colleague’s work and other people’s messages. The other is just to say no. Telling them what you decide and when gives them a job that is useful. Your need may be a different one: it is valid if it says what for and by when."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. You are between two candidates. One passes all five questions. The other has a “no” on the fourth: if it goes wrong, nobody finds out. A colleague tells you: “I tried the second one three times yesterday and all three came out perfect. Choose that one”. What do you do?",
+      "opciones": [
+        "I choose the second: three out of three shows that the risk in the fourth question is very low",
+        "I try it ten more times before choosing, and if they all come out right I choose the second",
+        "I choose the first: three times right does not say who would find out when it goes wrong"
+      ],
+      "explicacion": "It mixes two things. Three runs show that those three came out right. From the Measuring and improving stage: something that fails one time in four can give three out of three. Ten say more, and the second option is good if what you doubt is how often it fails. The fourth question is a different one: who would find it, compared with what and before what. That is not answered with more runs. It is answered by adding someone who compares. If you get that, the second is a candidate again."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. When you finish your page, you see that of the five parts of your work the agent does one. A colleague reads it and says: “That’s not a piece of work with agents. At least give it the comparison with the source and the final recommendation”. What do you do?",
+      "opciones": [
+        "I leave it as it is: the comparison and the recommendation are the parts I do not want to delegate",
+        "I give it the comparison, which is mechanical, and I keep the recommendation",
+        "I look for another candidate in which the agent can do most of the parts"
+      ],
+      "explicacion": "The number of delegated parts does not measure whether the work is useful. Your colleague suggests exactly the two that hold up the rest: who finds out about a mistake and who decides. The second is the most reasonable. Having another agent compare can help, as extra help. It does not replace your looking, because both can miss the same thing. The third chooses the work for the tool, and it was the other way round."
+    }
+  }
+}

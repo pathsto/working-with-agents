@@ -1,0 +1,71 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio, con números inventados. En una imprenta de barrio tenés 4 horas y tres candidatos. Una tabla con lo que pide cada uno de los 5 modelos de factura que usan, para que Aldo elija el jueves cuál queda: 3 horas. Una respuesta para cada cliente que debe plata, enviada por el agente: 2 horas. Un manual completo de todas las máquinas: 25 horas, y lo pidió el dueño «para cuando haga falta». ¿Cuál elegís?",
+      "opciones": [
+        "La tabla de los modelos de factura",
+        "Las respuestas a quienes deben: es lo más corto y es plata que entra",
+        "El manual, achicado a la primera máquina de la lista"
+      ],
+      "correcta": 0,
+      "explicacion": "Aldo decide algo el jueves, hay cinco modelos para comparar y entra en 4 horas. En la segunda, cobrar importa, y por eso mismo un mensaje de más a quien no debe hace daño y no vuelve. La tercera es la más discutible: achicar está bien pensado y puede entrar. Pero «la primera de la lista» achica las horas y no dice quién la necesita. Si alguien fuera a usar esa máquina el lunes sin conocerla, sería un buen candidato."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Para mostrar cómo clasificás pedidos de una mercería, necesitás un ejemplo. En la mercería, cada cliente tiene un número en una lista. El pedido real dice: «Soy la maestra jardinera que está de licencia. Necesito 6 metros de cinta roja para el acto del 25, ¿llegan el 20?». ¿Cuál mostrás?",
+      "opciones": [
+        "«Soy una maestra de licencia. Necesito 6 metros de cinta roja para un acto, ¿llegan el 20?»",
+        "«Cliente 14: 6 metros de cinta roja para el acto del 25, ¿llegan el 20?»",
+        "«Necesito 8 metros de cinta azul. ¿Llegan antes del viernes?»"
+      ],
+      "correcta": 2,
+      "explicacion": "La tercera pregunta lo mismo, está escrita desde cero y no habla de nadie. La primera retoca el original: saca «jardinera» y deja la licencia, que en el barrio alcanza. La segunda es la más prolija. Sacó lo de la licencia, y deja un número que alguien puede buscar en la lista de clientes, además del acto y la fecha. Si para clasificar hiciera falta la fecha del acto, igual se inventa."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una veterinaria quería que un agente contestara por su cuenta, sin que nadie mirara, las consultas de quienes escriben porque su perro comió algo raro. Para achicarlo, proponen tres versiones. ¿Cuál deja de tener el problema y le sigue sirviendo a alguien?",
+      "opciones": [
+        "Que conteste por su cuenta solamente de noche, cuando no hay nadie, y que a la mañana una veterinaria revise lo que contestó",
+        "Una lista de preguntas para la recepcionista, sacada del protocolo, y que la veterinaria decida",
+        "Que conteste por su cuenta solamente las consultas más comunes, y las demás se las deje a la veterinaria"
+      ],
+      "correcta": 1,
+      "explicacion": "El problema es que alguien puede hacer algo malo con un perro enfermo antes de que nadie mire. En la segunda, el agente trabaja sobre un papel propio, una persona compara la lista antes de usarla y quien decide es la veterinaria. La primera agrega una revisión que llega tarde. La tercera achica la cantidad y deja el daño igual: una consulta común también puede ser grave. Achicar no es hacer menos de lo mismo."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Ahora no elegís vos. Caso propio y ficticio. Coordinás un taller de encuadernación. Un compañero te escribe: «Elegí mi trabajo pensando en vos: te hago un resumen de todo lo que se habló en el grupo este año, unos 2.000 mensajes, para que tengas todo a mano. Ya le saqué los nombres. Lo empiezo hoy». Nadie te había preguntado nada. Escribí qué le contestás. Después predecí qué va a pasar si lo hace igual, y qué te haría cambiar de idea.",
+      "respuesta_modelo": "Le agradezco y le digo que así no lo voy a usar: no tengo que decidir nada con eso. Le cuento qué necesito de verdad: antes del día 20 tengo que decidir qué materiales reponer, y para eso me sirve saber qué se pidió en el grupo y no había. Le pido que no le dé los mensajes al agente: la gente los escribió para el grupo, y sacar los nombres no alcanza si dicen quién faltó o por qué. Podría buscar en el grupo la palabra «falta» y anotar a mano los materiales, sin copiar mensajes. Predigo que, si lo hace igual, va a llevarle más de lo que piensa, yo lo voy a leer por arriba y nadie va a notar si falta algo. Cambiaría de idea si hubiera una decisión que dependa de todo el año y el grupo estuviera de acuerdo en usarlo.",
+      "explicacion": "La relación se dio vuelta: ahora sos la persona de la primera pregunta. Alguien supuso qué necesitabas y no te preguntó. El error más común es decir «dale, gracias», porque es un gesto amable y no cuesta nada. Cuesta: el trabajo de tu compañero y los mensajes de los demás. El otro es decir solo que no. Contarle qué decidís y cuándo le da un trabajo que sirve. Tu necesidad puede ser otra: vale si dice para qué y para cuándo."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Estás entre dos candidatos. Uno pasa las cinco preguntas. El otro tiene un «no» en la cuarta: si sale mal, nadie se entera. Una compañera te dice: «Al segundo lo probé tres veces ayer y las tres salió perfecto. Elegí ese». ¿Qué hacés?",
+      "opciones": [
+        "Elijo el segundo: tres de tres muestra que el riesgo de la cuarta pregunta es muy bajo",
+        "Lo pruebo diez veces más antes de elegir, y si salen todas bien elijo el segundo",
+        "Elijo el primero: tres veces bien no dice quién se enteraría cuando salga mal"
+      ],
+      "correcta": 2,
+      "explicacion": "Mezcla dos cosas. Tres vueltas muestran que esas tres salieron bien. Del tramo Medir y mejorar: algo que falla una de cada cuatro veces puede dar tres de tres. Diez dicen más, y la segunda opción es buena si lo que dudás es qué tan seguido falla. La cuarta pregunta es otra: quién lo encontraría, contra qué y antes de qué. Eso no se contesta con más vueltas. Se contesta agregando a alguien que compare. Si lo conseguís, el segundo vuelve a ser candidato."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Al terminar tu página, ves que de las cinco partes de tu trabajo el agente hace una. Un compañero la lee y dice: «Eso no es un trabajo con agentes. Dale por lo menos la comparación con la fuente y la recomendación final». ¿Qué hacés?",
+      "opciones": [
+        "Lo dejo como está: la comparación y la recomendación son las partes que no quiero delegar",
+        "Le doy la comparación, que es mecánica, y me quedo con la recomendación",
+        "Busco otro candidato en el que el agente pueda hacer la mayoría de las partes"
+      ],
+      "correcta": 0,
+      "explicacion": "La cantidad de partes delegadas no mide si el trabajo sirve. Tu compañero propone justo las dos que sostienen el resto: quién se entera de un error y quién decide. La segunda es la más razonable. Que otro agente compare puede ayudar, como ayuda extra. No reemplaza que mires vos, porque los dos pueden pasar por alto lo mismo. La tercera elige el trabajo por la herramienta, y era al revés."
+    }
+  ]
+}

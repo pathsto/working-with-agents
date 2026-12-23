@@ -1,0 +1,28 @@
+{
+  "original": "13ef075a0b1b",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A hostel asks you for a piece of work done with an agent’s help. You have 5 hours, and afterwards you are going to show it. Which do you start with?",
+      "opciones": [
+        "Answering the guests’ messages on its own: 40 come in a day and it is what takes them the most time",
+        "A report on tourism in the area: there is a huge amount of information and it will be very complete",
+        "Comparing three quotes for mattresses: on Friday the owner chooses one"
+      ],
+      "explicacion": "The mattresses have someone who needs it, a decision, a day and three documents to compare with. You still have to ask whether they can be shown: that is an “I do not know yet”, not a “no”. The first is the most tempting, because the problem is real and big. But it answers without anyone looking, with guests’ data, and a mistake has already reached someone. It could be made smaller, and as it stands it does not work. The second is nice to show, and nobody said what they want it for. If you answered before reading, it is normal to have looked first at how much time it saves."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Three people defend their candidate by answering the first question: who needs it and what for. Which of the three answers it?",
+      "opciones": [
+        "“Nora chooses on Tuesday which two courses to repeat, and for that she now reads 60 surveys one by one”",
+        "“All the neighbours will find it useful to have the area’s information tidy and in a single place”",
+        "“I talked it over with the committee and they all thought it was a very good and very necessary idea”"
+      ],
+      "explicacion": "The first names a person, what she is going to decide, the day and how she does it now. You can go and ask her. In the second, “all the neighbours” is nobody you can ask, and it does not say what they would do with it. The third is the easiest to believe: there are real people who said yes. That they like the idea does not say that they are going to use it. What they would decide with it and when is still to be asked."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A circus school has 48 enrolment forms written by hand, with each person’s T-shirt size, and the T-shirts have to be ordered. The forms have already been copied into a spreadsheet, with a column for the size. Someone suggests: “Let the agent count how many there are of each size”. Make the list of parts, with who does each one. Is an agent needed?",
+      "respuesta_modelo": "Counting by size: the spreadsheet, with a filter or a formula. Comparing the spreadsheet with the forms: a person. Deciding how many extra are ordered: whoever pays for the T-shirts. Placing the order: a person. An agent is not needed. It would be worth thinking about if the sizes were written in many ways, such as “medium”, “M” or “the usual one”.",
+      "explicacion": "Counting is a sum: a spreadsheet always does it the same way and does not interpret anything. The most common mistake is to look for a part for the agent because the exercise is about agents. “In this job, none” is a complete answer. If you suggested an agent to read the handwritten forms, look again: they have already been copied. And if you said the spreadsheet can be used without comparing, a part was missing: someone copied it by hand."
+    }
+  }
+}
