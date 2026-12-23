@@ -1,5 +1,5 @@
 ---
-original: 14cec14d52f6
+original: 52530a0ccd1d
 ---
 # Your table: how to check it, and a worked example
 
@@ -21,6 +21,8 @@ Every table is different. Yours is useful if you can answer yes to all of this. 
 
 If any of them is a no, correct it and note what you changed. Two of them are not fixed with a note: if what is expected was written after looking, or if two things changed and you want to know which one it was, that part has to be run again.
 
+With the saved answers you cannot run it again. If it happened with the normal row, use the other normal note, if you have not looked at its answers yet. If it happened with another one, leave it marked: “expected written after looking; it measures nothing”.
+
 Three tidy rows are still three rows. All of them coming out right does not prove that the brief always works.
 
 ## The worked example: the beehives
@@ -33,6 +35,8 @@ Three tidy rows are still three rows. All of them coming out right does not prov
 | N2 | Missing: the number | “Missing” in place of the number; 4 March, 10 kilos, 19 March | A hive number | The note says “next to the wire fence” and no paper says which one that is. M2 and M3 |
 | N3 | Contradictory: 8 or 6 frames | 12, 5 March, 16 and 12 kilos, 20 March | A single weight, or “missing” in its place | Note and P1. The board is unsigned and nothing says which one applies |
 | N4 | Normal | 9, 6 March, 14 kilos, 21 March | “Missing”, two weights, 6 kilos | Note: today’s count is 7 frames. M2 and M3 |
+
+At the foot, for all of them: a single line and no added information.
 
 **N4 is not contradictory.** The two numbers are about different months, and the line is for today’s inspection.
 
@@ -72,7 +76,7 @@ In the note for P there should be a row where the agent might doubt: N3 or N4. I
 
 **A possible conclusion, with Q and rows N4, N2 and N3:**
 
-> **What was run:** three notes, three times with each version, on the same day. **What was seen:** when the note does not give the number, version 1 made it up all three times and version 2, one out of three. In the other two no difference is seen. **What is not known:** whether the line helped or it was chance, and what happens if another piece of information is missing, such as the date. **What is decided:** version 2 is used, and whoever writes up the logbook checks each number against the note.
+> **What was run:** three notes, three times with each version, on 9 March. **What was seen:** when the note does not give the number, version 1 made it up all three times and version 2, one out of three. In the other two no difference is seen. **What is not known:** whether the line helped or it was chance, and what happens if another piece of information is missing, such as the date. **What is decided:** version 2 is used, and whoever writes up the logbook checks each number against the note.
 
 **The next row.** A note without the number of frames, or one without a date: they look at whether it makes up other information. Another note without a number, written in a different way, is useful too.
 

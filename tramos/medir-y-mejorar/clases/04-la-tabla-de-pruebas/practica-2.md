@@ -44,7 +44,7 @@ De las cuatro, elegí **tres**: una normal, una con un dato ausente y una contra
 
 1. Copiá el encargo entero, con la fecha y «versión 1». Fijate que diga qué hacer cuando falta un dato y cuando hay dos versiones. Si el tuyo no lo dice, decidilo y agregalo ahora: es parte de la versión 1, no del cambio.
 2. Elegí los tres pedidos. De cada uno anotá qué datos hacen falta y cuántas versiones tiene cada dato: de ahí sale la clase. Si del tuyo te falta alguna, armala desde un pedido real y anotá «armado».
-3. Escribí lo esperado de cada fila: qué tiene que estar, qué no puede estar y de dónde sale.
+3. Escribí lo esperado de cada fila: qué tiene que estar, qué no puede estar y de dónde sale. Lo que el encargo pide en todas, como el largo, anotalo una sola vez, al pie.
 4. Hacele a cada fila la prueba de las dos respuestas. Si la mala pasa o la buena no, corregí la fila ahora.
 5. Anotá qué error descubriría cada fila. Si dos descubren el mismo, cambiá una.
 6. Escribí cuál creés que va a fallar, y cómo.

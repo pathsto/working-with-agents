@@ -42,7 +42,7 @@ The first one was chosen. The change note, before running anything:
 - **Which version I start from:** version 1.
 - **What I change:** I add “Before writing, compare the message with the poster, item by item”.
 - **What I expect to improve:** row 3.
-- **What could get worse:** row 1. It may put “does not match” because the message says “at 21:00” and the poster, “21:00”.
+- **What could get worse:** row 1. It may put “does not match” because the message says “at 21:00” and the poster, “9 pm”.
 
 ## Do not give it the row’s answer
 

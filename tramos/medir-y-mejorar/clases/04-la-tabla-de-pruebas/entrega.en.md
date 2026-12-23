@@ -1,5 +1,5 @@
 ---
-original: ff50d92827aa
+original: e1a5dd66748b
 ---
 # Your test table
 
@@ -18,7 +18,7 @@ On a separate sheet, leave:
 
 1. The whole brief, version 1 and version 2, with what is different marked.
 2. The three rows: type, what goes in, what is expected, where it comes from, the counts for each version and what you noted.
-3. The dates: when you wrote what is expected and when you ran each version.
+3. The dates: when you wrote what is expected and when you ran each version or opened its saved answers.
 4. The conclusion in four lines.
 
 Then answer:

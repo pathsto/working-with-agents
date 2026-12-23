@@ -17,12 +17,12 @@
       "tipo": "opcion",
       "enunciado": "Caso propio y ficticio. Una ficha espera: «Dice que alquilar el salón cuesta 40.000 pesos». El agente contesta 45.000 y explica: «incluye la limpieza». ¿Qué hacés?",
       "opciones": [
-        "Abro la lista de precios: si dice que la limpieza va incluida, corrijo la ficha; si no, es un no",
+        "Abro la lista de precios: si dice 45.000 con la limpieza, corrijo la ficha; si no, es un no",
         "Corrijo la ficha a 45.000: la explicación es razonable y cubre algo que yo había pasado por alto",
         "Marco que no y sigo: lo esperado se escribió antes de correr, así que ya no se puede tocar"
       ],
       "correcta": 0,
-      "explicacion": "Lo que decide es la fuente. Una explicación razonable es un motivo para ir a mirarla, no para cambiar la ficha. El error más probable es el segundo, porque la respuesta viene con su razón. El tercero convierte una buena costumbre en una regla ciega: lo esperado puede estar mal escrito, y se corrige si la fuente lo muestra. Después se compara otra vez la misma respuesta y se anotan los dos resultados."
+      "explicacion": "Lo que decide es la fuente. Una explicación razonable es un motivo para ir a mirarla, no para cambiar la ficha. El error más probable es el segundo, porque la respuesta viene con su razón. El tercero convierte una buena costumbre en una regla ciega: lo esperado puede estar mal escrito, y se corrige si la fuente lo muestra. Después se compara otra vez la misma respuesta y se anotan los dos resultados. Ojo con lo que buscás en la lista: si dijera 40.000 con la limpieza incluida, la ficha estaría bien."
     },
     {
       "id": "rep-3",

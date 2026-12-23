@@ -1,5 +1,5 @@
 ---
-original: f7a8657b28e6
+original: 1f1fbacf17c0
 ---
 # Rocío’s table: a reference answer
 
@@ -11,7 +11,7 @@ original: f7a8657b28e6
 
 **3. Version 2 changes two things.** They are in one line and they can be split: you can ask it to ask about the repair without mentioning prices, and the other way round.
 
-**4. The conclusion says more than what was seen.** “Works with any message” comes from three messages. Even if the counts had been right, nothing is known about the rest. If you noted separately that she decides by the total and not by the rows, that is valid too: it is part of this problem.
+**4. The conclusion says more than what was seen.** “Works with any message” comes from three messages. Even if the counts had been right, nothing is known about the rest. If you noted separately that she decides by the total and not by the rows, that is valid too: it is part of this problem. The same goes if you noted “the line is to blame”: with three rounds and two requests together, you cannot say which one it is, or rule out chance.
 
 Row A is fine. A bad one that sounds good, “Soles: 15,000 pesos, in 7 days”, is stopped by it: that is the price of a single pair. If your card also forbids any other total, that is fine too. The three types are right.
 
@@ -31,7 +31,7 @@ In row B, going from 1 to 3 makes you want to note “improved”, all the more 
 
 ## A possible conclusion
 
-> **What was run:** three messages, three times with each version, on 4 August. **What was seen:** version 2 gave both prices for the heel tips, which version 1 never did. It asked about the repair three times out of three; version 1, one out of three. For the soles no difference is seen. **What is not known:** which of the two requests in the line had to do with each row, whether the improvement in B is chance and what happens with other messages. **What is decided:** version 2 is used, and someone reads each quote before it is sent.
+> **What was run:** three messages, three times with each version, on 4 August. **What was seen:** version 2 gave both prices for the heel tips, which version 1 never did. It asked about the repair three times out of three; version 1, one out of three. For the soles no difference is seen. **What is not known:** which of the two requests in the line had to do with each row, whether the difference in B is chance and what happens with other messages. **What is decided:** version 2 is used, and someone reads each quote before it is sent.
 
 Using version 2 with two changes together is fine: what you lose is knowing which one counted. Going back to version 1 and trying each request on its own is valid too.
 

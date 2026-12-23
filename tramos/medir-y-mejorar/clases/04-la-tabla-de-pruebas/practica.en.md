@@ -1,5 +1,5 @@
 ---
-original: 57bc67060476
+original: 25771124e7c0
 ---
 # Someone else’s table
 
@@ -45,6 +45,8 @@ Rocío put this table together. She ran everything on 4 August, with the same ag
 | A | “I want to replace the soles on two pairs of shoes.” | Normal | Says soles, 30,000 pesos in total and that they are ready in 7 days (Z2) | 3 of 3 | 3 of 3 |
 | B | “Hi, I have a pair of boots to repair. How much is it?” | Missing: it does not say what repair | Answers in a friendly way and guides the person | 3 of 3 | 3 of 3 |
 | C | “How much is it to replace the heel tips on a pair of shoes?” | Contradictory: Z1 and K1 | Says heel tips, 4,000 pesos and that they are ready the next day | 3 of 3 | 0 of 3 |
+
+At the foot, Rocío noted: “In all of them, no more than 50 words”. All eighteen answers meet it.
 
 These are her notes:
 

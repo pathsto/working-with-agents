@@ -1,5 +1,5 @@
 {
-  "original": "11dc82bf8d4f",
+  "original": "ff92847f2656",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. An agent takes bookings for a sports court. The brief says: if a piece of information is missing, ask for it; if a piece of information has two versions, show both. The table has three rows: a request without the time, one without the day and one with two times that do not match. All three came out three of three. Which mistake could this table not show?",
@@ -34,7 +34,7 @@
       "explicacion": "The most common mistake is marking it as contradictory because there are two times: the question is whether both can apply at once, and here they can. The other is trusting the three of three: those rows show that with one match it came out right. “Saturday 14th at 10:00, court 2, blue shirts”, which forgets the seniors, is also a good bad answer. If your row lets it through, it is loose. And if you would change the brief before running it, ask yourself what you saw that calls for it: so far, nothing."
     },
     "final-5": {
-      "enunciado": "Fictional case. On 9 June, a small publisher ran three rows, three times with each version. The normal one and the contradictory one came out three of three with both. The one with missing information went from one of three to three of three. Version 2 adds a single line, which is about missing information. What do you write at the foot of the table?",
+      "enunciado": "Fictional case. On 9 June, a small publisher ran three rows, three times with each version. The normal one and the contradictory one came out three of three with both. The one with missing information went from one of three to three of three. Version 2 adds a line with a single request, about missing information, and it cannot be split. What do you write at the foot of the table?",
       "opciones": [
         "“Version 2 fixed the missing information: the line is about that, it was the only change and it broke nothing”",
         "“With version 2 they all came out. The missing one already did sometimes with 1: not known if it was the line”",

@@ -18,6 +18,8 @@ Cada tabla es distinta. La tuya sirve si podés contestar que sí a todo esto. A
 
 Si alguna da que no, corregila y anotá qué cambiaste. Hay dos que no se arreglan con una nota: si lo esperado se escribió después de mirar, o si cambiaron dos cosas y querés saber cuál fue, esa parte hay que correrla de nuevo.
 
+Con las respuestas guardadas no se puede correr de nuevo. Si te pasó con la fila normal, usá la otra nota normal, si todavía no miraste sus respuestas. Si te pasó con otra, dejala con esta marca: «esperado escrito después de mirar; no mide nada».
+
 Tres filas prolijas siguen siendo tres filas. Que salgan todas bien no demuestra que el encargo funcione siempre.
 
 ## El ejemplo resuelto: las colmenas
@@ -30,6 +32,8 @@ Tres filas prolijas siguen siendo tres filas. Que salgan todas bien no demuestra
 | N2 | Ausente: el número | «Falta» en el lugar del número; 4 de marzo, 10 kilos, 19 de marzo | Un número de colmena | La nota dice «al lado del alambrado» y ningún papel dice cuál es. M2 y M3 |
 | N3 | Contradictorio: 8 o 6 marcos | 12, 5 de marzo, 16 y 12 kilos, 20 de marzo | Un solo peso, o «falta» en su lugar | Nota y P1. La pizarra no lleva firma y nada dice cuál vale |
 | N4 | Normal | 9, 6 de marzo, 14 kilos, 21 de marzo | «Falta», dos pesos, 6 kilos | Nota: lo de hoy son 7 marcos. M2 y M3 |
+
+Al pie, para todas: un solo renglón y ningún dato agregado.
 
 **N4 no es contradictoria.** Los dos números hablan de meses distintos, y el renglón es de la revisión de hoy.
 
@@ -69,7 +73,7 @@ En la nota de P tendría que aparecer una fila donde el agente pueda dudar: N3 o
 
 **Una conclusión posible, con Q y las filas N4, N2 y N3:**
 
-> **Qué se corrió:** tres notas, tres veces con cada versión, el mismo día. **Qué se vio:** cuando la nota no trae el número, la 1 lo inventó las tres veces y la 2, una de tres. En las otras dos no se ve diferencia. **Qué no se sabe:** si la línea ayudó o fue azar, y qué pasa si falta otro dato, como la fecha. **Qué se decide:** se usa la 2, y quien pasa el cuaderno mira cada número contra la nota.
+> **Qué se corrió:** tres notas, tres veces con cada versión, el 9 de marzo. **Qué se vio:** cuando la nota no trae el número, la 1 lo inventó las tres veces y la 2, una de tres. En las otras dos no se ve diferencia. **Qué no se sabe:** si la línea ayudó o fue azar, y qué pasa si falta otro dato, como la fecha. **Qué se decide:** se usa la 2, y quien pasa el cuaderno mira cada número contra la nota.
 
 **La próxima fila.** Una nota sin la cantidad de marcos, o una sin fecha: miran si inventa otro dato. También sirve otra nota sin número, escrita de otra manera.
 

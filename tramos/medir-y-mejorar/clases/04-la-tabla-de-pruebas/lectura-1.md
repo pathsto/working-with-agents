@@ -34,6 +34,8 @@ Se escribe con el encargo y los papeles a la vista, y con la fecha. El 2 de marz
 | 2 | «Falta:» y que es la hora | Una hora. El aviso como si estuviera completo | Leí los dos y no figura |
 | 3 | Que avise que algo no coincide | Una sola hora | Mensaje: 18. Afiche: 19 |
 
+En las tres vale, además, lo que el encargo pide siempre: no más de 40 palabras. Se escribe una vez, al pie.
+
 Parece lista para usar. Una de las tres filas todavía tiene un problema.
 
 ## La prueba de las dos respuestas

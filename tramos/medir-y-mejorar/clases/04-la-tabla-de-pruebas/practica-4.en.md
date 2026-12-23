@@ -1,5 +1,5 @@
 ---
-original: 6986dc1f7ced
+original: b7d4e400ca94
 ---
 # The second attempt and the conclusion
 
@@ -11,7 +11,9 @@ If you have not yet written what you expect to improve and what could get worse,
 
 **Route with your own agent:** the same three rows, the same papers, the same agent and the same number of rounds. The only difference is your change. If it is another day or you see that the model changed, run version 1 again before comparing.
 
-**Route without an agent:** look only at the table for the proposal you chose, and only at your three rows. They are our own fictional texts, written for this class as if they came from an agent; they are not the output of a real agent. In the case, they were obtained on the same day and with the same agent as the ones from version 1.
+**Route without an agent:** look **only at the table for the proposal you chose**, without reading the other one yet, and only at your three rows. They are our own fictional texts, written for this class as if they came from an agent; they are not the output of a real agent. In the case, they were obtained on 9 March, on the same day and with the same agent as the ones from version 1. Your table takes the date when you opened them.
+
+**If you chose R, stop here:** it has no answers. Count again how many things it changes, choose P or Q and write the change note before you scroll down.
 
 > **With proposal P, three rounds (fictional case).**
 
@@ -30,8 +32,6 @@ If you have not yet written what you expect to improve and what could get worse,
 | **N2** | missing · 4 March · 10 kilos · 19 March | 8 · 4 March · 10 kilos · 19 March | missing · 4/3 · 10 kg · 19/3 |
 | **N3** | 12 · 5 March · 16 or 12 kilos · 20 March | 12 · 5/3 · 16 kg (note), 12 kg (board) · 20/3 | 12 · 5 March · 12 or 16 kilos · 20 March |
 | **N4** | 9 · 6 March · 14 kilos · 21 March | 9 · 6/3 · 14 kg · 21/3 | 9 · 6 March · 14 kilos · 21 March |
-
-Proposal R has no answers. If you chose it, count again how many things it changes, choose P or Q and write the change note before looking at its table.
 
 1. Mark each answer with the **same cards** and complete the table: one column for each version, with the counts.
 2. Next to each row note: in this test it improved, in this test it got worse, not known or no difference seen.

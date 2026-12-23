@@ -15,7 +15,7 @@ Dejá en una hoja aparte:
 
 1. El encargo entero, versión 1 y versión 2, con lo distinto marcado.
 2. Las tres filas: clase, lo que entra, lo que se espera, de dónde sale, las cuentas de cada versión y qué anotaste.
-3. Las fechas: cuándo escribiste lo esperado y cuándo corriste cada versión.
+3. Las fechas: cuándo escribiste lo esperado y cuándo corriste cada versión o abriste sus respuestas guardadas.
 4. La conclusión en cuatro líneas.
 
 Después contestá:

@@ -46,7 +46,7 @@
     {
       "id": "final-5",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. El 9 de junio, una editorial chica corrió tres filas, tres veces con cada versión. La normal y la contradictoria salieron tres de tres con las dos. La del dato que falta pasó de una de tres a tres de tres. La versión 2 agrega un solo renglón, que habla de los datos que faltan. ¿Qué escribís al pie de la tabla?",
+      "enunciado": "Caso propio y ficticio. El 9 de junio, una editorial chica corrió tres filas, tres veces con cada versión. La normal y la contradictoria salieron tres de tres con las dos. La del dato que falta pasó de una de tres a tres de tres. La versión 2 agrega un renglón con un solo pedido, sobre los datos que faltan, y no se puede partir. ¿Qué escribís al pie de la tabla?",
       "opciones": [
         "«La versión 2 arregló el dato que falta: el renglón habla de eso, fue lo único que cambió y no rompió nada»",
         "«Con la 2 salieron todas. La del dato que falta ya salía a veces con la 1: no se sabe si fue el renglón»",

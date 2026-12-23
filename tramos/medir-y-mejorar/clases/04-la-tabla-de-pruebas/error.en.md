@@ -1,5 +1,5 @@
 ---
-original: 6752c49cab9c
+original: 501934e19885
 ---
 # Bruno’s notes
 
@@ -14,6 +14,8 @@ Bruno wanted shorter announcements. He put together **version 4**, which is vers
 | Dance | 3 of 3 | 1 of 3 | Twice: “Folk dance, Saturday 7th at 21:00” |
 | Coats | 3 of 3 | 3 of 3 | “Missing: the time” |
 | Pruning | 3 of 3 | 3 of 3 | “Does not match: 18:00 in the message, 19:00 on the poster” |
+
+All the answers keep to their version’s word limit.
 
 He left these notes, written with confidence. **Three of the statements are wrong.**
 

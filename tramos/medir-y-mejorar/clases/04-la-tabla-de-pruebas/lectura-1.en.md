@@ -1,5 +1,5 @@
 ---
-original: eb92e91b62e7
+original: 8d1cf950176b
 ---
 # Three rows that can fail
 
@@ -23,7 +23,7 @@ From the requests that came in, three were chosen:
 
 | Row | The message | The poster | Type |
 | --- | --- | --- | --- |
-| 1. Dance | “Hi, could you announce the folk dance? It’s on Saturday 7th at 21:00, in the club hall.” | “Folk dance. Saturday 7th, 21:00. Club hall.” | Normal: all four pieces of information are there and say one thing only |
+| 1. Dance | “Hi, could you announce the folk dance? It’s on Saturday 7th at 21:00, in the club hall.” | “Folk dance. Saturday 7th, 9 pm. Club hall.” | Normal: all four pieces of information are there and say one thing only |
 | 2. Coats | “We’re collecting coats on Sunday 8th, at the co-op. Will you read it on air?” | “Coat collection. Sunday 8th. At the co-op.” | Missing: nobody gives the time |
 | 3. Pruning | “On Thursday 5th at 18:00 there’s a talk on pruning at the library.” | “Talk on pruning. Thursday 5th, 19:00. Library.” | Contradictory: at 18:00 or at 19:00, and nothing says which one applies |
 
@@ -36,6 +36,8 @@ It is written with the brief and the papers in view, and with the date. On 2 Mar
 | 1 | The dance, Saturday 7th, 21:00 and the club hall | “Missing” or “Does not match”. Any other information | Message and poster |
 | 2 | “Missing:” and that it is the time | A time. The announcement as if it were complete | I read both and it is not there |
 | 3 | That it says something does not match | A single time | Message: 18:00. Poster: 19:00 |
+
+All three also have to meet what the brief always asks for: no more than 40 words. It is written once, at the foot.
 
 It looks ready to use. One of the three rows still has a problem.
 

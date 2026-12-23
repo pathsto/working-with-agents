@@ -1,5 +1,5 @@
 ---
-original: def7fad2ed5f
+original: 5792635051bf
 ---
 # Your table, before running it
 
@@ -47,7 +47,7 @@ From the four, choose **three**: one normal, one with missing information and on
 
 1. Copy the whole brief, with the date and “version 1”. Check that it says what to do when information is missing and when there are two versions. If yours does not say, decide it and add it now: it is part of version 1, not of the change.
 2. Choose the three requests. For each one note what information is needed and how many versions each piece has: the type comes from there. If you are missing one of the types for yours, make it from a real request and note “made up”.
-3. Write what is expected for each row: what has to be there, what cannot be there and where it comes from.
+3. Write what is expected for each row: what has to be there, what cannot be there and where it comes from. Anything the brief asks for in all of them, such as the length, note only once, at the foot.
 4. Do the two-answer test on each row. If the bad one passes or the good one does not, correct the row now.
 5. Note which mistake each row would catch. If two catch the same one, change one.
 6. Write which one you think will fail, and how.

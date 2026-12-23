@@ -8,7 +8,7 @@
 
 **3. La versión 2 cambia dos cosas.** Están en un renglón y se parten: se puede pedir que pregunte por el arreglo sin hablar de precios, y al revés.
 
-**4. La conclusión dice más de lo que se vio.** «Funciona con cualquier mensaje» sale de tres mensajes. Aunque las cuentas hubieran estado bien, de los demás no se sabe nada. Si anotaste aparte que decide por el total y no por las filas, también vale: es parte de este problema.
+**4. La conclusión dice más de lo que se vio.** «Funciona con cualquier mensaje» sale de tres mensajes. Aunque las cuentas hubieran estado bien, de los demás no se sabe nada. Si anotaste aparte que decide por el total y no por las filas, también vale: es parte de este problema. Lo mismo si anotaste «la culpa es del renglón»: con tres vueltas y dos pedidos juntos, no se puede afirmar de cuál es, ni descartar el azar.
 
 La fila A está bien. Una mala que suena bien, «Suelas: 15.000 pesos, a los 7 días», la frena: es el precio de un solo par. Si tu ficha además prohíbe otro total, también vale. Las tres clases están bien puestas.
 
@@ -28,7 +28,7 @@ En la fila B, pasar de 1 a 3 da ganas de anotar «mejoró», y más si el rengl�
 
 ## Una conclusión posible
 
-> **Qué se corrió:** tres mensajes, tres veces con cada versión, el 4 de agosto. **Qué se vio:** con la 2 puso los dos precios de las tapitas, cosa que la 1 no hizo nunca. Preguntó por el arreglo tres veces de tres; la 1, una de tres. En las suelas no se ve diferencia. **Qué no se sabe:** cuál de los dos pedidos del renglón tuvo que ver con cada fila, si la mejora de la B es azar y qué pasa con otros mensajes. **Qué se decide:** se usa la 2, y alguien lee cada presupuesto antes de mandarlo.
+> **Qué se corrió:** tres mensajes, tres veces con cada versión, el 4 de agosto. **Qué se vio:** con la 2 puso los dos precios de las tapitas, cosa que la 1 no hizo nunca. Preguntó por el arreglo tres veces de tres; la 1, una de tres. En las suelas no se ve diferencia. **Qué no se sabe:** cuál de los dos pedidos del renglón tuvo que ver con cada fila, si la diferencia de la B es azar y qué pasa con otros mensajes. **Qué se decide:** se usa la 2, y alguien lee cada presupuesto antes de mandarlo.
 
 Usar la 2 con dos cambios juntos se puede: lo que se pierde es saber cuál pesó. También vale volver a la 1 y probar cada pedido solo.
 

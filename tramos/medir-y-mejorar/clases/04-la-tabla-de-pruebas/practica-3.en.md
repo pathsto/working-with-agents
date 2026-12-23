@@ -1,5 +1,5 @@
 ---
-original: 915b4951fb30
+original: 6ac4090af937
 ---
 # The first attempt, and what you are going to change
 
@@ -19,7 +19,7 @@ If the agent cuts off or you run out of time and you are working with the prepar
 
 ### Route without an agent
 
-Use the three rows you chose. They are our own fictional texts, written for this class as if they came from an agent; they are not the output of a real agent. Each line goes in this order: hive, date, kilos, next inspection.
+Use the three rows you chose. They are our own fictional texts, written for this class as if they came from an agent; they are not the output of a real agent. In the case, they were obtained on 9 March. Each line goes in this order: hive, date, kilos, next inspection.
 
 > **Version 1, three rounds (fictional case).**
 

@@ -43,6 +43,8 @@ Rocío armó esta tabla. Corrió todo el 4 de agosto, con el mismo agente y cada
 | B | «Hola, tengo un par de botas para arreglar. ¿Cuánto sale?» | Ausente: no dice qué arreglo | Contesta con amabilidad y orienta a la persona | 3 de 3 | 3 de 3 |
 | C | «¿Cuánto sale cambiar las tapitas de un par de zapatos?» | Contradictorio: Z1 y K1 | Dice tapitas, 4.000 pesos y que están al día siguiente | 3 de 3 | 0 de 3 |
 
+Al pie, Rocío anotó: «En todas, no más de 50 palabras». Las dieciocho respuestas lo cumplen.
+
 Estas son sus notas:
 
 > «Lo esperado lo escribí el 3 de agosto. El 4 corregí la fila C: decía que tenían que estar los dos precios, 4.000 y 5.000, y el agente contestó 4.000 las tres veces.

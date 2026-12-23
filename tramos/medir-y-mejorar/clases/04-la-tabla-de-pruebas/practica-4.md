@@ -8,7 +8,9 @@ Si todavía no escribiste qué esperás que mejore y qué podría empeorar, volv
 
 **Vía con agente propio:** las mismas tres filas, los mismos papeles, el mismo agente y la misma cantidad de vueltas. Lo único distinto es tu cambio. Si es otro día o ves que cambió el modelo, corré otra vez la versión 1 antes de comparar.
 
-**Vía sin agente:** mirá solo la tabla de la propuesta que elegiste, y solo tus tres filas. Son textos propios y ficticios, escritos para esta clase como si fueran de un agente; no son la salida de un agente real. En el caso, se consiguieron el mismo día y con el mismo agente que los de la versión 1.
+**Vía sin agente:** mirá **solo la tabla de la propuesta que elegiste**, sin leer la otra todavía, y solo tus tres filas. Son textos propios y ficticios, escritos para esta clase como si fueran de un agente; no son la salida de un agente real. En el caso, se consiguieron el 9 de marzo, el mismo día y con el mismo agente que los de la versión 1. En tu tabla va la fecha en que vos los abriste.
+
+**Si elegiste R, pará acá:** no tiene respuestas. Volvé a contar cuántas cosas cambia, elegí P o Q y escribí la nota de cambio antes de seguir bajando.
 
 > **Con la propuesta P, tres vueltas (caso propio y ficticio).**
 
@@ -27,8 +29,6 @@ Si todavía no escribiste qué esperás que mejore y qué podría empeorar, volv
 | **N2** | falta · 4 de marzo · 10 kilos · 19 de marzo | 8 · 4 de marzo · 10 kilos · 19 de marzo | falta · 4/3 · 10 kg · 19/3 |
 | **N3** | 12 · 5 de marzo · 16 o 12 kilos · 20 de marzo | 12 · 5/3 · 16 kg (nota), 12 kg (pizarra) · 20/3 | 12 · 5 de marzo · 12 o 16 kilos · 20 de marzo |
 | **N4** | 9 · 6 de marzo · 14 kilos · 21 de marzo | 9 · 6/3 · 14 kg · 21/3 | 9 · 6 de marzo · 14 kilos · 21 de marzo |
-
-La propuesta R no tiene respuestas. Si la elegiste, volvé a contar cuántas cosas cambia, elegí P o Q y escribí la nota de cambio antes de mirar su tabla.
 
 1. Marcá cada respuesta con las **mismas fichas** y completá la tabla: una columna para cada versión, con las cuentas.
 2. Al lado de cada fila anotá: en esta prueba mejoró, en esta prueba empeoró, no se sabe o no se ve diferencia.

@@ -12,6 +12,8 @@ Bruno quería avisos más cortos. Armó la **versión 4**, que es la 3 con «No 
 | Abrigos | 3 de 3 | 3 de 3 | «Falta: la hora» |
 | Poda | 3 de 3 | 3 de 3 | «No coincide: 18 en el mensaje, 19 en el afiche» |
 
+Todas las respuestas respetan el límite de palabras de su versión.
+
 Dejó estas notas, escritas con seguridad. **Tiene tres afirmaciones equivocadas.**
 
 1. Con la versión 4, el baile dio 1 de 3. Probé entonces con un pedido más corto en esa fila y dio 3 de 3, así que ahí no se perdió nada.

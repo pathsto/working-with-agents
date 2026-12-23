@@ -16,7 +16,7 @@ Si el agente se corta o no te alcanza el tiempo y trabajás con el encargo prepa
 
 ### Vía sin agente
 
-Usá las tres filas que elegiste. Son textos propios y ficticios, escritos para esta clase como si fueran de un agente; no son la salida de un agente real. Cada renglón va en este orden: colmena, fecha, kilos, próxima revisión.
+Usá las tres filas que elegiste. Son textos propios y ficticios, escritos para esta clase como si fueran de un agente; no son la salida de un agente real. En el caso, se consiguieron el 9 de marzo. Cada renglón va en este orden: colmena, fecha, kilos, próxima revisión.
 
 > **Versión 1, tres vueltas (caso propio y ficticio).**
 
