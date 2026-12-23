@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la murga, la reserva. Apretaste «Detener» y la última fila dice: «Enviar formulario de reserva: esperando respuesta». La fecha estaba mal. ¿Qué hacés primero?",
+      "opciones": [
+        "Pido la reserva de nuevo con la fecha correcta: como lo detuve antes de la respuesta, la primera no salió",
+        "Le pregunto al agente si llegó a enviarla, y según lo que conteste la corrijo o la pido de nuevo",
+        "Averiguo con el comercio si la reserva entró. Después la corrijo o la hago con la fecha correcta"
+      ],
+      "correcta": 2,
+      "explicacion": "El formulario salió y la respuesta no llegó: no se sabe si la reserva existe. Eso lo sabe el comercio. La primera opción es la más tentadora, porque «detener» suena a que no pasó, y puede dejarte con dos reservas de 90 metros. El agente tampoco lo sabe: la fila dice que se quedó esperando. Cuando lo que se corta es algo que sale para afuera, se mira afuera antes de repetirlo."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso de la murga, el catálogo de colores. Van dos horas y está por la mitad. La comisión acaba de votar que los trajes siguen siendo verdes. ¿Qué elegiste?",
+      "opciones": [
+        "Dejarlo: era para elegir el color, y el color ya está elegido. Lo hecho se guarda si no molesta",
+        "Que lo termine: ya está por la mitad, y las dos horas que faltan salen más baratas que empezar otro día",
+        "Que termine solo la parte de los verdes: así las dos horas de trabajo sirven para algo"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera pregunta es si lo que falta todavía hace falta. No: se decidió sin el catálogo. Con eso alcanza. La segunda opción compara con empezar otro día, y nadie necesita que empiece. La tercera es la más tentadora, porque parece un término medio. Su motivo es que las dos horas sirvan para algo, y esas horas ya se fueron. Si mañana la comisión quiere comparar tonos de verde, eso es un encargo nuevo, y ahí lo hecho puede ahorrar trabajo."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso de la murga, las medidas. Se cumplió la condición de tiempo. De 30 integrantes hay 24 en la planilla. En 4 hojas falta el talle. Las otras 2 están completas: son diez números. ¿Qué mirás primero y qué salida elegís para cada parte?",
+      "respuesta_modelo": "Primero miro la planilla: si están las 24, si hay alguna fila a medias, y si completó algún talle que en la hoja no estaba. No salió nada para afuera. Las 2 completas las paso a mano: son diez números, y escribir otro encargo lleva más. Los 4 talles los pido, cada uno a su dueño. Mientras contestan, esas filas quedan marcadas como incompletas. Al final comparo algunas de las 24 con sus hojas.",
+      "explicacion": "Son dos salidas distintas para lo que falta, y ahí está la decisión. El error más común es pedirle al agente que siga con las 6: para las 2 puede andar, aunque cueste más que hacerlo; para las 4 no hay de dónde sacar el dato, y puede completarlo con uno inventado. Si elegiste darle al agente las 2, también vale si el encargo ya está listo y es solo decir «seguí con estas». Lo que no puede faltar es quién consigue los 4 talles."
+    }
+  ]
+}

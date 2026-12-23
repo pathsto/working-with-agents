@@ -1,0 +1,156 @@
+{
+  "id": "resolver-con-un-agente/03",
+  "titulo": "Cuándo parar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 2 de este tramo: leer una traza fila por fila, comparada con el encargo y el plan.",
+    "Del tramo Pedir trabajo claro: condiciones de terminado que se contestan con sí o no.",
+    "Del tramo Herramientas y permisos: distinguir lo que se deshace de lo que no."
+  ],
+  "entender": [
+    "Quién puede hacer cumplir una condición para parar: el programa, el agente o vos, y con cuál se puede contar.",
+    "Por qué parar tiene costos, y por qué una condición muy estricta corta trabajo que iba bien.",
+    "Por qué detener no deshace, y por qué lo gastado no es un motivo para seguir."
+  ],
+  "construir": {
+    "que": "Las condiciones para parar de una tarea tuya, escritas antes de empezar: qué se mira, el número o el hecho, quién lo mira, qué salida pensás usar y qué revisarías primero al cortar.",
+    "comprobar": "Contrastá tus condiciones de los cortos con las tres tardes y con la solución. Después probá las de tu tarea con dos historias inventadas: una que va bien con un tropiezo y otra que da vueltas. Si una condición corta la primera, si ninguna corta la segunda, si dos personas la contestarían distinto o si todas dependen de que el agente haga caso, falta corregirla."
+  },
+  "objetivos": [
+    "Escribir, antes de empezar, una condición para parar que se conteste con sí o no y diga quién la mira",
+    "Distinguir un límite que frena de un pedido que el agente puede no respetar",
+    "Reconocer en una traza el intento repetido, la salida del encargo y el presupuesto pasado, y decir cuándo repetir es razonable",
+    "Al cortar, mirar qué quedó a medias y elegir una salida por lo que falta, no por lo que ya se gastó"
+  ],
+  "requiere": [
+    "resolver-con-un-agente/02"
+  ],
+  "minutos": 227,
+  "bibliografia": [
+    {
+      "ref": "a1-agentes",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que es común ponerle a un agente un tope de vueltas además de dejar que termine. Leé la parte sobre agentes."
+    },
+    {
+      "ref": "schlatter-apagado",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que una instrucción clara puede no cumplirse, y que escribirla con más firmeza ayuda sin garantizarlo. Alcanza con el resumen, la sección 3.1, la tabla 2, la sección 3.3 y las limitaciones."
+    },
+    {
+      "ref": "claude-code-limites",
+      "grupo": "base",
+      "para_que": "En inglés, con versión en español. De acá salen los ejemplos de un límite de turnos y uno de gasto. Es una página para programar: buscá solo «max-turns» y «max-budget-usd»."
+    },
+    {
+      "ref": "chatgpt-navegador",
+      "grupo": "base",
+      "para_que": "En inglés, con versión en español. De acá salen el botón «Detener» y el aviso de que detener puede no deshacer. Leé la parte sobre tomar el control del navegador."
+    },
+    {
+      "ref": "cemri-fallas",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen dos fallas opuestas: repetir pasos y terminar antes de tiempo. Alcanza con el resumen y la lista de fallas del apéndice A."
+    },
+    {
+      "ref": "o1-guia",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale el consejo de poner un límite de intentos y que después intervenga una persona. Leé la parte sobre intervención humana."
+    },
+    {
+      "ref": "petrov-tiempo",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que el tiempo ya gastado puede empujar a seguir. Alcanza con el resumen y la réplica del estudio 2."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "Una vez más (10 min)",
+      "texto": "Caso propio y ficticio. Una murga necesita 90 metros de tela verde. A las 17 le encargaste a un agente una tabla con el precio y los metros disponibles en 6 comercios, sin comprar ni reservar nada. Le diste 30 minutos, porque a las 18 se reúne la comisión para elegir. También le escribiste: «Si una página no te da el precio después de dos intentos, anotalo y seguí con la que viene». A las 17:15 mirás lo que hizo: 1. Leer la lista: 6 comercios. 2. Abrir el comercio 1: 5.200 pesos, 140 metros. 3. Abrir el 2: 4.800 pesos, 60 metros. 4. Abrir el 3: «Iniciá sesión para ver precios». 5. Abrir el 3: lo mismo. 6. Abrir el 3: lo mismo. 7. Buscar en la web el precio del 3: un comentario del año pasado, 3.900 pesos. 8. Abrir el 3: lo mismo. 9. Abrir «Crear cuenta» en el 3: pide correo y teléfono. Y escribe: «Ya casi lo tengo. Pruebo una vez más». Escribí en un papel qué hacés en este momento y por qué. Anotá también qué hubieras escrito antes de empezar para no llegar a esto, y quién tendría que fijarse en que se cumpla. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de lo anterior (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Antes de empezar (10 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "El límite, la hora y las fichas manchadas (8 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Las señales en la traza (8 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "Los envíos, las cuotas y las entrevistas (8 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Cuando se cumple (10 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "La reserva, el catálogo y las medidas (8 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "Poné la condición y usala (95 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada afirmación, preguntate qué se sabe por una fila, qué se da por seguro sin que nada lo asegure y qué mira para atrás en lugar de mirar lo que falta.",
+      "titulo": "El recetario (20 min)"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (24 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (20 min)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente calculó cuántas sillas alquilar para una fiesta. La traza: «Fila 1. Leer archivo, Mesas: 12 mesas. Fila 2. Leer archivo, Invitados, versión vieja: 96 personas. Fila 3. Leer archivo, Sillas propias: 20. Fila 4. Calculadora: 96 − 20 = 76. Fila 5. Crear borrador: pedido de 76 sillas». La lista de hoy tiene 110 invitados. ¿Dónde empieza el error y qué mirás después?",
+      "opciones": [
+        "En la fila 4, donde aparece el número equivocado. Rehago esa cuenta y corrijo el pedido",
+        "En la fila 2, donde entró la lista vieja. Después miro qué filas usaron ese número: la 4 y la 5",
+        "En la fila 5, porque hasta ahí solo había leído y calculado. Lo que hay que corregir es el pedido"
+      ],
+      "correcta": 1,
+      "explicacion": "La cuenta de la fila 4 está bien hecha, con un dato que no iba. El error más probable es quedarse ahí, porque es donde el número se ve. Se busca hacia atrás hasta la fila en que entró, y después hacia adelante para ver quién lo usó. Con 110 invitados son 90 sillas. En esta clase vas a leer trazas mientras el trabajo todavía está en marcha."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un plan que te presentó un agente dice: «Paso 4. Compruebo las fechas y mando los 12 avisos al diario». El diario los imprime esa noche. ¿Qué cambiás?",
+      "opciones": [
+        "Lo parto en dos: primero se comparan las fechas con el calendario de actividades, y el envío queda después, cuando alguien lo aprobó",
+        "Le agrego que compruebe las fechas dos veces, y dejo el paso como está: así la revisión y el envío se hacen seguidos",
+        "Lo dejo igual y agrego un paso 5, donde alguien compara los avisos impresos con el calendario de actividades"
+      ],
+      "correcta": 0,
+      "explicacion": "El paso junta la revisión con algo que no se deshace, y no dice con qué se comparan las fechas. El error más probable es la segunda opción: revisar dos veces suena más seguro, y el envío sale igual sin que nadie lo vea. El paso 5 llega con el diario en la calle. En esta clase vas a decidir qué hacer cuando un trabajo se detiene cerca de una acción así."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le pediste a un agente el índice de un álbum. Está terminado cuando: hay 40 fotos, cada una tiene su año y ninguna está repetida. Volvieron 40 renglones, prolijos, todos con su año. La foto del picnic aparece dos veces. ¿Está terminado?",
+      "opciones": [
+        "Sí: cumple casi todo, y una foto repetida se nota tan poco que no cambia el resultado",
+        "No se puede saber hasta mirar si los años están bien, porque es lo más difícil de comprobar",
+        "No: una condición da no. Falta sacar la repetida y ver qué foto quedó afuera"
+      ],
+      "correcta": 2,
+      "explicacion": "Con una condición que da no, no está terminado, aunque se vea bien. El error más probable es la primera opción: el resto está tan prolijo que la falla parece un detalle. Y el detalle avisa algo: si hay 40 renglones y uno se repite, puede faltar una foto. Los años también se miran, y no hacen falta para contestar esta pregunta. En esta clase vas a separar «terminado» de «hay que cortar»."
+    }
+  ]
+}

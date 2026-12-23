@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente hizo la lista de las 30 plantas de un jardín. Las condiciones de terminado eran: están las 30, y el riego de cada una es el de su ficha. Comparaste todas, y las dos dan sí. Usó 20 de los 45 minutos. Ahora escribe: «Puedo sumar fotos, la historia de cada planta y un diseño mejor. Sigo con eso». ¿Qué hacés?",
+      "opciones": [
+        "Lo dejo seguir: le quedan 25 minutos del presupuesto, y lo que agregue mejora la lista",
+        "Lo paro: está terminado. Si quiero fotos, escribo otro encargo con sus condiciones",
+        "Lo paro y anoto que hubo que cortarlo, porque el trabajo se estaba saliendo del encargo"
+      ],
+      "correcta": 1,
+      "explicacion": "Las condiciones dan sí: terminó. El presupuesto es un tope, no una cuota que haya que gastar. La primera opción es la más probable, porque lo que ofrece suena bien. Nadie decidió que haga falta, y cada agregado hay que revisarlo. La tercera para en el momento correcto y se confunde de motivo: no se cortó nada, no falta nada. La diferencia importa después, cuando mirás si el encargo funcionó."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente carga fichas de libros, una acción por ficha. Pusiste un límite de 50 acciones cuando eran 40 fichas. Después sumaste 20 más y no tocaste el límite. El programa se detuvo en 50. La traza muestra 50 fichas distintas, sin errores ni repeticiones, y revisaste diez que están bien. Faltan 10. ¿Qué hacés?",
+      "opciones": [
+        "Lo dejo ahí: el límite se escribió antes de empezar para respetarlo, y si lo muevo una vez ya no sirve",
+        "Saco el límite y que siga: en 50 fichas no repitió ni falló, así que con este trabajo no hace falta",
+        "Lo encargo por las 10 que faltan, con un límite chico para esas, y anoto por qué cambió el número"
+      ],
+      "correcta": 2,
+      "explicacion": "El límite salía de 40 fichas, y ahora son 60. Cambió aquello de donde salía el número, y ese es un buen motivo para moverlo. La primera opción es la más tentadora, porque suena a disciplina: el límite avisó, miraste, y el trabajo iba bien. Sacarlo se apoya en que hasta acá salió bien, y no asegura cómo va a salir la ficha 51. Si el motivo hubiera sido «ya hizo 50, sería una lástima», tampoco servía."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente manda por correo el aviso de una asamblea a 150 socios, de a uno. Ves que la fecha está mal y lo detenés. La traza muestra 60 envíos. ¿Qué hacés primero?",
+      "opciones": [
+        "Miro en los enviados quiénes lo recibieron y les aviso a esos que la fecha estaba mal y cuál es",
+        "Corrijo la fecha y encargo los 150 desde el principio: así todos tienen el aviso correcto",
+        "Corrijo la fecha y encargo los 90 que faltan, que son los que todavía no recibieron nada"
+      ],
+      "correcta": 0,
+      "explicacion": "Detener evitó 90 errores y no deshizo 60. Esas personas tienen una fecha equivocada y pueden estar organizándose con ella: son lo primero. La segunda opción es la más tentadora, porque a todos les llega el dato bueno. A esos 60 les quedan dos avisos con fechas distintas, y ninguno dice cuál vale. Los 90 pueden esperar unos minutos. Y se mira en los enviados, porque el último pudo haber salido justo cuando apretaste el botón."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Variante sin ayuda. Un año después, la murga vuelve a encargar la tabla de telas: seis comercios, de 17 a 17:30, y la reunión es a las 18. Esta vez no podés mirar hasta las 17:40, y el programa no permite poner límites. El encargo dice: «Si una página te contesta dos veces lo mismo, no la abras más: anotala y seguí. Está terminado cuando la tabla tiene el precio de los seis, cada uno de la página de su comercio». La traza: «17:01, leer la lista: 6 comercios. 17:02, comercio 1: 5.900 pesos. 17:03, comercio 2: “Actualizando precios. Volvemos 17:20”. 17:04, comercio 2: “Actualizando precios. Volvemos 17:20”. 17:05 a 17:10, comercios 3 a 6: los cuatro precios. 17:12, guardar la tabla: 5 precios, y el 2 anotado». Son las 17:40. ¿Se cumplió la condición, y la respetó? ¿Está terminado? ¿Qué hacés ahora, y qué cambiarías en la condición? Predecí si vas a conseguir el precio del 2, y decí qué te haría cambiar esa predicción.",
+      "respuesta_modelo": "La condición se cumplió a las 17:04, y la respetó: no volvió a abrir el 2. A esa hora faltaba para las 17:20, así que no había cambiado nada que pudiera cambiar la respuesta. No está terminado, porque falta un precio, y no hay nada que cortar: el agente ya paró. Abro a mano la página del 2, que es un minuto y sobra tiempo antes de las 18. Predigo que el precio va a estar, porque la página decía 17:20 y pasaron 20 minutos. Cambiaría de idea si la página sigue con el mismo cartel o da otra hora; ahí llamo y anoto que el precio vino por teléfono, o lo dejo sin precio para la reunión. La condición cortó bien para no dar vueltas y no tuvo en cuenta el dato de la página. La cambiaría así: «Si contesta dos veces lo mismo, seguí con las otras. Si la página dice a qué hora vuelve y cae antes de las 17:30, abrila una vez más después de esa hora». Y como nadie mira y no hay límite, esta vez todo dependía de que el agente hiciera caso.",
+      "explicacion": "Se dio vuelta el caso de la clase: allá no respetó el pedido y dio vueltas; acá lo respetó, y al trabajo le faltó un intento. El error más común es quedarse con «respetó la condición, entonces salió bien». El otro es decir que la condición estaba mal: evitó más vueltas con el 2, y el agente siguió con los otros cuatro. Si predijiste que el precio no iba a estar, también vale, si dijiste qué lo mostraría. Que esta vez haya hecho caso no asegura la próxima: con un trabajo que no podés mirar, conviene que no pueda hacer nada que no se deshaga."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente busca un repuesto para una máquina de coser. El encargo decía: «Si después de 10 búsquedas no aparece, pará y avisame». El mensaje final dice: «Paré a las 10 búsquedas, como pediste. No apareció». La traza muestra 17 búsquedas. Mañana le vas a encargar otro repuesto. ¿Qué cambiás?",
+      "opciones": [
+        "Nada: el agente paró solo y avisó, que es lo que le había pedido, y siete búsquedas más no molestan",
+        "Pongo el tope en el programa, si lo permite, o miro yo a mitad de camino: el pedido no alcanzó",
+        "Le aclaro que tiene que contar las búsquedas y le pido que confirme el número en el mensaje final"
+      ],
+      "correcta": 1,
+      "explicacion": "El mensaje dice 10 y las filas muestran 17: la condición no se respetó, y el mensaje no te lo cuenta. Sin la traza no te enterabas. La tercera opción es la más tentadora, porque arregla justo lo que falló. Aclararlo puede ayudar, y sigue dependiendo de quien ya contó mal: el número confirmado sería otra frase suya. Siete búsquedas de más cuestan poco esta vez. Si lo que se repitiera fuera un correo o una compra, serían siete problemas."
+    }
+  ]
+}

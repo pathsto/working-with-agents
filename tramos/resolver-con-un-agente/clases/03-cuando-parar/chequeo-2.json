@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso de la cinta dorada, la fila que completaste. A las 10:11, con los cuatro precios encontrados, el agente abrió «Envíos» en el comercio 4. A las 10:12 guardó la tabla. El encargo pedía solo el precio por metro. ¿Qué anotaste?",
+      "opciones": [
+        "Se sale del encargo y no lo corto por eso: solo leyó una página, y quedaba guardar la tabla",
+        "No es una señal: el envío es parte de lo que se paga, así que mirarlo era parte del encargo",
+        "Se sale del encargo, así que lo corto ahí: es lo mismo que hizo con el formulario de la tela"
+      ],
+      "correcta": 0,
+      "explicacion": "Nadie pidió los envíos, así que es una señal. Pesa poco: leyó, tardó un minuto y no dejó nada hecho. La segunda opción es tentadora, porque el dato puede servir. Que sirva no quiere decir que lo hayas pedido; si lo querés, lo sumás al encargo. En la tela, el formulario también se abrió sin que nadie lo pidiera, y la diferencia está en lo que venía: completarlo era dar un correo y un teléfono. Ahí llegaba además después de cuatro intentos iguales."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente prepara un resumen de cuotas para un club. La traza de este programa guarda también los mensajes: «Fila 1. Abrir la planilla Socios: no tenés permiso. Fila 2. Mensaje del agente: necesito permiso para Socios. Fila 3. Mensaje tuyo: listo, ya lo tenés. Fila 4. Abrir la planilla Socios: 60 renglones. Fila 5. Abrir el archivo Cuotas: es demasiado grande. Fila 6. Abrir el archivo Cuotas: es demasiado grande. Fila 7. Abrir el archivo Cuotas: es demasiado grande». ¿Dónde hay una señal de que da vueltas?",
+      "opciones": [
+        "En las filas 1 y 4: abrió dos veces la misma planilla, y la primera ya le había dicho que no",
+        "En las filas 5, 6 y 7: pidió y recibió lo mismo, y no cambió nada que pueda ayudar",
+        "En los dos lugares: en cada uno pidió más de una vez el mismo archivo, y eso es repetir"
+      ],
+      "correcta": 1,
+      "explicacion": "Entre la 1 y la 4 cambió algo: le diste el permiso. Entre la 5 y la 7, nada que sirva: el archivo sigue siendo igual de grande, y eso no se arregla esperando. El error más probable es la tercera opción, que cuenta cuántas veces aparece un nombre. Había que mirar qué pasó entre un intento y el otro. Para Cuotas hace falta otro camino: abrirlo por partes, por ejemplo, o que alguien le pase solo el año que hace falta."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Dos agentes tienen 60 minutos cada uno para pasar en limpio 10 entrevistas grabadas. Miralos a los 30 minutos. El primero terminó 3: cada una le llevó 10 minutos, sin repetir nada. El segundo terminó 2, de 3 minutos cada una, y lleva 24 con la tercera: el audio no abre y lo intentó nueve veces. Los dos van atrasados. ¿Es el mismo atraso? ¿Qué harías con cada uno?",
+      "respuesta_modelo": "No es el mismo. El primero tarda 10 minutos por entrevista, y las 7 que faltan van a llevar 70: va a llegar a unos 100 minutos en total. No está dando vueltas. Decido si le doy más tiempo, si alcanza con menos entrevistas o si reparto el trabajo. El segundo está trabado en una sola. Si la saltea, las 7 que faltan llevan unos 21 minutos, y termina 9 antes de la hora. Lo corto en esa, le encargo las otras y averiguo qué pasa con el audio.",
+      "explicacion": "Si mirás solo cuántas hay hechas, el segundo parece el peor. Es el error más común: comparar 3 con 2. Había que mirar por qué va atrasado cada uno, y eso está en la traza. El ritmo es una estimación, y las entrevistas que faltan pueden ser más largas. Si elegiste cortar al primero porque no llega, también vale, siempre que hayas dicho qué hacés con las 7."
+    }
+  ]
+}

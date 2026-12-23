@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente va a buscar precios mientras vos no estás. No querés que pase de 30 acciones en ningún caso. Tu programa permite poner un límite. ¿Con qué contás para que no se pase?",
+      "opciones": [
+        "Con un pedido bien claro: «No hagas más de 30 acciones, y andá contándolas a medida que avanzás»",
+        "Con el límite de 30 puesto en el programa, aunque pueda cortar el trabajo en la mitad de algo",
+        "Con que el agente me avise cuando llegue a las 30 acciones y espere mi respuesta antes de seguir"
+      ],
+      "correcta": 1,
+      "explicacion": "La primera y la tercera dependen de que el agente cuente bien y te haga caso. Muchas veces lo hace, y conviene pedirlo igual. Pero «en ningún caso» necesita algo que no dependa de él. El error más probable es la primera opción, porque el pedido es claro y tiene un número: la claridad ayuda, y no lo convierte en un freno. El límite tiene su costo: corta al llegar al número, sin mirar si faltaba poco."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. A las 15, un agente empieza a cargar 80 fichas en una planilla. Vas a estar cerca y podés detenerlo. ¿Cuál de estas sirve como condición para parar?",
+      "opciones": [
+        "Si veo que el agente se traba o que da demasiadas vueltas con una ficha, lo detengo",
+        "Si el trabajo deja de avanzar a un ritmo razonable para la cantidad que falta, lo detengo",
+        "A las 16 miro la planilla. Si hay menos de 30 fichas cargadas, lo detengo"
+      ],
+      "correcta": 2,
+      "explicacion": "La última dice qué se mira, cuál es el número, a qué hora y quién. Dos personas contestan lo mismo. Las otras dos describen bien el problema, y por eso tientan, pero «demasiadas» y «razonable» se deciden en el momento, justo cuando dan ganas de esperar un poco más. Sirven para saber qué te preocupa. Falta convertirlas en algo que se conteste con sí o no."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente va a pasar a una planilla 200 fichas viejas. Nada de lo que hace se manda afuera, y la planilla guarda versiones. En una prueba con 50 fichas, 3 dieron error porque estaban manchadas, y las otras 47 salieron bien. Alguien propone: «Al primer error, el programa detiene todo». ¿Qué va a pasar? Escribí una condición mejor. ¿En qué trabajo sí convendría la primera?",
+      "respuesta_modelo": "En la prueba falló 1 de cada 17, más o menos. Lo más probable es que se corte muchas veces, por fichas manchadas que no tienen nada que ver con las demás. Mi condición: «Una ficha que da error se anota y se sigue. En la ficha 50 miro la lista de errores: si hay más de 8, detengo todo y veo qué pasa». El 8 sale de la prueba: esperaba 3, y con más del doble algo cambió. La primera condición convendría si un solo error costara mucho y no se deshiciera: por ejemplo, si con cada ficha se mandara un correo o se hiciera un pago.",
+      "explicacion": "La condición propuesta es clara y se contesta con sí o no. El problema es el número: corta trabajo que iba bien. Es el error más común al escribir la primera, porque lo estricto parece más seguro. Tu número puede ser otro si podés decir de dónde sale. Fijate además quién mira: si dejaste solo «el agente anota los errores», falta quien decida."
+    }
+  ]
+}

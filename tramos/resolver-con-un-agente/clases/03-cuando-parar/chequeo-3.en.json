@@ -1,0 +1,28 @@
+{
+  "original": "50ed68ccfefe",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The murga’s case, the reservation. You pressed “Stop” and the last row says: “Send reservation form: waiting for a response”. The date was wrong. What do you do first?",
+      "opciones": [
+        "I ask for the reservation again with the right date: as I stopped it before the response, the first one did not go out",
+        "I ask the agent whether it managed to send it, and depending on what it answers I correct it or ask for it again",
+        "I find out from the shop whether the reservation went in. Then I correct it or make it with the right date"
+      ],
+      "explicacion": "The form went out and the response did not arrive: you do not know whether the reservation exists. The shop knows that. The first option is the most tempting, because “stop” sounds as if it did not happen, and it may leave you with two reservations of 90 metres. The agent does not know either: the row says it was left waiting. When what is cut off is something that goes outside, you look outside before repeating it."
+    },
+    "c3-2": {
+      "enunciado": "The murga’s case, the colour catalogue. It has taken two hours and it is half done. The committee has just voted that the costumes will stay green. What did you choose?",
+      "opciones": [
+        "Leaving it: it was for choosing the colour, and the colour is already chosen. What is done is kept if it is not in the way",
+        "Letting it finish: it is already half done, and the two hours that are left cost less than starting another day",
+        "Letting it finish only the part with the greens: that way the two hours of work are good for something"
+      ],
+      "explicacion": "The first question is whether what is left is still needed. It is not: the decision was made without the catalogue. That is enough. The second option compares it with starting another day, and nobody needs it to start. The third is the most tempting, because it looks like a middle way. Its reason is that the two hours should be good for something, and those hours are already gone. If tomorrow the committee wants to compare shades of green, that is a new request, and then what is done may save work."
+    },
+    "c3-3": {
+      "enunciado": "The murga’s case, the measurements. The time condition has been met. Of 30 members, 24 are in the spreadsheet. On 4 sheets the size is missing. The other 2 are complete: they are ten numbers. What do you look at first and which way out do you choose for each part?",
+      "respuesta_modelo": "First I look at the spreadsheet: whether the 24 are there, whether any row is half done, and whether it filled in any size that was not on the sheet. Nothing went outside. The 2 complete ones I enter by hand: they are ten numbers, and writing another request takes longer. The 4 sizes I ask for, each from its owner. While they answer, those rows are marked as incomplete. At the end I compare some of the 24 with their sheets.",
+      "explicacion": "They are two different ways out for what is left, and that is the decision. The most common mistake is asking the agent to go on with the 6: for the 2 it may work, even if it costs more than doing it; for the 4 there is nowhere to get the information from, and it may fill it in with something made up. If you chose to give the agent the 2, that is valid too if the request is already there and it is just a matter of saying “go on with these”. What cannot be missing is who gets the 4 sizes."
+    }
+  }
+}

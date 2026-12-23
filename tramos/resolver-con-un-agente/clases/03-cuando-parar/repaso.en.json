@@ -1,0 +1,32 @@
+{
+  "original": "efb53c9eb67e",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An agent worked out how many chairs to hire for a party. The trace: “Row 1. Read file, Tables: 12 tables. Row 2. Read file, Guests, old version: 96 people. Row 3. Read file, Our own chairs: 20. Row 4. Calculator: 96 − 20 = 76. Row 5. Create draft: order for 76 chairs”. Today’s list has 110 guests. Where does the mistake start and what do you look at next?",
+      "opciones": [
+        "In row 4, where the wrong number appears. I redo that sum and correct the order",
+        "In row 2, where the old list came in. Then I look at which rows used that number: 4 and 5",
+        "In row 5, because until then it had only read and calculated. What needs correcting is the order"
+      ],
+      "explicacion": "The sum in row 4 is done correctly, with a figure that did not belong. The most likely mistake is to stop there, because that is where the number shows. You look backwards to the row where it came in, and then forwards to see what used it. With 110 guests it is 90 chairs. In this class you are going to read traces while the work is still going on."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A plan an agent presented to you says: “Step 4. I check the dates and send the 12 notices to the newspaper”. The newspaper prints them that night. What do you change?",
+      "opciones": [
+        "I split it in two: first the dates are compared with the calendar of activities, and the sending comes after, once someone has approved it",
+        "I add that it should check the dates twice, and leave the step as it is: that way the check and the sending are done one after the other",
+        "I leave it as it is and add a step 5, where someone compares the printed notices with the calendar of activities"
+      ],
+      "explicacion": "The step joins the check with something that cannot be undone, and does not say what the dates are compared with. The most likely mistake is the second option: checking twice sounds safer, and the notices still go out without anyone seeing them. Step 5 arrives when the newspaper is already on the street. In this class you are going to decide what to do when a piece of work stops close to an action like that."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. You asked an agent for the index of an album. It is finished when: there are 40 photos, each one has its year and none is repeated. 40 lines came back, neat, all with their year. The picnic photo appears twice. Is it finished?",
+      "opciones": [
+        "Yes: it meets almost everything, and one repeated photo is so hard to notice that it does not change the result",
+        "You cannot know until you look at whether the years are right, because that is the hardest thing to check",
+        "No: one condition gives a no. The repeated one has to come out, and you see which photo was left out"
+      ],
+      "explicacion": "With one condition giving a no, it is not finished, even if it looks good. The most likely mistake is the first option: the rest is so neat that the failure looks like a detail. And the detail is telling you something: if there are 40 lines and one is repeated, a photo may be missing. The years are looked at too, and you do not need them to answer this question. In this class you are going to separate “finished” from “it has to be cut short”."
+    }
+  }
+}
