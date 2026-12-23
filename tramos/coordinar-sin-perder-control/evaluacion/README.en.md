@@ -1,5 +1,5 @@
 ---
-original: 92acaf74029c
+original: 57e6df017fb0
 ---
 # Assessment for “Coordinating without losing control”
 
@@ -28,7 +28,7 @@ Allow up to an hour per case, comparing included. It is an estimate we have not 
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. That case has no “To compare” section: check each box against the facts of the case and, if you can, ask someone else to mark it with you.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. For that case, whether someone else changed it or it is a task of your own, “To compare” does not apply: compare each box with the facts of the case and, if you can, ask someone else to tick it with you.
 
 In this stage, the facts that decide are where the source the reviewer receives comes from, the minutes each way takes and the limits. If you use a task of your own, pick one with several similar pieces that come from a source, something that cannot be undone at the end and someone proposing to add a second role. Read the entries, the spreadsheet and the printer in the checklist as those parts.
 
