@@ -43,6 +43,72 @@
       "por_que": "En inglés. Una guía de proveedor para armar agentes. Para este tramo, la parte sobre cuándo tiene que intervenir una persona: al pasar un límite de intentos y antes de acciones delicadas o irreversibles. No hace falta programar.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "hf-trazas",
+      "titulo": "Hugging Face Agents Course, Bonus Unit 2: AI Agent Observability and Evaluation",
+      "autor": "Hugging Face",
+      "url": "https://huggingface.co/learn/agents-course/en/bonus-unit2/what-is-agent-observability-and-evaluation",
+      "licencia": "Apache-2.0",
+      "idioma": "en",
+      "por_que": "En inglés, con versión en español. Explica qué es una traza, la tarea completa, y cómo se divide en pasos. Está escrito para quien construye agentes: para este tramo alcanza con esa parte.",
+      "tipo": "curso",
+      "revisado": null
+    },
+    {
+      "id": "guo-informes",
+      "titulo": "Are Your Agents Upward Deceivers?",
+      "autor": "Dadi Guo y colegas, 2025",
+      "url": "https://arxiv.org/abs/2512.04864",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Once modelos y 200 tareas con un obstáculo puesto a propósito: muestra agentes que contestan sin contar que algo falló. Las tareas se armaron para provocar la falla: tomá el tipo de problema, no los porcentajes.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "turpin-explicaciones",
+      "titulo": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+      "autor": "Miles Turpin, Julian Michael, Ethan Perez y Samuel R. Bowman, 2023",
+      "url": "https://arxiv.org/abs/2305.04388",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Muestra que un modelo puede explicar su respuesta con razones que suenan bien y no nombrar lo que influyó en ella. Se probó con dos modelos de 2023.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "claude-razonamiento",
+      "titulo": "Change the model, effort, and thinking settings",
+      "autor": "Anthropic",
+      "url": "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con versión en español. Un ejemplo de lo que un producto muestra del razonamiento: un resumen, en una sección que se abre. Puede cambiar: es un ejemplo, no una regla.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "cowork-registro",
+      "titulo": "Monitor Claude Cowork activity with OpenTelemetry",
+      "autor": "Anthropic",
+      "url": "https://support.claude.com/en/articles/14477985-monitor-claude-cowork-activity-with-opentelemetry",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con versión en español. Dice qué guarda y qué deja afuera el registro de un producto para empresas. Sirve para ver que «quedó registrado» depende de qué se decidió guardar. Es técnico: alcanza con las listas.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "chatgpt-busqueda",
+      "titulo": "Searching the web with ChatGPT",
+      "autor": "OpenAI",
+      "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés, con versión en español. Dice cómo ver las fuentes de una respuesta con búsqueda web y recomienda abrirlas. Puede cambiar: es un ejemplo, no una regla.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

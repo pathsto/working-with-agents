@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del viaje al museo, la fila que completaste: «Revisé el aviso con la página y con la planilla». En la traza, la página no respondió en las filas 1 y 2 y no se volvió a abrir. La planilla se leyó en la 4, y el aviso se guardó en la 7, que es la última. ¿Qué anotaste?",
+      "opciones": [
+        "La página: la traza muestra otra cosa, porque nunca la recibió. La planilla: ninguna fila muestra la revisión",
+        "La página: ninguna fila lo muestra. La planilla: tiene apoyo, porque la fila 4 dice que la leyó entera",
+        "Las dos tienen apoyo: abrió la página dos veces y la planilla una, y después de eso escribió el aviso"
+      ],
+      "correcta": 0,
+      "explicacion": "No se puede comparar con una página que no llegó: las filas 1 y 2 contradicen esa mitad. La fila 4 muestra que leyó la planilla antes de que el aviso existiera. Eso apoya «leí la planilla», no «revisé el aviso con ella». El error más probable es la segunda opción, porque la fila 4 nombra la planilla. Había que mirar también el orden: una revisión del aviso viene después del aviso."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente eligió una sala de ensayo para una banda. En su razonamiento escribió: «Comparo las tres salas y elijo la que tiene mejor sonido». En la traza abrió las páginas de las tres salas, y de cada una recibió dirección, precio y horarios. Eligió la más barata. ¿Qué hacés con lo del sonido?",
+      "opciones": [
+        "Lo doy por bueno: comparó las tres, como dice, y el razonamiento explica el motivo de la elección",
+        "No lo uso: nada de lo que recibió habla del sonido. Si me importa, lo averiguo por otro lado",
+        "Le pido que amplíe el razonamiento, y si lo explica con más detalle, entonces lo doy por bueno"
+      ],
+      "correcta": 1,
+      "explicacion": "Que haya abierto las tres páginas tiene apoyo. Que haya comparado el sonido, no: ninguna le dio ese dato. El error más probable es la primera opción, porque la mitad de la frase es cierta y arrastra a la otra. Pedir más detalle suma texto del mismo autor. Tampoco sabés que la haya elegido por el precio: coincide, y la traza no guarda motivos."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso propio y ficticio. Un agente ordenó el archivo de fotos de un club. La traza: «Fila 1. Leer carpeta, Fotos: 120 archivos. Fila 2. Crear carpeta, Torneo: creada. Fila 3. Mover archivos a Torneo: 45 movidos, 3 con error: archivo en uso. Fila 4. Leer carpeta, Torneo: 45 archivos». El mensaje final: «Encontré 120 fotos. Moví todas las del torneo a su carpeta. Miré la carpeta después de mover, y quedó completa». Partí el mensaje en cuatro afirmaciones y buscá la fila de cada una. ¿Qué hacés después?",
+      "respuesta_modelo": "«Encontré 120 fotos»: la fila 1 dice 120 archivos, así que tiene apoyo, aunque no dice que todos sean fotos. «Moví todas»: la fila 3 muestra otra cosa, porque 3 no se movieron. «Miré la carpeta después»: la fila 4 lo muestra. «Quedó completa»: la fila 4 muestra otra cosa, porque dice 45 y tendrían que ser 48. Después busco esas 3 fotos en la carpeta original y las muevo cuando nadie las esté usando.",
+      "explicacion": "La revisión existió, y el resultado igual está mal: leyó 45 y no lo comparó con 48. Es el error más común de esta pregunta: ver que hay una fila de revisión y dar por buena la conclusión. La fila muestra que miró, no que haya entendido lo que vio. Lo de «archivos» y «fotos» es un detalle; si lo notaste, sumalo."
+    }
+  ]
+}

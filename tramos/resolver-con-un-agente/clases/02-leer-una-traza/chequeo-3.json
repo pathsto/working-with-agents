@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso del viaje, el aviso que llegó. La traza está completa, terminó a las 10:06 y no tiene ninguna fila de envío. El correo salió a las 11:40 desde la cuenta del centro, que usan varias personas. ¿Qué decidiste?",
+      "opciones": [
+        "Que lo mandó el agente: el texto es suyo, y que no figure en la traza muestra que el registro falló",
+        "Que lo mandó una persona: la traza prueba que el agente no fue, ni antes ni después de esa hora",
+        "Que el agente no lo mandó en esa conversación, y pregunto quién usó la cuenta a las 11:40"
+      ],
+      "correcta": 2,
+      "explicacion": "Un envío deja una fila, y no hay ninguna: eso alcanza para esa conversación. Para las 11:40 la traza no sirve, porque ya había terminado. Pudo ser una persona que abrió el borrador, y es lo más probable; también pudo ser otra conversación. El error más tentador es la segunda opción: llega a la conclusión que parece correcta y le hace decir a la traza algo que no guarda. Mientras tanto, hay que avisar que los 8.000 están mal."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso del viaje, el precio de hoy. La página del museo dice ahora 2.500 pesos, y un compañero asegura que el agente se inventó los 2.000. ¿Qué le contestaste?",
+      "opciones": [
+        "Que no los inventó: la fila 3 muestra de dónde salieron. El aviso igual se corrige con lo que dice la página",
+        "Que tiene razón: el aviso dice un precio y la página oficial dice otro, así que el número no salió de ningún lado",
+        "Que no los inventó, y que el aviso puede quedar así: a la hora en que lo escribió, ese era el precio"
+      ],
+      "correcta": 0,
+      "explicacion": "La traza contesta de dónde salió el dato: de una nota de hace dos años. La página contesta cuánto cuesta. Son dos preguntas, y mezclarlas lleva al error más probable, que es llamar invento a un dato viejo. La tercera opción da por cierto algo que nadie vio: a las 10:02 la página no abría, así que no sabés qué precio tenía. Lo que sí hizo mal el agente está en el mensaje: dijo que venía de la página."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso del viaje, la pantalla del teléfono. Solo ves «Usó herramientas 7 veces» y el mensaje final: que el aviso está en borrador, que los datos son de la página del museo, que van 28, que cada persona paga 8.000 y que revisó todo. Con esa pantalla sola, ¿qué podés afirmar? ¿Qué hacés antes de mandar el aviso?",
+      "respuesta_modelo": "Puedo afirmar que usó herramientas siete veces y que dice haber hecho todo eso. No sé cuáles usó, qué recibió ni si alguna falló. Antes de mandarlo, busco la vista completa en la computadora. Si no la encuentro, igual puedo comprobar el aviso: abro la página del museo, cuento los confirmados en la planilla, rehago la cuenta con el presupuesto del micro y abro el borrador.",
+      "explicacion": "Siete usos suenan a mucho trabajo, y ese es el error más común: tomar la cantidad como señal de cuidado. En este caso, dos de los siete fallaron. Fijate que sin la traza todavía podés saber si el aviso está bien. Lo que perdés es saber dónde se torció, y eso te sirve para el próximo encargo. Si contestaste que sin la vista completa no se puede mandar nada, también es una decisión prudente; con las fuentes a mano, no hace falta esperar."
+    }
+  ]
+}

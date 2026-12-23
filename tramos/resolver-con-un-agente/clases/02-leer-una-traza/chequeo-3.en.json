@@ -1,0 +1,28 @@
+{
+  "original": "174b22268980",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Case of the trip, the notice that arrived. The trace is complete, it ended at 10:06 and it has no row for sending. The email went out at 11:40 from the centre’s account, which several people use. What did you decide?",
+      "opciones": [
+        "That the agent sent it: the text is its own, and its not being in the trace shows that the record failed",
+        "That a person sent it: the trace proves that it was not the agent, either before or after that time",
+        "That the agent did not send it in that conversation, and I ask who used the account at 11:40"
+      ],
+      "explicacion": "Sending leaves a row, and there is none: that is enough for that conversation. For 11:40 the trace is no use, because it had already ended. It may have been a person who opened the draft, and that is the most likely; it may also have been another conversation. The most tempting mistake is the second option: it reaches the conclusion that seems right and makes the trace say something it does not keep. In the meantime, people have to be told that the 8,000 is wrong."
+    },
+    "c3-2": {
+      "enunciado": "Case of the trip, today’s price. The museum’s page now says 2,500 pesos, and a colleague is sure that the agent made up the 2,000. What did you answer?",
+      "opciones": [
+        "That it did not make it up: row 3 shows where it came from. The notice is still corrected with what the page says",
+        "That they are right: the notice gives one price and the official page another, so the number came from nowhere",
+        "That it did not make it up, and that the notice can stay as it is: at the time it wrote it, that was the price"
+      ],
+      "explicacion": "The trace answers where the information came from: an article from two years ago. The page answers how much it costs. They are two questions, and mixing them leads to the most likely mistake, which is calling old information made up. The third option takes for certain something nobody saw: at 10:02 the page did not open, so you do not know what price it had. What the agent did do wrong is in the message: it said it came from the page."
+    },
+    "c3-3": {
+      "enunciado": "Case of the trip, the phone screen. You only see “Used tools 7 times” and the final message: that the notice is a draft, that the information is from the museum’s page, that 28 are going, that each person pays 8,000 and that it checked everything. With that screen alone, what can you state? What do you do before sending the notice?",
+      "respuesta_modelo": "I can state that it used tools seven times and that it says it did all that. I do not know which ones it used, what it received or whether any failed. Before sending it, I look for the full view on the computer. If I do not find it, I can still check the notice: I open the museum’s page, count the people confirmed in the spreadsheet, redo the sum with the coach quote and open the draft.",
+      "explicacion": "Seven uses sound like a lot of work, and that is the most common mistake: taking the number as a sign of care. In this case, two of the seven failed. Notice that without the trace you can still know whether the notice is right. What you lose is knowing where it went wrong, and that is useful for the next request. If you answered that without the full view nothing can be sent, that is also a prudent decision; with the sources at hand, there is no need to wait."
+    }
+  }
+}

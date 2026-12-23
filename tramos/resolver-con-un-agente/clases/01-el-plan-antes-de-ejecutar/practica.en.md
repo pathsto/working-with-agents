@@ -1,5 +1,5 @@
 ---
-original: ae3c30c4c08a
+original: d47866f2cb07
 ---
 # Review the plan before it starts
 
@@ -38,7 +38,7 @@ Then:
 1. For each step, write where it gets what it uses and what it leaves. Mark the ones that have to be split or made more precise.
 2. Go backwards: the five conditions and the three rows of the table. Which step takes care of each one?
 3. Mark what cannot be undone and say what has to be checked beforehand.
-4. Write the corrected plan, with who does each step, the checks in full (what is compared, with what, who) and your minutes. Next to each change, note what asks for it: a condition, a source, a step that cannot be reviewed or something that cannot be undone.
+4. Write the corrected plan, with who does each step, the checks in full (what is compared, with what, who) and your minutes. Next to each change, note what asks for it: a condition, a source, a step that cannot be reviewed or a check that is missing before something that cannot be undone or before a mistake gets copied.
 5. Predict what would have happened with the original plan: how many shirts were ordered, for how much money and at which step someone noticed.
 
 When you open the solution you will find a sheet that tells what happened depending on what each plan said. Look for yours there.
