@@ -4,7 +4,7 @@
 
 La hoja llega a las 180 familias con un precio mal. Una familia se queja. ¿Quién contesta?
 
-En las profesiones donde se delega todos los días, esto está escrito. En enfermería, por ejemplo, un manual abierto de Estados Unidos separa dos cosas. Quien recibe una tarea delegada es responsable de **hacerla**. Quien la delegó sigue respondiendo por **el cuidado de la persona en su conjunto**, y por eso da instrucciones precisas, está disponible y evalúa cómo salió.
+En las profesiones donde se delega todos los días, esto está escrito. En enfermería, por ejemplo, un manual abierto de Estados Unidos separa dos cosas. Quien recibe una tarea delegada es responsable de **hacerla**. Quien la delegó sigue respondiendo por **el cuidado de la persona en su conjunto**, y por eso da instrucciones precisas, está disponible y evalúa cómo salió. El manual usa dos palabras: *responsible*, por la tarea, y *accountable*, por el cuidado en su conjunto. En español las dos se suelen traducir como «responsable». Por eso acá decimos **hacer** una parte y **responder** por el resultado.
 
 Es otro mundo, con leyes propias, pero la separación sirve. En la kermés:
 
@@ -31,11 +31,11 @@ Contestarle a la familia es lo primero. Después hay que arreglarlo donde entró
 | Dónde entró | Cómo se reconoce | Qué se arregla |
 | --- | --- | --- |
 | **Al juntar** | La parte está bien y la hoja no | La hoja, y cómo se junta |
-| **En la parte** | La carpeta y el encargo están bien, y la parte no | Se devuelve al especialista |
+| **En la parte** | La carpeta y el encargo están bien, y la parte no | La parte: se devuelve al especialista o, si alcanza con el encargo y las partes, la corrige quien coordina |
 | **En el encargo** | La parte cumple lo que se le pidió, y al pedido le faltaba algo | El encargo |
 | **En la fuente** | La carpeta ya lo tenía mal | Se avisa a quien la lleva |
 
-En la primera hoja, los precios en pesos entraron en el encargo. Pedirle a Comida que «preste más atención» no hubiera cambiado nada.
+En la primera hoja, los precios en pesos entraron en el encargo. Pedirle a Comida que «preste más atención» no hubiera cambiado nada. Al juntar hubo otra oportunidad: quien coordinaba sabía cuánto vale la ficha y podía convertirlos.
 
 ## A veces no se reparte
 
@@ -52,8 +52,8 @@ Una prueba antes de repartir: **¿podés escribir el encargo de cada parte sin s
 ## Para llevarte
 
 - Cada especialista sabe lo que le pasaron. Su encargo dice qué lograr, con qué, hasta dónde y qué devuelve.
-- Juntar es un trabajo: qué falta, qué está dos veces, si hablan igual y si se contradicen. Lo que falta se busca desde el encargo original.
-- Quien coordina resuelve lo que una fuente contesta. Lo que hay que elegir vuelve a quien decide.
+- Juntar es un trabajo: qué falta, qué está dos veces, si hablan igual y si se contradicen, entre sí o con lo que quedó junto. Lo que falta se busca desde el encargo original.
+- Quien coordina resuelve lo que contestan el encargo o las partes. Lo que pide volver a la carpeta se devuelve, y lo que hay que elegir vuelve a quien decide.
 - El trabajo se reparte. Responder por el resultado, no.
 
 ## Decidilo solo

@@ -1,5 +1,5 @@
 ---
-original: c4720269ba36
+original: 6d9d72245c44
 ---
 # What each one returns and what the one who joins does
 
@@ -25,8 +25,8 @@ Pasting the three parts one below the other is not enough. Each specialist saw i
 | --- | --- | --- |
 | **Is anything missing?** | Take the original brief, line by line, and point to where each thing is | The rain and the value of the token are not in any part. They go in the heading, as had been decided |
 | **Is anything there twice?** | Look for what could belong to two parts | The raffle is there only once, in Programme |
-| **Do they speak the same language?** | Look at the units, the names and the dates | All the prices are in tokens |
-| **Do they contradict each other?** | Cross-check what they share: time, place, person, money | *You complete it* |
+| **Do they use the same terms and units?** | Look at the units, the names and the dates | All the prices are in tokens |
+| **Do they contradict each other?** | Cross-check what the parts share: time, place, person, money. And compare the joined result with each part | *You complete it* |
 
 The first is answered from the brief and not from the parts. If you ask the three whether they have finished, all three say yes, and it is true. The rain did not belong to any of them.
 
@@ -38,8 +38,8 @@ The coordinator has three ways out:
 
 | Way out | When | For example, if… |
 | --- | --- | --- |
-| **Resolves it and notes it** | The answer is in the brief or in a source | A price comes back in pesos: 800 pesos, at 200 a token, is 4 tokens |
-| **Returns it to the specialist** | The part does not bring what was asked for | Food does not say until what time the stall is open, and the folder does |
+| **Resolves it and notes it** | The answer comes from the brief or from the parts it already has | A price comes back in pesos: 800 pesos, at 200 a token, is 4 tokens |
+| **Returns it to the specialist** | Something that was asked for is missing or wrong, and fixing it means going back to the folder | Food does not say until what time the stall is open, and the folder does |
 | **Passes it to you** | Someone has to choose, or no document says which one is right | Olga says she can make vegetable empanadas, but then there is no cake |
 
 What it must not do is choose in silence. A choice nobody mentioned reaches the sheet looking just like a piece of data.

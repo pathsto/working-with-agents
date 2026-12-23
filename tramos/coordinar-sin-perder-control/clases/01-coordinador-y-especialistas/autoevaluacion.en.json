@@ -1,5 +1,5 @@
 {
-  "original": "61015dece4b0",
+  "original": "bd359d8146bf",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A railway museum is preparing the panels for three rooms with three agents, one per room. Each room has its record cards, written by the museum. The panel for room 2 came back with a date that is not on its cards. You look at everything that agent received: “You are the greatest expert in railway history. Write the panel for room 2”. Which change helps most?",
@@ -20,13 +20,13 @@
       "explicacion": "There are two documents that do not match, and neither agent can know which one holds. The library may be opening at 9:00 with half an hour of shift still to be covered: with 9:30 on the sign, that problem is hidden. The first option is tempting because the reason is kind and it told you. Telling you is right, and it is what lets you stop it, but it is still a choice made without the data. “Between 9:00 and 9:30” passes the doubt on to whoever reads it."
     },
     "final-3": {
-      "enunciado": "Fictional case. A hairdresser’s is going to change its floor. The material has to be chosen, according to which one stands up to water and dyes, and the cost of laying it has to be worked out. Each material is laid in a different way, at a different price. There is one agent for each thing. How do you organise them?",
+      "enunciado": "Fictional case. A hairdresser’s is going to change its floor. The material has to be chosen, according to which one stands up to water and dyes, and the cost of laying it has to be worked out. Each material is laid in a different way, at a different price, and the sum takes so much work that it will be done for only one. There is one agent for each thing. How do you organise them?",
       "opciones": [
         "Both at once, and the coordinator adjusts the sum at the end if it does not match the material",
         "First the material and, once it is chosen, the sum, with that piece of data in the brief",
         "Both at once, with a third agent that takes care of making the other two match"
       ],
-      "explicacion": "You cannot write the brief for the sum without knowing which material it is. The one for the material, you can. The dependency goes in a single direction, so they go in order. Doing them at once forces the second to assume a material, and “adjusting at the end” may mean doing it again. The third agent ends up in the same place: it may find that they do not match, and someone has to redo the sum. If you thought of working out the cost of the three or four possible materials, that can be done too, but first someone has to give that list."
+      "explicacion": "You cannot write the brief for the sum without knowing which material it is. The one for the material, you can. The dependency goes in a single direction, so they go in order. Doing them at once forces the second to assume a material, and “adjusting at the end” may mean doing it again. The third agent ends up in the same place: it may find that they do not match, and someone has to redo the sum. If the sum were short and you already had the list of possible materials, working them all out at once would do too. Here it is done for only one."
     },
     "final-4": {
       "enunciado": "Variant without help. Now you are a specialist and you do not coordinate. A neighbour is organising the club’s 50th anniversary party and split up the parts. She writes to you: “You take care of the sound”. You know that there is a speech and that a band is playing, because you read it on a poster. You look at what the club has: two speakers and a microphone. Write what you ask her before starting, what you return to her and what you do not decide. Then predict what can go wrong if you start without asking, and what evidence would make you change your mind.",
@@ -40,7 +40,7 @@
         "I give it to the coordinator: it sees the whole newsletter and knows when it is ready",
         "I give it to none of them: they hand me the finished newsletter, and I send it after reading it"
       ],
-      "explicacion": "It is an idea from another stage, Tools and permissions: each one receives only what its step uses, and what cannot be undone waits for someone to approve it. Writing and joining do not need the email. A newsletter sent to 900 people does not come back. The second option is the most tempting, because the coordinator sees everything, but seeing everything does not make it responsible for what is sent. The first leaves the door open in four places and trusts a sentence in the brief."
+      "explicacion": "It is an idea from another stage, Tools and permissions: each one receives only what its step uses, and what cannot be undone waits for someone to approve it. Writing and joining do not need the email. A newsletter sent to 900 people does not come back. The second option is the most tempting, because the coordinator sees everything, but seeing everything does not make it the one who answers for what is sent. The first leaves the door open in four places and trusts a sentence in the brief."
     },
     "final-6": {
       "enunciado": "Fictional case. A housing cooperative split among agents the sheet with its visiting times, and you approved it. It said Saturday and it was Sunday. A family travelled on Saturday and writes to you. The coordinating agent reports: “It was a mistake by the one that read the calendar. It is already corrected”. What do you do first?",

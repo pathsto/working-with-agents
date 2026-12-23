@@ -18,10 +18,10 @@ Cómo la escribiría: «Ante las familias responde quien está a cargo de la ker
 
 ## Las cinco correctas, y qué las respalda
 
-- **1. Las fichas.** El agente de Comida ve su carpeta, que está en pesos, y lo que le escriban. En la primera hoja, el dato se quedó en quien coordina.
+- **1. Las fichas.** El agente de Comida ve su carpeta, que está en pesos, y lo que le escriban. En la primera hoja, el dato se quedó en quien coordina. Que los precios se puedan convertir después, como en la 6, es otro camino: esta habla de cómo vuelve la parte.
 - **3. El sorteo.** Tiene un solo lugar y los dos lo saben. Dárselo a Juegos también servía.
 - **4. «No dice».** El hueco ya estaba en la carpeta. Así se ve, y alguien puede preguntarle a Teo.
-- **6. Las 4 fichas.** 800 dividido 200 son 4. Los dos números están en los papeles: no hay nada para elegir, y queda anotado.
+- **6. Las 4 fichas.** 800 dividido 200 son 4. El 800 está en la parte y el 200, en el encargo: no hay que volver a la carpeta ni elegir nada, y queda anotado.
 - **8. Mirar la parte primero.** Si la parte coincide con la carpeta, el error entró al juntar, y rehacerla no lo arregla.
 
 ## Qué había que mirar

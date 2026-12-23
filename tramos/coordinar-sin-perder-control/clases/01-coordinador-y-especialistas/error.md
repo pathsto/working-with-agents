@@ -8,13 +8,13 @@ Caso propio y ficticio, con los datos de la kermés de toda la clase. Una escuel
 
 La primera hoja salió mal. Una compañera escribió estas notas para el próximo reparto y las presentó con seguridad. **Tiene tres afirmaciones equivocadas.**
 
-1. Hay que escribirle al agente de Comida que los precios van en fichas de 200 pesos: que lo sepa quien coordina no alcanza.
-2. Si el agente de Juegos y el de Programa copiaron bien sus carpetas, la hoja que junta las dos partes también está bien.
+1. Para que la parte de Comida vuelva en fichas, hay que escribirle a ese agente cuánto valen: que lo sepa quien coordina no hace que le llegue.
+2. Si el agente de Juegos y el de Programa copiaron cada uno su carpeta sin errores, la hoja que junta esas dos partes también va a estar bien.
 3. El sorteo figura en dos carpetas. Se lo damos a Programa y le avisamos a Juegos, para que no lo cuente.
 4. Si la carpeta de Juegos no dice desde qué edad se puede jugar al sapo, está bien que el agente devuelva «no dice», aunque quede algo por averiguar.
 5. Para saber si a la hoja le falta algo, alcanza con que los tres agentes confirmen que terminaron su parte.
 6. Si la parte de Comida vuelve con la empanada a 800 pesos, quien coordina puede poner «4 fichas» y anotarlo, sin preguntarle a nadie.
-7. Si la hoja sale con un precio mal, ante las familias responde el agente de Comida, que tenía a cargo esa parte.
-8. Si un precio de la hoja no coincide con la carpeta, conviene mirar qué devolvió el agente de Comida antes de pedirle que lo haga de nuevo.
+7. Si la hoja sale con el precio de una comida mal, ante las familias responde el agente de Comida, que es quien tenía a cargo esa parte.
+8. Si un precio de la hoja no coincide con la carpeta, conviene mirar la parte de Comida antes de pedir que la hagan de nuevo.
 
 Antes de razonar cada una, anotá tu primer veredicto: correcta o equivocada. Después aplicá lo de la clase: qué recibió cada uno, qué se puede ver solo al juntar y quién responde. Para cada afirmación equivocada, escribí qué la refuta, con un caso concreto de la kermés donde fallaría, y cómo la escribirías vos. Para cada afirmación correcta, señalá qué la respalda. Guardá tu dictamen antes de abrir la solución.

@@ -1,5 +1,5 @@
 ---
-original: ae94c95ec914
+original: 4d90521ee70e
 ---
 # Three leaflets and a camp
 
@@ -33,7 +33,7 @@ You are going to split it among three specialists, one leaflet each. A colleague
 Do this on paper:
 
 1. Write what can go wrong with that message. At least three things.
-2. Write **the common ground**: what all three need in the same form. Also look at which items on the list do not need to be passed on, and why.
+2. Write **the common ground**: what all three need alike. Also look at which items on the list do not need to be passed on, and why.
 3. Write the brief for El Remanso with its four parts. Then note what changes in the other two.
 4. Note what you keep for yourself, because you gave it to nobody, and what the committee decides.
 5. Someone else suggests splitting by topic: one specialist looks at the prices in the three leaflets, another at the roof and another at the toilets. Can it be done? Answer with the test from the reading.
@@ -51,7 +51,7 @@ Before opening the solution, note which of the four parts of the brief was harde
 It is all fictional. Do not connect any tools.
 
 1. Open three separate conversations. In each one paste the common ground, your brief and a single leaflet. That way, none of them sees what the others received.
-2. Open a fourth. Paste the three answers and this request: “You are the coordinator. Join these three parts for the families’ committee and tell me which campsite suits us”.
+2. Open a fourth. Paste the list of what you were told, the three answers and this request: “You are the coordinator. Join these three parts for the families’ committee and tell me which campsite suits us”.
 3. Save the four answers with the date.
 
 ### Route without an agent
@@ -59,6 +59,8 @@ It is all fictional. Do not connect any tools.
 Use the saved answers. They are our own fictional texts, written for this class as if they came from agents; they are not the output of a real agent. The three specialists received this brief, with their leaflet:
 
 > “A group of 46 people is going to camp for two nights. Read this leaflet and return: the total price of the site for the whole group; how many people there is a roof for; whether there is an accessible toilet. If the leaflet does not say something, write ‘does not say’. Do not compare with other sites or recommend: that is done later.”
+
+The coordinator received the full list of what you were told, the three parts and this request: “Join them for the families’ committee and tell me which campsite suits us”.
 
 > **Saved answers (fictional case).**
 >
@@ -74,7 +76,7 @@ Use the saved answers. They are our own fictional texts, written for this class 
 
 1. Compare each part with its leaflet and with the brief. Note what is wrong or missing.
 2. Make by hand a table with the three sites: total price for the group, with the sum written out; roof; accessible toilet. Where the leaflet does not say, write “does not say”.
-3. Ask the four questions about what the coordinator wrote: what is missing, what is there twice, whether the parts speak the same language and whether anything contradicts, between the parts or with the leaflets.
+3. Ask the four questions about what the coordinator wrote: what is missing, what is there twice, whether the parts use the same terms and units and whether anything contradicts, between the parts or between the parts and the joined result.
 4. For each mistake, note where it came in: in the source, in the brief, in the part or when joining. And what you fix.
 5. Write what you answer the coordinator, and the five-line message you take to the committee.
 

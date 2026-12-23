@@ -38,7 +38,7 @@ Cada parte copia bien su carpeta. Y la hoja no sirve:
 | **Quien coordina** | Tu encargo completo | Un solo resultado, con lo que quedó sin resolver |
 | **Cada especialista** | La parte que le pasa quien coordina | Esa parte, a quien coordina |
 
-A este reparto se le dice **orchestrator-workers** o **manager**, según quién lo cuente. Cada papel lo puede ocupar una persona o un agente, y vos también podés coordinar.
+A los repartos con alguien que coordina se les dice **orchestrator-workers** o **manager**, según quién lo cuente. En el primero, además, quien coordina decide cuáles son las partes; acá ya venían dadas, una por carpeta. Cada papel lo puede ocupar una persona o un agente, y vos también podés coordinar.
 
 «Especialista» acá quiere decir que se ocupa de una sola parte. No quiere decir que sepa más. Escribirle «sos experto en kermeses» no le cuenta que los precios van en fichas.
 
@@ -64,7 +64,7 @@ Es parecido a cualquier encargo. Lo nuevo es el punto 3: cuando hay varios, cada
 | **Qué tiene que lograr** | Que una familia sepa qué hay para comer y cuánto sale | Que sepa a qué se juega, cuándo y cuánto sale |
 | **Con qué** | La carpeta de Comida y lo común | La carpeta de Juegos y lo común |
 | **Hasta dónde** | Solo comida y bebida | Los juegos y el bingo. El sorteo lo cuenta Programa. No cambia horarios |
-| **Qué devuelve** | Un renglón por cosa, con su precio en fichas. Al final, lo que la carpeta no dice | Un renglón por juego: hora, lugar y fichas. Al final, lo que la carpeta no dice |
+| **Qué devuelve** | Un renglón por cosa, con su precio en fichas, y hasta qué hora atiende el puesto. Al final, lo que la carpeta no dice | Un renglón por juego: hora, lugar y fichas. Al final, lo que la carpeta no dice |
 
 El encargo de Programa se arma igual, y el sorteo es suyo.
 

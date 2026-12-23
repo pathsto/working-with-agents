@@ -1,5 +1,5 @@
 ---
-original: 22570b3e8be7
+original: c5055317c36c
 ---
 # Who answers for the result
 
@@ -7,7 +7,7 @@ original: 22570b3e8be7
 
 The sheet reaches the 180 families with a wrong price. A family complains. Who answers?
 
-In professions where people delegate every day, this is written down. In nursing, for example, an open textbook from the United States separates two things. Whoever receives a delegated task is responsible for **doing it**. Whoever delegated it still answers for **the person’s care as a whole**, and that is why they give precise instructions, are available and evaluate how it went.
+In professions where people delegate every day, this is written down. In nursing, for example, an open textbook from the United States separates two things. Whoever receives a delegated task is responsible for **doing it**. Whoever delegated it still answers for **the person’s care as a whole**, and that is why they give precise instructions, are available and evaluate how it went. The textbook uses two words: *responsible*, for the task, and *accountable*, for the overall care. Here we say **doing** a part and **answering for** the result.
 
 It is another world, with laws of its own, but the separation is useful. In the school fair:
 
@@ -34,11 +34,11 @@ Replying to the family comes first. Then it has to be fixed where it came in, an
 | Where it came in | How you recognise it | What gets fixed |
 | --- | --- | --- |
 | **When joining** | The part is right and the sheet is not | The sheet, and how the joining is done |
-| **In the part** | The folder and the brief are right, and the part is not | It goes back to the specialist |
+| **In the part** | The folder and the brief are right, and the part is not | The part: it goes back to the specialist or, if the brief and the parts are enough, the coordinator corrects it |
 | **In the brief** | The part does what it was asked, and something was missing from the request | The brief |
 | **In the source** | The folder already had it wrong | Whoever keeps it is told |
 
-In the first sheet, the prices in pesos came in through the brief. Asking Food to “pay more attention” would not have changed anything.
+In the first sheet, the prices in pesos came in through the brief. Asking Food to “pay more attention” would not have changed anything. There was another chance when joining: the coordinator knew what a token is worth and could have converted them.
 
 ## Sometimes the work is not split
 
@@ -55,8 +55,8 @@ A test before splitting: **can you write the brief for each part without knowing
 ## To take away
 
 - Each specialist knows what it was told. Its brief says what to achieve, with what, how far and what it returns.
-- Joining is a job: what is missing, what is there twice, whether the parts speak the same language and whether they contradict each other. What is missing is found from the original brief.
-- The coordinator resolves what a source answers. What has to be chosen goes back to whoever decides.
+- Joining is a job: what is missing, what is there twice, whether the parts use the same terms and units and whether they contradict each other or the joined result. What is missing is found from the original brief.
+- The coordinator resolves what the brief or the parts answer. What means going back to the folder is returned, and what has to be chosen goes back to whoever decides.
 - The work is split. Answering for the result is not.
 
 ## Decide it on your own

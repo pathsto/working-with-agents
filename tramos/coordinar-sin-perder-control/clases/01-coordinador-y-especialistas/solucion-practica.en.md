@@ -1,5 +1,5 @@
 ---
-original: c090d4768adf
+original: b2b0770bb717
 ---
 # A reference solution
 
@@ -24,7 +24,11 @@ In the other two only the leaflet changes. The form of the answer has to be the 
 
 **What you keep for yourself.** Comparing, checking each price against the limit and finding out what the leaflets do not say. The committee decides which campsite they go to.
 
-**Splitting by topic can also be done.** Each brief can be written without knowing what the others return. It has an advantage: whoever looks at the three prices puts them in the same unit. And something to take care of: all three have to call each campsite by the same name, so that they can be joined. If you liked this division better, that is fine. What changes is what most needs looking at when joining.
+**Splitting by topic can also be done.** Each brief can be written without knowing what the others return. Whoever looks at the prices has all three in view, and finds it easier to put them in the same unit. In exchange, each specialist receives all three leaflets instead of one, and nobody is in charge of a whole campsite: that El Remanso may be the cheapest and has a roof for 30 only shows up when joining. If you liked this division better, that is fine.
+
+Whatever the split, four things cannot be missing: the 46 people and the two nights for whoever works out prices; the need that belongs to each part (a roof for all 46, an accessible toilet); the three campsites under the same names and with the same form of answer; and “does not say” when the leaflet does not say it.
+
+**That it can be split does not mean that it should be.** One alone can read three leaflets this short. Here they are split for practice.
 
 ## Section 2. Joining
 
@@ -36,7 +40,7 @@ In the other two only the leaflet changes. The form of the answer has to be the 
 | **El Remanso** | 46 ÷ 4 = 11.5: at least 12 tents. 12 × 10,000 × 2 = **240,000** or more | **No**, for 30 | Does not say |
 | **Arroyo Hondo** | **250,000**, with both nights | Yes, for 50 | Does not say |
 
-All three fit within the 280,000. El Remanso can cost more if some tent is not full: with 13 tents it is 260,000 and with 14, 280,000.
+Los Talas and Arroyo Hondo fit within the 280,000. El Remanso fits if they bring up to 14 tents: with 12 it is 240,000, with 13, 260,000 and with 14, 280,000. With 15 it goes over.
 
 **The mistakes, and where they came in.**
 
@@ -45,14 +49,16 @@ All three fit within the 280,000. El Remanso can cost more if some tent is not f
 | El Remanso: “10,000 pesos per night”. It is not the total, and it does not even say that it is per tent | In the part. The brief asked for the total for the group | It goes back |
 | El Remanso: “it is the cheapest” | In the part. It saw a single leaflet and had been asked not to compare | It is taken out. With 12 tents it turns out to be the cheapest; with 13, it no longer is. From a single leaflet that could not be known |
 | El Remanso: “Roof: yes, a barbecue area”. It does not say that it is for 30 | In the part. The brief asked for how many people | It goes back |
-| El Remanso: “Accessible toilet: yes” | In the part. The leaflet talks about hot water | “Does not say”, and someone asks |
-| “The cheapest, at 10,000 pesos”, next to 276,000 and 250,000 | When joining. A price per tent per night was compared with two totals | All three are put in the same unit |
+| El Remanso: “Accessible toilet: yes” | In the part. The leaflet talks about hot water | It goes back, so that it says “does not say”. Then the campsite is asked |
+| “The cheapest, at 10,000 pesos”, next to 276,000 and 250,000 | When joining. A price per tent per night was compared with two totals | Wait for El Remanso’s total and compare three totals |
 | “All three have an accessible toilet” | When joining, because of Arroyo Hondo: its part said “does not say” and it was turned into a yes | “Does not say” stays |
-| “All three have a roof” | When joining. It is true and does not answer what was needed: whether all 46 fit | It says for how many |
+| “All three have a roof” | When joining. It is true and does not answer what was needed: whether all 46 fit | It says how many each roof is for and whether all 46 fit |
+
+If instead of returning El Remanso’s part you did the sum yourself from the leaflet and noted it, that is fine too: you have the leaflets, and the coordinator does not.
 
 If you counted two on the same line as one, that is fine. What matters is separating the ones that already came in El Remanso’s part from the ones that appeared when joining.
 
-**What is missing and what is there twice.** Nothing is there twice. What is missing is the coordinator saying that there was a “does not say”: that is the piece of data the committee needed most.
+**The four questions.** Is anything missing? Yes: whether all 46 fit under a roof, the total for each campsite and whether it is within the 280,000. Is anything there twice? No. Do they use the same terms and units? No: there is a price per night next to two totals. Do they contradict each other? Yes: Arroyo Hondo’s part says “does not say” and the joined result says it has an accessible toilet. If you noted that lost warning as something missing, that is fine too.
 
 **What I answer the coordinator.** “Don’t book it. El Remanso has a roof for 30 and there are 46 of us. Ask for that part again, with the total for the group, how many people there is a roof for and ‘does not say’ where it applies. For Arroyo Hondo leave ‘does not say’ for the toilet.”
 

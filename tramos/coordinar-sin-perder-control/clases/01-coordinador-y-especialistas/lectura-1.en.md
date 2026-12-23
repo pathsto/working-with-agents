@@ -1,5 +1,5 @@
 ---
-original: 958a96989a9d
+original: f9c75abbe93c
 ---
 # What each one receives
 
@@ -41,7 +41,7 @@ Each part copies its folder correctly. And the sheet is no use:
 | **The coordinator** | Your full brief | A single result, with whatever was left unresolved |
 | **Each specialist** | The part the coordinator passes on | That part, to the coordinator |
 
-This way of splitting work is called **orchestrator-workers** or **manager**, depending on who describes it. Each role can be filled by a person or by an agent, and you can coordinate too.
+Splits with someone coordinating are called **orchestrator-workers** or **manager**, depending on who describes them. In the first, the coordinator also decides what the parts are; here they were already given, one per folder. Each role can be filled by a person or by an agent, and you can coordinate too.
 
 “Specialist” here means that it takes care of a single part. It does not mean that it knows more. Writing “you are an expert in school fairs” does not tell it that prices go in tokens.
 
@@ -52,7 +52,7 @@ You said the part about the tokens and the part about the rain. You said it to t
 That is why the brief for each specialist has four things:
 
 1. **What it has to achieve.** What its part is for and for whom.
-2. **With what.** Its source, and the common ground: the data everyone needs in the same form.
+2. **With what.** Its source, and the common ground: the data everyone needs alike.
 3. **How far.** What is its own, what is someone else’s and what it does not decide.
 4. **What it returns.** The form of the answer, and what it does if a piece of data is missing.
 
@@ -67,7 +67,7 @@ It is similar to any brief. What is new is point 3: when there are several, each
 | **What it has to achieve** | That a family knows what there is to eat and what it costs | That a family knows what games there are, when and what they cost |
 | **With what** | The Food folder and the common ground | The Games folder and the common ground |
 | **How far** | Only food and drink | The games and the bingo. Programme covers the raffle. It does not change times |
-| **What it returns** | One line per item, with its price in tokens. At the end, what the folder does not say | One line per game: time, place and tokens. At the end, what the folder does not say |
+| **What it returns** | One line per item, with its price in tokens, and until what time the stall is open. At the end, what the folder does not say | One line per game: time, place and tokens. At the end, what the folder does not say |
 
 Programme’s brief is put together in the same way, and the raffle belongs to it.
 

@@ -21,7 +21,11 @@ En los otros dos cambia solo el folleto. La forma de la respuesta tiene que ser 
 
 **Qué te quedás vos.** Comparar, contrastar cada precio con el tope y averiguar lo que los folletos no dicen. La comisión decide a qué camping van.
 
-**Repartir por tema también se puede.** Cada encargo se puede escribir sin saber qué devuelven los otros. Tiene una ventaja: quien mira los precios de los tres los pasa a la misma unidad. Y algo para cuidar: los tres tienen que nombrar igual cada camping, para poder juntarlos. Si te gustó más esta división, está bien. Cambia qué es lo que más hay que mirar al juntar.
+**Repartir por tema también se puede.** Cada encargo se puede escribir sin saber qué devuelven los otros. Quien mira los precios tiene los tres a la vista, y le resulta más fácil pasarlos a la misma unidad. A cambio, cada especialista recibe los tres folletos en vez de uno, y nadie tiene a cargo un camping entero: que El Remanso pueda ser el más barato y tenga techo para 30 aparece recién al juntar. Si te gustó más esta división, está bien.
+
+En cualquier reparto no pueden faltar cuatro cosas: las 46 personas y las dos noches para quien calcula precios; la necesidad que corresponde a cada parte (techo para los 46, baño accesible); los tres campings con el mismo nombre y la misma forma de respuesta; y «no dice» cuando el folleto no lo dice.
+
+**Que se pueda repartir no quiere decir que convenga.** Tres folletos tan cortos los puede leer uno solo. Acá se reparten para practicar.
 
 ## Tramo 2. Juntar
 
@@ -33,7 +37,7 @@ En los otros dos cambia solo el folleto. La forma de la respuesta tiene que ser 
 | **El Remanso** | 46 ÷ 4 = 11,5: al menos 12 carpas. 12 × 10.000 × 2 = **240.000** o más | **No**, para 30 | No dice |
 | **Arroyo Hondo** | **250.000**, con las dos noches | Sí, para 50 | No dice |
 
-Los tres entran en los 280.000. El Remanso puede costar más si alguna carpa no va completa: con 13 carpas son 260.000 y con 14, 280.000.
+Los Talas y Arroyo Hondo entran en los 280.000. El Remanso entra si llevan hasta 14 carpas: con 12 son 240.000, con 13, 260.000 y con 14, 280.000. Con 15 ya se pasa.
 
 **Los errores, y dónde entraron.**
 
@@ -42,14 +46,16 @@ Los tres entran en los 280.000. El Remanso puede costar más si alguna carpa no 
 | El Remanso: «10.000 pesos por noche». No es el total, y ni siquiera dice que es por carpa | En la parte. El encargo pedía el total para el grupo | Se devuelve |
 | El Remanso: «es el más barato» | En la parte. Vio un solo folleto y se le había pedido que no comparara | Se saca. Con 12 carpas resulta ser el más bajo; con 13, ya no. Desde un solo folleto no se podía saber |
 | El Remanso: «Techo: sí, un quincho». No dice que es para 30 | En la parte. El encargo pedía para cuántas personas | Se devuelve |
-| El Remanso: «Baño accesible: sí» | En la parte. El folleto habla de agua caliente | «No dice», y se pregunta |
-| «El más barato, con 10.000 pesos», al lado de 276.000 y 250.000 | Al juntar. Se compararon un precio por carpa y por noche con dos totales | Se pasan los tres a la misma unidad |
+| El Remanso: «Baño accesible: sí» | En la parte. El folleto habla de agua caliente | Se devuelve, para que diga «no dice». Después se le pregunta al camping |
+| «El más barato, con 10.000 pesos», al lado de 276.000 y 250.000 | Al juntar. Se compararon un precio por carpa y por noche con dos totales | Se espera el total de El Remanso y se comparan tres totales |
 | «Los tres tienen baño accesible» | Al juntar, por Arroyo Hondo: su parte decía «no dice» y se convirtió en un sí | Se deja «no dice» |
-| «Los tres tienen techo» | Al juntar. Es cierto y no contesta lo que hacía falta: si entran los 46 | Se pone para cuántos |
+| «Los tres tienen techo» | Al juntar. Es cierto y no contesta lo que hacía falta: si entran los 46 | Se pone para cuántos es cada techo y si entran los 46 |
+
+Si en vez de devolver la parte de El Remanso hiciste vos la cuenta desde el folleto y lo anotaste, también está bien: vos tenés los folletos, y quien coordina no.
 
 Si contaste como uno solo dos de la misma línea, está bien. Lo que importa es separar los que ya venían en la parte de El Remanso de los que aparecieron al juntar.
 
-**Qué falta y qué está dos veces.** Nada está dos veces. Falta que quien coordina avise que hubo un «no dice»: ese es el dato que la comisión más necesitaba.
+**Las cuatro preguntas.** ¿Falta algo? Sí: si los 46 entran bajo techo, el total de cada camping y si entra en los 280.000. ¿Algo está dos veces? No. ¿Hablan igual? No: hay un precio por noche al lado de dos totales. ¿Se contradicen? Sí: la parte de Arroyo Hondo dice «no dice» y lo que quedó junto dice que tiene baño accesible. Si anotaste ese aviso perdido como algo que falta, también está bien.
 
 **Lo que le contesto a quien coordina.** «No lo reserves. El Remanso tiene techo para 30 y somos 46. Pedile de nuevo esa parte, con el total para el grupo, para cuántos hay techo y "no dice" donde corresponda. En Arroyo Hondo dejá "no dice" en el baño.»
 

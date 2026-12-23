@@ -1,5 +1,5 @@
 ---
-original: b7ed973e1b36
+original: 76ed09bc4953
 ---
 # Someone else’s split: solution
 
@@ -21,10 +21,10 @@ How I would write it: “Whoever is in charge of the fair answers to the familie
 
 ## The five correct ones, and what supports them
 
-- **1. The tokens.** The Food agent sees its folder, which is in pesos, and what it is written. In the first sheet, that piece of data stayed with the coordinator.
+- **1. The tokens.** The Food agent sees its folder, which is in pesos, and what is written to it. In the first sheet, that piece of data stayed with the coordinator. That the prices can be converted later, as in 6, is another way: this one is about how the part comes back.
 - **3. The raffle.** It has a single place and both know it. Giving it to Games would also have worked.
 - **4. “Does not say”.** The gap was already in the folder. This way it can be seen, and someone can ask Teo.
-- **6. The 4 tokens.** 800 divided by 200 is 4. Both numbers are in the documents: there is nothing to choose, and it is noted.
+- **6. The 4 tokens.** 800 divided by 200 is 4. The 800 is in the part and the 200 is in the brief: there is no need to go back to the folder or to choose anything, and it is noted.
 - **8. Looking at the part first.** If the part matches the folder, the mistake came in when joining, and doing it again does not fix it.
 
 ## What you had to look at

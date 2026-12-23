@@ -27,14 +27,14 @@
     {
       "id": "final-3",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Una peluquería va a cambiar el piso. Hay que elegir el material, según cuál aguanta el agua y las tinturas, y calcular cuánto cuesta colocarlo. Cada material se coloca de una manera distinta, con otro precio. Hay un agente para cada cosa. ¿Cómo los organizás?",
+      "enunciado": "Caso propio y ficticio. Una peluquería va a cambiar el piso. Hay que elegir el material, según cuál aguanta el agua y las tinturas, y calcular cuánto cuesta colocarlo. Cada material se coloca de una manera distinta, con otro precio, y el cálculo lleva tanto trabajo que se va a hacer para uno solo. Hay un agente para cada cosa. ¿Cómo los organizás?",
       "opciones": [
         "Los dos a la vez, y quien coordina ajusta el cálculo al final si no coincide con el material",
         "Primero el material y, cuando esté elegido, el cálculo con ese dato en el encargo",
         "Los dos a la vez, con un tercer agente que se ocupe de que los otros dos coincidan"
       ],
       "correcta": 1,
-      "explicacion": "No podés escribir el encargo del cálculo sin saber qué material es. El del material, sí. La dependencia va en una sola dirección, así que van en orden. Hacerlos a la vez obliga al segundo a suponer un material, y «ajustar al final» puede ser hacerlo de nuevo. El tercer agente llega al mismo lugar: puede encontrar que no coinciden, y alguien tiene que rehacer el cálculo. Si pensaste en calcular el costo de los tres o cuatro materiales posibles, también se puede, pero primero alguien tiene que dar esa lista."
+      "explicacion": "No podés escribir el encargo del cálculo sin saber qué material es. El del material, sí. La dependencia va en una sola dirección, así que van en orden. Hacerlos a la vez obliga al segundo a suponer un material, y «ajustar al final» puede ser hacerlo de nuevo. El tercer agente llega al mismo lugar: puede encontrar que no coinciden, y alguien tiene que rehacer el cálculo. Si el cálculo fuera corto y ya tuvieras la lista de materiales posibles, calcularlos todos a la vez también serviría. Acá se hace para uno solo."
     },
     {
       "id": "final-4",
@@ -53,7 +53,7 @@
         "No se la doy a ninguno: me entregan el boletín armado, y lo mando yo después de leerlo"
       ],
       "correcta": 2,
-      "explicacion": "Es una idea de otro tramo, Herramientas y permisos: cada uno recibe solo lo que su paso usa, y lo que no se deshace espera a que alguien lo apruebe. Escribir y juntar no necesitan el correo. Un boletín mandado a 900 personas no vuelve. La segunda opción es la más tentadora, porque quien coordina ve todo, pero verlo todo no lo hace responsable de lo que se manda. La primera deja la puerta abierta en cuatro lugares y confía en una frase del encargo."
+      "explicacion": "Es una idea de otro tramo, Herramientas y permisos: cada uno recibe solo lo que su paso usa, y lo que no se deshace espera a que alguien lo apruebe. Escribir y juntar no necesitan el correo. Un boletín mandado a 900 personas no vuelve. La segunda opción es la más tentadora, porque quien coordina ve todo, pero verlo todo no hace que responda por lo que se manda. La primera deja la puerta abierta en cuatro lugares y confía en una frase del encargo."
     },
     {
       "id": "final-6",

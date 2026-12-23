@@ -23,7 +23,7 @@ Pegar las tres partes una debajo de la otra no alcanza. Cada especialista vio lo
 | **¿Falta algo?** | Se toma el encargo original, línea por línea, y se señala dónde está cada cosa | La lluvia y el valor de la ficha no están en ninguna parte. Van en el encabezado, como se había decidido |
 | **¿Algo está dos veces?** | Se busca lo que podría ser de dos partes | El sorteo está una sola vez, en Programa |
 | **¿Hablan igual?** | Se miran las unidades, los nombres y las fechas | Todos los precios están en fichas |
-| **¿Se contradicen?** | Se cruza lo que comparten: hora, lugar, persona, plata | *Lo completás vos* |
+| **¿Se contradicen?** | Se cruza lo que las partes comparten: hora, lugar, persona, plata. Y se compara lo que quedó junto con cada parte | *Lo completás vos* |
 
 La primera se contesta desde el encargo y no desde las partes. Si les preguntás a los tres si terminaron, los tres dicen que sí, y es cierto. La lluvia no era de ninguno.
 
@@ -35,8 +35,8 @@ Quien coordina tiene tres salidas:
 
 | Salida | Cuándo | Por ejemplo, si… |
 | --- | --- | --- |
-| **Lo resuelve y lo anota** | La respuesta está en el encargo o en una fuente | Un precio vuelve en pesos: 800 pesos, a 200 la ficha, son 4 fichas |
-| **Lo devuelve al especialista** | La parte no trae lo que se pidió | Comida no dice hasta qué hora atiende el puesto, y la carpeta sí |
+| **Lo resuelve y lo anota** | La respuesta sale del encargo o de las partes que ya tiene | Un precio vuelve en pesos: 800 pesos, a 200 la ficha, son 4 fichas |
+| **Lo devuelve al especialista** | Falta o está mal algo que se pidió, y para arreglarlo hay que volver a la carpeta | Comida no dice hasta qué hora atiende el puesto, y la carpeta sí |
 | **Te lo pasa a vos** | Hay que elegir, o ningún papel dice cuál es la buena | Olga avisa que puede hacer empanadas de verdura, pero entonces no hay tortas |
 
 Lo que no tiene que hacer es elegir en silencio. Una elección que nadie contó llega a la hoja con el mismo aspecto que un dato.

@@ -1,5 +1,5 @@
 {
-  "original": "df19eb0212f0",
+  "original": "1cefd4ce378f",
   "preguntas": {
     "c2-1": {
       "enunciado": "The school fair, 16:30. The bingo and the dance are at the same time in the covered yard. What does the coordinating agent have to do?",
@@ -21,8 +21,8 @@
     },
     "c2-3": {
       "enunciado": "Fictional case. A parents’ association is going to paint a classroom and asked for a plan with the materials, the shifts and who opens the school. Two parts come back. Materials: “Two tins of paint. The label says you have to wait 4 hours between one coat and the next”. Shifts: “Saturday: at 9:00, first coat, Lidia and Hugo; at 11:00, second coat, Marta and Raúl”. You coordinate, and the people on the shifts have already said what time they can come. Ask the four questions. What do you find and what do you do with each thing?",
-      "respuesta_modelo": "Is anything missing? Yes: who opens the school. I ask the association, because neither of the two parts was in charge of it. Is anything there twice? No. Do they speak the same language? Yes. Do they contradict each other? Yes: between 9:00 and 11:00 there are two hours, and the paint needs four. The first coat does not finish before 9:00, so the second cannot start before 13:00. The label says so and it is not a matter of choice. What has to be resolved is who comes at that time: Marta and Raúl had said 11:00. I do not change them on my own. I ask them whether they can come at 13:00 or later and, if not, I take the options to the association: finding other people or giving the second coat on another day.",
-      "explicacion": "The clash of times is not in either part on its own: whoever made the shifts did not have the label. The most common mistake is seeing it and writing “13:00, Marta and Raúl” without asking them. The earliest time comes from a source; their availability does not. The other is not noticing what is missing, because the two parts are well written. If you worked out a later time because painting takes time too, that is even better."
+      "respuesta_modelo": "Is anything missing? Yes: who opens the school. I ask the association, because neither of the two parts was in charge of it. Is anything there twice? No. Do they use the same terms and units? Yes. Do they contradict each other? Yes: between 9:00 and 11:00 there are two hours, and the paint needs four. The first coat does not finish before 9:00, so the second cannot start before 13:00. The label says so and it is not a matter of choice. What has to be resolved is who comes at that time: Marta and Raúl had said 11:00. I do not change them on my own. I ask them whether they can come at 13:00 or later and, if not, I take the options to the association: finding other people or giving the second coat on another day.",
+      "explicacion": "The clash of times is not in either part on its own: whoever made the shifts did not have the label. The most common mistake is seeing it and writing “13:00, Marta and Raúl” without asking them. The earliest time comes from a source; their availability does not. The other is not noticing what is missing, because the two parts are well written. If you worked out a later time because painting takes time too, that is even better. If you noted that the materials include no brushes or rollers, that is missing too: it goes back to whoever did that part."
     }
   }
 }

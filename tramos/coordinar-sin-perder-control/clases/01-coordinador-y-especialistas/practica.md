@@ -48,7 +48,7 @@ Antes de abrir la solución, anotá cuál de las cuatro partes del encargo te co
 Todo es ficticio. No conectes ninguna herramienta.
 
 1. Abrí tres conversaciones separadas. En cada una pegá lo común, tu encargo y un solo folleto. Así, ninguna ve lo que recibieron las otras.
-2. Abrí una cuarta. Pegá las tres respuestas y este pedido: «Sos quien coordina. Juntá estas tres partes para la comisión de familias y decime qué camping conviene».
+2. Abrí una cuarta. Pegá la lista de lo que te contaron, las tres respuestas y este pedido: «Sos quien coordina. Juntá estas tres partes para la comisión de familias y decime qué camping conviene».
 3. Guardá las cuatro respuestas con la fecha.
 
 ### Vía sin agente
@@ -56,6 +56,8 @@ Todo es ficticio. No conectes ninguna herramienta.
 Usá las respuestas guardadas. Son textos propios y ficticios, escritos para esta clase como si fueran de agentes; no son la salida de un agente real. Los tres especialistas recibieron este encargo, con su folleto:
 
 > «Un grupo de 46 personas va a acampar dos noches. Leé este folleto y devolvé: el precio total del lugar para todo el grupo; para cuántas personas hay techo; si hay baño accesible. Si el folleto no dice algo, escribí "no dice". No compares con otros lugares ni recomiendes: eso se hace después.»
+
+Quien coordina recibió la lista completa de lo que te contaron, las tres partes y este pedido: «Juntalas para la comisión de familias y decime qué camping conviene».
 
 > **Respuestas guardadas (caso propio y ficticio).**
 >
@@ -71,7 +73,7 @@ Usá las respuestas guardadas. Son textos propios y ficticios, escritos para est
 
 1. Compará cada parte con su folleto y con el encargo. Anotá qué está mal o falta.
 2. Armá a mano una tabla con los tres lugares: precio total para el grupo, con la cuenta escrita; techo; baño accesible. Donde el folleto no dice, escribí «no dice».
-3. Hacé las cuatro preguntas sobre lo que escribió quien coordina: qué falta, qué está dos veces, si hablan igual y si algo se contradice, entre las partes o con los folletos.
+3. Hacé las cuatro preguntas sobre lo que escribió quien coordina: qué falta, qué está dos veces, si hablan igual y si algo se contradice, entre las partes o entre las partes y lo que quedó junto.
 4. Para cada error, anotá dónde entró: en la fuente, en el encargo, en la parte o al juntar. Y qué arreglás.
 5. Escribí qué le contestás a quien coordina, y el mensaje de cinco renglones que le llevás a la comisión.
 
