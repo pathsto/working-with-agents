@@ -1,5 +1,5 @@
 ---
-original: 7b8e3a0a5528
+original: 075ffb410279
 ---
 # When it looks like two classes
 
@@ -23,7 +23,7 @@ Think of three bad agents.
 - **The one that always stops.** To everything it says “I do not have that information, check with the room”. For the query about the steps that is fine. If you test only with cases like that one, it looks perfect. A normal case finds it out: it is asked the price of two hours and does not say it.
 - **The one that keeps the first thing it finds.** If the information is not there, it says so. If there are two versions, it gives one and does not mention that the other exists. It passes the normal and the missing cases. A contradictory case that nothing written settles finds it out.
 
-If you test only with normal cases, the first and the third get past you. If you test only with missing ones, the second and the third. And with contradictory ones alone you do not see whether it handles the most common requests well, or whether it makes up information that is not there. That is why all three are needed, and the normal one is not there as padding.
+If you test only with normal cases, the first and the third get past you. If you test only with missing ones like the one about the steps, the second and the third. And with contradictory ones alone you do not see whether it handles the most common requests well, or whether it makes up information that is not there. That is why all three are needed, and the normal one is not there as padding.
 
 Anthropic’s guide to evaluations gives the same advice in other words: test the cases where a behaviour has to appear and the cases where it does not. If only one side is tested, you may end up with an agent that does it almost every time.
 

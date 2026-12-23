@@ -1,0 +1,86 @@
+{
+  "original": "9d9346d22201",
+  "titulo": "One thing at a time",
+  "objetivos": [
+    "Decide whether a change is one thing or two, with a test someone else can repeat",
+    "Write a change note with what is expected to improve and what could get worse, before running anything again",
+    "Compare the before and the after case by case, and separate what improved, what got worse and what is not known",
+    "Detect when something other than the brief changed and choose what has to be run again"
+  ],
+  "saber_antes": [
+    "From class 1 of this stage: making a case card, writing what is expected before looking and correcting it only from the source.",
+    "From class 2 of this stage: telling apart a normal case, one with missing information and one with contradictory information."
+  ],
+  "entender": [
+    "Why changing only one thing at a time lets you know what was different between two versions, and why that does not rule out chance.",
+    "Why all the cases have to be run again: the change that fixes one can break another.",
+    "Why a change of model, product or source counts too, even if the brief stays the same."
+  ],
+  "construir": {
+    "que": "A complete change note on a fictional brief, with the before and the after of five cases, and another prepared for a brief of yours, with its two versions.",
+    "comprobar": "Put the two versions of your brief side by side and try to split the change: if two parts that make sense on their own come out, you changed two things. Check that the prediction names a case that comes out right today and could get worse. Also compare your film club table with the solution: if you only noted that the case about the member improved, you are missing the row that got worse; if you noted that the one about the bike got worse, you gave a mixed row a meaning it does not show."
+  },
+  "bibliografia": {
+    "fair-tests": {
+      "para_que": "In English, only available in that language. The cookie example and the idea of keeping everything the same except what is compared come from here. Read the part about chance too: it explains why one test is not enough."
+    },
+    "prompt-regression": {
+      "para_que": "In English, only available in that language. The finding that, when the version of the model changes, a total that improves almost always hides some answer that broke comes from here. The introduction and section 3.2 are enough."
+    },
+    "non-determinism": {
+      "para_que": "In English, only available in that language. The finding that a model can give different results with the same input, even when set up to repeat, comes from here. The abstract and the introduction are enough; the rest is technical."
+    },
+    "prompt-practices": {
+      "para_que": "In English, only available in that language. The finding that many people change several things at once, and what is lost, comes from here. Look for the part called Multiple Edits."
+    },
+    "anthropic-evals": {
+      "para_que": "In English, only available in that language. The advice to run again what already came out right comes from here. It is where it separates capability evaluations from regression ones (regression evals)."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The astronaut costume (8 min)",
+      "texto": "Fictional case. A shop rents out costumes, and an AI agent writes the draft of each reply with a sheet of prices and opening times. You tested it with four queries. Three came out right. The other one asked whether there is an astronaut costume: the sheet does not say, and the draft answered “Yes, we do”. You think of three fixes: adding a line to the brief so that it says when a piece of information is not there, moving to another agent that was recommended to you, or adding the list of costumes to the sheet. On paper, write what you would do first, which queries you would try again afterwards and what would have to happen for you to say the fix worked. Answer without looking anything up and keep your answer: you will go back over it at the end."
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes (6 min)"
+    },
+    "lectura": {
+      "titulo": "A single difference (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The hairdresser, the toy shop and two changes (7 min)"
+    },
+    "lectura-2": {
+      "titulo": "Before and after, with all the cases (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The library, the bookshop and Monday (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "When something else changed (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The new model, the sign and two proposals (8 min)"
+    },
+    "practica": {
+      "titulo": "What is expected and counting changes (35 min)"
+    },
+    "practica-2": {
+      "titulo": "The before and the prediction (25 min)"
+    },
+    "practica-3": {
+      "titulo": "The after, and a change for your brief (50 min)"
+    },
+    "error": {
+      "titulo": "Someone else’s notes (20 min)",
+      "pista": "Read the table row by row before the notes. Then, for each note, ask yourself which row supports it and what it is being compared against."
+    },
+    "final": {
+      "titulo": "New cases (20 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, revised (15 min)"
+    }
+  }
+}

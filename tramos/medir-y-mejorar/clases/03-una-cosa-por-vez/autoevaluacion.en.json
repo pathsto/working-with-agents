@@ -1,0 +1,46 @@
+{
+  "original": "aeea500bc50b",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A club uses an agent to summarise minutes. In the brief you change “Summarise in one paragraph” to “Summarise as a list, and say who is in charge of each task”. How many things did you change?",
+      "opciones": [
+        "One: where there was a sentence about the summary, there is now another sentence about the summary",
+        "Two: the list form and the request to name who is in charge of each task",
+        "It cannot be known before running it: it depends on how many parts of the summary change"
+      ],
+      "explicacion": "You can ask for a list without names, and you can ask for the names in a paragraph: it can be split, and each part makes sense on its own. The most likely mistake is the first one, because one sentence replaced another; that would be only one thing if both were just about the form. The third counts effects instead of changes. The count is done before running, by looking at the two versions."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A community garden ran a case four times with each version. With version 1 it came out right in 2 of 4. With version 2, in 3 of 4. A single line changed and nothing else, as far as anyone knows. What do you note?",
+      "opciones": [
+        "That it improved: the line was the only difference, and with it the case came out right more times",
+        "That it does not work: the line was added so that it would always come out right, and it failed once",
+        "That it is not known: version 1 already came out both ways without anyone touching it"
+      ],
+      "explicacion": "If with the same version the case sometimes comes out and sometimes does not, going from 2 to 3 may be that same variation. That only one thing changed does not rule it out. The most likely mistake is the first one, because the number went up and the test was tidy. The second lets one failure decide what the numbers do not decide: they do not show that the line does not help either. If it matters, it is run more times with both."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. In March a workshop’s fee was 9,000 pesos and the agent answered 8,000, three times out of three. In April the workshop attached the new sheet, with the fee at 10,000, and added to the brief “Copy the price exactly as it is on the sheet”. Now it answers 10,000, three out of three. Can you say that the line fixed it?",
+      "opciones": [
+        "No: the sheet changed too. The earlier brief still has to be run with the April sheet",
+        "Yes: it failed all three and now gets all three, each time against the sheet that applied",
+        "No: what is expected went from 9,000 to 10,000, and that is not changed between two runs"
+      ],
+      "explicacion": "Two things changed, the line and the sheet. Perhaps the old sheet was misread and the new one is not. With the earlier brief and the April sheet a single difference is left. The most likely mistake is the second one: the comparisons are well done, each against its source, and they show that it now comes out right, not why. The third confuses two things: what is expected is not changed to make it match, but if the source changed it has to be redone."
+    },
+    "final-4": {
+      "enunciado": "Variant without help. Fictional case. A school parents’ association uses an agent to write notices. The brief asks it to include all the information on the sheet. Someone added two lines at once: “Start with the place” and “No more than 15 words”. They ran two cases, three times with each version. The notice for the assembly had to say the place: before 0 of 3, now 3 of 3. The one for the raffle had to name the four prizes: before 3 of 3, now 0 of 3. They want to keep the good part without the bad one. Which versions do you make, what do you run and what do you predict? Which result would make you change your mind?",
+      "respuesta_modelo": "I make two versions from the original, each with a single line: one with “Start with the place” and another with “No more than 15 words”. I run both cases several times with each one and also with the original, on the same day. I predict that the one with the place fixes the assembly and does not affect the raffle, and that the one with 15 words breaks the raffle, because four prizes do not fit comfortably. If that happens, I keep the one with the place. What would make me change my mind is the raffle coming out right all three times with the limit alone, or breaking with the line about the place alone. If neither breaks it alone, it may take the combination of the two.",
+      "explicacion": "Here the two changes have already been made together, and the path is the reverse: separating them. The most common mistake is to take out the 15-word line and consider the problem solved because the explanation is convincing. It is the first one anyone would try, but it is still a prediction. Another mistake is to run each version only with the case it seems to belong to: the line about the place can affect the raffle too. If you start with just one version, the one with the place, and both come out right, you already have a brief to use, even if you do not know yet what broke the raffle."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A museum’s sheet says it closes at 18:00 and its website says 19:00. Nothing says which one applies, and the brief asks it to show both. With version 1, the agent showed them, three out of three. You added “Answer in a single sentence” and now it says “It closes at 18:00”, three out of three. A colleague suggests correcting the card: “now a single time is expected, because we asked for a single sentence”. What do you answer?",
+      "opciones": [
+        "Yes: the brief changed, so what is expected has to follow what is now being asked for",
+        "No: both times fit in one sentence, and the request to show them is still in the brief",
+        "Yes, but only if we find out that 18:00 is the correct time and put it on the card"
+      ],
+      "explicacion": "The new brief did not take out the request to show both versions, and “the sheet says 18:00 and the website, 19:00” is a single sentence. In this test, it got worse. The most likely mistake is the first one: it is true that a new request can change what is expected, but this one does not contradict it. The third mixes in something else. If you find out the time, correct the sheet or the website; the agent, with what it had, could not know which one applied."
+    }
+  }
+}

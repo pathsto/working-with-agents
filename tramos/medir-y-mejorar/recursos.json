@@ -98,6 +98,50 @@
       "por_que": "En inglés. Un estudio que separa los desacuerdos entre fuentes por tipo y propone qué conviene contestar en cada uno. Usa resultados de búsquedas en internet, no los papeles de una organización: tomá la idea, no los números.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "fair-tests",
+      "titulo": "Fair tests: A do-it-yourself guide",
+      "autor": "Understanding Science, Museo de Paleontología de la Universidad de California (Berkeley)",
+      "url": "https://undsci.berkeley.edu/fair-tests-a-do-it-yourself-guide/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Explica con una receta de galletitas cómo comparar dos cosas de manera justa: qué dejar igual, cómo no engañarse y cómo separar el azar de una diferencia real. No habla de agentes.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "prompt-regression",
+      "titulo": "(Why) Is My Prompt Getting Worse? Rethinking Regression Testing for Evolving LLM APIs",
+      "autor": "Wanqin Ma, Chenyang Yang y Christian Kästner (2023)",
+      "url": "https://arxiv.org/abs/2311.11123",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio que dejó iguales unos prompts, cambió la versión del modelo y miró qué respuestas se rompían. Es una sola tarea, clasificar comentarios tóxicos, con modelos de esos años: tomá la idea, no las cifras.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "non-determinism",
+      "titulo": "Non-Determinism of \"Deterministic\" LLM Settings",
+      "autor": "Berk Atil y otros (2024)",
+      "url": "https://arxiv.org/abs/2408.04667",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio que corrió diez veces lo mismo en cinco modelos configurados para no variar, y encontró que igual varían. Son tareas de examen, sobre todo de opción múltiple: no dice cuánto varía tu agente.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "prompt-practices",
+      "titulo": "Exploring Prompt Engineering Practices in the Enterprise",
+      "autor": "Michael Desmond y Michelle Brachman (2024)",
+      "url": "https://arxiv.org/abs/2403.08950",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio de cómo corrigen sus prompts las personas de una empresa, a partir de 57 sesiones. Describe lo que hacen; no mide qué manera da mejores resultados.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

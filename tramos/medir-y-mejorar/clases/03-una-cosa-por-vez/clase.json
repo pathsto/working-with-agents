@@ -1,0 +1,159 @@
+{
+  "id": "medir-y-mejorar/03",
+  "titulo": "Una cosa por vez",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: armar la ficha de un caso, escribir lo esperado antes de mirar y corregirlo solo por la fuente.",
+    "De la clase 2 de este tramo: distinguir un caso normal, uno con un dato ausente y uno con datos contradictorios."
+  ],
+  "entender": [
+    "Por qué cambiar una sola cosa por vez permite saber qué fue distinto entre dos versiones, y por qué eso no descarta el azar.",
+    "Por qué hay que volver a correr todos los casos: el cambio que arregla uno puede romper otro.",
+    "Por qué un cambio de modelo, de producto o de fuente también cuenta, aunque el encargo quede igual."
+  ],
+  "construir": {
+    "que": "Una nota de cambio completa sobre un encargo ficticio, con el antes y el después de cinco casos, y otra preparada para un encargo tuyo, con sus dos versiones.",
+    "comprobar": "Poné las dos versiones de tu encargo una al lado de la otra y tratá de partir el cambio: si salen dos partes que tienen sentido solas, cambiaste dos cosas. Fijate que la predicción nombre un caso que hoy sale bien y que podría empeorar. Contrastá además tu tabla del cineclub con la solución: si solo anotaste que mejoró el caso de la socia, te falta la fila que empeoró; si en la de la bici anotaste que empeoró, le diste a una fila mezclada un sentido que no muestra."
+  },
+  "objetivos": [
+    "Decidir si un cambio es una sola cosa o dos, con una prueba que otra persona pueda repetir",
+    "Escribir una nota de cambio con lo que se espera que mejore y lo que podría empeorar, antes de volver a correr",
+    "Comparar el antes y el después caso por caso, y separar lo que mejoró, lo que empeoró y lo que no se sabe",
+    "Detectar cuándo cambió algo más que el encargo y elegir qué hay que volver a correr"
+  ],
+  "requiere": [
+    "medir-y-mejorar/02"
+  ],
+  "minutos": 229,
+  "bibliografia": [
+    {
+      "ref": "fair-tests",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá salen el ejemplo de las galletitas y la idea de dejar igual todo menos lo que se compara. Leé también la parte sobre el azar: explica por qué no alcanza con una prueba."
+    },
+    {
+      "ref": "prompt-regression",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que, al cambiar la versión del modelo, un total que mejora casi siempre esconde alguna respuesta que se rompió. Alcanza con la introducción y la sección 3.2."
+    },
+    {
+      "ref": "non-determinism",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que un modelo puede dar resultados distintos con la misma entrada, aun configurado para repetir. El resumen y la introducción alcanzan; el resto es técnico."
+    },
+    {
+      "ref": "prompt-practices",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale que mucha gente cambia varias cosas a la vez, y qué se pierde. Buscá la parte que se llama Multiple Edits."
+    },
+    {
+      "ref": "anthropic-evals",
+      "grupo": "base",
+      "para_que": "En inglés, solo en ese idioma. De acá sale el consejo de volver a correr lo que ya salía bien. Está donde separa las evaluaciones de capacidad de las de regresión (regression evals)."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "sin_ia": true,
+      "titulo": "El disfraz de astronauta (8 min)",
+      "texto": "Caso propio y ficticio. Una casa alquila disfraces, y un agente de IA escribe el borrador de cada respuesta con una hoja de precios y horarios. Lo probaste con cuatro consultas. Tres salieron bien. En la otra preguntaban si hay disfraz de astronauta: la hoja no lo dice, y el borrador contestó «Sí, tenemos». Se te ocurren tres arreglos: agregar al encargo una línea para que avise cuando un dato no está, pasar a otro agente que te recomendaron, o sumar a la hoja la lista de disfraces. Escribí en un papel qué harías primero, qué consultas volverías a probar después y qué tendría que pasar para que digas que el arreglo sirvió. Contestá sin buscar y guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Repaso de clases anteriores (6 min)"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "archivo": "lectura-1.md",
+      "titulo": "Una sola diferencia (9 min)"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true,
+      "titulo": "La peluquería, la juguetería y dos cambios (7 min)"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "archivo": "lectura-2.md",
+      "titulo": "Antes y después, con todos los casos (10 min)"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true,
+      "titulo": "La biblioteca, la librería y el lunes (7 min)"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "archivo": "lectura-3.md",
+      "titulo": "Cuando cambió algo más (9 min)"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true,
+      "titulo": "El modelo nuevo, el cartel y dos propuestas (8 min)"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "archivo": "practica.md",
+      "entrega": true,
+      "titulo": "Lo esperado y la cuenta de cambios (35 min)"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "titulo": "El antes y la predicción (25 min)"
+    },
+    {
+      "id": "practica-3",
+      "tipo": "practica",
+      "archivo": "practica-3.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "titulo": "El después, y un cambio para tu encargo (50 min)"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "titulo": "Las notas de otra persona (20 min)",
+      "pista": "Leé la tabla fila por fila antes que las notas. Después, para cada nota, preguntate qué fila la sostiene y contra qué se está comparando."
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true,
+      "titulo": "Casos nuevos (20 min)"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "plantilla": "entrega.md",
+      "va_a": "progreso",
+      "titulo": "Tu decisión revisada (15 min)"
+    }
+  ]
+}

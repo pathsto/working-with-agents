@@ -1,0 +1,28 @@
+{
+  "original": "b5d65c719048",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An agent answers a hairdresser’s messages, and two answers were coming out wrong. You change two lines of the brief at once, try the same two messages again and both come out right. What do you know?",
+      "opciones": [
+        "That both lines were needed: there were two mistakes, and each one took care of one",
+        "That this time they came out right, and not which of the two lines had to do with it",
+        "That the test is not valid: with two changes together the result has to be discarded"
+      ],
+      "explicacion": "The result exists: with the new brief, this time, they came out right. What cannot be said is which of the lines it was. Perhaps one fixed both and the other did nothing. The most likely mistake is the first one, because two mistakes and two lines seem to pair up, and nobody checked that they do. The third goes too far: the new brief can be used, with review. What was lost is knowing the cause."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A toy shop’s sheet says: “Deliveries in the neighbourhood, free of charge”. You add to the brief: “Example: if they ask ‘Can you send it to my home?’, answer ‘Yes, in the neighbourhood delivery is free of charge’”. How many things did you change?",
+      "opciones": [
+        "One: only the example is new, because the delivery information was on the sheet",
+        "Two: I added an example and I also told the agent how deliveries work",
+        "None: an example only shows how to answer, it does not ask for anything different"
+      ],
+      "explicacion": "For an example to be two things it has to bring something the agent did not have. Here the information was already on the sheet it receives. The most likely mistake is the second one: the example is about deliveries and looks like new information, but it has to be compared with everything the agent receives, not only with the prompt. The third does not work either: the brief is different from the previous one, and the answers can change."
+    },
+    "c1-3": {
+      "enunciado": "Go back to the costume shop and to version 1 of the brief. There are two possible changes. P: take out “No more than 80 words”. Q: add “Answer in two sentences and use a formal tone”. For each one: how many things does it change, and why? Then choose P and write what could get worse.",
+      "respuesta_modelo": "P is one: it takes out a single request, and it cannot be half taken out. Q is two: the length and the tone. I can ask for two sentences without mentioning the tone, and the other way round. If I apply P, what that limit protected could get worse: long answers that add things the sheet does not say, for example in the astronaut case or the Monday one. That is why I run all four cases.",
+      "explicacion": "Taking out is changing too. The most common mistake is counting Q as one because it is in a single sentence: the split test looks at requests, not lines. The other is writing under “what could get worse” something that cannot be looked at, such as “that it answers worse”. If you name a case, you can go and look afterwards. Your prediction may be different: it is valid if it names a case and was written beforehand."
+    }
+  }
+}

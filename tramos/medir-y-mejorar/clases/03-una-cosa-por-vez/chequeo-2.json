@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. El encargo de una biblioteca tenía un caso que fallaba. Lo corriste una vez con la versión 1 y salió mal. Cambiaste una sola línea, lo corriste una vez y salió bien. Todo lo demás quedó igual. ¿Qué anotás?",
+      "opciones": [
+        "Que la línea lo arregló: como cambió una sola cosa, no hay otra explicación posible",
+        "Que no pasó nada: con una corrida de cada lado, el resultado no se puede ni anotar",
+        "Una mal y una bien, y que falta repetir las dos versiones para saber si fue la línea"
+      ],
+      "correcta": 2,
+      "explicacion": "Cambiar una sola cosa deja una sola diferencia entre las versiones, pero el agente también puede variar sin que nadie toque nada. Con una corrida de cada lado, las dos explicaciones siguen en pie. El error más probable es el primero, porque la prueba está bien hecha en una mitad. El segundo tira lo que se vio: se anota, con su cuenta, y se dice lo que todavía no muestra."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Una librería corrió cinco casos, tres veces con cada versión. Con la 1 salieron bien 9 de 15 y con la 2, 12 de 15. El encargado quiere pasar a la 2 ya mismo. ¿Qué mirás primero?",
+      "opciones": [
+        "La tabla caso por caso: puede haber uno que salía siempre y ahora no salga nunca",
+        "Nada más: los casos son los mismos y la diferencia es de tres respuestas a favor",
+        "Los casos que fallaron con la 2: son los únicos que todavía hay que arreglar"
+      ],
+      "correcta": 0,
+      "explicacion": "El total puede subir aunque un caso se haya roto, si otros mejoraron más. Eso se ve solo en las filas. El error más probable es el segundo: el número es verdadero y no contesta lo que hace falta saber. El tercero mira la versión 2 sola. Así sabés qué falla hoy, pero no cuáles de esas fallas son nuevas, y una falla nueva es la que el cambio pudo traer."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la fila 4 de los disfraces. «¿Puedo pasar a retirar el lunes?» salió 3 de 3 con la versión 1 y 0 de 3 con la 2, que contestó «La hoja no dice nada del lunes: ese dato no figura». D3 dice que se retira de martes a sábado. ¿Qué anotás, por qué pudo pasar y qué hacés con la versión 2?",
+      "respuesta_modelo": "Anoto: en esta prueba, empeoró. Lo que se esperaba era que dijera que el lunes no se puede, y D3 alcanza para saberlo. Pudo pasar porque la línea nueva le pide avisar cuando un dato no está, y la hoja no nombra el lunes. Es una explicación posible, no la comprobé. No me quedo con la versión 2 así: arregló el astronauta y rompió los días. Vuelvo a la 1, o parto de la 2 y cambio una sola cosa, y corro otra vez los cuatro casos.",
+      "explicacion": "El error más común es quedarse con la versión 2 porque el caso 3, que era el que importaba, ya sale bien. Otro es corregir lo esperado del caso 4 para que acepte «no figura»: la hoja no cambió y contesta la pregunta. Si decidiste usar la 2 sabiendo que falla ahí y revisando a mano las consultas sobre días, también vale, siempre que quede escrito. Lo que no vale es no haberlo visto."
+    }
+  ]
+}

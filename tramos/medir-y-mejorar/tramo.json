@@ -30,7 +30,8 @@
     },
     {
       "numero": 3,
-      "titulo": "Una cosa por vez"
+      "titulo": "Una cosa por vez",
+      "carpeta": "03-una-cosa-por-vez"
     },
     {
       "numero": 4,

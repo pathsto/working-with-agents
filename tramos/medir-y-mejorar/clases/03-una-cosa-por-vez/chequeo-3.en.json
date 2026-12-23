@@ -1,0 +1,28 @@
+{
+  "original": "25fcf2fefdb1",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. In April you ran a music school’s cases with version 1. In June you added a line and ran version 2: one case improved. Then you see that in May the product moved to another model. What do you do?",
+      "opciones": [
+        "I keep the conclusion: the line is the only thing I changed, and the rest is not my doing",
+        "I run version 1 again, with the current model, and compare version 2 with that result",
+        "I run version 2 again: if it comes out right again, it is clear that it was the line"
+      ],
+      "explicacion": "Between April and June two things changed, the line and the model. That you did not decide one of them does not take it out of the count. With version 1 run today, the line is once more the only difference you know of between the two versions. The most likely mistake is the third one: repeating version 2 shows that it comes out right, not why. Perhaps version 1 with the new model also comes out right."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. You need the text for a sign this afternoon, just this once. The first version came out long and cold in tone. You change both things together in the request, and the new text turns out well. What do you do?",
+      "opciones": [
+        "I go back and try each change alone: with two together I cannot trust the text",
+        "I review the text and note that both changes were needed for it to turn out well",
+        "I check the text against the facts and use it, without knowing which change mattered more"
+      ],
+      "explicacion": "Here the text is what matters, and the text can be reviewed in full. Knowing which change improved it would be useful for next time, and there is no next time. The first applies the rule without looking at what it is for: testing separately does not make this sign more reliable; reviewing it does. The second is the most tempting and claims what was not seen: perhaps one alone was enough. If the request were going to be repeated, then it would be worth separating them."
+    },
+    "c3-3": {
+      "enunciado": "The two proposals for the costumes. R: go back to version 1 and add “If they ask about a costume the sheet does not mention, say that it is not listed”. S: go on with version 2, add “Closed on Sundays and Mondays” to D3 and move to another agent. For each one: where it starts from, how many things it changes, which cases you run and what you will be able to say if everything comes out right.",
+      "respuesta_modelo": "R starts from version 1 and changes only one thing. I run all four cases, several times with each version. If everything comes out right, I can say that in this test case 3 improved and the others did not get worse, and that the line is the only difference I know of. S starts from version 2 and changes two: the sheet and the agent. I run all four too. If everything comes out right, I can use that combination, but I do not know whether Monday was fixed by the sheet or by the agent. To find out, I would do just one of the two first.",
+      "explicacion": "The most common mistake is to say that S changes nothing because the brief stays the same: the sheet and the agent count too. Another is to reject it from the start: if you only want it to work, it may be a good way out. And in R it is not enough to run the astronaut and Monday: case 2 had already come out wrong once, and nobody knows why. What is expected does not change in either: with S’s sheet, the answer for Monday is still no."
+    }
+  }
+}

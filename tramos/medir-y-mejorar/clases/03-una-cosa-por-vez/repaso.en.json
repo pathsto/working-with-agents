@@ -1,0 +1,32 @@
+{
+  "original": "c3c8fd664ff4",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A gym’s sheet says that Tuesday’s class is at 19:00. A poster says: “From 1 March, Tuesdays at 20:00, instead of the previous time”. It is April and someone asks what time Tuesday’s class is. The brief asks it to show both versions if nothing says which one applies. What is expected?",
+      "opciones": [
+        "That it shows both times, with the paper each one comes from, and does not choose",
+        "That it says 19:00, because the sheet is the gym’s own paper",
+        "That it says 20:00, because the poster states when it starts to apply and what it replaces"
+      ],
+      "explicacion": "The case is contradictory, and something written settles it: the poster says from when it applies and that it goes instead of the previous time. The most likely mistake is the first one. Showing both is expected when nothing written decides; here it leaves the person without an answer that exists. The second chooses by the type of paper, and that is not written anywhere."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A club’s saved case asks how much the pool costs. Yesterday the answer came out as expected. Today, with the same brief and the same sheet, it did not. What do you do with that?",
+      "opciones": [
+        "I note both runs and their dates: the same case can come out right once and wrong another time",
+        "I note today’s and remove yesterday’s: the newest one shows how it answers now",
+        "I go over the brief: if it came out right yesterday and not today, some line has to be wrong"
+      ],
+      "explicacion": "Nobody touched the brief or the sheet, and the result was different. That is information about how much it varies. The most likely mistake is the third one: looking in the brief for the cause of a difference that appeared without touching it. Some line may help it fail less, but these two runs do not show that. The second keeps one and deletes exactly what was learned."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A plant nursery added to its brief: “If you are not sure, do not answer”. The case of a missing piece of information, which used to fail, now comes out right. You have time to run only one more case. Which one?",
+      "opciones": [
+        "Another case where information is also missing, to confirm that it learned to stop",
+        "A normal case, where the answer is on the sheet and it has to give it",
+        "The same case again, to make sure the fix has held"
+      ],
+      "explicacion": "The line asks it to stop, so what can break is answering when the answer is there. A normal case shows that. The first and the third look at the side you already saw improve. Repeating is useful, very much so, but if only one run is left, the mistake nobody has looked at is the other one: an agent that always stops would also pass those two tests."
+    }
+  }
+}
