@@ -1,14 +1,14 @@
 {
-  "original": "c5c0ef735f69",
+  "original": "c6b09fb23774",
   "preguntas": {
     "c2-1": {
       "enunciado": "Music school case, observation 4: “H4 does not say how much a string costs. Families are going to ask”. The regulations give no price, and the brief said “do not add anything the regulations do not say: if something is missing, let me know”. What do you do?",
       "opciones": [
         "I pass it to the maker of the sheet, so that it finds out an approximate price and adds it at the end of H4",
-        "I take it as a suggestion: the sheet is right, and I see whether to ask the school the price",
+        "I take it as a suggestion: H4 is not missing anything asked for, and I see whether to ask the school the price",
         "I discard it outright: if the regulations do not say it, the families do not need it"
       ],
-      "explicacion": "You open the two things that count, and neither asks for the price. So it is not a fault by the maker of the sheet. The observation may be useful all the same, and finding it out or not is your decision. The first is the one that sounds best, because families are going to ask. But it asks an agent for a piece of data that is not in what it has: a made-up number may come back. The third goes too far the other way: not being a fault does not mean it is no use."
+      "explicacion": "You open the two things that count, and neither asks for the price: it is left open. So it is not a fault by the maker of the sheet. The observation may be useful all the same, and finding it out or not is your decision. The first is the one that sounds best, because families are going to ask. But it asks an agent for a piece of data that is not in what it has: a made-up number may come back. The third goes too far the other way: not being a fault does not mean it is no use."
     },
     "c2-2": {
       "enunciado": "Fictional case. An agent copied the measurements of 12 windows into a spreadsheet, from a carpenter’s notes. Another agent reviewed it, with the notes, and returned: “Review complete. All correct. Excellent work”. The glass is cut with those measurements. What are you missing?",

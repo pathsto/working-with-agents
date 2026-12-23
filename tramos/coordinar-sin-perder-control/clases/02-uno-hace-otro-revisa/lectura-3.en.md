@@ -1,5 +1,5 @@
 ---
-original: 555da7746520
+original: b10027ba0b5f
 ---
 # When they disagree, and when they agree
 
@@ -21,7 +21,7 @@ A corrected sheet is a new sheet. Fixing one sentence may have touched another, 
 
 Both saying the same thing is reassuring. It can mean that it is right, or that both made the same mistake.
 
-A study published in 2025 compared the errors of more than 350 models. In a multiple-choice test, when two models failed the same question, they chose the same wrong answer about 60% of the time. Choosing at random among the wrong ones, it would have been 33%. Those that shared a company or a design coincided more. The most accurate ones also coincided a lot in their errors, even when they came from different companies.
+A study published in 2025 compared the errors of more than 350 models. In one of the tests, multiple-choice and with 71 models, when two failed the same question they chose the same wrong answer about 60% of the time. Choosing at random among the wrong ones, it would have been 33%. In another test, with 349, it was 42%, against 13% at random. Those that shared a company or a design coincided more. The most accurate ones also coincided a lot in their errors, even when they came from different companies.
 
 These are questions with options, not sheets for families. It does not say that two agents get it wrong 60% of the time: it talks about the cases in which both had already got it wrong. What it shows is that **the second opinion is not as independent as it looks**. Using another model may help, and does not guarantee it.
 
@@ -41,12 +41,12 @@ On a five-sentence sheet you can compare everything, and that is best. In a long
 
 A reviewer compares. If there is no clear brief and no source, it has nothing to do it with, and what it returns is another opinion. It happens with the tone of a letter or with a drawing for a T-shirt. An opinion may be useful to you, but it does not check anything. Before adding a reviewer, answer: **what is it going to compare against?** If you cannot name it, write the criterion first, or decide it yourself.
 
-> **Source:** the study is [Correlated Errors in Large Language Models](https://arxiv.org/abs/2506.07962), by Elliot Kim, Avi Garg, Kenny Peng and Nikhil Garg, 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en): the 60% is the average on the Helm test. Changes: translation, summary and the note on what it does not say. The two questions, the limit on rounds and the three things you still look at are this class’s own.
+> **Source:** the study is [Correlated Errors in Large Language Models](https://arxiv.org/abs/2506.07962), by Elliot Kim, Avi Garg, Kenny Peng and Nikhil Garg, 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en): the 60% is the average on the Helm test, and the 42%, on the HuggingFace one. Changes: translation, summary and the note on what it does not say. The two questions, the limit on rounds and the three things you still look at are this class’s own.
 
 ## To take away
 
 - The reviewer receives the brief, the source and the result. The maker’s explanation and your opinion are kept back until later.
-- A useful observation says where, against what and what changes. It is reviewed too: it can be a fault, not hold or be a suggestion.
+- A useful observation says where, against what and what changes. It is reviewed too. It is a fault if the result says something different from the brief or the source, if something asked for is missing or if it adds a fact that is not there. It does not hold if it flags as a mistake something that is right. It is a suggestion if it proposes something that both leave open.
 - If they disagree, the source decides. If the source is not enough, whoever has to decide does.
 - If they agree, you know what was compared. You do not know that it is right. You look yourself at what does the most harm, because the one who answers is a person.
 

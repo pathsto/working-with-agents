@@ -1,5 +1,5 @@
 ---
-original: 61965ee19e6c
+original: b3f78a4aaee3
 ---
 # What the reviewer receives
 
@@ -71,7 +71,7 @@ Sometimes the explanation brings a piece of data: “I wrote 18:00 to 20:00 beca
 
 ## What is known about this
 
-- **The explanation carries weight.** A 2026 study gave six models code with a known security flaw. When the request stated that the flaw was not there, five of the six detected it much less: between 16 and 94 percentage points less. For the other one it hardly changed. In the tests with review tools, removing the description and the comments on the change recovered the cases that had been lost because of them.
+- **The explanation carries weight.** A 2026 study gave six models code with a known security flaw. When the request stated that the flaw was not there, five of the six detected it much less: between 16 and 94 percentage points less. For the other one it dropped much less: about 7 points. In the tests with review tools, removing the description and the comments on the change recovered the cases that had been lost because of them.
 - **So does your opinion.** In 2023, another team tested five assistants. Their comments on the same text tended to be more favourable if the person said they liked it or had written it, and less so if they said the opposite.
 
 The first is about code, with false statements put there on purpose. The second used assistants from years ago. Neither says how much this happens to the agent you use today. They are enough for not giving it the conclusion in advance.

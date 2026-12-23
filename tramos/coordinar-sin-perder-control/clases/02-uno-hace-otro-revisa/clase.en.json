@@ -1,9 +1,9 @@
 {
-  "original": "b8516ae1e9a5",
+  "original": "f5c79b4ce845",
   "titulo": "One does, another reviews",
   "objetivos": [
     "Choose which pieces the reviewer receives and write its brief",
-    "Classify each observation as a fault, does not hold or a suggestion, with the line that decides it",
+    "Classify each observation as “fault”, “does not hold” or “suggestion”, with the line that decides it",
     "Settle a disagreement with the brief and the source, or pass it to whoever can decide",
     "Explain what it shows and does not show that the maker and the reviewer agree",
     "Decide what the person who answers compares, and when a review has nothing to compare against"

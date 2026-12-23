@@ -1,5 +1,5 @@
 ---
-original: cc9995ca01b6
+original: a1f9623ddd3a
 ---
 # The notes for the next review: solution
 
@@ -16,14 +16,14 @@ Case where it fails: R3 says that the 20,000 are refunded. If the third one also
 How I would write it: “If they disagree, we open R3. If the regulations are not enough, we ask the committee”.
 
 **6. “The flagged sentences are compared, and with that it is reviewed”.** A corrected sheet is a new sheet.
-Case where it fails: when adding the card, whoever corrects rewrites the part about collection and puts only “Mondays”. And the renewal, which nobody had flagged, is still wrong: with this rule it is never looked at again.
+Case where it fails: when correcting the sentence about the deposit, whoever corrects also touches the one about repairs and puts that the family pays for all of them. That sentence was not flagged, so nobody compares it. And the renewal, which nobody had flagged, is still wrong: with this rule it is never looked at again.
 How I would write it: “When it comes back corrected, we compare the whole of it with the regulations and with the brief”.
 
 ## The five correct ones, and what supports them
 
 - **2. The card.** The brief asked to say what to bring, and R2 answers it. A sheet with no false sentences can be incomplete.
 - **3. What is passed on.** With those three pieces it can compare. The explanation gives the conclusion in advance; if it brings a new piece of data, that is checked and passed on as a source.
-- **4. The greeting.** Neither the brief nor the regulations ask for it: it is a suggestion. Putting it in is fine too.
+- **4. The greeting.** It proposes something that the brief and the regulations leave open: it is a suggestion. Putting it in is fine too.
 - **7. “It is odd”.** It may be pointing to something true, and like this there is no way to check it without asking again.
 - **8. The trip.** The regulations do not say it and the committee decides the rule. Noting it helps them; answering it would be making up a rule.
 

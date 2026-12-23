@@ -1,8 +1,8 @@
 {
-  "original": "df0e5a551656",
+  "original": "628df2fc3f70",
   "preguntas": {
     "final-1": {
-      "enunciado": "Fictional case. An agent read the photo of a handwritten receipt and noted 1,700 pesos. You gave the same photo to another agent, without telling it the result, and it also read 1,700. It is the largest receipt of the month and the total does not match the cash by 600 pesos. What do you do with that line?",
+      "enunciado": "Fictional case. An agent read the photo of a handwritten receipt and noted 1,700 pesos. You gave the same photo to another agent, without telling it the result, and it also read 1,700. It is the largest receipt of the month and the receipts add up to 600 pesos more than the cash. What do you do with that line?",
       "opciones": [
         "I accept it as right: the second did not know what the first had read, so it confirms the number",
         "I open the photo and read the number myself, because the same handwriting may have misled both",

@@ -1,5 +1,5 @@
 ---
-original: 77fd86e5cd76
+original: d3e9828e99c3
 ---
 # The short story contest: before the review
 
@@ -15,10 +15,10 @@ Fictional case. A town is holding a short story contest. You are in charge of th
 | --- | --- |
 | **B1** | People aged 16 or over who live in the town can take part |
 | **B2** | Each person sends a single story, of up to 3 pages |
-| **B3** | The story has to be unpublished: it cannot have been published, on the internet either |
+| **B3** | The story has to be unpublished: it cannot have been published anywhere, including on the internet |
 | **B4** | It is signed with a pseudonym. The name and phone number go separately, in a sealed envelope |
 | **B5** | Three paper copies are handed in at the front desk of the Casa de la Cultura, from Monday to Friday, from 9:00 to 13:00 |
-| **B6** | The deadline is Friday 30 October. After that day no entries are received |
+| **B6** | The deadline is Wednesday 28 October. After that day no entries are received |
 | **B7** | The jury chooses three stories. The first receives 100,000 pesos; the second and third, books |
 | **B8** | The three chosen stories are published in a magazine. Taking part implies authorising it |
 
@@ -34,7 +34,7 @@ This came back. They are our own fictional texts, written for this class as if t
 >
 > **A3.** It is signed with a pseudonym. Your name and phone number go separately, in a sealed envelope.
 >
-> **A4.** Three paper copies are handed in at the Casa de la Cultura, from Monday to Friday, from 9:00 to 13:00.
+> **A4.** Three paper copies are handed in at the front desk of the Casa de la Cultura, from Monday to Friday, from 9:00 to 13:00.
 >
 > **A5.** You have until the end of October.
 >

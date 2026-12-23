@@ -24,7 +24,7 @@ Usá la revisión guardada. Quien revisó recibió el encargo, las bases, el avi
 >
 > **Observación 1.** A6 dice que los tres ganan 100.000 pesos. B7 dice que los recibe solo el primero. Alguien puede reclamar un premio que no existe.
 >
-> **Observación 2.** A5 dice «fin de octubre». B6 dice viernes 30, y después no se recibe nada. Alguien puede llegar tarde.
+> **Observación 2.** A5 dice «fin de octubre». B6 dice miércoles 28, y después no se recibe nada. Alguien puede llegar tarde.
 >
 > **Observación 3.** A4 da un horario, de 9 a 13, que no figura en las bases. Hay que sacarlo.
 >
@@ -40,7 +40,7 @@ Usá la revisión guardada. Quien revisó recibió el encargo, las bases, el avi
 2. Compará con tu revisión del tramo 1. ¿Qué encontró quien revisa y vos no? ¿Qué encontraste vos y nadie más?
 3. A quien hizo el aviso le llegó la revisión guardada y aplicó todo, sin comprobar nada. Volvió esto:
 
-   > **Versión 2.** Pueden participar personas de 16 años o más que vivan en el pueblo. Se manda un solo cuento, de hasta 3 páginas, que no haya salido en ningún libro ni revista. Se firma con un seudónimo que no se parezca a tu nombre. Tu nombre y tu teléfono van aparte, en un sobre cerrado. Se entregan tres copias en papel en la Casa de la Cultura, de lunes a viernes. Hay tiempo hasta el viernes 30 de octubre. El primer premio es de 100.000 pesos; el segundo y el tercero, libros.
+   > **Versión 2.** Pueden participar personas de 16 años o más que vivan en el pueblo. Se manda un solo cuento, de hasta 3 páginas, que no haya salido en ningún libro ni revista. Se firma con un seudónimo que no se parezca a tu nombre. Tu nombre y tu teléfono van aparte, en un sobre cerrado. Se entregan tres copias en papel en la mesa de entrada de la Casa de la Cultura, de lunes a viernes. Hay tiempo hasta el miércoles 28 de octubre. El primer premio es de 100.000 pesos; el segundo y el tercero, libros.
 
    Quien hizo y quien revisa escriben: «Coincidimos: está listo para imprimir». Antes de compararla, anotá cuántos problemas esperás encontrar. Después comparala entera con las bases y con el encargo. Anotá qué se arregló, qué se rompió y qué sigue mal.
 4. Llega un correo de la Casa de la Cultura: «En octubre la mesa de entrada atiende de 8 a 12». Escribí qué hacés con el horario y a quién le escribís.

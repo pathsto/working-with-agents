@@ -18,7 +18,7 @@ Una hoja corregida es una hoja nueva. Al arreglar una frase se puede haber tocad
 
 Que los dos digan lo mismo tranquiliza. Puede querer decir que está bien, o que los dos se equivocaron igual.
 
-En 2025 se publicó un estudio que comparó los errores de más de 350 modelos. En una prueba de opciones múltiples, cuando dos modelos fallaban la misma pregunta, elegían la misma respuesta equivocada cerca del 60 % de las veces. Eligiendo al azar entre las equivocadas habría sido el 33 %. Coincidían más los que compartían empresa o diseño. Los más acertados también coincidían mucho en sus errores, aunque fueran de empresas distintas.
+En 2025 se publicó un estudio que comparó los errores de más de 350 modelos. En una de las pruebas, de opciones múltiples y con 71 modelos, cuando dos fallaban la misma pregunta elegían la misma respuesta equivocada cerca del 60 % de las veces. Eligiendo al azar entre las equivocadas habría sido el 33 %. En otra prueba, con 349, fue el 42 %, contra el 13 % al azar. Coincidían más los que compartían empresa o diseño. Los más acertados también coincidían mucho en sus errores, aunque fueran de empresas distintas.
 
 Son preguntas con opciones, no hojas para familias. No dice que dos agentes se equivoquen el 60 % de las veces: habla de los casos en que los dos ya se habían equivocado. Lo que muestra es que **la segunda opinión no es tan independiente como parece**. Usar otro modelo puede ayudar, y no lo asegura.
 
@@ -38,12 +38,12 @@ En una hoja de cinco frases podés comparar todo, y es lo mejor. En un texto lar
 
 Quien revisa compara. Si no hay encargo claro ni fuente, no tiene con qué, y lo que devuelve es otra opinión. Pasa con el tono de una carta o con un dibujo para una remera. Una opinión puede servirte, pero no comprueba nada. Antes de sumar a alguien que revise, contestá: **¿contra qué va a comparar?** Si no podés nombrarlo, primero escribí el criterio, o decidilo vos.
 
-> **Fuente:** el estudio es [Correlated Errors in Large Language Models](https://arxiv.org/abs/2506.07962), de Elliot Kim, Avi Garg, Kenny Peng y Nikhil Garg, 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): el 60 % es el promedio en la prueba Helm. Cambios: traducción, resumen y la aclaración sobre lo que no dice. Las dos preguntas, el tope de vueltas y las tres cosas que seguís mirando son propias de esta clase.
+> **Fuente:** el estudio es [Correlated Errors in Large Language Models](https://arxiv.org/abs/2506.07962), de Elliot Kim, Avi Garg, Kenny Peng y Nikhil Garg, 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): el 60 % es el promedio en la prueba Helm, y el 42 %, en la de HuggingFace. Cambios: traducción, resumen y la aclaración sobre lo que no dice. Las dos preguntas, el tope de vueltas y las tres cosas que seguís mirando son propias de esta clase.
 
 ## Para llevarte
 
 - Quien revisa recibe el encargo, la fuente y el resultado. La explicación de quien lo hizo y tu opinión se guardan hasta después.
-- Una observación útil dice dónde, contra qué y qué cambia. También se revisa: puede ser una falla, no ir o ser una sugerencia.
+- Una observación útil dice dónde, contra qué y qué cambia. También se revisa. Es una falla si el resultado dice otra cosa que el encargo o la fuente, si le falta algo pedido o si agrega un dato que no está. No va si marca como error algo que está bien. Es una sugerencia si propone algo que los dos dejan abierto.
 - Si no coinciden, decide la fuente. Si la fuente no alcanza, decide quien tiene que decidir.
 - Si coinciden, sabés qué se comparó. No sabés que esté bien. Lo que más daño hace lo mirás vos, porque la que responde es una persona.
 

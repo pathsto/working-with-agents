@@ -30,13 +30,15 @@ Quien revisa puede marcar algo que está bien. La guía de Claude Code, de Anthr
 
 Un estudio de 2026 lo midió con código: cinco modelos tenían que decir si un programa cumplía lo pedido. En una de las tres colecciones de ejercicios, GPT-4o rechazó el 36 % de los programas **correctos**. Cuando además tenía que explicar y proponer un arreglo, rechazó el 88 %. En otro modelo ese cambio fue mucho menor. Los autores avisan que otra forma de pedirlo puede dar otros números. Es código, y no dice cuánto se equivoca quien te revise una hoja. Sirve para no aplicar todo sin mirar.
 
-Por eso cada observación pasa por una pregunta: **¿el encargo o la fuente la sostienen?** La contestás abriendo la línea que cita.
+Por eso cada observación pasa por una pregunta: **¿qué dicen de esto el encargo y la fuente?** La contestás abriendo la línea que cita, o la que tendría que citar.
 
 | Qué encontrás al abrir | Cómo la llamamos | Qué hacés |
 | --- | --- | --- |
-| El encargo o la fuente dicen otra cosa que el resultado, o piden algo que falta | **Falla** | Se corrige |
-| El encargo o la fuente le dan la razón al resultado | **No va** | No se toca el resultado. Anotás por qué |
-| Ni el encargo ni la fuente hablan de eso | **Sugerencia** | La decidís vos, o quien corresponda. No es un error de quien hizo |
+| El encargo o la fuente dicen otra cosa que el resultado, o piden algo que falta. También si el resultado da un dato o promete algo que ninguno de los dos trae | **Falla** | Se corrige |
+| La observación dice que algo está mal, y el encargo o la fuente le dan la razón al resultado | **No va** | No se toca el resultado. Anotás por qué |
+| La observación propone poner, sacar o cambiar algo que el encargo y la fuente dejan abierto | **Sugerencia** | La decidís vos, o quien corresponda. No es un error de quien hizo |
+
+Si dos papeles se contradicen entre sí, la tabla no alcanza. Eso se ve en el bloque que viene.
 
 Las tres primeras, resueltas:
 
@@ -44,7 +46,7 @@ Las tres primeras, resueltas:
 | --- | --- | --- |
 | **1. El depósito** | R3: «se reintegran» | **Falla.** «Cuesta» dice otra cosa |
 | **2. La credencial** | El encargo: «con qué hay que ir». R2: «con la credencial» | **Falla.** Falta algo que se pidió |
-| **3. La bienvenida** | El encargo no la pide | **Sugerencia.** Si te gusta y entra en media carilla, la ponés |
+| **3. La bienvenida** | Ni el encargo ni el reglamento hablan de cómo empezar | **Sugerencia.** Si te gusta y entra en media carilla, la ponés |
 
 > **Fuente:** que un revisor al que se le piden problemas siempre encuentra algo, y que conviene dejar afuera el estilo, sale de [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices), de Anthropic, sin licencia abierta: se enlaza y se resume con palabras propias. El estudio es [Are LLMs Reliable Code Reviewers? Systematic Overcorrection in Requirement Conformance Judgement](https://arxiv.org/abs/2603.00539), de Haolin Jin y Huaming Chen, 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): los porcentajes son de la tabla 2, colección MBPP. Cambios: traducción, resumen, redondeo y la aclaración sobre lo que no dice. Las tres partes, la pregunta y las tablas son propias de esta clase.
 

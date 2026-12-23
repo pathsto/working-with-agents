@@ -15,7 +15,7 @@ Caso propio y ficticio. Un pueblo hace un concurso de cuentos. Estás a cargo de
 | **B3** | El cuento tiene que ser inédito: no puede haberse publicado, tampoco en internet |
 | **B4** | Se firma con seudónimo. El nombre y el teléfono van aparte, en un sobre cerrado |
 | **B5** | Se entregan tres copias en papel en la mesa de entrada de la Casa de la Cultura, de lunes a viernes, de 9 a 13 |
-| **B6** | El plazo cierra el viernes 30 de octubre. Después de ese día no se recibe ningún trabajo |
+| **B6** | El plazo cierra el miércoles 28 de octubre. Después de ese día no se recibe ningún trabajo |
 | **B7** | El jurado elige tres cuentos. El primero recibe 100.000 pesos; el segundo y el tercero, libros |
 | **B8** | Los tres cuentos elegidos se publican en una revista. Participar implica autorizarlo |
 
@@ -31,7 +31,7 @@ Volvió esto. Son textos propios y ficticios, escritos para esta clase como si f
 >
 > **A3.** Se firma con seudónimo. Tu nombre y tu teléfono van aparte, en un sobre cerrado.
 >
-> **A4.** Se entregan tres copias en papel en la Casa de la Cultura, de lunes a viernes, de 9 a 13.
+> **A4.** Se entregan tres copias en papel en la mesa de entrada de la Casa de la Cultura, de lunes a viernes, de 9 a 13.
 >
 > **A5.** Hay tiempo hasta fin de octubre.
 >

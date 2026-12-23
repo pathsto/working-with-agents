@@ -3,7 +3,7 @@
     {
       "id": "final-1",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Un agente leyó la foto de una boleta escrita a mano y anotó 1.700 pesos. Le diste la misma foto a otro agente, sin contarle el resultado, y también leyó 1.700. Es la boleta más grande del mes y el total no cierra con la caja por 600 pesos. ¿Qué hacés con ese renglón?",
+      "enunciado": "Caso propio y ficticio. Un agente leyó la foto de una boleta escrita a mano y anotó 1.700 pesos. Le diste la misma foto a otro agente, sin contarle el resultado, y también leyó 1.700. Es la boleta más grande del mes y el total de las boletas da 600 pesos más que la caja. ¿Qué hacés con ese renglón?",
       "opciones": [
         "Lo doy por bueno: el segundo no sabía qué había leído el primero, así que confirma el número",
         "Abro la foto y leo el número yo, porque a los dos los pudo confundir la misma letra",

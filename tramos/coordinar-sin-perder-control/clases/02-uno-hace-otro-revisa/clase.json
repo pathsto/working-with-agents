@@ -18,7 +18,7 @@
   },
   "objetivos": [
     "Elegir qué piezas recibe quien revisa y escribir su encargo",
-    "Clasificar cada observación como falla, no va o sugerencia, con la línea que lo decide",
+    "Clasificar cada observación como «falla», «no va» o «sugerencia», con la línea que lo decide",
     "Resolver un desacuerdo con el encargo y la fuente, o pasarlo a quien puede decidir",
     "Explicar qué muestra y qué no muestra que quien hizo y quien revisa coincidan",
     "Decidir qué compara la persona que responde, y cuándo una revisión no tiene contra qué comparar"

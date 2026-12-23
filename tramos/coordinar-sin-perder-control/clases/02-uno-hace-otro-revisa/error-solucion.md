@@ -13,14 +13,14 @@ Caso donde falla: R3 dice que los 20.000 se reintegran. Si el tercero también l
 Cómo la escribiría: «Si no coinciden, abrimos R3. Si el reglamento no alcanza, le preguntamos a la comisión».
 
 **6. «Se comparan las frases marcadas, y con eso está revisada».** Una hoja corregida es una hoja nueva.
-Caso donde falla: al agregar la credencial, quien corrige reescribe el retiro y pone solo «los lunes». Y la renovación, que nadie había marcado, sigue mal: con esta regla no se vuelve a mirar nunca.
+Caso donde falla: al corregir la frase del depósito, quien corrige toca también la de los arreglos y pone que todos los paga la familia. Esa frase no estaba marcada, así que nadie la compara. Y la renovación, que nadie había marcado, sigue mal: con esta regla no se vuelve a mirar nunca.
 Cómo la escribiría: «Cuando vuelve corregida, la comparamos entera con el reglamento y con el encargo».
 
 ## Las cinco correctas, y qué las respalda
 
 - **2. La credencial.** El encargo pedía decir con qué hay que ir, y R2 lo contesta. Una hoja sin frases falsas puede estar incompleta.
 - **3. Lo que se pasa.** Con esas tres piezas se puede comparar. La explicación adelanta la conclusión; si trae un dato nuevo, se comprueba y se pasa como fuente.
-- **4. El saludo.** Ni el encargo ni el reglamento lo piden: es una sugerencia. Ponerlo también está bien.
+- **4. El saludo.** Propone algo que el encargo y el reglamento dejan abierto: es una sugerencia. Ponerlo también está bien.
 - **7. «Está rara».** Puede estar señalando algo cierto, y así no hay manera de comprobarlo sin volver a preguntar.
 - **8. El viaje.** El reglamento no lo dice y la regla la decide la comisión. Anotarlo la ayuda; contestarlo sería inventar una regla.
 

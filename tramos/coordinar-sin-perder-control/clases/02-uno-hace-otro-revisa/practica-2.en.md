@@ -1,5 +1,5 @@
 ---
-original: 7bb811e5dd2b
+original: cbf83fb135e4
 ---
 # The short story contest: the review and after
 
@@ -27,7 +27,7 @@ Use the saved review. The reviewer received the brief, the terms, the notice and
 >
 > **Observation 1.** A6 says that all three win 100,000 pesos. B7 says that only the first receives them. Someone may claim a prize that does not exist.
 >
-> **Observation 2.** A5 says “the end of October”. B6 says Friday 30, and after that nothing is received. Someone may arrive late.
+> **Observation 2.** A5 says “the end of October”. B6 says Wednesday 28, and after that nothing is received. Someone may arrive late.
 >
 > **Observation 3.** A4 gives times, from 9:00 to 13:00, that do not appear in the terms. They have to be taken out.
 >
@@ -43,7 +43,7 @@ Use the saved review. The reviewer received the brief, the terms, the notice and
 2. Compare with your review from section 1. What did the reviewer find that you did not? What did you find that nobody else did?
 3. The maker of the notice got the saved review and applied everything, without checking anything. This came back:
 
-   > **Version 2.** People aged 16 or over who live in the town can take part. A single story is sent, of up to 3 pages, that has not appeared in any book or magazine. It is signed with a pseudonym that does not resemble your name. Your name and phone number go separately, in a sealed envelope. Three paper copies are handed in at the Casa de la Cultura, from Monday to Friday. You have until Friday 30 October. The first prize is 100,000 pesos; the second and third, books.
+   > **Version 2.** People aged 16 or over who live in the town can take part. A single story is sent, of up to 3 pages, that has not appeared in any book or magazine. It is signed with a pseudonym that does not resemble your name. Your name and phone number go separately, in a sealed envelope. Three paper copies are handed in at the front desk of the Casa de la Cultura, from Monday to Friday. You have until Wednesday 28 October. The first prize is 100,000 pesos; the second and third, books.
 
    The maker and the reviewer write: “We agree: it is ready to print”. Before comparing it, note how many problems you expect to find. Then compare the whole of it with the terms and with the brief. Note what was fixed, what was broken and what is still wrong.
 4. An email arrives from the Casa de la Cultura: “In October the front desk is open from 8:00 to 12:00”. Write what you do with the times and who you write to.

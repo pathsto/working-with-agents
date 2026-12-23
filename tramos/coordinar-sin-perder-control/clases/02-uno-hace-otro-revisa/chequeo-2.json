@@ -6,11 +6,11 @@
       "enunciado": "Caso de la escuela de música, la observación 4: «H4 no dice cuánto sale una cuerda. Las familias lo van a preguntar». El reglamento no trae ningún precio, y el encargo decía «no agregues nada que el reglamento no diga: si falta algo, avisame». ¿Qué hacés?",
       "opciones": [
         "Se la paso a quien hizo la hoja, para que averigüe un precio aproximado y lo agregue al final de H4",
-        "La tomo como sugerencia: la hoja está bien, y yo veo si le pregunto el precio a la escuela",
+        "La tomo como sugerencia: a H4 no le falta nada de lo pedido, y veo si pregunto el precio en la escuela",
         "La descarto sin más: si el reglamento no lo dice, a las familias no les hace falta"
       ],
       "correcta": 1,
-      "explicacion": "Abrís las dos cosas que valen, y ninguna pide el precio. Entonces no es una falla de quien hizo la hoja. La observación puede ser útil igual, y averiguarlo o no es decisión tuya. La primera es la que mejor suena, porque las familias van a preguntar. Pero le pide a un agente un dato que no está en lo que tiene: puede volver un número inventado. La tercera se va para el otro lado: que no sea una falla no quiere decir que no sirva."
+      "explicacion": "Abrís las dos cosas que valen, y ninguna pide el precio: queda abierto. Entonces no es una falla de quien hizo la hoja. La observación puede ser útil igual, y averiguarlo o no es decisión tuya. La primera es la que mejor suena, porque las familias van a preguntar. Pero le pide a un agente un dato que no está en lo que tiene: puede volver un número inventado. La tercera se va para el otro lado: que no sea una falla no quiere decir que no sirva."
     },
     {
       "id": "c2-2",
