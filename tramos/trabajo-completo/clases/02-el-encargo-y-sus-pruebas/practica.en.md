@@ -1,5 +1,5 @@
 ---
-original: 21b29044cac9
+original: 62dc4d9d09ea
 ---
 # Lidia’s table
 
@@ -11,7 +11,7 @@ Fictional case, with made-up places and prices. A neighbourhood centre is taking
 
 | Paper | What it says |
 | --- | --- |
-| **M1.** Coach | It leaves the square at 8:00. It is back in the square at 18:00. |
+| **M1.** Coach | Saturday 28 March. It leaves the square at 8:00. It is back in the square at 18:00. |
 | **M2.** Coach | 5,000 pesos per seat. Each person takes up a seat, at any age. |
 | **R1.** Reserve | Entry costs 3,000 pesos. Children under 6 do not pay it. |
 | **R2.** Reserve | You cannot go in with pets or light fires. |
@@ -28,7 +28,7 @@ The brief that was sent:
 
 The sheet that came back, version 1. It is a fictional text, written for the class as if it came from an agent; it is not the output of a real agent:
 
-> “**Trip to the reserve, Saturday 28 March.** We leave from the square at 8:00 and get back at 18:00 (M1). An adult pays 8,000 pesos, with coach and entry (M2, R1). Children under 6 travel free (R1). Bring a bottle for water: it is only available at the entrance (R3).”
+> “**Trip to the reserve, Saturday 28 March (M1).** We leave from the square at 8:00 and get back at 18:00 (M1). An adult pays 8,000 pesos, with coach and entry (M2, R1). Children under 6 travel free (R1). Bring a bottle for water: it is only available at the entrance (R3).”
 
 Lidia’s table:
 
@@ -42,11 +42,11 @@ Lidia’s table:
 
 Lidia wrote at the foot: “Five tests, five yeses. The sheet has been checked”.
 
-The table has **three problems**: a test that passes even though the sheet is wrong, a line of the brief with no test and a test another person cannot repeat.
+The table has **three problems**: a test that looks at the form and not at what the sheet says, a line of the brief with no test and a test another person cannot repeat.
 
 1. **Before looking for them,** note whether you would send the sheet.
 2. Put the six lines of the brief in one column and their test next to them. Which one was left alone?
-3. For each test that gave “yes”, make up a badly done sheet that also passes it. With which one does it come to you straight away?
+3. For each test that gave “yes”, make up a badly done sheet that also passes it. With which ones does it come to you straight away?
 4. For each test, ask yourself whether someone who does not know Lidia could do it and know when to say no.
 5. Rewrite the two tests that fail and add the missing one. In each: what is done, against what and what is expected.
 6. Run those three on the sheet and note what each one gives. If you need another person for one of them, note “not checked” and the reason.

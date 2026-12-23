@@ -2,9 +2,9 @@
 
 En la clase anterior elegiste un trabajo y lo dejaste en una página. En esta lo encargás, escribís cómo lo vas a comprobar y sale una **primera versión**, con lo que salió mal a la vista.
 
-Las piezas ya las conocés: el encargo de una página, la revisión contra la fuente, los permisos y las pruebas con lo esperado escrito antes. Acá se juntan, y aparecen dos preguntas nuevas:
+Las piezas ya las conocés: el encargo de una página, la revisión contra la fuente, los permisos y las pruebas con lo esperado escrito antes. Acá se juntan, y quedan dos preguntas para contestar por escrito:
 
-- ¿Cada parte del encargo tiene una prueba?
+- ¿Cada línea del encargo tiene una prueba? En Pedir trabajo claro cruzaste cada línea con las condiciones. Ahora escribís la prueba, o que no la hay.
 - ¿Otra persona puede repetir esa prueba sin preguntarte nada?
 
 La clase lleva unas cuatro horas y media. Hay tres buenos lugares para cortar: después del tercer chequeo, a la hora y diez; después de «Tu encargo, línea por línea», a las dos horas y cuarto; y antes de «Las notas de Marta», a las tres horas y media.
@@ -26,7 +26,7 @@ El centro de reparación arregla un sábado por mes los aparatos que lleva la ge
 
 ## Primero, numerar el encargo
 
-El encargo sale de tu página: para quién es, las fuentes, lo que hace el agente y lo que queda afuera. Lo nuevo es **numerarlo, con un solo pedido por línea**. Una línea con dos pedidos puede salir mitad bien y mitad mal, y no sabrías qué anotar.
+El encargo sale de tu página: para quién es, las fuentes, lo que hace el agente y lo que queda afuera. Lo nuevo es **numerarlo, con un solo pedido por línea**. Una línea con dos pedidos puede salir mitad bien y mitad mal, y no sabrías qué anotar. Si dos pedidos se miran juntos, como la fuente y su número de página, pueden ir en la misma línea: la prueba tiene que mirar los dos.
 
 > 1. Una hoja con lo que pide la convocatoria. La comisión la lee para votar el 9 de abril.
 > 2. La única fuente son las bases adjuntas. Cada requisito lleva el número de página de donde sale.
@@ -44,7 +44,7 @@ Una prueba dice tres cosas: qué hago, contra qué comparo y qué espero ver. Es
 
 | Línea | Qué hago y contra qué | Qué espero |
 | --- | --- | --- |
-| 2 | Por cada requisito de la hoja, abro esa página de las bases y copio la oración | La oración dice lo mismo, sin agregar ni sacar |
+| 2 | Miro que cada requisito de la hoja lleve su página. Abro esa página de las bases y copio la oración | Todos la llevan, y la oración dice lo mismo, sin agregar ni sacar |
 | 3 | Con las bases, armo mi lista de requisitos. Después busco cada uno en la hoja | Están los nueve: un año de actividad (3); una carpeta en papel (4); nota, presupuesto y fotos (5); el tope y el uso del dinero (7); el cierre (9); los 30 días del presupuesto (13) |
 | 4 | Busco frases que recomienden algo | Ninguna |
 | 5 | Copio el texto en un procesador y miro el contador | 120 o menos |

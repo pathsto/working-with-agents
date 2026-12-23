@@ -1,5 +1,5 @@
 ---
-original: 395562b19908
+original: b03cf56bf92b
 ---
 # The first version, with what went wrong
 
@@ -78,7 +78,7 @@ The spreadsheet, which a person put together, says: **A, 1,022,000 pesos. B, 900
 4. **If a test gives “no” and the work seems right to you,** open the source. If what was expected was wrong, correct it with a note. If not, the “no” stays.
 5. **Look at the “yes” ones again.** If you found a mistake while reading that no test flagged, do not cover it up: note the mistake and which test would have found it.
 6. **Write the note for version 1**, with three headings: *What went wrong*, *What was not checked* and *How I would correct it*. Compare it with the line you thought would come out worst.
-7. **Have another person repeat a test.** Give them the brief, the source, version 1 and a single row of your table, with the last column covered. Do not explain anything. If they reach another result, look together for what the row did not say and correct it.
+7. **Have another person repeat a test.** Choose one that compares with the source, and not one that depends on what a reader understands. Give them the brief, the source, version 1 and a single row of your table, with the last column covered. Do not explain anything. If they reach another result, look together for what the row did not say and correct it.
 
 If there is nobody, repeat it yourself another day without looking at what it had given, and note that it is a weaker test: you already know what you meant to say.
 

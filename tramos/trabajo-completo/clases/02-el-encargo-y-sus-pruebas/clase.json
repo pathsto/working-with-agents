@@ -15,10 +15,10 @@
   ],
   "construir": {
     "que": "El encargo de tu trabajo, con sus líneas numeradas; una tabla con la prueba de cada línea y lo esperado escrito antes; y la primera versión del trabajo, sin tocar, con lo que salió mal y lo que no se comprobó.",
-    "comprobar": "Dale a otra persona el encargo, la fuente, la versión 1 y una fila de tu tabla con el resultado tapado, y pedile que la haga sin tu ayuda. Tiene que llegar a lo mismo. Si no puede, a la fila le falta decir qué se mira, contra qué, qué se hace o qué cuenta como sí. Después recorré el encargo línea por línea: si una no tiene prueba y la tabla no lo dice, falta evidencia aunque el trabajo haya salido bien. Contrastá además tu corrección de la tabla de Lidia con la solución."
+    "comprobar": "Dale a otra persona el encargo, la fuente, la versión 1 y una fila de tu tabla que compare con la fuente, con el resultado tapado, y pedile que la haga sin tu ayuda. Tiene que llegar a lo mismo. Si no puede, a la fila le falta decir qué se mira, contra qué, qué se hace o qué cuenta como sí. Después recorré el encargo línea por línea: si una no tiene prueba y la tabla no lo dice, falta evidencia aunque el trabajo haya salido bien. Contrastá además tu corrección de la tabla de Lidia con la solución."
   },
   "objetivos": [
-    "Escribir el encargo de tu trabajo en líneas numeradas, con un solo pedido en cada una",
+    "Escribir el encargo de tu trabajo en líneas numeradas, con un pedido en cada una o pedidos que se miran juntos",
     "Relacionar cada línea con una prueba, o anotar que no se comprueba y por qué",
     "Detectar una prueba que pasa aunque el trabajo esté mal y corregirla",
     "Escribir una prueba que otra persona pueda repetir y llegar al mismo resultado",
@@ -47,7 +47,7 @@
     {
       "ref": "turing-reproducible",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale qué quiere decir que un resultado se pueda repetir. Leé la segunda mitad, desde la tabla de definiciones. Al principio cuenta por qué otras disciplinas usan las palabras al revés."
+      "para_que": "En inglés, solo en ese idioma. De acá sale qué quiere decir que un resultado se pueda repetir. Leé la segunda mitad, desde la tabla de definiciones. Al principio cuenta que otra definición usa las palabras al revés, y en qué disciplinas."
     },
     {
       "ref": "o3-evals",

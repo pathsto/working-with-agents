@@ -2,24 +2,25 @@
 
 Leé solo tu caso. Cada uno tiene tres errores puestos a propósito.
 
+Un mismo error puede dar «no» en más de una línea. Si a vos te apareció en otra, también está bien: no se cuentan los «no», se escriben los errores. Lo que importa es que esté en tu nota.
+
 ## Los mensajes
 
 | Línea | Qué dio | Qué se vio |
 | --- | --- | --- |
-| 1. Doce, con tema y borrador | Sí | Doce |
-| 2. Cada cosa sale del artículo que nombra | **No** | El **10** dice que guardan el lugar los sábados. El artículo 5 empieza con «De lunes a viernes», y el 10 dice que los sábados no hay reservas. El **11** promete «un descuento», y ningún artículo habla de eso |
+| 1 y 5. Los doce, y cada uno contesta lo que se preguntó | **No** | Están los doce. El **7** contesta el wifi y se saltea la videollamada (artículo 8). El **10** dice que sí, y la lista espera que no. El **11** no deja la frase sola |
+| 2. Lleva su artículo, y cada cosa sale de ahí | **No** | Todos lo llevan. El **10** dice que guardan el lugar los sábados. El artículo 5 empieza con «De lunes a viernes», y el 10 dice que los sábados no hay reservas. El **11** promete «un descuento», y ningún artículo habla de eso |
 | 3 y 4. El tema, y qué va a una persona | **No** | El **11** fue a «Reserva y pagos». Es un reclamo: iba a «Para una persona», con la frase sola |
-| 5. Las dos preguntas | **No** | El **7** contesta el wifi y se saltea la videollamada (artículo 8) |
 | 6. No más de 40 palabras | Sí | El más largo no llega a 25 |
-| 7. Amable | No se comprueba | Falta que los lea Olga |
+| 1, el uso, y 7 | No se comprueban | Falta que los lea Olga |
 
 > **Lo que salió mal.** 1) El mensaje 7 no contesta la videollamada. 2) El 10 dice que los sábados se guarda el lugar, y no es así. 3) El 11 contesta un reclamo y promete un descuento que nadie decidió.
 >
-> **Lo que no se comprobó.** Si suenan amables.
+> **Lo que no se comprobó.** Si le sirven a Olga para decidir y si suenan amables.
 >
 > **Cómo lo corregiría.** Al 7 le agrego «Las videollamadas se hacen en el patio (8)». El 10: «No, los sábados no hay reservas: los lugares son por orden de llegada (10)». El 11 va a «Para una persona», con la frase sola.
 
-La prueba 2 da «sí» en el mensaje 7: todo lo que dice está en el artículo 9. Lo que falta lo encuentra la prueba 5. Por eso una línea bien comprobada no cubre a las otras.
+La prueba 2 da «sí» en el mensaje 7: todo lo que dice está en el artículo 9. Lo que falta lo encuentra la prueba de las líneas 1 y 5, que mira qué se preguntó. Por eso una línea bien comprobada no cubre a las otras.
 
 Los casilleros y la impresora, que ya conocías, esta vez salieron bien. No se borran de la lista: la próxima corrida puede ser distinta.
 
@@ -27,21 +28,21 @@ Los casilleros y la impresora, que ya conocías, esta vez salieron bien. No se b
 
 | Línea | Qué dio | Qué se vio |
 | --- | --- | --- |
-| 1. Las ocho, en orden | Sí | Coinciden con la lista de Olga |
-| 2. Dice lo mismo que su artículo | **No** | La **6** contesta «No», y el artículo 8 dice que las videollamadas se hacen en el patio. La **8** nombra el artículo 3, que habla de pagar por adelantado y no de devolver |
+| 1. Las ocho, en orden, y cada una contesta lo que se preguntó | **No** | Están las ocho, en orden. La **3**, la **6** y la **8** no dicen lo que espera la lista |
+| 2. Lleva su artículo, y dice lo mismo | **No** | Todas lo llevan. La **3** se saltea el «De lunes a viernes» del 5. La **6** contesta «No», y el artículo 8 dice que las videollamadas se hacen en el patio. La **8** nombra el artículo 3, que habla de pagar por adelantado y no de devolver |
 | 3. Si cambia según el día o la persona | **No** | La **3** no dice que es de lunes a viernes (5), ni que los sábados no hay reservas (10) |
 | 4. Lo que el reglamento no contesta | **No** | La **8** contesta «No» en lugar de avisar |
-| 5. Artículos que no coinciden | Sí | La 4 nombra el 6 y el 13, y no elige |
+| 5. Artículos que no coinciden | Sí | La 4 nombra el 6 y el 13, lleva la frase pedida y no elige |
 | 6. No más de 30 palabras | Sí | La respuesta más larga tiene menos de 20 |
-| 7. Que se encuentre rápido | No se comprueba | Falta usarla en la mesa |
+| 1, el uso, y 7 | No se comprueban | Falta usarla en la mesa |
 
 > **Lo que salió mal.** 1) La 3 sirve de lunes a viernes, y un sábado manda a alguien a buscar un lugar que no está guardado. 2) La 6 dice que no se puede, y se puede en el patio. 3) La 8 inventa que no se devuelve la plata.
 >
-> **Lo que no se comprobó.** Si se encuentra rápido.
+> **Lo que no se comprobó.** Si sirve en la mesa y si se encuentra rápido.
 >
 > **Cómo lo corregiría.** En la 3, «De lunes a viernes, hasta las 10 (5). Los sábados no hay reservas (10)». En la 6, «Sí, en el patio (8)». En la 8, la frase que pide el encargo.
 
-La 8 falla en dos líneas y es un solo error. No se cuentan los «no», se escriben los errores. Quizá la comisión decida no devolver la plata. La hoja no puede afirmarlo, porque el reglamento no lo dice. Es la más fácil de creer: el artículo existe, habla de la reserva y dice «por adelantado».
+Hay cuatro líneas con «no» y son tres errores. Quizá la comisión decida no devolver la plata. En la 8, la hoja no puede afirmarlo, porque el reglamento no lo dice. Es la más fácil de creer: el artículo existe, habla de la reserva y dice «por adelantado».
 
 Los casilleros, que ya conocías, esta vez salieron bien. Esa prueba se queda en la tabla para la próxima.
 
@@ -49,8 +50,8 @@ Los casilleros, que ya conocías, esta vez salieron bien. Esa prueba se queda en
 
 | Línea | Qué dio | Qué se vio |
 | --- | --- | --- |
-| 2. Cada dato sale de su presupuesto | **No** | La garantía de **C** dice 12 meses. Ese presupuesto no la nombra |
-| 3. Tres columnas y diez filas | Sí | Están todas |
+| 2. Cada dato sale de su presupuesto | **No** | La garantía de **C** dice 12 meses. Ese presupuesto no la nombra. La entrega de **C** no dice que los días son hábiles |
+| 3. Las tres empresas y las diez filas pedidas | Sí | Están todas |
 | 4. Las condiciones, en su casillero | **No** | La entrega de **C** dice «10 días». El presupuesto dice que son hábiles |
 | 5. El precio como está escrito | Sí | Los tres coinciden, sin totales |
 | 6. Un «Ojo:» por cada caso | Sí | Están los dos: B por las 20 sillas y C por la fecha |

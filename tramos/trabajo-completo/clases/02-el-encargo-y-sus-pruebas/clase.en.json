@@ -1,8 +1,8 @@
 {
-  "original": "e8e3f9b63773",
+  "original": "aa8bb5c8906d",
   "titulo": "The brief and its tests",
   "objetivos": [
-    "Write the brief for your work in numbered lines, with a single request in each one",
+    "Write the brief for your work in numbered lines, with one request in each or requests that are looked at together",
     "Link each line to a test, or note that it is not checked and why",
     "Detect a test that passes even though the work is wrong and correct it",
     "Write a test that another person can repeat and reach the same result",
@@ -20,7 +20,7 @@
   ],
   "construir": {
     "que": "The brief for your work, with its lines numbered; a table with the test for each line and what is expected written beforehand; and the first version of the work, untouched, with what went wrong and what was not checked.",
-    "comprobar": "Give another person the brief, the source, version 1 and a row of your table with the result covered, and ask them to do it without your help. They have to reach the same result. If they cannot, the row does not say what is looked at, against what, what is done or what counts as yes. Then go through the brief line by line: if one has no test and the table does not say so, evidence is missing even if the work went well. Also compare your correction of Lidia’s table with the solution."
+    "comprobar": "Give another person the brief, the source, version 1 and a row of your table that compares with the source, with the result covered, and ask them to do it without your help. They have to reach the same result. If they cannot, the row does not say what is looked at, against what, what is done or what counts as yes. Then go through the brief line by line: if one has no test and the table does not say so, evidence is missing even if the work went well. Also compare your correction of Lidia’s table with the solution."
   },
   "bibliografia": {
     "nasa-matriz": {
@@ -33,7 +33,7 @@
       "para_que": "In English, only available in that language. This is where the warning about having everything covered by tests that look at very little comes from. Look for “The illusion of good coverage”. It is about programs: you do not need to know how to program to read that paragraph."
     },
     "turing-reproducible": {
-      "para_que": "In English, only available in that language. This is where what it means for a result to be repeatable comes from. Read the second half, from the table of definitions. At the beginning it explains why other disciplines use the words the other way round."
+      "para_que": "In English, only available in that language. This is where what it means for a result to be repeatable comes from. Read the second half, from the table of definitions. At the beginning it says that another definition uses the words the other way round, and in which disciplines."
     },
     "o3-evals": {
       "para_que": "In English, only available in that language. It adds the next step: turning what went wrong into tests that are run again when you change the brief. The beginning is enough; the rest assumes that you program."

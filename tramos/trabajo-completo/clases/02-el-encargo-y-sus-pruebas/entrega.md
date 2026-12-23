@@ -12,7 +12,7 @@ Copiá lo que escribiste en la pregunta previa sin cambiarlo. Después contestá
 
 Juntá en una carpeta o en unas hojas, con la fecha:
 
-1. El encargo numerado, versión 1, y lo que no le diste.
+1. El encargo numerado con el que salió la versión 1, y lo que no le diste. Si usaste el de referencia, guardá también el tuyo y anotá cuál es cuál.
 2. Las fuentes.
 3. La ficha de la corrida y la versión 1, sin tocar.
 4. La tabla de pruebas, con lo esperado y lo que dio cada una.

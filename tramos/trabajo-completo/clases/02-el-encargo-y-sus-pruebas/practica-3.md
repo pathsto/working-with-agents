@@ -16,7 +16,7 @@ Todavía no hay ninguna respuesta para mirar. Primero, elegí con qué encargo s
 
 ### Los encargos de referencia
 
-Usá solo el de tu caso. Antes de seguir, compará con el tuyo: si tenés una línea que el de referencia no trae, anotala aparte. No era obligatorio que coincidieran.
+Usá solo el de tu caso. Pasar al de referencia no quiere decir que el tuyo esté mal: las respuestas guardadas se escribieron para este, y no se puede probar una respuesta con un pedido que no recibió. Guardá el tuyo, que es parte de la entrega. Antes de seguir, compará los dos: si tenés una línea que el de referencia no trae, anotala aparte.
 
 **Los mensajes.** Adjuntos: el reglamento y los doce mensajes. Conectado: nada.
 
@@ -43,7 +43,7 @@ Usá solo el de tu caso. Antes de seguir, compará con el tuyo: si tenés una l�
 > 1. Una tabla con los tres presupuestos, para que la comisión elija el jueves 19.
 > 2. La única fuente son los presupuestos. Si un dato no está, escribí «No dice».
 > 3. Una columna por empresa, y estas filas: cantidad y asiento, peso que soporta, cómo llegan, precio, IVA, flete, entrega, garantía, pago y hasta cuándo vale.
-> 4. Si el presupuesto le pone una condición a uno de esos datos, va en el mismo casillero.
+> 4. Si el presupuesto le pone una condición a uno de esos datos, va en el mismo casillero. No van los plazos para reclamar golpes o piezas falladas, el material de la estructura, los colores, el tipo de tela ni el retiro de las sillas viejas.
 > 5. Copiá el precio como está escrito, y decí si es por silla o por todo. No saques totales.
 > 6. Debajo de la tabla, una línea que empiece con «Ojo:» por cada presupuesto que no sea por 24 sillas o que no valga el jueves 19.
 > 7. No digas cuál conviene.
@@ -54,7 +54,7 @@ Usá solo el de tu caso. Antes de seguir, compará con el tuyo: si tenés una l�
 ### Lo que hacés, con cualquiera
 
 1. **Armá la tabla** con una fila por línea y tres columnas: qué hago y contra qué, qué espero, qué dio. La última queda vacía.
-2. **Escribí lo esperado con la fuente abierta.** Con los mensajes, hacé una lista de los doce con su tema y su artículo. Con las preguntas, una de las ocho con todos los artículos que hablan de eso. Con las sillas, los datos de cada empresa con sus condiciones, qué presupuestos llevan «Ojo» y los tres totales. Con tu trabajo, lo que tiene que estar y de qué parte de la fuente sale. Si en la clase 1 ya habías visto que algo falta, vence o no coincide, va acá: lo esperado dice qué hay que hacer con eso.
+2. **Escribí lo esperado con la fuente abierta.** Con los mensajes, hacé una lista de los doce con su tema, qué tiene que decir la respuesta y su artículo. Con las preguntas, una de las ocho con todos los artículos que hablan de eso y qué tiene que decir la respuesta. Con las sillas, los datos de cada empresa con sus condiciones, qué presupuestos llevan «Ojo» y los tres totales. Con tu trabajo, lo que tiene que estar y de qué parte de la fuente sale. Si en la clase 1 ya habías visto que algo falta, vence o no coincide, va acá: lo esperado dice qué hay que hacer con eso.
 3. **Marcá las líneas sin prueba.** Escribí «no se comprueba» y el motivo.
 4. **Buscá la floja.** Para cada prueba, inventá un trabajo mal hecho que igual daría «sí» en lo que la línea pide. Si te sale fácil, cambiala ahora.
 5. **Buscá la que no se repite.** Tapá tu nombre y leé cada una como si fuera de otro. ¿Dice qué se mira, contra qué, qué se hace y qué cuenta como «sí»?
@@ -68,6 +68,6 @@ Si no sabés qué esperar de una línea, volvé a la fuente. Si la fuente no lo 
 
 ## Qué entregás
 
-- El encargo con el que seguís.
+- El encargo con el que seguís. Si pasaste al de referencia, también el tuyo.
 - La tabla, con lo esperado escrito y la última columna vacía.
 - Las líneas que no se comprueban, con su motivo.

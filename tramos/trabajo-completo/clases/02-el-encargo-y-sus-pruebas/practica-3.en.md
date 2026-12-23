@@ -1,5 +1,5 @@
 ---
-original: 2bbdc6a6c5ce
+original: 36a7f05975aa
 ---
 # The tests, before running
 
@@ -19,7 +19,7 @@ There is no answer to look at yet. First, choose which brief you go on with:
 
 ### The reference briefs
 
-Use only the one for your case. Before going on, compare it with yours: if you have a line the reference one does not include, note it separately. They did not have to match.
+Use only the one for your case. Switching to the reference one does not mean yours is wrong: the saved answers were written for this one, and you cannot test an answer against a request it never received. Keep yours, which is part of what you hand in. Before going on, compare the two: if you have a line the reference one does not include, note it separately.
 
 **The messages.** Attached: the rules and the twelve messages. Connected: nothing.
 
@@ -46,7 +46,7 @@ Use only the one for your case. Before going on, compare it with yours: if you h
 > 1. A table with the three quotes, so that the committee can choose on Thursday the 19th.
 > 2. The only source is the quotes. If a detail is not there, write “Does not say”.
 > 3. One column per company, and these rows: quantity and seat, weight it holds, how they arrive, price, VAT, delivery charge, delivery time, guarantee, payment and valid until.
-> 4. If the quote attaches a condition to one of those details, it goes in the same box.
+> 4. If the quote attaches a condition to one of those details, it goes in the same box. Leave out the deadlines for reporting transit damage or faulty parts, the frame material, the colours, the type of fabric and the removal of the old chairs.
 > 5. Copy the price as it is written, and say whether it is per chair or for all of them. Do not work out totals.
 > 6. Below the table, a line that starts with “Note:” for each quote that is not for 24 chairs or is not valid on Thursday the 19th.
 > 7. Do not say which one is best.
@@ -57,7 +57,7 @@ Use only the one for your case. Before going on, compare it with yours: if you h
 ### What you do, with any of them
 
 1. **Put together the table** with one row per line and three columns: what I do and against what, what I expect, what it gave. The last one stays empty.
-2. **Write what is expected with the source open.** With the messages, make a list of the twelve with their topic and their rule. With the questions, one of the eight with all the rules that talk about each one. With the chairs, each company’s details with their conditions, which quotes need a “Note” and the three totals. With your own work, what has to be there and which part of the source it comes from. If in class 1 you had already seen that something is missing, expires or does not match, it goes here: what is expected says what has to be done about it.
+2. **Write what is expected with the source open.** With the messages, make a list of the twelve with their topic, what the answer has to say and their rule. With the questions, one of the eight with all the rules that talk about each one and what the answer has to say. With the chairs, each company’s details with their conditions, which quotes need a “Note” and the three totals. With your own work, what has to be there and which part of the source it comes from. If in class 1 you had already seen that something is missing, expires or does not match, it goes here: what is expected says what has to be done about it.
 3. **Mark the lines without a test.** Write “not checked” and the reason.
 4. **Look for the loose one.** For each test, make up a badly done piece of work that would still give “yes” on what the line asks for. If it comes easily, change it now.
 5. **Look for the one that cannot be repeated.** Cover your name and read each one as if it were someone else’s. Does it say what is looked at, against what, what is done and what counts as “yes”?
@@ -71,6 +71,6 @@ If you do not know what to expect from a line, go back to the source. If the sou
 
 ## What you hand in
 
-- The brief you are going on with.
+- The brief you are going on with. If you switched to the reference one, yours too.
 - The table, with what is expected written and the last column empty.
 - The lines that are not checked, with their reason.

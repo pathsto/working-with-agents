@@ -6,7 +6,7 @@ Las equivocadas son la **2**, la **5** y la **7**.
 
 **2. «Queda comprobado que todo sale del acta».** Es cierto que los cinco renglones tienen su punto. La conclusión pide más de lo que se miró.
 Qué la refuta: «Traé tu documento (A4)». A4 dice los días y el horario, y nada de un documento.
-Cómo la escribiría: «Los cinco renglones tienen su punto. Abrí cada uno: el quinto no sale de A4 ni de ningún otro. La línea 4 da “no”».
+Cómo la escribiría: «Los cinco renglones tienen su punto. Abrí cada uno: el quinto no sale de A4 ni de ningún otro. Las líneas 2 y 4 dan “no”».
 
 **5. «Mi prueba no se puede repetir».** Nahuel repitió el encargo, no la prueba.
 Qué la refuta: la prueba de la línea 3 dice qué mirar, contra qué y qué se espera, como cuenta la nota 1. Con la hoja guardada y el acta, Nahuel puede hacer lo mismo y comparar.

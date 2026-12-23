@@ -1,5 +1,5 @@
 ---
-original: c4e6b5299516
+original: ac4dcdf1f9d0
 ---
 # So that another person can repeat it
 
@@ -35,7 +35,7 @@ For it to be repeatable, four details are missing:
 | **What is done** | I give it to someone from the centre who has not read the call document. Without explaining anything, I ask what the last day and time is, what papers go in the folder and how much money is given |
 | **What counts as yes** | They answer all three with the sheet in their hand: 30 April at 13:00; note, budget and three photos; up to 800,000 pesos |
 
-Now anyone can do it. It does not prove that “it is easy to understand” in general either: it says that one person found three details. That is less than the line asked for, and it is true.
+Now another person knows what to do and when to say no. With a different reader it may give something else: in that case both results are noted. It does not prove that “it is easy to understand” in general either: it says that one person found three details. That is less than the line asked for, and it is true.
 
 If you have nobody, the line stays as “not checked”, with the reason. Both ways out are good.
 
@@ -57,11 +57,11 @@ Version 1 is not touched. What failed goes next to it:
 >
 > **What was not checked.** Whether it is useful for voting (line 1) and whether it is easy to understand (line 7).
 
-It is tempting to correct both things and keep only the good sheet. But that way you lose what fails in this brief, and whoever receives it believes it came out right first time. If you correct it, the corrected one is **version 2**: it is saved separately and goes through **all** the tests again, because it is a new text.
+It is tempting to correct both things and keep only the good sheet. But that way you lose what fails in this brief, and whoever receives it believes it came out right first time. If you correct it, the corrected one is **version 2**: it is saved separately and goes through **all** the tests again, because, as you saw in Reviewing and verifying, it is a new text.
 
 ## To take away
 
-- Each line of the brief asks for one thing only, and has a test or says “not checked” and why.
+- Each line of the brief asks for one thing, or for things that are looked at together, and has a test or says “not checked” and why.
 - Make up a badly done piece of work that would still pass. If it comes easily, the test looks at the form, does not come from the source or takes what is expected from the result.
 - A test can be repeated if it says what is looked at, against what, what is done and what counts as yes. It is repeated on the saved version.
 - The first version is saved as it came out, with what failed and what was not checked next to it.

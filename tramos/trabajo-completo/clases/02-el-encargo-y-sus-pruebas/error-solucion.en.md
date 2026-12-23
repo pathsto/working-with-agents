@@ -1,5 +1,5 @@
 ---
-original: 839681f74696
+original: 62d9a770386f
 ---
 # Marta’s notes: solution
 
@@ -9,7 +9,7 @@ The wrong ones are **2**, **5** and **7**.
 
 **2. “That confirms that everything comes from the minutes”.** It is true that all five lines have their point. The conclusion asks for more than was looked at.
 What refutes it: “Bring your ID (A4)”. A4 gives the days and the hours, and nothing about an ID.
-How I would write it: “All five lines have their point. I opened each one: the fifth does not come from A4 or from any other. Line 4 gives ‘no’”.
+How I would write it: “All five lines have their point. I opened each one: the fifth does not come from A4 or from any other. Lines 2 and 4 give ‘no’”.
 
 **5. “My test cannot be repeated”.** Nahuel repeated the brief, not the test.
 What refutes it: the test for line 3 says what to look at, against what and what is expected, as note 1 explains. With the saved sheet and the minutes, Nahuel can do the same and compare.

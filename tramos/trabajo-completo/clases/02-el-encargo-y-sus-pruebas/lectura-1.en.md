@@ -1,13 +1,13 @@
 ---
-original: c0dfbe19e737
+original: ffe44a44d02c
 ---
 # Each line of the brief, with its test
 
 In the previous class you chose a piece of work and left it on one page. In this one you brief it, you write down how you are going to check it, and a **first version** comes out, with what went wrong in plain sight.
 
-You already know the pieces: the one-page brief, reviewing against the source, permissions, and tests with what is expected written beforehand. Here they come together, and two new questions appear:
+You already know the pieces: the one-page brief, reviewing against the source, permissions, and tests with what is expected written beforehand. Here they come together, and there are two questions to answer in writing:
 
-- Does each part of the brief have a test?
+- Does each line of the brief have a test? In Asking for clear work you cross-checked each line with the conditions. Now you write the test, or that there is none.
 - Can another person repeat that test without asking you anything?
 
 The class takes about four and a half hours. There are three good places to stop: after the third check, at an hour and ten; after “Your brief, line by line”, at two and a quarter hours; and before “Marta’s notes”, at three and a half hours.
@@ -29,7 +29,7 @@ The repair centre fixes the appliances people bring in, one Saturday a month. Th
 
 ## First, number the brief
 
-The brief comes from your page: who it is for, the sources, what the agent does and what is left out. What is new is **numbering it, with a single request per line**. A line with two requests can come out half right and half wrong, and you would not know what to note.
+The brief comes from your page: who it is for, the sources, what the agent does and what is left out. What is new is **numbering it, with a single request per line**. A line with two requests can come out half right and half wrong, and you would not know what to note. If two requests are looked at together, such as the source and its page number, they can go on the same line: the test has to look at both.
 
 > 1. A sheet with what the call requires. The committee reads it in order to vote on 9 April.
 > 2. The only source is the attached call document. Each requirement carries the number of the page it comes from.
@@ -47,7 +47,7 @@ A test says three things: what I do, what I compare it with and what I expect to
 
 | Line | What I do and against what | What I expect |
 | --- | --- | --- |
-| 2 | For each requirement on the sheet, I open that page of the call document and copy the sentence | The sentence says the same, with nothing added or taken away |
+| 2 | I check that each requirement on the sheet carries its page. I open that page of the call document and copy the sentence | They all carry it, and the sentence says the same, with nothing added or taken away |
 | 3 | With the call document, I make my own list of requirements. Then I look for each one on the sheet | All nine are there: a year of activity (3); one folder on paper (4); note, budget and photos (5); the limit and the use of the money (7); the closing date (9); the budget’s 30 days (13) |
 | 4 | I look for sentences that recommend something | None |
 | 5 | I copy the text into a word processor and look at the counter | 120 or fewer |

@@ -32,7 +32,7 @@ Para que se pueda repetir faltan cuatro datos:
 | **Qué se hace** | Se la doy a alguien del centro que no leyó las bases. Sin explicarle nada, le pregunto hasta qué día y hora hay tiempo, qué papeles van en la carpeta y cuánto dinero dan |
 | **Qué cuenta como sí** | Contesta las tres con la hoja en la mano: el 30 de abril a las 13; nota, presupuesto y tres fotos; hasta 800.000 pesos |
 
-Ahora la puede hacer cualquiera. Tampoco demuestra que «se entiende» en general: dice que una persona encontró tres datos. Es menos de lo que pedía la línea, y es verdad.
+Ahora otra persona sabe qué hacer y cuándo decir que no. Con otro lector puede dar distinto: en ese caso se anotan los dos resultados. Tampoco demuestra que «se entiende» en general: dice que una persona encontró tres datos. Es menos de lo que pedía la línea, y es verdad.
 
 Si no tenés a nadie, la línea queda como «no se comprueba», con el motivo. Las dos salidas son buenas.
 
@@ -54,11 +54,11 @@ La versión 1 no se toca. Lo que falló va al lado:
 >
 > **Lo que no se comprobó.** Si sirve para votar (línea 1) y si se entiende (línea 7).
 
-Dan ganas de corregir las dos cosas y guardar solo la hoja buena. Pero así se pierde qué falla este encargo, y quien la recibe cree que salió bien de entrada. Si la corregís, la corregida es la **versión 2**: se guarda aparte y pasa por **todas** las pruebas otra vez, porque es un texto nuevo.
+Dan ganas de corregir las dos cosas y guardar solo la hoja buena. Pero así se pierde qué falla este encargo, y quien la recibe cree que salió bien de entrada. Si la corregís, la corregida es la **versión 2**: se guarda aparte y pasa por **todas** las pruebas otra vez, porque, como viste en Revisar y verificar, es un texto nuevo.
 
 ## Para llevarte
 
-- Cada línea del encargo pide una sola cosa, y tiene una prueba o dice «no se comprueba» y por qué.
+- Cada línea del encargo pide una sola cosa, o cosas que se miran juntas, y tiene una prueba o dice «no se comprueba» y por qué.
 - Inventá un trabajo mal hecho que igual pasaría. Si te sale fácil, la prueba mira la forma, no sale de la fuente o saca lo esperado del resultado.
 - Una prueba se puede repetir si dice qué se mira, contra qué, qué se hace y qué cuenta como sí. Se repite sobre la versión guardada.
 - La primera versión se guarda como salió, con lo que falló y lo que no se comprobó al lado.

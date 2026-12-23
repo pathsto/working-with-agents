@@ -75,7 +75,7 @@ La planilla, que armó una persona, dice: **A, 1.022.000 pesos. B, 900.000 pesos
 4. **Si una prueba da «no» y el trabajo te parece bien,** abrí la fuente. Si lo esperado estaba mal, corregilo con una nota. Si no, el «no» se queda.
 5. **Volvé a mirar los «sí».** Si leyendo encontraste un error que ninguna prueba marcó, no lo tapes: anotá el error y qué prueba lo habría encontrado.
 6. **Escribí la nota de la versión 1**, con tres títulos: *Lo que salió mal*, *Lo que no se comprobó* y *Cómo lo corregiría*. Compará con la línea que creías que iba a salir peor.
-7. **Que otra persona repita una prueba.** Dale el encargo, la fuente, la versión 1 y una sola fila de tu tabla, con la última columna tapada. No le expliques nada. Si llega a otro resultado, busquen juntos qué no decía la fila y corregila.
+7. **Que otra persona repita una prueba.** Elegí una que compare con la fuente, y no una que dependa de lo que entienda un lector. Dale el encargo, la fuente, la versión 1 y una sola fila de tu tabla, con la última columna tapada. No le expliques nada. Si llega a otro resultado, busquen juntos qué no decía la fila y corregila.
 
 Si no hay nadie, repetila vos otro día sin mirar lo que había dado, y anotá que es una prueba más débil: ya sabés lo que quisiste decir.
 

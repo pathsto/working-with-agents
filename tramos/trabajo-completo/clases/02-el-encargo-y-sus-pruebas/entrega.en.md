@@ -1,5 +1,5 @@
 ---
-original: 5c9427f01642
+original: 553904578290
 ---
 # Your brief and its tests
 
@@ -15,7 +15,7 @@ Copy what you wrote in the opening question without changing it. Then answer:
 
 Put together in a folder or on some sheets, with the date:
 
-1. The numbered brief, version 1, and what you did not give it.
+1. The numbered brief that version 1 came from, and what you did not give it. If you used the reference one, keep yours too and note which is which.
 2. The sources.
 3. The run record and version 1, untouched.
 4. The test table, with what was expected and what each one gave.

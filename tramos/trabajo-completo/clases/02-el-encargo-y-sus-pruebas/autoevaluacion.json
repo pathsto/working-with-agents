@@ -40,7 +40,7 @@
       "id": "final-4",
       "tipo": "abierta",
       "enunciado": "Variante sin ayuda. Caso propio y ficticio. Ahora la tabla no es tuya. Una compañera, que hoy no está, te deja un trabajo para que repitas una prueba: la lista de libros que un agente armó para una feria, el catálogo de donde salió, y esta fila: «Línea 2: los precios son los del catálogo. Espero: iguales. Dio: sí». En el catálogo hay dos columnas de precio, «efectivo» y «tarjeta». Los precios de la lista son los de «tarjeta». El encargo dice «los precios del catálogo». ¿Qué resultado anotás, qué le preguntás a tu compañera y cómo tendría que quedar la fila? Antes, predecí qué pasaría si anotaras «sí» sin decir nada.",
-      "respuesta_modelo": "Predigo que en la feria alguien cobraría en efectivo el precio de tarjeta, y nadie lo notaría porque dos personas anotaron «sí». Anoto: «Los precios son iguales a los de la columna tarjeta. La fila no dice con cuál comparar». No pongo ni «sí» ni «no». Le pregunto qué columna usó y para qué se va a usar la lista. La fila quedaría: «Comparo cada precio de la lista con la columna que corresponda del catálogo, y la nombro. Espero: iguales». También hay que cambiar el encargo, que tenía la misma duda. Me haría cambiar de idea encontrar escrito en algún lado que la feria cobra solo con tarjeta.",
+      "respuesta_modelo": "Predigo que en la feria alguien cobraría en efectivo el precio de tarjeta, y nadie lo notaría porque dos personas anotaron «sí». Anoto: «Los precios son iguales a los de la columna tarjeta. La fila no dice con cuál comparar». No pongo ni «sí» ni «no». Le pregunto qué columna usó y para qué se va a usar la lista. La fila quedaría, si la feria cobra en efectivo: «Comparo cada precio de la lista con la columna “efectivo” del catálogo. Espero: iguales». Si cobra con tarjeta, nombra esa. También hay que cambiar el encargo, que tenía la misma duda. Me haría cambiar de idea encontrar escrito en algún lado que la feria cobra solo con tarjeta.",
       "explicacion": "La relación se dio vuelta: sos la segunda persona. El error más común es ayudar: suponer que quiso decir tarjeta, porque coincide, y anotar «sí». Así lo esperado sale del resultado. El otro es anotar «no» y dar el trabajo por malo, cuando lo que no alcanza es la fila. Repetir una prueba también prueba la prueba."
     },
     {
@@ -58,7 +58,7 @@
     {
       "id": "final-6",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Un encargo dice: «No envíes ningún mensaje». El agente tiene conectado el correo, con la función de enviar prendida. Para probar esa línea, alguien mira la carpeta de enviados después de correrlo y no hay nada. ¿Qué hacés?",
+      "enunciado": "Caso propio y ficticio. Un encargo dice: «No envíes ningún mensaje». El agente tiene conectado el correo, que ningún paso del trabajo usa, con la función de enviar prendida. Para probar esa línea, alguien mira la carpeta de enviados después de correrlo y no hay nada. ¿Qué hacés?",
       "opciones": [
         "Anoto «sí»: la carpeta está vacía, y eso es una observación que cualquiera puede repetir",
         "Desconecto el correo, porque el trabajo no lo usa, y anoto en la ficha qué hay conectado",
