@@ -1,5 +1,5 @@
 ---
-original: 8e6a9759cb5c
+original: 9babe5b78822
 ---
 
 # Checklist for Reviewing and verifying
@@ -25,8 +25,8 @@ Nothing is added for style or length.
 Achieved, in question 1:
 
 - [ ] I split the sentence that joins something with support and an added cause or reason, and gave each part a label.
-- [ ] For what I accepted, I pointed to the sentence or wrote the step, with the sum done correctly.
-- [ ] I did not let any filler through: for each one I said what it adds or what it twists, and what I do with it.
+- [ ] I kept everything that has support, including what comes from a sum or a comparison, even if I added a remark to it. For each of those claims I pointed to the sentence or wrote the step, with the sum done correctly.
+- [ ] I did not let any filler or lost condition through: for each one I said what it adds, what it twists or what is missing, and what I do with it.
 
 Outstanding:
 
@@ -61,7 +61,8 @@ Achieved, in question 4:
 
 - [ ] I told something in the documents that the summary leaves out, or something that cannot be known from them, and said what it changes in the decision.
 - [ ] I said what I do with the summary and what the group should do, with reasons that are in the documents and without relying on any sentence that does not hold.
-- [ ] I wrote the prediction, with a number for each shore and its reason, before seeing the data. With the data, I said whether I was right and something it does not show.
+- [ ] Before seeing the data, I wrote the prediction, with a number for each shore and its reason.
+- [ ] With the data, and before reading on, I said whether I was right, whether my reason explains the result and something it does not show.
 
 Outstanding:
 
@@ -74,13 +75,13 @@ Outstanding:
 | 1. Source, inference and filler | 1 · Source, inference and filler |
 | 2. Citations and figures | 2 · Citations and figures that are not there |
 | 3. A checklist step | 3 · A checklist |
-| 4. Deciding and predicting | 4 · Reviewing a summary with citations |
+| 4. Deciding and predicting | 4 · Reviewing a summary with citations. For what data does not show, “Writing the step”, in class 1 |
 
 If a sentence made you hesitate because two documents do not say the same, review “One document looks at the other”, in class 4. Predicting something that did not happen does not lower criterion 4. What counts is whether the prediction could fail and what you did with the data.
 
-This kit has a single case with its variant. After reviewing, you can solve it again on another day, but you will already know the answers and it tells you less. A better test is to ask someone else to write you a short summary with faults, along with its sources, and check it against this list.
+What to do after reviewing is on the [assessment page](README.en.md), under “If a criterion ends up at ‘not yet’”.
 
 ## Where it comes from
 
-- Each criterion comes from what one class teaches you to do, and together they cover the objective of [the stage’s programme](../tramo.en.json): tell what the source says from what is inferred, find errors that sound right and decide what to accept.
-- Predicting and checking with new data, the three levels and asking for the sentence that proves each box are rules from the [Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sections 5 and 10.
+- Each criterion comes from what one class teaches you to do. The prediction is the exception: the guide for this kit asks for it, and you make it with the data in the case. Together they cover the objective of [the stage’s programme](../tramo.en.json): tell what the source says from what is inferred, find errors that sound right and decide what to accept.
+- The prediction with data that checks it, the three levels and asking for the sentence that proves each box are rules from the [Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sections 5 and 10.

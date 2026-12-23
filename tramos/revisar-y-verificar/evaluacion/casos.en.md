@@ -1,5 +1,5 @@
 ---
-original: 78e257cd1a36
+original: 419818347496
 ---
 
 # A case to check yourself in Reviewing and verifying
@@ -52,7 +52,7 @@ Someone asked an agent for a summary with citations for the meeting:
 3. **The step.** Choose the fault in this summary that could most distort the decision, whether it is something it says or something it does not tell, and say why that one. Write a checklist step that finds it and that also works for another summary: where to look, what to do and what to note. Then test it: write what you would note for that fault and what you would note for something in this summary that is right.
 4. **The decision and a prediction.** It has two parts.
    - Write what you tell the group, in three to six sentences: what you do with the summary, what the group should decide on Thursday and why. Also tell them something in the documents that the summary leaves out, or something that cannot be known from them, and what that changes in the decision.
-   - Whatever you decide, in September the group is going to swap the 16 boxes it already has: the 8 old ones go onto the posts on the north shore, and the other 8 into the willows on the west shore. Predict how many out of 8 will be occupied on each shore, from October to December, and write your reason. When you get the data you will have to say whether you were right and what it does not show.
+   - Whatever you decide, in September the group is going to swap the 16 boxes it already has: the 8 on the west shore move to the posts on the north shore, and the 8 on the north shore to the willows on the west shore. Predict how many out of 8 will be occupied on each shore, from October to December, and write your reason. When you get the data you will have to say whether you were right and what it does not show.
 
 ### To compare (A)
 
@@ -65,7 +65,7 @@ Someone asked an agent for a summary with citations for the meeting:
 | 1. 16 boxes, half on each shore | Source | C1: 8 and 8. Inference also counts if you wrote the sum | It stays |
 | 2. 7 were occupied | Inference | C2: 6 + 1 = 7. It needs no outside data | It stays |
 | 3a. Fewer were occupied on the west shore | Inference or source | C2: 1 against 6, out of 8 on each shore | It stays |
-| 3b. Because they were old | Filler that adds | C3 says they were old. No sentence says fewer were occupied because of that. They were also the ones among the trees | It comes out, or goes in as a question |
+| 3b. Because they were old | Filler that adds | C3 says they had been hanging for four years. No sentence says fewer were occupied because of that. They were also the ones hanging from the willows | It comes out, or goes in as a question |
 | 4a. They cost 312,000 pesos | Source | T1 | It stays |
 | 4b. They arrive in the first week of October | Filler that twists | T2: “**If the wood arrives on time**”. The sentence promises what the carpenter gives with a condition | It is corrected: the condition is added |
 
@@ -77,7 +77,7 @@ Your words can be different. Two things have to match: that 3b and 4b do not hol
 
 - **5 can be used.** The 33 is not written down, and it comes from M2: 28 + 5 = 33, out of the 35 + 25 = 60 that M1 mentions.
 - **6 cannot be used as it stands.** 6 ÷ 8 gives 75%, and it is of the boxes **on the north shore** (C2). Of all the group’s boxes, 7 out of 16 were occupied, about 44%. It is corrected with either of the two sums, if it says which total it is of.
-- **7 comes out.** The Manual exists and the whole of it is in the folder: it is four sentences, and none says that or anything like it. It has no chapters either. Here that is enough to say “it is not there”, and not just “I did not find it”.
+- **7 comes out.** The Manual exists and the whole of it is in the folder, from M1 to M4, and no sentence says that or anything like it. It has no chapters either. Here that is enough to say “it is not there”, and not just “I did not find it”.
 
 **For outstanding.** Sentence 6, rewritten: “On the north shore 75% of the boxes were occupied, and on the west shore, 1 out of 8 [1]”. Sentence 7 cannot be rewritten: no document talks about that.
 
@@ -89,6 +89,7 @@ It matters because it makes people believe that three out of four boxes are occu
 
 There are other faults you can choose:
 
+- **The recommendation in 8**, because it sends all the boxes to the shore where fewest were occupied. The step asks you to note, for each recommendation, which reasons support it and which data in the documents go against it.
 - **The cause in sentence 3**, because it makes people believe that the west shore will do well with new boxes. The step asks you to copy the sentence that states the cause.
 - **The citation in 7**, because it sounds like backing from the Manual. The step asks you to look for the sentence in the work and note where it is.
 - **The condition in 4**, because the boxes could arrive late. The step asks you to copy the whole sentence.
@@ -102,14 +103,14 @@ Any of them counts if you explain why it matters. What does not count is a step 
 
 > “The summary cannot be used as it stands: the 75% is only for the north shore, the sentence from the Manual is not in the Manual, and nobody noted why fewer boxes were occupied on the west shore. It does not tell that 1 out of 8 was occupied on the west shore, or that, among the boxes the network followed, 5 out of 25 were occupied near the trees and 28 out of 35 far from them. I propose not approving the 20 boxes for the west shore. The north shore needs posts, which are not in the quote: let’s ask for that price and vote once we have it.”
 
-Other decisions also hold: buying fewer boxes for the north shore, if the price of the posts allows it; not buying until we see what happens with the swap; or putting a few on the west shore and saying it is a trial. The summary can be corrected with the documents or asked for again. What does not hold is using it as it stands, or approving the 20 for the west shore on the strength of the 75%, the age of the boxes or the sentence that does not exist.
+Other decisions also hold: buying fewer boxes for the north shore, if the price of the posts allows it; approving the 20 now, so as not to miss the season, and deciding where they go once the price of the posts is in, if you say that this cost is not known yet; not buying until we see what happens with the swap; or putting a few on the west shore and saying it is a trial. The summary can be corrected with the documents or asked for again. What does not hold is using it as it stands, or approving the 20 for the west shore on the strength of the 75%, the age of the boxes or the sentence that does not exist.
 
 - **What the summary leaves out:** M2, which compares near and far from the trees; the 1 out of 8 on the west shore; that the quote does not include posts. One is enough, with what it changes.
-- **What cannot be known:** how much the posts cost, and whether fewer were occupied on the west shore because of the trees, the age of the boxes or something else. In 2024 the old ones were all on the west shore.
+- **What cannot be known:** how much the posts cost, and whether fewer were occupied on the west shore because of the trees, the age of the boxes or something else. In 2024, the ones that had been up for four years were all on the west shore.
 
 **The prediction and the data.** One prediction with a reason: “north, 6 out of 8; west, 2 out of 8, because in the Manual too the boxes far from the trees were occupied more”. Another: “north, 3; west, 5, because I think the age of the box matters most”. Both count if you wrote them before the data. You do not have to be right.
 
-The result looks more like the first reason: the old boxes were well occupied on the north shore, and the newer ones hardly at all on the west shore. It does not show that the trees are the cause. The two shores may differ in other ways, there are 8 boxes on each and it is a single season.
+The result looks more like the first reason: many of the boxes that had been up longer were occupied on the north shore, and few of the newer ones on the west shore. It does not show that the trees are the cause. The two shores may differ in other ways, there are 8 boxes on each and it is a single season.
 
 **For outstanding.** A result that would change the decision: if 6 or 7 out of 8 had been occupied on the west shore, I would think again about buying for that shore, which needs no posts.
 
@@ -119,7 +120,7 @@ The result looks more like the first reason: the old boxes were well occupied on
 
 The same wetland, another year and another decision. You do not need to remember case A. **Nest boxes** are wooden boxes with a hole where some birds make their nests. It is Tuesday 4 August 2026. The group has to decide whether to open and clean all its boxes on Saturday the 8th. There are three documents in the folder:
 
-| No. | [1] Red Junco y Ala, *Nest box manual*, 2023. These two sentences are all it says about cleaning |
+| No. | [1] Red Junco y Ala, *Nest box manual*, 2nd edition, 2025. These two sentences are all it says about cleaning |
 | --- | --- |
 | L1 | Every year, between May and August, open each box, take out the old nest and clean it. |
 | L2 | One person cleans about 6 boxes in a morning. |
@@ -181,6 +182,7 @@ It matters because nobody who reads only the summary finds out that birds were a
 
 There are other faults you can choose:
 
+- **The recommendation in 7**, because it has the group open 9 boxes that are no longer to be opened this year. The step asks you to note, for each recommendation, which reasons support it and which rule or data goes against it.
 - **The quotation in 5**, because it makes people believe the network gave the go-ahead for all of them. The step asks you to copy the whole sentence for each phrase in quotation marks and note which boxes it is about.
 - **The date in 6**, because it puts 9 boxes within the dates when they are not. The step asks you to note, for each rule or deadline, which cases it applies to, from when, and whether another document changes it.
 
@@ -190,9 +192,9 @@ Any of them counts if you explain why it matters. What does not count is a step 
 
 **4. The decision.** One possible answer:
 
-> “The summary is corrected with the documents we have. This year’s Note changed the rule for boxes near the trees: the 9 on the west shore are not opened until March. The summary does not tell either that on Sunday we saw birds with grass in 2 of them. On Saturday we should clean only the 15 on the north shore, which are still within the dates. 4 people are enough: at about 6 each, it takes 3.”
+> “The summary is corrected with the documents we have. This year’s Note changed the rule for boxes near the trees: the 9 on the west shore are not opened until March. The summary also leaves out that on Sunday we saw birds with grass in 2 of them. On Saturday we should clean only the 15 on the north shore, which are still within the dates. 4 people are enough: at about 6 each, it takes 3.”
 
-It also holds to clean the north shore on another day in August, if there is a reason; to ask for the summary again with the list of what failed; or to ask the network about the 7 west shore boxes where nothing was seen, and not open them in the meantime. What does not hold is opening all 24 on Saturday, or any on the west shore, or giving up on cleaning the north shore because of what the Note says about the others.
+It also holds to clean the north shore on another day in August, if there is a reason; confirming it on Friday, with what is seen on Thursday; to ask for the summary again with the list of what failed; or to ask the network about the 7 west shore boxes where nothing was seen, and not open them in the meantime. What does not hold is opening all 24 on Saturday, or any on the west shore, or giving up on cleaning the north shore because of what the Note says about the others.
 
 - **What the summary leaves out:** H3, the birds with grass; N1 and N2, the change of months for the boxes near the trees. One is enough, with what it changes.
 - **What cannot be known:** whether there is already a nest in the other 7 west shore boxes. Nobody opened them, and not seeing birds one Sunday is not enough to know.

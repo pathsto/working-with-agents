@@ -20,17 +20,26 @@ Los cuatro criterios son esenciales, uno por clase:
 2. Leé solo el dato nuevo, al principio de «Para comparar», y escribí lo que pide.
 3. Leé el resto y marcá la lista.
 4. Al menos un día después, hacé lo mismo con el caso A2 y una lista nueva.
-5. Si un criterio queda en «todavía no», la lista dice qué clase repasar.
 
 Reservá hasta una hora por caso, con el cotejo. Es una estimación sin medir.
 
+### Si un criterio queda en «todavía no»
+
+La lista dice qué clase repasar. Otro día, volvé a resolver ese caso sin mirar tus respuestas. Como ya leíste la comparación, que te salga bien dice poco. Por eso, antes de darte por aprobado, resolvé también uno que no hayas visto. Pedile a otra persona que cambie, sin contártelo, los datos que deciden la respuesta y el dato nuevo, y que te dé ese dato recién cuando hayas escrito tu predicción. Si no tenés a quién pedírselo, usá una tarea tuya: escribí tu predicción, hacé una prueba chica y tomá lo que observaste como dato nuevo.
+
+En este tramo, los datos que deciden son de qué total es una cifra, con qué condición o para qué fechas y casos vale una oración, y qué calla el resumen. Si usás una tarea tuya, elegí un resumen corto con sus fuentes a mano, que explique por qué pasó algo, traiga citas y cifras y recomiende hacer algo. La prueba chica puede ser otro texto del mismo origen: antes de revisarlo, predecí cuántas de sus citas se sostienen. Leé las cantidades y las orillas de la lista como las de tu texto. Si no encontrás ninguna falla, elegí otro: ese no muestra si las ves.
+
 ## Cuándo está aprobado para vos
 
-Cuando los cuatro criterios quedan en «logrado» o «destacado» en el caso A **y**, otro día, en la variante A2. No se promedia: un criterio en «todavía no» no se compensa con otro. Te dice si estás para seguir. No es un título.
+Cuando los cuatro criterios quedan en «logrado» o «destacado» en el caso A **y**, otro día, en la variante A2. No se promedia: un criterio en «todavía no» no se compensa con otro.
+
+Si tuviste que reintentar un caso, hace falta además uno que no hayas visto, también con todos los criterios en «logrado» o «destacado» (ver «Si un criterio queda en "todavía no"»). El sitio no puede comprobar ese paso: puede mostrarte el tramo como aprobado antes de que lo hagas.
+
+Te dice si estás para seguir. No es un título.
 
 ## Aprobar el tramo en el camino es otra cosa
 
-Para eso falta además el [proyecto del tramo](../tramo.json), revisado por dos pares y por quien mantiene el camino, según [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1. Todavía no está publicado cómo pedir esa revisión, así que hoy nadie puede aprobar todavía el tramo. Este camino no prevé desafíos ni oral.
+Para eso falta además el [proyecto del tramo](../tramo.json), revisado por dos pares y por quien mantiene el camino, según [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1. Todavía no está publicado cómo pedir esa revisión, así que hoy nadie puede aprobar el tramo en el camino. Este camino no prevé desafíos ni oral.
 
 ## Qué no mide
 

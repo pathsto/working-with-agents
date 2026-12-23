@@ -21,8 +21,8 @@ No se suma por estilo ni por largo.
 Logrado, en la pregunta 1:
 
 - [ ] Partí la frase que junta algo con apoyo y una causa o un motivo agregado, y puse una etiqueta a cada parte.
-- [ ] Para lo que di por bueno, señalé la oración o escribí el paso, con la cuenta bien hecha.
-- [ ] No dejé pasar ningún relleno: de cada uno dije qué agrega o qué tuerce, y qué hago con él.
+- [ ] Dejé en pie todo lo que tiene apoyo, también lo que sale de una cuenta o de una comparación, aunque le haya agregado una aclaración. De cada una de esas afirmaciones señalé la oración o escribí el paso, con la cuenta bien hecha.
+- [ ] No dejé pasar ningún relleno ni ninguna condición perdida: de cada uno dije qué agrega, qué tuerce o qué le falta, y qué hago con él.
 
 Destacado:
 
@@ -57,7 +57,8 @@ Logrado, en la pregunta 4:
 
 - [ ] Conté algo de los documentos que el resumen calla, o algo que con ellos no se puede saber, y dije qué cambia en la decisión.
 - [ ] Dije qué hago con el resumen y qué conviene que haga el grupo, con razones que están en los documentos y sin apoyarme en ninguna frase que no se sostiene.
-- [ ] Escribí la predicción, con una cantidad para cada orilla y su razón, antes de ver el dato. Con el dato, dije si acerté y algo que no demuestra.
+- [ ] Antes de ver el dato, escribí la predicción, con una cantidad para cada orilla y su razón.
+- [ ] Con el dato, y antes de seguir leyendo, dije si acerté, si mi razón explica el resultado y algo que no demuestra.
 
 Destacado:
 
@@ -70,13 +71,13 @@ Destacado:
 | 1. Fuente, inferencia y relleno | 1 · Fuente, inferencia y relleno |
 | 2. Citas y cifras | 2 · Citas y cifras que no están |
 | 3. Un paso de lista | 3 · Una lista de chequeo |
-| 4. Decidir y predecir | 4 · Revisar un resumen con citas |
+| 4. Decidir y predecir | 4 · Revisar un resumen con citas. Para qué no demuestra un dato, «Escribir el paso», en la clase 1 |
 
 Si una frase te hizo dudar porque dos documentos no dicen lo mismo, repasá «Un documento mira al otro», en la clase 4. Predecir algo que no pasó no baja el criterio 4. Lo que se mira es si la predicción podía fallar y qué hiciste con el dato.
 
-Este kit tiene un solo caso con su variante. Después de repasar, podés resolverlo de nuevo otro día, pero ya vas a conocer las respuestas y te dice menos. Una prueba mejor es pedirle a otra persona que te escriba un resumen corto con fallas y sus fuentes, y cotejarlo con esta lista.
+Qué hacer después de repasar está en la [página de la evaluación](README.md), en «Si un criterio queda en "todavía no"».
 
 ## De dónde sale
 
-- Cada criterio sale de lo que enseña a hacer una clase, y juntos cubren el objetivo de [el programa del tramo](../tramo.json): distinguir lo que dice la fuente de lo que se infiere, encontrar errores que suenan bien y decidir qué se acepta.
-- Predecir y comprobar con un dato nuevo, los tres niveles y pedir la frase que prueba cada casilla son reglas de la [guía de desafíos de Paths To](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), secciones 5 y 10.
+- Cada criterio sale de lo que enseña a hacer una clase. La predicción es la excepción: la pide la guía de este kit, y se hace con los datos del caso. Juntos cubren el objetivo de [el programa del tramo](../tramo.json): distinguir lo que dice la fuente de lo que se infiere, encontrar errores que suenan bien y decidir qué se acepta.
+- La predicción con un dato que la comprueba, los tres niveles y pedir la frase que prueba cada casilla son reglas de la [guía de desafíos de Paths To](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), secciones 5 y 10.

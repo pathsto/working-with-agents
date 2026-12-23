@@ -48,7 +48,7 @@ Alguien le pidió a un agente un resumen con citas para la reunión:
 3. **El paso.** Elegí la falla de este resumen que más puede torcer la decisión, sea algo que dice o algo que no cuenta, y decí por qué esa. Escribí un paso de lista de chequeo que la encuentre y que sirva también para otro resumen: dónde mirar, qué hacer y qué anotar. Después probalo: escribí qué anotarías en esa falla y qué anotarías en algo de este resumen que está bien.
 4. **La decisión y una predicción.** Tiene dos partes.
    - Escribí lo que le decís al grupo, en tres a seis oraciones: qué hacés con el resumen, qué conviene decidir el jueves y por qué. Contá también algo de los documentos que el resumen calla, o algo que con ellos no se puede saber, y qué cambia eso en la decisión.
-   - Decidas lo que decidas, en septiembre el grupo va a cambiar de lugar las 16 cajas que ya tiene: las 8 viejas van a los postes de la orilla norte, y las otras 8, a los sauces de la oeste. Predecí cuántas de 8 se van a ocupar en cada orilla, de octubre a diciembre, y escribí tu razón. Con el dato vas a tener que decir si acertaste y qué no demuestra.
+   - Decidas lo que decidas, en septiembre el grupo va a cambiar de lugar las 16 cajas que ya tiene: las 8 de la oeste pasan a los postes de la orilla norte, y las 8 de la norte, a los sauces de la oeste. Predecí cuántas de 8 se van a ocupar en cada orilla, de octubre a diciembre, y escribí tu razón. Con el dato vas a tener que decir si acertaste y qué no demuestra.
 
 ### Para comparar (A)
 
@@ -61,7 +61,7 @@ Alguien le pidió a un agente un resumen con citas para la reunión:
 | 1. 16 cajas, la mitad en cada orilla | Fuente | C1: 8 y 8. También vale como inferencia si escribiste la cuenta | Queda |
 | 2. Se ocuparon 7 | Inferencia | C2: 6 + 1 = 7. No necesita ningún dato de afuera | Queda |
 | 3a. En la oeste se ocuparon menos | Inferencia o fuente | C2: 1 contra 6, de 8 en cada orilla | Queda |
-| 3b. Porque eran viejas | Relleno que agrega | C3 dice que eran viejas. Ninguna oración dice que se ocuparon menos por eso. También eran las que estaban entre los árboles | Se saca, o va como pregunta |
+| 3b. Porque eran viejas | Relleno que agrega | C3 dice que llevaban cuatro años colgadas. Ninguna oración dice que se ocuparon menos por eso. También eran las que colgaban de los sauces | Se saca, o va como pregunta |
 | 4a. Cuestan 312.000 pesos | Fuente | T1 | Queda |
 | 4b. Llegan en la primera semana de octubre | Relleno que tuerce | T2: «**Si la madera llega a tiempo**». La frase promete lo que la carpintera pone con una condición | Se corrige: se agrega la condición |
 
@@ -73,7 +73,7 @@ Las palabras pueden ser otras. Tienen que coincidir dos cosas: que 3b y 4b no se
 
 - **La 5 se usa.** El 33 no está escrito, y sale de M2: 28 + 5 = 33, de las 35 + 25 = 60 que nombra M1.
 - **La 6 no se usa como está.** 6 ÷ 8 da 75 %, y es de las cajas **de la orilla norte** (C2). De todas las del grupo se ocuparon 7 de 16, cerca del 44 %. Se corrige con cualquiera de las dos cuentas, si dice de qué total es.
-- **La 7 se saca.** El Manual existe y está entero en la carpeta: son cuatro oraciones, y ninguna dice eso ni algo parecido. Tampoco tiene capítulos. Acá alcanza para decir «no está», y no solo «no la encontré».
+- **La 7 se saca.** El Manual existe y está entero en la carpeta, de M1 a M4, y ninguna oración dice eso ni algo parecido. Tampoco tiene capítulos. Acá alcanza para decir «no está», y no solo «no la encontré».
 
 **Para destacado.** La 6, escrita de nuevo: «En la orilla norte se ocupó el 75 % de las cajas, y en la oeste, 1 de 8 [1]». La 7 no se puede reescribir: ningún documento habla de eso.
 
@@ -85,6 +85,7 @@ Pesa porque hace creer que en la oeste también se ocupan tres de cada cuatro ca
 
 Hay otras fallas que se pueden elegir:
 
+- **La recomendación de la 8**, porque manda todas las cajas a la orilla donde menos se ocuparon. El paso pide anotar, por cada recomendación, qué razones la sostienen y qué datos de los documentos van en contra.
 - **La causa de la frase 3**, porque hace creer que con cajas nuevas la oeste va a andar bien. El paso pide copiar la oración que dice la causa.
 - **La cita de la 7**, porque suena a respaldo del Manual. El paso pide buscar la oración en la obra y anotar dónde está.
 - **La condición de la 4**, porque las cajas podrían llegar tarde. El paso pide copiar la oración entera.
@@ -98,14 +99,14 @@ Cualquiera vale si está explicado por qué pesa. No vale un paso que solo diga 
 
 > «El resumen no se puede usar como está: el 75 % es solo de la orilla norte, la frase del Manual no está en el Manual y nadie anotó por qué en la oeste se ocuparon menos cajas. No cuenta que en la oeste se ocupó 1 de 8 ni que, en las cajas que siguió la Red, cerca de los árboles se ocuparon 5 de 25 y lejos, 28 de 35. Propongo no aprobar las 20 cajas para la oeste. Para la norte hacen falta postes, que no están en el presupuesto: pidamos ese precio y votemos con el dato.»
 
-También se sostienen otras decisiones: comprar menos cajas para la norte, si el precio de los postes alcanza; no comprar hasta ver qué pasa con el cambio de lugar; o poner unas pocas en la oeste y decir que es una prueba. El resumen se puede corregir con los documentos o pedir de nuevo. Lo que no se sostiene es usarlo como está, o aprobar las 20 para la oeste apoyándose en el 75 %, en la edad de las cajas o en la frase que no existe.
+También se sostienen otras decisiones: comprar menos cajas para la norte, si el precio de los postes alcanza; aprobar ya las 20, para no perder la temporada, y decidir el lugar cuando esté el precio de los postes, si decís que ese gasto todavía no se conoce; no comprar hasta ver qué pasa con el cambio de lugar; o poner unas pocas en la oeste y decir que es una prueba. El resumen se puede corregir con los documentos o pedir de nuevo. Lo que no se sostiene es usarlo como está, o aprobar las 20 para la oeste apoyándose en el 75 %, en la edad de las cajas o en la frase que no existe.
 
 - **Lo que el resumen calla:** M2, que compara cerca y lejos de los árboles; el 1 de 8 de la oeste; que el presupuesto no incluye postes. Alcanza con uno, con lo que cambia.
-- **Lo que no se puede saber:** cuánto cuestan los postes, y si en la oeste se ocuparon menos por los árboles, por la edad de las cajas o por otra cosa. En 2024 las viejas estaban todas en la oeste.
+- **Lo que no se puede saber:** cuánto cuestan los postes, y si en la oeste se ocuparon menos por los árboles, por la edad de las cajas o por otra cosa. En 2024, las que llevaban cuatro años estaban todas en la oeste.
 
 **La predicción y el dato.** Una predicción con razón: «norte, 6 de 8; oeste, 2 de 8, porque en el Manual también se ocuparon más las que estaban lejos de los árboles». Otra: «norte, 3; oeste, 5, porque creo que pesa la edad de la caja». Las dos cuentan si las escribiste antes del dato. No hace falta acertar.
 
-El resultado se parece más a la primera razón: las cajas viejas se ocuparon bien en la norte, y las más nuevas, poco en la oeste. No demuestra que la causa sean los árboles. Las dos orillas pueden ser distintas en otras cosas, son 8 cajas en cada una y es una sola temporada.
+El resultado se parece más a la primera razón: las cajas que llevaban más años se ocuparon bien en la norte, y las más nuevas, poco en la oeste. No demuestra que la causa sean los árboles. Las dos orillas pueden ser distintas en otras cosas, son 8 cajas en cada una y es una sola temporada.
 
 **Para destacado.** Un resultado que haría cambiar la decisión: si en la oeste se hubieran ocupado 6 o 7 de 8, volvería a pensar en comprar para esa orilla, que no necesita postes.
 
@@ -115,7 +116,7 @@ El resultado se parece más a la primera razón: las cajas viejas se ocuparon bi
 
 El mismo humedal, otro año y otra decisión. No hace falta recordar el caso A. **Cajas nido** son unas cajas de madera con un agujero donde algunas aves hacen su nido. Es martes 4 de agosto de 2026. El grupo tiene que decidir si el sábado 8 abre y limpia todas sus cajas. En la carpeta hay tres documentos:
 
-| N.º | [1] Red Junco y Ala, *Manual de cajas nido*, 2023. Estas dos oraciones son todo lo que dice sobre la limpieza |
+| N.º | [1] Red Junco y Ala, *Manual de cajas nido*, 2.ª edición, 2025. Estas dos oraciones son todo lo que dice sobre la limpieza |
 | --- | --- |
 | L1 | Todos los años, entre mayo y agosto, abrí cada caja, sacá el nido viejo y limpiala. |
 | L2 | Una persona limpia unas 6 cajas por mañana. |
@@ -177,6 +178,7 @@ Pesa porque nadie que lea solo el resumen se entera de que en 2 cajas ya entraba
 
 Hay otras fallas que se pueden elegir:
 
+- **La recomendación de la 7**, porque hace abrir 9 cajas que este año ya no se abren. El paso pide anotar, por cada recomendación, qué razones la sostienen y qué regla o dato va en contra.
 - **Las comillas de la 5**, porque hacen creer que la Red dio el visto bueno para todas. El paso pide copiar la oración entera de cada frase entre comillas y anotar de qué cajas habla.
 - **La fecha de la 6**, porque pone en fecha 9 cajas que no lo están. El paso pide anotar, por cada regla o plazo, para qué casos vale, desde cuándo y si otro documento la cambia.
 
@@ -188,7 +190,7 @@ Cualquiera vale si está explicado por qué pesa. No vale un paso que solo diga 
 
 > «El resumen se corrige con los documentos que tenemos. La Nota de este año cambió la regla para las cajas que están cerca de los árboles: las 9 de la oeste no se abren hasta marzo. El resumen tampoco cuenta que el domingo vimos pájaros con pasto en 2 de ellas. El sábado conviene limpiar solo las 15 de la norte, que siguen en fecha. Con 4 personas alcanza: a unas 6 por persona, hacen falta 3.»
 
-También se sostiene limpiar la norte otro día de agosto, si hay una razón; pedir el resumen de nuevo con la lista de lo que falló; o preguntarle a la Red por las 7 cajas de la oeste en las que no se vio nada y no abrirlas mientras tanto. Lo que no se sostiene es abrir el sábado las 24 o alguna de la oeste, ni descartar la limpieza de la norte por lo que la Nota dice de las otras.
+También se sostiene limpiar la norte otro día de agosto, si hay una razón; confirmarla el viernes, con lo que se vea el jueves; pedir el resumen de nuevo con la lista de lo que falló; o preguntarle a la Red por las 7 cajas de la oeste en las que no se vio nada y no abrirlas mientras tanto. Lo que no se sostiene es abrir el sábado las 24 o alguna de la oeste, ni descartar la limpieza de la norte por lo que la Nota dice de las otras.
 
 - **Lo que el resumen calla:** H3, los pájaros con pasto; N1 y N2, el cambio de meses para las cajas cercanas a los árboles. Alcanza con uno, con lo que cambia.
 - **Lo que no se puede saber:** si en las otras 7 cajas de la oeste ya hay algún nido. Nadie las abrió, y no ver pájaros un domingo no alcanza para saberlo.
