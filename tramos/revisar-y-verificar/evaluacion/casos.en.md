@@ -1,5 +1,5 @@
 ---
-original: 419818347496
+original: c97eab9f7195
 ---
 
 # A case to check yourself in Reviewing and verifying
@@ -95,6 +95,8 @@ There are other faults you can choose:
 - **The condition in 4**, because the boxes could arrive late. The step asks you to copy the whole sentence.
 - **What the summary leaves out**, such as M2 or T3. The step goes the other way: it goes through the documents and looks in the summary for the sentence that tells each piece of data that could change the decision.
 
+If your step looks at something that appears only once, try it on another sentence and note why it marks nothing. With the cause, on 1: “It does not say why it happened. Nothing to mark: it stays”. With the recommendation, on its own reason: “No posts are needed on the west shore: T3 supports it. It stays”.
+
 Any of them counts if you explain why it matters. What does not count is a step that only says “check the figures well”, one that only works for the 75%, or one that makes you take out a sentence that is right.
 
 **For outstanding.** The figures step does not see the cause in sentence 3, which carries no number, or what the summary does not tell.
@@ -185,6 +187,8 @@ There are other faults you can choose:
 - **The recommendation in 7**, because it has the group open 9 boxes that are no longer to be opened this year. The step asks you to note, for each recommendation, which reasons support it and which rule or data goes against it.
 - **The quotation in 5**, because it makes people believe the network gave the go-ahead for all of them. The step asks you to copy the whole sentence for each phrase in quotation marks and note which boxes it is about.
 - **The date in 6**, because it puts 9 boxes within the dates when they are not. The step asks you to note, for each rule or deadline, which cases it applies to, from when, and whether another document changes it.
+
+If your step looks at something that appears only once, try it on a part that is right. With the recommendation: “The 15 on the north shore: no rule or data goes against them. It stays”.
 
 Any of them counts if you explain why it matters. What does not count is a step that only says “read carefully”, one that only works for this summary, or one that makes you take out a sentence that is right.
 

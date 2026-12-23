@@ -91,6 +91,8 @@ Hay otras fallas que se pueden elegir:
 - **La condición de la 4**, porque las cajas podrían llegar tarde. El paso pide copiar la oración entera.
 - **Lo que el resumen calla**, como M2 o T3. El paso va al revés: recorre los documentos y busca en el resumen la frase que cuenta cada dato que puede cambiar la decisión.
 
+Si tu paso mira algo que aparece una sola vez, probalo en otra frase y anotá por qué no marca nada. Con la causa, en la 1: «No dice por qué pasó. Nada que marcar: queda». Con la recomendación, en su propia razón: «No hacen falta postes en la oeste: T3 lo apoya. Queda».
+
 Cualquiera vale si está explicado por qué pesa. No vale un paso que solo diga «revisar bien las cifras», uno que solo sirva para el 75 % ni uno que haga sacar una frase que está bien.
 
 **Para destacado.** El paso de las cifras no ve la causa de la frase 3, que no trae ningún número, ni lo que el resumen no cuenta.
@@ -181,6 +183,8 @@ Hay otras fallas que se pueden elegir:
 - **La recomendación de la 7**, porque hace abrir 9 cajas que este año ya no se abren. El paso pide anotar, por cada recomendación, qué razones la sostienen y qué regla o dato va en contra.
 - **Las comillas de la 5**, porque hacen creer que la Red dio el visto bueno para todas. El paso pide copiar la oración entera de cada frase entre comillas y anotar de qué cajas habla.
 - **La fecha de la 6**, porque pone en fecha 9 cajas que no lo están. El paso pide anotar, por cada regla o plazo, para qué casos vale, desde cuándo y si otro documento la cambia.
+
+Si tu paso mira algo que aparece una sola vez, probalo en una parte que está bien. Con la recomendación: «Las 15 de la norte: ninguna regla ni dato va en contra. Queda».
 
 Cualquiera vale si está explicado por qué pesa. No vale un paso que solo diga «leer con atención», uno que solo sirva para este resumen ni uno que haga sacar una frase que está bien.
 

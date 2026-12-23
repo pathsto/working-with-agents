@@ -1,5 +1,5 @@
 ---
-original: e9952feaa566
+original: 3c5aae484341
 ---
 # Assessment for “Choosing what to delegate”
 
@@ -28,15 +28,15 @@ Allow up to an hour per case, comparing included. It is an estimate we have not 
 
 ### If a criterion ends up at “not yet”
 
-The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data.
+The checklist says which class to review. On another day, solve that case again without looking at your answers. Since you have already read the comparison, getting it right says little. So before you count it as passed, also solve one you have not seen. Ask someone else to change, without telling you, the facts that decide the answer and the new data, and to give you that data only once you have written your prediction. If you have nobody to ask, use a task of your own: write your prediction, run a small test and take what you observed as the new data. That case has no “To compare” section: check each box against the facts of the case and, if you can, ask someone else to mark it with you.
 
-In this stage, the facts that decide are what the result is used for and how long it takes to check. If you use a task of your own, pick one with parts like those in the cases: a decision that is not the agent’s, data about other people, an open-ended search, an action that cannot be undone and two parts to work out the sum for. Read the letters in the checklist as those parts.
+In this stage, the facts that decide are what the result is used for and how long it takes to check. If you use a task of your own, pick one with parts like those in the cases: a decision that is not the agent’s (b), data about other people (d), an open-ended search (e), an action that cannot be undone (f) and two parts to work out the sum for (a and c). Read the letters in the checklist as those parts.
 
 ## When it is passed for you
 
 When all four criteria are at “achieved” or “outstanding” in case A and, on another day, in A2 as well. There is no average: a criterion at “not yet” is not made up for by another.
 
-If you had to retry a case, you also need one you have not seen, again with all the criteria at “achieved” or “outstanding” (see “If a criterion ends up at ‘not yet’”). The site cannot check that step: it may show you the stage as passed before you do it.
+If you had to retry a case, you also need a third one, which is neither A nor A2: the one someone else changed or a task of your own. One is enough, even if you retried both, and it also has to end up with all the criteria at “achieved” or “outstanding” (see “If a criterion ends up at ‘not yet’”). The site cannot check that step: it may show you the stage as passed before you do it.
 
 One case and its variant being enough is a design decision, not the result of a study.
 
