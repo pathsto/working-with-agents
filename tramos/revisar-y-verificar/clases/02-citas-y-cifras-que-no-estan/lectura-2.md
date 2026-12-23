@@ -6,7 +6,7 @@ La cita [2] existe: la Guía está en la carpeta. Eso contesta la primera pregun
 
 No es un problema solo de los agentes. Una revisión de 28 estudios sobre revistas médicas, escritas por personas, estimó que una de cada cuatro citas tenía algún error respecto de lo que decía la obra citada, y que en cerca de una de cada ocho el error era grave. Los estudios que juntó daban resultados muy distintos entre sí.
 
-Con los buscadores que contestan con IA y ponen links pasa algo parecido. Un estudio de 2023 revisó cuatro: solo tres de cada cuatro citas, más o menos, apoyaban la frase que tenían al lado. Son sistemas de ese año. Lo que sirve hoy es la pregunta que hicieron: ¿esta página sostiene **esta** frase?
+Con los buscadores que contestan con IA y ponen enlaces pasa algo parecido. Un estudio de 2023 revisó cuatro: solo tres de cada cuatro citas, más o menos, apoyaban la frase que tenían al lado. Son sistemas de ese año. Lo que sirve hoy es la pregunta que hicieron: ¿esta página sostiene **esta** frase?
 
 > **Fuente:** las cifras sobre revistas médicas salen, resumidas y traducidas, de [Quotation accuracy in medical journal articles—a systematic review and meta-analysis](https://doi.org/10.7717/peerj.1364), de Hannah Jergas y Christopher Baethge, *PeerJ*, 2015, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): 25,4 % de citas con algún error y 11,9 % con errores graves. La de los buscadores sale de [Evaluating Verifiability in Generative Search Engines](https://aclanthology.org/2023.findings-emnlp.467/), de Nelson F. Liu, Tianyi Zhang y Percy Liang, 2023, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): 74,5 %. Cambios: traducción, redondeo y resumen.
 

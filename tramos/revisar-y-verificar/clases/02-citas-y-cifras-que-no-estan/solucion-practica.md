@@ -66,7 +66,7 @@ La propuesta puede ser buena. Con estos documentos se puede decir que la guarnic
 No tiene una solución única. Lo que lo hace bueno:
 
 - Cada resultado dice con qué se sabe. «No existe» solo aparece si miraste una lista completa o el lugar exacto donde tendría que estar.
-- «Existe» se apoya en título y autor, no en que se haya abierto un link.
+- «Existe» se apoya en título y autor, no en que se haya abierto un enlace.
 - La oración está copiada entera y en su idioma, con la página o la sección.
 - La cifra tiene escrito de qué es, sobre qué total y de cuándo.
 - Lo que no se pudo abrir figura como «no la pude abrir», no como falso ni como bueno.

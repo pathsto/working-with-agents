@@ -3,14 +3,14 @@
     {
       "id": "rep-1",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. Un agente de una inmobiliaria va a hacer dos cosas: cambiar el orden de las fotos en una planilla que guarda versiones, y aceptar por mail la oferta de un comprador. Querés una sola pausa. ¿Dónde?",
+      "enunciado": "Caso propio y ficticio. Un agente de una inmobiliaria va a hacer dos cosas: cambiar el orden de las fotos en una planilla que guarda versiones, y aceptar por correo la oferta de un comprador. Querés una sola pausa. ¿Dónde?",
       "opciones": [
-        "Antes de aceptar la oferta: el comprador la lee y actúa, y otro mail después no lo vuelve atrás",
-        "Antes de cambiar las fotos: son muchas, y un error de orden es más fácil de cometer que uno en un mail",
+        "Antes de aceptar la oferta: el comprador la lee y actúa, y otro correo después no lo vuelve atrás",
+        "Antes de cambiar las fotos: son muchas, y un error de orden es más fácil de cometer que uno en un correo",
         "Después de las dos: con todo hecho se ve mejor si algo salió mal, y las dos cosas quedan registradas"
       ],
       "correcta": 0,
-      "explicacion": "La planilla vuelve a su versión anterior. El mail aceptado ya lo leyó alguien que puede señar, viajar o rechazar otra casa. El error más probable es elegir por lo fácil que es equivocarse: también cuenta si se puede volver. Que quede registrado permite saber qué pasó, no deshacerlo. En esta clase vas a buscar esa acción en un plan, antes de que nada empiece."
+      "explicacion": "La planilla vuelve a su versión anterior. El correo aceptado ya lo leyó alguien que puede señar, viajar o rechazar otra casa. El error más probable es elegir por lo fácil que es equivocarse: también cuenta si se puede volver. Que quede registrado permite saber qué pasó, no deshacerlo. En esta clase vas a buscar esa acción en un plan, antes de que nada empiece."
     },
     {
       "id": "rep-2",

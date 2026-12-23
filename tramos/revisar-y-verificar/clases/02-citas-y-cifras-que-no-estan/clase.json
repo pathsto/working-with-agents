@@ -1,14 +1,14 @@
 {
   "id": "revisar-y-verificar/02",
   "titulo": "Citas y cifras que no están",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De la clase 1 de este tramo: partir una respuesta en afirmaciones, señalar la oración que apoya cada una o escribir la cuenta, y reconocer el relleno que agrega y el que tuerce.",
     "Del tramo Pedir trabajo claro: pedir que se marque lo que la fuente no dice, en lugar de completarlo."
   ],
   "entender": [
-    "Por qué una cita completa, con link y todo, puede ser de una obra que no existe, y qué hace falta mirar para afirmarlo.",
+    "Por qué una cita completa, con enlace y todo, puede ser de una obra que no existe, y qué hace falta mirar para afirmarlo.",
     "Por qué una cita puede tener las palabras exactas y engañar igual.",
     "Por qué una cifra puede salir de una cuenta correcta y estar mal usada: cambió de qué es o sobre qué total."
   ],
@@ -30,7 +30,7 @@
     {
       "ref": "walters-citas",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá salen las cifras sobre citas inventadas, lo que se dice de los links y el criterio para dar una obra por real: que coincidan título y autor. Alcanza con el resumen y las secciones Methods y Results."
+      "para_que": "En inglés, solo en ese idioma. De acá salen las cifras sobre citas inventadas, lo que se dice de los enlaces y el criterio para dar una obra por real: que coincidan título y autor. Alcanza con el resumen y las secciones Methods y Results."
     },
     {
       "ref": "jergas-citas",
@@ -88,7 +88,7 @@
       "tipo": "autoevaluacion",
       "archivo": "chequeo-1.json",
       "sin_ia": true,
-      "titulo": "El link, el armario y la segunda cita (6 min)"
+      "titulo": "El enlace, el armario y la segunda cita (6 min)"
     },
     {
       "id": "lectura-2",
