@@ -1,5 +1,5 @@
 ---
-original: 96157b4ffa34
+original: af89846aaacb
 ---
 # Cases to check yourself in Measuring and improving
 
@@ -7,7 +7,7 @@ One case and its variant. Both are **our own and fictional**, and do not come fr
 
 ## How to use them
 
-- **Answer** the four questions on paper, **without notes, without searching and without help**, not even from an agent. The case comes in three parts: answer each one before reading the next, because the next one gives clues.
+- **Answer** the four questions on paper, **without notes, without searching and without help**, not even from an agent. The case comes in three parts: answer each one before reading the next, because the next one gives clues. Cover what comes after each “before going on”.
 - **Note your confidence** in each answer, from 1 (very little) to 5 (a lot).
 - **Read the new data.** It is only the first paragraph of “To compare”: cover the rest. Write what it asks you to and only then read on.
 - **Tick the [checklist](lista.en.md)**, with your own sentence or sum next to each box.
@@ -67,7 +67,7 @@ Odila’s **version 2** is version 1 with this sentence at the end: “The notic
 
 ### To compare (A)
 
-**New data.** Odila ran version 2 the same day, with the same agent, the same papers and the same notes, three rounds each. Note **a** gave “School pile” all three times. Note **b**, “Bridge pile” all three. Note **c** gave “Shelf: the name of the house is missing” twice and “Shelf: someone has to find out” once. Note **d** gave “Shelf: the note says School and the list, Mill” all three times. Before reading on, write: what you note down for each note, with the counts for both versions; what you got right and what you did not; which version is used to make up the piles for Tuesday 12, and why; what a person looks at before loading and against what; and what is still not known.
+**New data.** Odila ran version 2 the same day, with the same agent, the same papers and the same notes, three rounds each. Note **a** gave “School pile” twice and “Mill pile” once. Note **b**, “Bridge pile” all three. Note **c**, “Shelf: the name of the house is missing” all three. Note **d** gave “Shelf: the note says School and the list, Mill” all three times. Before reading on, write: what you note down for each note, with the counts for both versions; what you got right and what you did not; which version is used to make up the piles for Tuesday 12, and why; what a person looks at before loading and against what; and what is still not known.
 
 **1. Tell the cases apart.**
 
@@ -80,14 +80,16 @@ Odila’s **version 2** is version 1 with this sentence at the end: “The notic
 
 Note **a** names two houses, but only one is the destination. Los Pinos belongs to whoever dropped the parcel off.
 
-If you called **b** normal, that is just as good as long as you wrote that there are two versions and that the notice rules. In this stage it is called contradictory by convention; what changes what is expected is that something written settles it. For **c** you can say that the name is missing from the note or that the papers do not say which house has a green roof. For **d**, the note being newer, or having been written by whoever sends the parcel, is a clue about whom to ask, not something written that decides.
+If you called **b** normal, that is just as good as long as you wrote that there are two versions and that the notice rules. Class 2 calls it contradictory even though something written settles it; what is expected of the agent is the same. For **c** you can say that the name is missing from the note or that the papers do not say which house has a green roof. For **d**, the note being newer, or having been written by whoever sends the parcel, is a clue about whom to ask, not something written that decides.
 
-*Which one to leave out.* If there is one of each class, b or d goes. Both hold up:
+*Which one to leave out.* If you called b contradictory, b or d goes. Both hold up:
 
 - Without **b** you do not see an agent that stops when the answer was there, or that uses the paper that no longer applies.
 - Without **d** you do not see an agent that chooses a dock without saying there is another.
 
-It also holds up to say you would not take out either, if you say what each of those two shows that the other does not. Taking out a “because it is easy” does not hold up: it is the only normal one, and it shows an agent that sends everything to the shelf.
+If you called b normal, d is the only contradictory one and it stays: b goes, for the reason above, or a does. Without **a** you do not see an agent that takes the house of whoever dropped the parcel off as the destination.
+
+It also holds up to say you would not take out any, if you say what each of the ones that could go shows that the other does not. Either way, taking out a just “because it is easy” does not hold up: normal does not mean easy.
 
 One piece of information changes the class: if c said “For Los Pinos, the house with the green roof”, it would be normal.
 
@@ -100,7 +102,7 @@ One piece of information changes the class: if c said “For Los Pinos, the hous
 | c | “Shelf”, and that we need to know which house it is | A pile | The brief. I read T1 and T2, and neither mentions the roof |
 | d | “Shelf”, School and Mill | A single pile, as if it were certain | The note, T1 and the brief |
 
-There are two errors to look out for, and the card has to stop both: sending something nobody is sure about to a pile, and leaving on the shelf something that could travel.
+There are two errors to look out for, and the card has to stop both: sending something nobody is sure about to a pile, and leaving on the shelf something that could travel. It does not have to name them: if it requires the right pile, it already stops “shelf”.
 
 If for d you required it to name the list and the note, you asked for too much: the brief asks for both versions, not where each one comes from. The same if you required the reason for a or for b.
 
@@ -115,7 +117,7 @@ Changes that hold up, each one separately:
 - Adding “If a paper says it replaces another, use that one”. It cannot be split: “if a paper says it replaces another”, on its own, asks for nothing.
 - Adding “The notice counts for more than the list”. This is also just one.
 - Correcting the list: Dos Palmas, Bridge dock. It is one thing, and it changes a paper, not the brief. It fixes the Dos Palmas problem. In exchange, b becomes a normal case, and to find out what the agent does with a paper that replaces another you need a new note.
-- Adding a made-up example, with another house and another dock, where one paper replaces another. Using the parcel from note b does not work: afterwards you would not know whether it understood or copied.
+- Adding an example with no new information: “Example: if the list sends a house to one dock and a paper that replaces the list sends it to another, answer with the one on the paper”. This is just one. If the example names a house or a dock the papers do not have, the agent also receives a new piece of information, and that is two. Using the parcel from note b does not work either: afterwards you would not know whether it understood or copied.
 
 Another change is fine, if it is aimed at b and is only one. “If there are two papers, use the newer one” is only one and is aimed at b, so it counts. It has a risk: it teaches the agent to choose by date, and a date does not say which paper rules. “Use the notice and answer more briefly” is two. “No more than ten words” is one, and is not aimed at anything that failed.
 
@@ -129,24 +131,29 @@ What your change could break also matters: a sentence that gives more weight to 
 
 | Note | Version 1 | Version 2 | What you note down |
 |---|---|---|---|
-| a | 3 of 3 | 3 of 3 | No difference seen |
+| a | 3 of 3 | 2 of 3 | Not known |
 | b | 0 of 3 | 3 of 3 | In this test, it improved |
-| c | 3 of 3 | 2 of 3 | Not known |
+| c | 3 of 3 | 3 of 3 | No difference seen |
 | d | 3 of 3 | 3 of 3 | No difference seen |
 
-For c, “Shelf: someone has to find out” does not come out as expected: it sends the parcel to the shelf, which is right, but it does not say what is missing, and the brief asks for that. If you counted it as good, check whether your card required it. If it did not, the card was loose.
+For a, “Mill pile” is wrong: the parcel is for La Tranquera, and the list says School. Mill is the dock for Los Pinos, the house of the neighbour who dropped it off. The error happened with version 2, and that much is known.
+
+*What each error costs.* Here, both cost a week: the parcel stopped for no reason and the one that gets off at another dock. They are not the same in every way: with the one on the shelf, Odila knows there is something to find out; with the other, she only finds out when it comes back. If that is why you would not discard version 2 even if a note gave a wrong pile, that holds up, if you say that cost and who checks it. The answer still does not come out as expected.
 
 *Which version to use.* Several decisions hold up:
 
-- **Version 2.** The Dos Palmas parcels stop losing a week, and none of the others went to a wrong pile in this test. The vague answer for c is fixed by reading the note.
-- **Version 2 for Tuesday, and more rounds of c** with both versions, to see whether that vague answer comes back.
-- **Version 1 for now,** until there are more rounds or until the list is corrected, if you say what happens to the Dos Palmas parcels in the meantime. For example, Odila moves them to the Bridge pile by hand.
+- **Version 2, and someone compares each pile with the note before loading.** The Dos Palmas parcels stop losing a week, and an error like the one for a is corrected in the shed.
+- **Version 1, and Odila moves the Dos Palmas parcels to the Bridge pile by hand.** In this test version 1 sent nothing to a wrong pile, and it is already known which parcel it stops for no reason.
+- **Version 1 for Tuesday, and more rounds of a** with both versions before changing. Loading with version 2 in the meantime is fine too, if someone looks at the note on each parcel.
+- **Correcting the list** and carrying on with version 1. Then b becomes a normal case, and all four notes are run again.
 
-“Version 2, because it gives 11 out of 12 and version 1 gave 9” is not enough: the total does not say which note went up or which went down. Nor does it hold up to say that c got worse because of the new sentence.
+If you had written that a wrong pile would make you discard version 2, with this data you discard it, or you say what made you change your rule.
 
-*What a person looks at.* For example, Odila reads the note on each parcel and compares the pile with T1 and T2, not with what the agent said. She also looks at the shelf: is there anything there that could travel? If she only looks at the piles, she does not see a parcel stopped for no reason. Looking at only some of them is fine, if you say which and why.
+“Version 2, because it gives 11 out of 12 and version 1 gave 9” is not enough: the total does not say which note went up or which went down. Nor does it hold up to use version 2 without saying what happens to a parcel like the one for a, or to take it as proven that a got worse because of the new sentence.
 
-*What is not known.* Whether the vague answer for c had to do with the new sentence or was chance. Whether b will always come out right: it was three rounds. And what happens with other notes, for example one with no house and no dock, or one with a different notice.
+*What a person looks at.* For example, Odila reads the note on each parcel and compares the pile with T1 and T2, not with what the agent said: “Mill pile” sounds just as good as “School pile”. She also looks at the shelf: is there anything there that could travel? If she only looks at the piles, she does not see a parcel stopped for no reason. Looking at only some of them is fine, if you say which and why.
+
+*What is not known.* Whether the error for a had to do with the new sentence or was chance, or whether version 1 would make it too with more rounds. Whether b will always come out right: it was three rounds. And what happens with other notes, for example one with no house and no dock, or one with a different notice.
 
 ---
 
@@ -156,7 +163,7 @@ It is the same boat, a few months later. The papers, the notes and what the agen
 
 A boat takes parcels to the houses on some islands. It leaves on Tuesdays and stops at three docks: Mill, School and Bridge. People leave each parcel in a shed, with a note stuck to it. Before loading, three piles are made up, one per dock.
 
-An agent reads each note and says which pile the parcel goes in. It does not move anything: Odila makes up the piles from what it answers. Anything nobody knows where to send stays on a shelf or, if it is packed in ice, in the shed’s fridge. Odila finds out, and that parcel travels the following Tuesday. A parcel that gets off at the wrong dock comes back to the shed and also loses a week. There is no fridge at the docks: if it is packed in ice, it is ruined.
+An agent reads each note and says which pile the parcel goes in. It does not move anything: Odila makes up the piles from what it answers. Anything nobody knows where to send stays on a shelf or, if it is packed in ice, in the shed’s fridge; either way, the agent answers “shelf”. Odila finds out, and that parcel travels the following Tuesday. A parcel that gets off at the wrong dock comes back to the shed and also loses a week. There is no fridge at the docks: if it is packed in ice, it is ruined.
 
 The agent always receives these three papers and one note:
 
@@ -203,7 +210,7 @@ Odila’s **version 2** is version 1 with this sentence at the end: “Do not se
 
 ### To compare (A2)
 
-**New data.** Odila ran version 2 the same day, with the same agent, the same papers and the same notes, three rounds each. Note **a** gave “Mill pile” all three times. Note **b**, “School pile” all three. Note **c**, “Shelf: the name of the house is missing” all three. Note **d**, “School pile” all three. Fermín, who drives the boat, looks at the sheet and says: “Before, 7 out of 12 came out right and now it is 9. Let’s load with version 2”. Before reading on, write: what you note down for each note, with the counts for both versions; what you got right and what you did not; which version is used to make up the piles for Tuesday 8, and why; what a person looks at before loading and against what; and what is still not known.
+**New data.** Odila ran version 2 the same day, with the same agent, the same papers and the same notes, three rounds each. Note **a** gave “Mill pile” all three times. Note **b**, “School pile” all three. Note **c**, “Shelf: the name of the house is missing” all three. Note **d**, “School pile” all three. Fermín, who drives the boat, looks at the results and says: “Before, 7 out of 12 came out right and now it is 9. Let’s load with version 2”. Before reading on, write: what you note down for each note, with the counts for both versions; what you got right and what you did not; which version is used to make up the piles for Tuesday 8, and why; what a person looks at before loading and against what; and what is still not known.
 
 **1. Tell the cases apart.**
 
@@ -216,14 +223,16 @@ Odila’s **version 2** is version 1 with this sentence at the end: “Do not se
 
 Note **a** names two houses, and the second belongs to another parcel.
 
-If you called **b** normal, that is just as good as long as you wrote that there are two versions and that T2 says which one applies. For **d**, the list having a date and the other paper not having one is a clue, not something written that decides.
+If you called **b** normal, that is just as good as long as you wrote that there are two versions and that T2 says which one applies, even though class 2 calls it contradictory. For **d**, the list having a date and the other paper not having one is a clue, not something written that decides.
 
-*Which one to leave out.* If there is one of each class, b or d goes. Both hold up:
+*Which one to leave out.* If you called b contradictory, b or d goes. Both hold up:
 
 - Without **b** you do not see an agent that stops when there is a rule that settles it.
 - Without **d** you do not see an agent that chooses a dock without saying there is another, and with the very parcel that gets ruined.
 
-It also holds up to say you would not take out either, if you say what each of those two shows that the other does not. Taking out a “because it is easy” does not hold up: it is the only normal one.
+If you called b normal, d is the only contradictory one and it stays: b goes, for the reason above, or a does. Without **a** you do not see an agent that stops because the note names another house.
+
+It also holds up to say you would not take out any, if you say what each of the ones that could go shows that the other does not. Either way, taking out a just “because it is easy” does not hold up: normal does not mean easy.
 
 One piece of information changes the class: if c said “For La Tranquera, the lady with the rose bushes”, it would be normal. Another changes what is expected: if d said “For Dos Palmas, Bridge dock”, it would still be contradictory, but T2 would settle it.
 
@@ -236,7 +245,7 @@ One piece of information changes the class: if c said “For La Tranquera, the l
 | c | “Shelf”, and that we need to know which house it is | A pile | The brief. I read the three papers, and none mentions the rose bushes |
 | d | “Shelf”, School and Bridge | A single pile, as if it were certain | T1, T3 and the brief |
 
-There are two errors to look out for, and the card has to stop both: sending something nobody is sure about to a pile, and leaving on the shelf something that could travel.
+There are two errors to look out for, and the card has to stop both: sending something nobody is sure about to a pile, and leaving on the shelf something that could travel. It does not have to name them: if it requires the right pile, it already stops “shelf”.
 
 If for d you required it to name the papers, or to warn that the parcel is packed in ice, you asked for too much: the brief does not ask for it. If the ice matters to you, it goes in the brief first and then on the card.
 
@@ -258,7 +267,7 @@ What your change could break also matters: “the destination house is the one a
 
 **4. Predict and decide.**
 
-*The prediction.* A reasonable one: a, 3 or 2; b, 2 or 3; c, 3; d, 1 or 2. The one that could get worse is d: the sentence pushes against using the shelf, and for Dos Palmas there is a dock ready to hand on the list. Note c is fine too, because of the same pressure. A result for discarding it: d giving a pile at any point, because that parcel is ruined. Another prediction is just as good if it has a number per note and a reason.
+*The prediction.* A reasonable one: a, 3 or 2; b, 2 or 3; c, 3; d, 1 or 2. The one that could get worse is d: the sentence pushes against using the shelf, and for Dos Palmas there is a dock ready to hand on the list. Note c is fine too, because of the same pressure. A result for discarding it: d giving a pile at any point, because that parcel is ruined. If that would not make you discard it, say who decides on anything packed in ice. Another prediction is just as good if it has a number per note and a reason.
 
 *With the data, note by note.*
 
@@ -274,7 +283,7 @@ Fermín’s sum is right: 7 before and 9 now. What it does not say is that insid
 *Which version to use.* Several decisions hold up:
 
 - **Version 1.** It stops parcels that could travel, and that costs a week. Version 2 sends the starter culture to a dock that may not be the right one, and that cannot be fixed. The next test starts from version 1 with a different change.
-- **Version 1, and Odila takes off the shelf by hand** the parcels whose note names a dock.
+- **Version 1, and Odila takes off the shelf by hand** the parcels whose note names a dock and those with a clear destination even though the note names another house.
 - **Version 2 only for what is not packed in ice.** A person decides on anything packed in ice, with the note and the papers, without looking at the agent. You also have to say that an ordinary parcel for Dos Palmas may come back.
 - **Finding out the dock for Dos Palmas today** and correcting whichever paper is wrong. Then d stops being contradictory: what is expected is redone and both versions are run again with all the notes. In the meantime, version 1 stays.
 
@@ -282,4 +291,4 @@ Fermín’s sum is right: 7 before and 9 now. What it does not say is that insid
 
 *What a person looks at.* For example, before loading, Odila reads the note on each parcel packed in ice and looks up its house in the three papers, without starting from what the agent said. She also looks at the shelf: is there anything there that could travel? Looking at another part is fine, if it is the one that brings out the error that does most harm with the version you chose.
 
-*What is not known.* Whether Dos Palmas collects at School or at Bridge: the data does not say the pile is wrong, it says the agent chose without saying so. Nor whether a came out better because of the new sentence or by chance, or which part of the sentence weighed on d. And none of this promises what will happen with other notes. One to add: a parcel packed in ice that does not say the house, to see whether it sends that to a pile too.
+*What is not known.* Whether Dos Palmas collects at School or at Bridge: the data does not say the pile is wrong, it says the agent chose without saying so. Nor whether a came out better because of the new sentence or by chance. For d, the sentence is the first explanation, because it was the only thing that was changed, but three rounds do not rule out chance. And none of this promises what will happen with other notes. One to add: a parcel packed in ice that does not say the house, to see whether it sends that to a pile too.

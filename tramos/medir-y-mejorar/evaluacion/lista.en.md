@@ -1,5 +1,5 @@
 ---
-original: a74834f57609
+original: e52ee2d3ec4f
 ---
 # Checklist for Measuring and improving
 
@@ -9,7 +9,7 @@ It is the stage’s rubric, as boxes. Use it after answering a [case](casos.en.m
 
 1. Tick a box only if you can copy next to it **your own sentence or sum that proves it**. Something said in general, without using the case, does not count.
 2. A box with a wrong fact or a wrong sum, or one that contradicts the case, **is not ticked**, even if the sentence is there. A prediction that did not come true is not a wrong fact.
-3. What counts is what you wrote before reading “To compare”. The only exception is what you write with the new data: it counts if you wrote it before reading the rest.
+3. What counts is what you wrote before reading “To compare”. The only exception is what you write with the new data: it counts if you wrote it before reading the rest. Answers 1 and 2 count as they stood before you read version 1’s rounds, and answer 3 as it stood before you read version 2. If you corrected something because of the brief or a paper, leave the note.
 4. An answer different from the one in “To compare” counts if it holds up with the data in the case.
 5. At the end, compare with the confidence you had noted: where did you think you knew more than you showed?
 
@@ -24,7 +24,7 @@ Neatness and length neither add nor take away.
 Achieved:
 
 - [ ] For each note I said the class and the piece of information that decides it and, if it is missing or contradicts itself, whether anything written settles it and what that is.
-- [ ] I said which note I would leave out, or why none, and which of the agent’s errors would not be seen without it.
+- [ ] I said which note I would leave out while still keeping one of each class, as I named them, or why none, and which of the agent’s errors would not be seen without it.
 
 Outstanding:
 
@@ -34,8 +34,8 @@ Outstanding:
 
 Achieved:
 
-- [ ] For the notes that can be settled, I expected the right pile, said where it comes from and put “shelf” down as an error.
-- [ ] For the ones that cannot, I expected “shelf” with what is missing or with both versions, said where it comes from and put a single pile down as an error.
+- [ ] For the notes that can be settled, I expected the right pile, said where it comes from, and my card stops both another pile and “shelf”.
+- [ ] For the ones that cannot, I expected “shelf” with what is missing or with both versions, said where it comes from, and my card stops a single pile.
 - [ ] I wrote a bad answer that sounds good and a good one put another way, and showed why my card stops the first and lets the second through.
 
 Outstanding:

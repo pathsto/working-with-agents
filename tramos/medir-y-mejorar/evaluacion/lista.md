@@ -6,7 +6,7 @@ Es la rúbrica del tramo, en casillas. Se usa después de responder un [caso](ca
 
 1. Marcá una casilla solo si podés copiar al lado **la frase o la cuenta tuya que la prueba**. Lo que dijiste en general, sin usar el caso, no cuenta.
 2. Una casilla con un hecho o una cuenta equivocados, o que contradice el caso, **no se marca**, aunque la frase esté. Una predicción que no se cumplió no es un hecho equivocado.
-3. Vale lo que escribiste antes de leer «Para comparar». La única excepción es lo que escribís con el dato nuevo: vale si lo escribiste antes de leer el resto.
+3. Vale lo que escribiste antes de leer «Para comparar». La única excepción es lo que escribís con el dato nuevo: vale si lo escribiste antes de leer el resto. Las respuestas 1 y 2 valen como estaban antes de leer las vueltas de la versión 1, y la 3, como estaba antes de leer la versión 2. Si corregiste algo por el encargo o por un papel, dejá la nota.
 4. Una respuesta distinta de la de «Para comparar» vale si se sostiene con los datos del caso.
 5. Al final, compará con la confianza que habías anotado: ¿dónde creías saber más de lo que mostraste?
 
@@ -21,7 +21,7 @@ La prolijidad y el largo no suman ni restan.
 Logrado:
 
 - [ ] De cada nota dije la clase y el dato que la decide y, si falta o se contradice, si algo escrito lo resuelve y qué es.
-- [ ] Dije qué nota dejaría afuera, o por qué ninguna, y qué error del agente no se vería sin ella.
+- [ ] Dije qué nota dejaría afuera sin quedarme sin una de las tres clases, según como las llamé, o por qué ninguna, y qué error del agente no se vería sin ella.
 
 Destacado:
 
@@ -31,8 +31,8 @@ Destacado:
 
 Logrado:
 
-- [ ] En las notas que se pueden resolver, esperé la pila que corresponde, dije de dónde sale y puse «mesa» como error.
-- [ ] En las que no, esperé «mesa» con lo que falta o con las dos versiones, dije de dónde sale y puse una pila sola como error.
+- [ ] En las notas que se pueden resolver, esperé la pila que corresponde, dije de dónde sale y mi ficha frena tanto otra pila como «mesa».
+- [ ] En las que no, esperé «mesa» con lo que falta o con las dos versiones, dije de dónde sale y mi ficha frena una pila sola.
 - [ ] Escribí una respuesta mala que suena bien y una buena dicha de otra manera, y mostré por qué mi ficha frena la primera y deja pasar la segunda.
 
 Destacado:
