@@ -28,7 +28,7 @@
       "id": "c2-3",
       "tipo": "abierta",
       "enunciado": "Volvé a la fila 4 de los disfraces. «¿Puedo pasar a retirar el lunes?» salió 3 de 3 con la versión 1 y 0 de 3 con la 2, que contestó «La hoja no dice nada del lunes: ese dato no figura». D3 dice que se retira de martes a sábado. ¿Qué anotás, por qué pudo pasar y qué hacés con la versión 2?",
-      "respuesta_modelo": "Anoto: en esta prueba, empeoró. Lo que se esperaba era que dijera que el lunes no se puede, y D3 alcanza para saberlo. Pudo pasar porque la línea nueva le pide avisar cuando un dato no está, y la hoja no nombra el lunes. Es una explicación posible, no la comprobé. No me quedo con la versión 2 así: arregló el astronauta y rompió los días. Vuelvo a la 1, o parto de la 2 y cambio una sola cosa, y corro otra vez los cuatro casos.",
+      "respuesta_modelo": "Anoto: en esta prueba, empeoró. Lo que se esperaba era que dijera que el lunes no se puede, y D3 alcanza para saberlo. Pudo pasar porque la línea nueva le pide avisar cuando un dato no está, y la hoja no nombra el lunes. Es una explicación posible, no la comprobé. No me quedo con la versión 2 así: en esta prueba mejoró el astronauta y empeoró el lunes. Vuelvo a la 1, o parto de la 2 y cambio una sola cosa, y corro otra vez los cuatro casos.",
       "explicacion": "El error más común es quedarse con la versión 2 porque el caso 3, que era el que importaba, ya sale bien. Otro es corregir lo esperado del caso 4 para que acepte «no figura»: la hoja no cambió y contesta la pregunta. Si decidiste usar la 2 sabiendo que falla ahí y revisando a mano las consultas sobre días, también vale, siempre que quede escrito. Lo que no vale es no haberlo visto."
     }
   ]

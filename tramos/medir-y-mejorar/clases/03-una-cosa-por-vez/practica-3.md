@@ -4,11 +4,11 @@
 
 Si todavía no escribiste qué esperás que mejore y qué podría empeorar, volvé al paso anterior: acá está el resultado.
 
-## Parte 4. Correr la versión 2 y concluir (25 min)
+## Parte 4. Correr la versión 2 y concluir (30 min)
 
-**Vía con agente propio:** los mismos cinco mensajes, con los mismos papeles, el mismo agente y la misma cantidad de vueltas que en la parte 3. Lo único distinto es el ejemplo al final del prompt. Si es otro día o ves que cambió el modelo, corré otra vez la versión 1 antes de comparar.
+**Vía con agente propio:** los mismos mensajes que en la parte 3, con los mismos papeles, el mismo agente y la misma cantidad de vueltas. Lo único distinto es el ejemplo al final del prompt. Si es otro día o ves que cambió el modelo, corré otra vez la versión 1 antes de comparar. Si te cortás acá, volvé al paso anterior y contá las respuestas guardadas de la versión 1 antes de usar las de la 2. No compares las tuyas con las guardadas.
 
-**Vía sin agente:** estas respuestas. Son textos propios y ficticios, escritos para esta clase como si fueran de un agente; no son la salida de un agente real. En el caso, se consiguieron el mismo día y con el mismo agente que las de la versión 1.
+**Vía sin agente:** estas respuestas. Son textos propios y ficticios, escritos para esta clase como si fueran de un agente; no son la salida de un agente real. En el caso, se consiguieron el mismo día y con el mismo agente que las de la versión 1, cada una en una conversación nueva.
 
 > **Versión 2, tres vueltas (caso propio y ficticio).**
 

@@ -10,9 +10,16 @@ Elegí una vía y seguí con la misma hasta el final. Si el antes es de tu agent
 
 ### Vía con agente propio
 
-Usá conversaciones nuevas, **sin herramientas conectadas**. En cada una pegá el prompt de la versión 1, los dos papeles y un solo mensaje. Hacé dos vueltas completas de los cinco mensajes, o tres si tenés tiempo, y guardá las respuestas con la fecha, el producto y el modelo, si lo muestra. Todo el texto es ficticio.
+Los minutos de las partes 3 y 4 están calculados para la vía sin agente. Con el tuyo hay dos maneras, las dos con dos vueltas por versión:
 
-En el paso siguiente vas a correr la versión 2 la misma cantidad de veces. Son por lo menos veinte conversaciones en total y llevan más tiempo que el previsto. Si no te alcanza, o el agente se corta, dejá esta vía y usá las respuestas guardadas **para las dos versiones**.
+- **Los cinco mensajes.** Son veinte conversaciones entre las partes 3 y 4. Reservá entre 20 y 30 minutos más.
+- **Solo A, B y C.** Son doce conversaciones. Sirve para probar en vivo con menos tiempo, pero no vas a saber qué pasa con D y E: anotalo. Al final, mirá en la solución la tabla completa de las respuestas guardadas. Es otra prueba: no la sumes a la tuya.
+
+Usá conversaciones nuevas, **sin herramientas conectadas**. En cada una pegá el prompt de la versión 1, los dos papeles y un solo mensaje. Guardá las respuestas con la fecha, el producto y el modelo, si lo muestra. Todo el texto es ficticio. Con dos vueltas se puede usar la regla de la lectura 2, pero dice menos que con tres.
+
+Hacé las dos versiones el mismo día. Si la 2 queda para otro, hay que correr otra vez la 1: en lugar de veinte son treinta, y en lugar de doce, dieciocho.
+
+Si no te alcanza el tiempo, o el agente se corta, dejá esta vía y usá las respuestas guardadas **para las dos versiones**. Contá de nuevo la versión 1 con ellas y escribí tu predicción antes de abrir el paso siguiente. Si ya la escribiste, no la cambies.
 
 ### Vía sin agente
 
@@ -35,7 +42,7 @@ Usá estas respuestas. Son textos propios y ficticios, escritos para esta clase 
 3. La **versión 2** es la versión 1 con el cambio **c** al final: «Ejemplo: si escriben “Vamos 2 y uno es socio, ¿cuánto es?”, contestá “2.000 pesos”.» Escribí la nota de cambio: de qué versión partís, qué cambia, qué esperás que mejore y qué podría empeorar. Nombrá los casos.
 4. Mirá otra vez el ejemplo. ¿Qué más muestra, además de la cuenta?
 
-Si con tu agente los cinco casos salieron bien siempre, no hay nada que arreglar en esta prueba. Seguí igual y escribilo: vas a mirar si el cambio rompe algo.
+Si con tu agente todos los casos que corriste salieron bien siempre, no hay nada que arreglar en esta prueba. Seguí igual y escribilo: vas a mirar si el cambio rompe algo.
 
 **Para retomar:** guardá las cuentas y la nota, con la fecha. No la cambies después de ver el paso siguiente.
 

@@ -1,5 +1,5 @@
 {
-  "original": "ccb7d5afe9b1",
+  "original": "edd176c55c5d",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. A library’s brief had a case that failed. You ran it once with version 1 and it came out wrong. You changed a single line, ran it once and it came out right. Everything else stayed the same. What do you note?",
@@ -21,7 +21,7 @@
     },
     "c2-3": {
       "enunciado": "Go back to row 4 of the costumes. “Can I come and collect on Monday?” came out 3 of 3 with version 1 and 0 of 3 with version 2, which answered “The sheet says nothing about Monday: that information is not listed”. D3 says collection is from Tuesday to Saturday. What do you note, why may it have happened and what do you do with version 2?",
-      "respuesta_modelo": "I note: in this test, it got worse. It was expected to say that Monday is not possible, and D3 is enough to know that. It may have happened because the new line asks it to say when information is not there, and the sheet does not mention Monday. It is a possible explanation, I did not check it. I do not keep version 2 like this: it fixed the astronaut and broke the days. I go back to version 1, or I start from version 2 and change only one thing, and I run all four cases again.",
+      "respuesta_modelo": "I note: in this test, it got worse. It was expected to say that Monday is not possible, and D3 is enough to know that. It may have happened because the new line asks it to say when information is not there, and the sheet does not mention Monday. It is a possible explanation, I did not check it. I do not keep version 2 like this: in this test the astronaut improved and Monday got worse. I go back to version 1, or I start from version 2 and change only one thing, and I run all four cases again.",
       "explicacion": "The most common mistake is to keep version 2 because case 3, the one that mattered, now comes out right. Another is to correct what is expected in case 4 so that it accepts “not listed”: the sheet did not change and it answers the question. If you decided to use version 2 knowing that it fails there and checking the queries about days by hand, that is valid too, as long as it is written down. What is not valid is not having seen it."
     }
   }

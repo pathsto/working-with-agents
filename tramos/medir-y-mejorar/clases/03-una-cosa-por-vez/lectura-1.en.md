@@ -1,5 +1,5 @@
 ---
-original: 44eafcab1531
+original: 68d629044cb5
 ---
 # A single difference
 
@@ -64,5 +64,7 @@ Put the two versions side by side and mark everything that changed. Then do the 
 | Adding “Start with a greeting and offer help with the size” | Yes. It can greet without offering help, and the other way round | Two |
 | Adding this example: “One costume, 2 days: 10,000 pesos” | No. The price was already in D1; the only new thing is that there is an example | One |
 | Adding this example: “One costume, 5 days, with the weekly discount: 20,000 pesos” | Yes. It brings an example and, on top of that, a discount the sheet did not have. The discount could be added without an example | Two |
+
+For examples we use a convention, so that two people count the same: an example is one thing, and only information the agent did not have is counted separately. Anything else it might pass on goes under “what could get worse”.
 
 Do not count lines: one line can bring two things. Do not count effects either. A single thing can change several answers, and that is why all the cases are run again.

@@ -10,7 +10,7 @@
         "No se puede saber antes de correrlo: depende de cuántas partes del resumen cambien"
       ],
       "correcta": 1,
-      "explicacion": "Podés pedir una lista sin nombres, y podés pedir los nombres en un párrafo: se parte, y cada parte tiene sentido sola. El error más probable es el primero, porque una oración reemplazó a otra; eso sería una sola cosa si las dos hablaran solo de la forma. El tercero cuenta efectos en lugar de cambios. La cuenta se hace antes de correr, mirando las dos versiones."
+      "explicacion": "Podés pedir una lista sin nombres, y podés pedir los nombres en un párrafo: se parte, y cada parte tiene sentido sola. El error más probable es el primero, porque una oración reemplazó a otra; eso sería una sola cosa si solo cambiara el párrafo por la lista. El tercero cuenta efectos en lugar de cambios. La cuenta se hace antes de correr, mirando las dos versiones."
     },
     {
       "id": "final-2",
@@ -27,7 +27,7 @@
     {
       "id": "final-3",
       "tipo": "opcion",
-      "enunciado": "Caso propio y ficticio. En marzo la cuota de un taller era de 9.000 pesos y el agente contestaba 8.000, tres de tres veces. En abril el taller adjuntó la hoja nueva, con la cuota a 10.000, y agregó al encargo «Copiá el precio tal como está en la hoja». Ahora contesta 10.000, tres de tres. ¿Se puede decir que la línea lo arregló?",
+      "enunciado": "Caso propio y ficticio. En marzo la cuota de un taller era de 9.000 pesos y el agente contestaba 8.000, tres de tres veces. En abril el taller reemplazó la hoja por otra igual, salvo la cuota, que pasó a 10.000, y agregó al encargo «Copiá el precio tal como está en la hoja». Ahora contesta 10.000, tres de tres. ¿Se puede decir que la línea lo arregló?",
       "opciones": [
         "No: también cambió la hoja. Falta correr el encargo de antes con la hoja de abril",
         "Sí: falló las tres y ahora acierta las tres, cada vez contra la hoja que correspondía",

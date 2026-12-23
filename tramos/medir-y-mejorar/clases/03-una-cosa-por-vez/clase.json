@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "estado": "borrador",
   "saber_antes": [
-    "De la clase 1 de este tramo: armar la ficha de un caso, escribir lo esperado antes de mirar y corregirlo solo por la fuente.",
+    "De la clase 1 de este tramo: armar la ficha de un caso, escribir lo esperado antes de mirar y corregirlo por la fuente, no por la respuesta.",
     "De la clase 2 de este tramo: distinguir un caso normal, uno con un dato ausente y uno con datos contradictorios."
   ],
   "entender": [
@@ -14,7 +14,7 @@
   ],
   "construir": {
     "que": "Una nota de cambio completa sobre un encargo ficticio, con el antes y el después de cinco casos, y otra preparada para un encargo tuyo, con sus dos versiones.",
-    "comprobar": "Poné las dos versiones de tu encargo una al lado de la otra y tratá de partir el cambio: si salen dos partes que tienen sentido solas, cambiaste dos cosas. Fijate que la predicción nombre un caso que hoy sale bien y que podría empeorar. Contrastá además tu tabla del cineclub con la solución: si solo anotaste que mejoró el caso de la socia, te falta la fila que empeoró; si en la de la bici anotaste que empeoró, le diste a una fila mezclada un sentido que no muestra."
+    "comprobar": "Poné las dos versiones de tu encargo una al lado de la otra y tratá de partir el cambio: si salen dos partes que tienen sentido solas, cambiaste dos cosas. Fijate que la predicción nombre un caso que hoy sale bien y que podría empeorar. Contrastá además tu tabla del cineclub con la solución, fila por fila: cada «mejoró» o «empeoró» tiene que pasar de ninguna a todas, o de todas a ninguna. Si le diste un sentido a una fila mezclada, corregilo."
   },
   "objetivos": [
     "Decidir si un cambio es una sola cosa o dos, con una prueba que otra persona pueda repetir",
@@ -25,7 +25,7 @@
   "requiere": [
     "medir-y-mejorar/02"
   ],
-  "minutos": 229,
+  "minutos": 234,
   "bibliografia": [
     {
       "ref": "fair-tests",
@@ -45,7 +45,7 @@
     {
       "ref": "prompt-practices",
       "grupo": "base",
-      "para_que": "En inglés, solo en ese idioma. De acá sale que mucha gente cambia varias cosas a la vez, y qué se pierde. Buscá la parte que se llama Multiple Edits."
+      "para_que": "En inglés, solo en ese idioma. De acá sale que, en las sesiones que miraron, alrededor de una de cada cinco ediciones cambiaba varias cosas a la vez, y qué se pierde. Buscá la parte que se llama Multiple Edits."
     },
     {
       "ref": "anthropic-evals",
@@ -131,7 +131,7 @@
       "archivo": "practica-3.md",
       "entrega": true,
       "solucion": "solucion-practica.md",
-      "titulo": "El después, y un cambio para tu encargo (50 min)"
+      "titulo": "El después, y un cambio para tu encargo (55 min)"
     },
     {
       "id": "error",

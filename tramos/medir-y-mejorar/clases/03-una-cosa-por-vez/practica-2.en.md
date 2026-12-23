@@ -1,5 +1,5 @@
 ---
-original: 4acb41735205
+original: a1a3895328e0
 ---
 # The before and the prediction
 
@@ -13,9 +13,16 @@ Choose a route and stay with it to the end. If the before is from your agent and
 
 ### Route with your own agent
 
-Use new conversations, **with no tools connected**. In each one paste the version 1 prompt, the two papers and a single message. Do two full rounds of the five messages, or three if you have time, and keep the answers with the date, the product and the model, if it shows it. All the text is fictional.
+The minutes for parts 3 and 4 are worked out for the route without an agent. With your own there are two ways, both with two rounds per version:
 
-In the next step you will run version 2 the same number of times. That is at least twenty conversations in total, and they take longer than planned. If you run out of time, or the agent cuts off, leave this route and use the saved answers **for both versions**.
+- **All five messages.** That is twenty conversations across parts 3 and 4. Set aside another 20 to 30 minutes.
+- **Only A, B and C.** That is twelve conversations. It lets you test live in less time, but you will not know what happens with D and E: note it. At the end, look in the solution at the full table for the saved answers. It is another test: do not add it to yours.
+
+Use new conversations, **with no tools connected**. In each one paste the version 1 prompt, the two papers and a single message. Keep the answers with the date, the product and the model, if it shows it. All the text is fictional. With two rounds you can use the rule from reading 2, but it says less than with three.
+
+Do both versions on the same day. If version 2 is left for another day, version 1 has to be run again: instead of twenty it is thirty, and instead of twelve, eighteen.
+
+If you run out of time, or the agent cuts off, leave this route and use the saved answers **for both versions**. Count version 1 again with them and write your prediction before opening the next step. If you have already written it, do not change it.
 
 ### Route without an agent
 
@@ -38,7 +45,7 @@ Use these answers. They are our own fictional texts, written for this class as i
 3. **Version 2** is version 1 with change **c** at the end: “Example: if they write ‘2 of us are coming and one is a member, how much is it?’, answer ‘2,000 pesos’.” Write the change note: which version you start from, what changes, what you expect to improve and what could get worse. Name the cases.
 4. Look at the example again. What else does it show, besides the sum?
 
-If with your agent all five cases always came out right, there is nothing to fix in this test. Go on anyway and write that down: you will be looking at whether the change breaks something.
+If with your agent all the cases you ran always came out right, there is nothing to fix in this test. Go on anyway and write that down: you will be looking at whether the change breaks something.
 
 **To pick up again:** keep the counts and the note, with the date. Do not change it after seeing the next step.
 

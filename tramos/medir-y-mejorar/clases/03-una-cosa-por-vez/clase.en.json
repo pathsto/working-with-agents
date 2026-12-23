@@ -1,5 +1,5 @@
 {
-  "original": "9d9346d22201",
+  "original": "d2861f620cf2",
   "titulo": "One thing at a time",
   "objetivos": [
     "Decide whether a change is one thing or two, with a test someone else can repeat",
@@ -8,7 +8,7 @@
     "Detect when something other than the brief changed and choose what has to be run again"
   ],
   "saber_antes": [
-    "From class 1 of this stage: making a case card, writing what is expected before looking and correcting it only from the source.",
+    "From class 1 of this stage: making a case card, writing what is expected before looking and correcting it from the source, not from the answer.",
     "From class 2 of this stage: telling apart a normal case, one with missing information and one with contradictory information."
   ],
   "entender": [
@@ -18,7 +18,7 @@
   ],
   "construir": {
     "que": "A complete change note on a fictional brief, with the before and the after of five cases, and another prepared for a brief of yours, with its two versions.",
-    "comprobar": "Put the two versions of your brief side by side and try to split the change: if two parts that make sense on their own come out, you changed two things. Check that the prediction names a case that comes out right today and could get worse. Also compare your film club table with the solution: if you only noted that the case about the member improved, you are missing the row that got worse; if you noted that the one about the bike got worse, you gave a mixed row a meaning it does not show."
+    "comprobar": "Put the two versions of your brief side by side and try to split the change: if two parts that make sense on their own come out, you changed two things. Check that the prediction names a case that comes out right today and could get worse. Also compare your film club table with the solution, row by row: each “improved” or “got worse” has to go from none to all, or from all to none. If you gave a mixed row a meaning, correct it."
   },
   "bibliografia": {
     "fair-tests": {
@@ -31,10 +31,10 @@
       "para_que": "In English, only available in that language. The finding that a model can give different results with the same input, even when set up to repeat, comes from here. The abstract and the introduction are enough; the rest is technical."
     },
     "prompt-practices": {
-      "para_que": "In English, only available in that language. The finding that many people change several things at once, and what is lost, comes from here. Look for the part called Multiple Edits."
+      "para_que": "In English, only available in that language. The finding that, in the sessions they looked at, about one in five edits changed several things at once, and what is lost, comes from here. Look for the part called Multiple Edits."
     },
     "anthropic-evals": {
-      "para_que": "In English, only available in that language. The advice to run again what already came out right comes from here. It is where it separates capability evaluations from regression ones (regression evals)."
+      "para_que": "In English, only available in that language. The advice to run again what already came out right comes from here. It is where it separates capability evals from regression evals."
     }
   },
   "pasos": {
@@ -70,7 +70,7 @@
       "titulo": "The before and the prediction (25 min)"
     },
     "practica-3": {
-      "titulo": "The after, and a change for your brief (50 min)"
+      "titulo": "The after, and a change for your brief (55 min)"
     },
     "error": {
       "titulo": "Someone else’s notes (20 min)",

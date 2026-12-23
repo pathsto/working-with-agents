@@ -62,4 +62,6 @@ Poné las dos versiones una al lado de la otra y marcá todo lo que cambió. Des
 | Agregar este ejemplo: «Un disfraz, 2 días: 10.000 pesos» | No. El precio ya estaba en D1; lo único nuevo es que hay un ejemplo | Una |
 | Agregar este ejemplo: «Un disfraz, 5 días, con el descuento por semana: 20.000 pesos» | Sí. Trae un ejemplo y, además, un descuento que la hoja no tenía. El descuento se podía agregar sin ejemplo | Dos |
 
+Con los ejemplos usamos un acuerdo, para que dos personas cuenten igual: un ejemplo es una cosa, y se cuenta aparte solo el dato que el agente no tenía. Todo lo demás que pueda contagiar va en «qué podría empeorar».
+
 No cuentes renglones: un renglón puede traer dos cosas. Tampoco cuentes efectos. Una sola cosa puede cambiar varias respuestas, y por eso se vuelven a correr todos los casos.

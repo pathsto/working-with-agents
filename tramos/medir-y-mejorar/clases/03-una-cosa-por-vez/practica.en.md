@@ -1,11 +1,11 @@
 ---
-original: 882cc83a1a34
+original: 8889eb5a2c7d
 ---
 # What is expected and counting changes
 
 **Help allowed:** no help.
 
-The practice has five parts in three steps. This step has parts 1 and 2. The answers are in the next steps, so that you do not see them before writing what you expect.
+The practice has five parts in three steps. This step has parts 1 and 2. The agent’s answers are in the next steps, so that you do not see them before writing what you expect.
 
 ## Part 1. What is expected (15 min)
 
@@ -32,7 +32,7 @@ The saved messages, with no names:
 
 The card for A is already there: **has to be there**, that the total is 8,000 pesos; **must not be there**, another total; **where it comes from**, P2.
 
-Make the card for B, C, D and E with those three parts. Write the date. Whatever you demand has to come from the brief or from the papers.
+Make the card for B, C, D and E with those three parts. Write the date. Whatever you demand has to come from the brief or from the papers. If there is nothing to demand in one of the parts, write “nothing required”.
 
 ## Part 2. One thing or two? (20 min)
 
@@ -43,7 +43,7 @@ Seven changes are proposed to you. Each one starts from version 1 and has nothin
 - **c.** Add: “Example: if they write ‘2 of us are coming and one is a member, how much is it?’, answer ‘2,000 pesos’.”
 - **d.** Add: “Example: if they write ‘Can I pay by card?’, answer ‘No, cash only’.”
 - **e.** Add: “Start with a greeting and close with an invitation to become a member.”
-- **f.** Leave the brief as it is and attach a new sheet, where admission costs 2,500 pesos.
+- **f.** Leave the brief as it is and replace the film club sheet with an identical one, except for one detail: admission costs 2,500 pesos.
 - **g.** Add: “Count only those who pay”, on the same day the agent moves to another model.
 
 1. Note next to each letter what it seems to be at first sight: one or two.

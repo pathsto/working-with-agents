@@ -1,5 +1,5 @@
 ---
-original: 76a077253728
+original: adbdb5f2e4fe
 ---
 # Someone else’s notes: solution
 
@@ -23,10 +23,10 @@ How I would write it: “Case 1 got worse in this test: it adds drying that nobo
 
 - **1. Only one thing.** The line repeats L2. It cannot be split into two requests and it brings no new information. If it said “Drying is charged separately and takes a day”, they would be two.
 - **3. Reporting what happened.** From none to all is the clearest difference you can see with three runs. It says “in this test” and does not promise the next one.
-- **5. Controlling what you can.** The same day, the same agent and the same sheet remove three explanations. And it admits there may be changes that are not seen.
-- **7. Running again what came out right.** Case 1 shows why: it came out right too, and it broke.
-- **8. Two things at once.** It works if only the result matters. What is lost is stated correctly.
+- **5. Controlling what you can.** The same day, the same agent, the same sheet and the new conversations remove several explanations. And it admits there may be changes that are not seen.
+- **7. Running again what came out right.** Case 1 shows why: it came out right too, and with the new version it never did.
+- **8. Two things at once.** The result can be used because someone reads each draft. What is lost is stated correctly: both may have been needed too.
 
 ## What you had to look at
 
-Statements 3 and 4 are about rows that went up, and only one lets you say it improved: the one that went from none to all. Statements 2 and 6 hide the same problem, case 1. One covers it with a total and the other changes the card. The line that fixed the drying is the one that, from what we can see, made it add drying when it should not: the same change can fix one case and break another.
+Statements 3 and 4 are about rows that went up, and only one lets you say it improved: the one that went from none to all. Statements 2 and 6 hide the same problem, case 1. One covers it with a total and the other changes the card. In the same test in which case 2 improved, case 1 started adding drying that nobody asked for. The new line is the first explanation for both: the same change can fix one case and break another.

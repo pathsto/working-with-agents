@@ -6,11 +6,11 @@
       "enunciado": "Caso propio y ficticio. Un agente contesta los mensajes de una peluquería, y dos respuestas salían mal. Cambiás dos líneas del encargo a la vez, probás de nuevo los mismos dos mensajes y los dos salen bien. ¿Qué sabés?",
       "opciones": [
         "Que hacían falta las dos líneas: había dos errores, y cada una se ocupó de uno",
-        "Que esta vez salieron bien, y no cuál de las dos líneas tuvo que ver",
+        "Que esta vez salieron bien, y no qué tuvo que ver cada línea con eso",
         "Que la prueba no vale: con dos cambios juntos hay que descartar el resultado"
       ],
       "correcta": 1,
-      "explicacion": "El resultado existe: con el encargo nuevo, esta vez, salieron bien. Lo que no se puede decir es cuál de las líneas fue. Quizá una arregló las dos y la otra no hizo nada. El error más probable es el primero, porque dos errores y dos líneas parecen formar parejas, y nadie comprobó que las formen. El tercero exagera: el encargo nuevo se puede usar, con revisión. Lo que se perdió es saber la causa."
+      "explicacion": "El resultado existe: con el encargo nuevo, esta vez, salieron bien. Lo que no se puede decir es si fue una de las líneas, la otra o las dos. Quizá una alcanzaba y la otra no hizo nada. El error más probable es el primero, porque dos errores y dos líneas parecen formar parejas, y nadie comprobó que las formen. El tercero exagera: el encargo nuevo se puede usar, con revisión. Lo que se perdió es saber la causa."
     },
     {
       "id": "c1-2",
@@ -22,7 +22,7 @@
         "Ninguna: un ejemplo solo muestra cómo contestar, no le pide nada distinto"
       ],
       "correcta": 0,
-      "explicacion": "Para que un ejemplo sean dos cosas tiene que traer algo que el agente no tenía. Acá el dato ya estaba en la hoja que recibe. El error más probable es el segundo: el ejemplo habla de envíos y parece información nueva, pero hay que compararlo con todo lo que el agente recibe, no solo con el prompt. El tercero tampoco va: el encargo es distinto del anterior, y las respuestas pueden cambiar."
+      "explicacion": "Un ejemplo cuenta como una cosa. Son dos solo si trae un dato que el agente no tenía. Acá el dato ya estaba en la hoja que recibe. El error más probable es el segundo: el ejemplo habla de envíos y parece información nueva, pero hay que compararlo con todo lo que el agente recibe, no solo con el prompt. El tercero tampoco va: el encargo es distinto del anterior, y las respuestas pueden cambiar."
     },
     {
       "id": "c1-3",

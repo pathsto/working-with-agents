@@ -20,10 +20,10 @@ Cómo la escribiría: «El caso 1 empeoró en esta prueba: suma un secado que na
 
 - **1. Una sola cosa.** La línea repite L2. No se puede partir en dos pedidos ni trae un dato nuevo. Si dijera «El secado se cobra aparte y tarda un día», serían dos.
 - **3. Contar lo que pasó.** De ninguna a todas es la diferencia más clara que se puede ver con tres corridas. Dice «en esta prueba» y no promete la próxima.
-- **5. Controlar lo que se puede.** El mismo día, el mismo agente y la misma hoja sacan tres explicaciones. Y reconoce que puede haber cambios que no se ven.
-- **7. Volver a correr lo que salía bien.** El caso 1 muestra por qué: también salía bien, y se rompió.
-- **8. Dos cosas a la vez.** Sirve si solo importa el resultado. Lo que se pierde está bien dicho.
+- **5. Controlar lo que se puede.** El mismo día, el mismo agente, la misma hoja y las conversaciones nuevas sacan varias explicaciones. Y reconoce que puede haber cambios que no se ven.
+- **7. Volver a correr lo que salía bien.** El caso 1 muestra por qué: también salía bien, y con la versión nueva no salió ninguna vez.
+- **8. Dos cosas a la vez.** El resultado se puede usar porque alguien lee cada borrador. Lo que se pierde está bien dicho: también pueden haber hecho falta las dos.
 
 ## Qué había que mirar
 
-La 3 y la 4 hablan de filas que subieron, y solo una permite decir que mejoró: la que pasó de ninguna a todas. La 2 y la 6 esconden el mismo problema, el caso 1. Una lo tapa con un total y la otra cambia la ficha. La línea que arregló el secado es la que, según lo que se ve, hizo que lo sumara cuando no correspondía: el mismo cambio puede arreglar un caso y romper otro.
+La 3 y la 4 hablan de filas que subieron, y solo una permite decir que mejoró: la que pasó de ninguna a todas. La 2 y la 6 esconden el mismo problema, el caso 1. Una lo tapa con un total y la otra cambia la ficha. En la misma prueba en que el caso 2 mejoró, el caso 1 empezó a sumar un secado que nadie pidió. La línea nueva es la primera explicación para los dos: el mismo cambio puede arreglar un caso y romper otro.

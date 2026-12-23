@@ -1,5 +1,5 @@
 ---
-original: 8def37b12c17
+original: 16d9b2503df0
 ---
 # The after, and a change for your brief
 
@@ -7,11 +7,11 @@ original: 8def37b12c17
 
 If you have not yet written what you expect to improve and what could get worse, go back to the previous step: the result is here.
 
-## Part 4. Running version 2 and concluding (25 min)
+## Part 4. Running version 2 and concluding (30 min)
 
-**Route with your own agent:** the same five messages, with the same papers, the same agent and the same number of rounds as in part 3. The only difference is the example at the end of the prompt. If it is another day or you see that the model changed, run version 1 again before comparing.
+**Route with your own agent:** the same messages as in part 3, with the same papers, the same agent and the same number of rounds. The only difference is the example at the end of the prompt. If it is another day or you see that the model changed, run version 1 again before comparing. If you get cut off here, go back to the previous step and count the saved answers for version 1 before using the ones for version 2. Do not compare yours with the saved ones.
 
-**Route without an agent:** these answers. They are our own fictional texts, written for this class as if they came from an agent; they are not the output of a real agent. In the case, they were obtained on the same day and with the same agent as the ones from version 1.
+**Route without an agent:** these answers. They are our own fictional texts, written for this class as if they came from an agent; they are not the output of a real agent. In the case, they were obtained on the same day and with the same agent as the ones from version 1, each one in a new conversation.
 
 > **Version 2, three rounds (fictional case).**
 

@@ -1,5 +1,5 @@
 {
-  "original": "aeea500bc50b",
+  "original": "ab3a5acd9724",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A club uses an agent to summarise minutes. In the brief you change “Summarise in one paragraph” to “Summarise as a list, and say who is in charge of each task”. How many things did you change?",
@@ -8,7 +8,7 @@
         "Two: the list form and the request to name who is in charge of each task",
         "It cannot be known before running it: it depends on how many parts of the summary change"
       ],
-      "explicacion": "You can ask for a list without names, and you can ask for the names in a paragraph: it can be split, and each part makes sense on its own. The most likely mistake is the first one, because one sentence replaced another; that would be only one thing if both were just about the form. The third counts effects instead of changes. The count is done before running, by looking at the two versions."
+      "explicacion": "You can ask for a list without names, and you can ask for the names in a paragraph: it can be split, and each part makes sense on its own. The most likely mistake is the first one, because one sentence replaced another; that would be only one thing if it just swapped the paragraph for the list. The third counts effects instead of changes. The count is done before running, by looking at the two versions."
     },
     "final-2": {
       "enunciado": "Fictional case. A community garden ran a case four times with each version. With version 1 it came out right in 2 of 4. With version 2, in 3 of 4. A single line changed and nothing else, as far as anyone knows. What do you note?",
@@ -20,7 +20,7 @@
       "explicacion": "If with the same version the case sometimes comes out and sometimes does not, going from 2 to 3 may be that same variation. That only one thing changed does not rule it out. The most likely mistake is the first one, because the number went up and the test was tidy. The second lets one failure decide what the numbers do not decide: they do not show that the line does not help either. If it matters, it is run more times with both."
     },
     "final-3": {
-      "enunciado": "Fictional case. In March a workshop’s fee was 9,000 pesos and the agent answered 8,000, three times out of three. In April the workshop attached the new sheet, with the fee at 10,000, and added to the brief “Copy the price exactly as it is on the sheet”. Now it answers 10,000, three out of three. Can you say that the line fixed it?",
+      "enunciado": "Fictional case. In March a workshop’s fee was 9,000 pesos and the agent answered 8,000, three times out of three. In April the workshop replaced the sheet with an identical one, except for the fee, which went up to 10,000, and added to the brief “Copy the price exactly as it is on the sheet”. Now it answers 10,000, three out of three. Can you say that the line fixed it?",
       "opciones": [
         "No: the sheet changed too. The earlier brief still has to be run with the April sheet",
         "Yes: it failed all three and now gets all three, each time against the sheet that applied",

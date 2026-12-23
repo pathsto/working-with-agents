@@ -2,7 +2,7 @@
 
 **Ayuda permitida:** sin ayuda.
 
-La práctica tiene cinco partes en tres pasos. En este paso van las partes 1 y 2. Las respuestas están en los pasos siguientes, para que no las veas antes de escribir lo que esperás.
+La práctica tiene cinco partes en tres pasos. En este paso van las partes 1 y 2. Las respuestas del agente están en los pasos siguientes, para que no las veas antes de escribir lo que esperás.
 
 ## Parte 1. Lo que se espera (15 min)
 
@@ -29,7 +29,7 @@ Los mensajes guardados, sin nombres:
 
 La ficha de A ya está: **tiene que estar** que el total es 8.000 pesos; **no puede estar** otro total; **de dónde sale**, P2.
 
-Hacé la ficha de B, C, D y E con esas tres partes. Escribí la fecha. Lo que exijas tiene que salir del encargo o de los papeles.
+Hacé la ficha de B, C, D y E con esas tres partes. Escribí la fecha. Lo que exijas tiene que salir del encargo o de los papeles. Si en una parte no hay nada que exigir, escribí «nada obligatorio».
 
 ## Parte 2. ¿Una cosa o dos? (20 min)
 
@@ -40,7 +40,7 @@ Te proponen siete cambios. Cada uno parte de la versión 1 y no tiene que ver co
 - **c.** Agregar: «Ejemplo: si escriben “Vamos 2 y uno es socio, ¿cuánto es?”, contestá “2.000 pesos”.»
 - **d.** Agregar: «Ejemplo: si escriben “¿Puedo pagar con tarjeta?”, contestá “No, solo en efectivo”.»
 - **e.** Agregar: «Empezá con un saludo y cerrá con una invitación a asociarse.»
-- **f.** Dejar el encargo igual y adjuntar una hoja nueva, donde la entrada cuesta 2.500 pesos.
+- **f.** Dejar el encargo igual y reemplazar la hoja del cineclub por otra idéntica, salvo en un dato: la entrada cuesta 2.500 pesos.
 - **g.** Agregar: «Contá solo a quienes pagan», el mismo día en que el agente pasa a usar otro modelo.
 
 1. Anotá al lado de cada letra lo que te parece a primera vista: una o dos.

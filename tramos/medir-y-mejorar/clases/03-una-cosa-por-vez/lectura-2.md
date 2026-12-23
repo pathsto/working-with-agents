@@ -12,7 +12,7 @@ La guía de Anthropic aconseja tener casos que ya salían bien y volver a correr
 
 ## Una diferencia puede ser azar
 
-Un agente puede contestar distinto aunque reciba lo mismo. Un estudio probó cinco modelos configurados para repetir siempre la misma respuesta, con diez corridas iguales de cada tarea. Ninguno dio resultados repetibles en todas las tareas.
+Un agente puede contestar distinto aunque reciba lo mismo. Un estudio probó cinco modelos configurados para repetir siempre la misma respuesta, con diez corridas iguales de cada tarea. Ninguno dio resultados repetibles en todas las tareas. Eran tareas de examen, sobre todo de opción múltiple: no dice cuánto varía tu agente.
 
 Entonces, si un caso salió mal una vez con la versión 1 y bien una vez con la 2, hay dos explicaciones: el cambio, o que esa vez tocó distinto. Con una corrida de cada lado no las podés separar.
 
@@ -36,11 +36,11 @@ Cada caso se corrió tres veces con cada versión, el mismo día, siempre en una
 
 ## Cómo se lee cada fila
 
-Con pocas corridas usamos una regla prudente:
+Con pocas corridas usamos una regla prudente. Es una manera de anotar, no una prueba estadística, y pide repetir: con una sola corrida de cada lado se escribe qué salió y nada más. Con dos se puede usar, pero dice menos que con tres.
 
 - **Todas de un lado y todas del otro.** Antes no salió nunca y ahora salió siempre: se anota «en esta prueba, mejoró». Al revés, «en esta prueba, empeoró». Si no cambió nada más, el cambio es la primera explicación. Tres corridas no descartan el azar.
 - **Alguna versión salió de las dos maneras.** Se anota «no se sabe», con las cuentas. Si el caso te importa, corré más veces las dos versiones.
-- **Todas iguales en las dos.** Se anota «no se ve diferencia». Tampoco promete que no la haya.
+- **Siempre bien en las dos, o siempre mal en las dos.** Se anota «no se ve diferencia». Tampoco promete que no la haya.
 
 La fila 3 es del primer tipo: en esta prueba, mejoró. La fila 1, del tercero.
 
@@ -50,7 +50,7 @@ Si después de muchas corridas las dos versiones siguen saliendo de las dos mane
 
 ## Lo esperado no se mueve
 
-En las dos versiones se compara contra **lo mismo**. Lo esperado se corrige solo si la fuente muestra que estaba mal, y entonces se comparan otra vez las respuestas de las dos.
+En las dos versiones se compara contra **lo mismo**, mientras la fuente sea la misma. Lo esperado se corrige si la fuente o el encargo muestran que estaba mal, nunca porque la respuesta fue otra. Entonces se comparan otra vez las respuestas de las dos.
 
 Tampoco le exijas a la versión 1 algo que recién pide la 2. En el caso 3 se espera que no afirme que hay ni que no hay, porque las dos versiones piden no agregar datos. Si la ficha exigiera la frase «no figura», la versión 1 perdería por no hacer algo que nadie le pidió.
 

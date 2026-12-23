@@ -1,5 +1,5 @@
 ---
-original: 62fb26307116
+original: 15e58d39f4fc
 ---
 # Before and after, with all the cases
 
@@ -15,7 +15,7 @@ Anthropic’s guide advises having cases that already came out right and running
 
 ## A difference can be chance
 
-An agent can answer differently even when it receives the same thing. One study tested five models set up to always repeat the same answer, with ten identical runs of each task. None of them gave repeatable results in all the tasks.
+An agent can answer differently even when it receives the same thing. One study tested five models set up to always repeat the same answer, with ten identical runs of each task. None of them gave repeatable results in all the tasks. They were exam-style tasks, mostly multiple choice: it does not say how much your agent varies.
 
 So, if a case came out wrong once with version 1 and right once with version 2, there are two explanations: the change, or that it happened to come out differently that time. With one run on each side you cannot tell them apart.
 
@@ -39,11 +39,11 @@ Each case was run three times with each version, on the same day, always in a ne
 
 ## How to read each row
 
-With few runs we use a cautious rule:
+With few runs we use a cautious rule. It is a way of taking notes, not a statistical test, and it needs repeats: with a single run on each side you write what came out and nothing else. With two you can use it, but it says less than with three.
 
 - **All on one side and all on the other.** It never came out before and now it always did: note “in this test, it improved”. The other way round, “in this test, it got worse”. If nothing else changed, the change is the first explanation. Three runs do not rule out chance.
 - **One of the versions came out both ways.** Note “not known”, with the counts. If the case matters to you, run both versions more times.
-- **All the same in both.** Note “no difference seen”. That does not promise there is none.
+- **Always right in both, or always wrong in both.** Note “no difference seen”. That does not promise there is none.
 
 Row 3 is the first kind: in this test, it improved. Row 1 is the third.
 
@@ -53,7 +53,7 @@ If after many runs both versions still come out both ways, comparing them takes 
 
 ## What is expected does not move
 
-Both versions are compared against **the same thing**. What is expected is corrected only if the source shows it was wrong, and then the answers from both are compared again.
+Both versions are compared against **the same thing**, as long as the source is the same. What is expected is corrected if the source or the brief shows it was wrong, never because the answer was different. Then the answers from both are compared again.
 
 Nor should you demand from version 1 something that only version 2 asks for. In case 3 it is expected not to claim there is one or that there is not, because both versions ask it not to add information. If the card demanded the phrase “not listed”, version 1 would lose for not doing something nobody asked it to do.
 

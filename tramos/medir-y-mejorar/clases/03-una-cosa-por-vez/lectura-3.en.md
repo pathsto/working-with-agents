@@ -1,5 +1,5 @@
 ---
-original: dffc94c0f8c8
+original: 4f7ac239c84a
 ---
 # When something else changed
 
@@ -23,13 +23,13 @@ In the study from the previous reading, the same update to the model improved th
 
 To make this happen less, run both versions on the same day and note the date, the product and the model, if it shows it. This does not guarantee that everything else stayed the same, because there may be changes you do not see. It removes the ones you can control.
 
-If what changed is the source, what is expected also has to be redone with the new source.
+If what changed is the source, what is expected also has to be redone in the cases that use the information that changed. If only the agent changed, the cards stay as they are. Either way, all the cases are run again.
 
 ## Do you never change two things?
 
 You can, and sometimes it is a good idea. If you need the text today, you will not ask for it again and all that matters is that it turns out well, change whatever is needed and review the result. What you lose is knowing **which** of the changes it was.
 
-It is common. A study at one company looked at 57 sessions of people correcting their prompts. About one in five edits changed more than one thing at once. The authors point out that this may seem more efficient, but that it makes it harder to follow what effect each change had.
+It happens at work too. At one company, 57 sessions of people correcting their prompts were looked at, chosen from the long ones with many changes. About one in five edits changed more than one thing at once. It does not say how often this happens elsewhere. The authors point out that this may seem more efficient, but that it makes it harder to follow what effect each change had.
 
 > **Source:** [Exploring Prompt Engineering Practices in the Enterprise](https://arxiv.org/abs/2403.08950), by Michael Desmond and Michelle Brachman (2024), without an open licence: we link to it and summarise it in our own words.
 
@@ -57,9 +57,9 @@ It depends on which mistake does more harm, not on which total is higher. And th
 
 ## Decide on your own
 
-Version 2 of the costumes fixed the astronaut and failed on Monday. There are two proposals for the next attempt:
+With version 2 of the costumes, in that test, the astronaut improved and Monday got worse. There are two proposals for the next attempt:
 
 - **R.** Go back to version 1 and add: “If they ask about a costume the sheet does not mention, say that it is not listed.”
-- **S.** Go on with version 2, add “Closed on Sundays and Mondays” to D3 and, while you are at it, move to another agent that was recommended to you.
+- **S.** Go on with version 2, add “Closed on Mondays” to D3 and, while you are at it, move to another agent that was recommended to you.
 
 On paper, for each one: which version it starts from, how many things it changes, which cases you would run and what you will be able to say if everything comes out right. With your paper ready, go on to the check: the feedback is there.
