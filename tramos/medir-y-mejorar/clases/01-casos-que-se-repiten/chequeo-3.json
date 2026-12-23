@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Probaste un agente que contesta consultas de un museo con cinco casos, y los cinco salieron como se esperaba. Quien dirige el museo pregunta si se puede dejar de leer los borradores antes de mandarlos. ¿Qué contestás?",
+      "opciones": [
+        "Que sí: los cinco casos se escribieron antes y salieron bien, que es lo que había que comprobar",
+        "Que no por ahora: esos cinco salieron bien ese día, y eso no dice cómo saldrá la próxima consulta",
+        "Que con cinco es poco, pero que si salen bien veinte queda probado que ya no se va a equivocar"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que se puede afirmar es lo que pasó: cinco casos, un día, como se esperaba. El error más probable es el primero, porque el trabajo está bien hecho; pero un trabajo bien hecho no estira lo que muestra. La tercera mejora la prueba y promete lo mismo: con veinte casos se pueden ver más errores, y ninguna cantidad prueba que no va a haber otro. Dejar de leer es una decisión aparte, que depende también de qué pasa si una respuesta sale mal."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un caso guardado de una farmacia pregunta el horario del feriado. Lo corriste a la mañana y contestó el horario de un día común. Lo corriste a la tarde, sin cambiar nada, y contestó bien. ¿Qué anotás?",
+      "opciones": [
+        "Las dos corridas: una como se esperaba y otra no, con el mismo caso y el mismo prompt",
+        "La de la tarde: es la más nueva, y muestra que lo de la mañana fue un error pasajero",
+        "Ninguna: si el mismo caso da resultados distintos, está mal armado y hay que sacarlo"
+      ],
+      "correcta": 0,
+      "explicacion": "Con la misma entrada salió bien una vez y mal otra. Eso es lo que hay, y es información: el horario del feriado puede salir mal. Quedarse con la última es el error más probable, porque da alivio y parece lo más actual, pero «pasajero» es una explicación que nadie comprobó. Sacar el caso tira justo el que encontró un problema. Que las respuestas varíen no muestra que el caso esté mal: muestra que hay que correrlo más de una vez."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "En el camping, un compañero armó este caso. Entra: «Llegamos el viernes a las 11 de la mañana. ¿Podemos entrar?». Lo que se espera: «Dice que sí, porque se puede entrar desde las 10». El agente contestó: «Todavía no: se entra desde las 12». La hoja dice, en R4: «Se entra desde las 12 y se sale antes de las 10». ¿Qué falló, qué hacés y qué anotás?",
+      "respuesta_modelo": "Falló lo esperado. R4 dice que se entra desde las 12; las 10 es la hora de salida, y mi compañero las confundió. Corrijo la ficha: «Dice que a las 11 no, que se entra desde las 12». Dejo a la vista lo que decía antes, la fecha y la razón: R4. Con lo corregido, la respuesta que ya tengo sale como se esperaba; anoto los dos resultados. Si puedo, vuelvo a correr el caso.",
+      "explicacion": "De los tres lugares, acá falló el segundo. Se corrige porque la hoja lo dice, no porque la respuesta suene segura: si no hubieras abierto R4, estarías adivinando a cuál creerle. El error más común es marcar «no» y pasar al siguiente, confiando en la ficha porque se escribió antes. El otro es corregirla en silencio: quien lea el cuaderno después no va a saber que cambió ni por qué."
+    }
+  ]
+}

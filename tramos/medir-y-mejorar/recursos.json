@@ -21,6 +21,50 @@
       "por_que": "En inglés. Un curso corto sobre cómo observar y evaluar agentes, con ejemplos técnicos. Opcional: la página menciona partes pagas, así que ninguna práctica del tramo depende de él.",
       "tipo": "curso",
       "revisado": null
+    },
+    {
+      "id": "anthropic-evals",
+      "titulo": "Demystifying evals for AI agents",
+      "autor": "Anthropic (2026)",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Explica qué es una evaluación de un agente, de dónde sacar los primeros casos y por qué un mismo caso puede salir bien una vez y mal otra. Está escrita para equipos que programan agentes, pero el comienzo y los primeros pasos se entienden sin programar.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "preregistro",
+      "titulo": "The preregistration revolution",
+      "autor": "Brian A. Nosek, Charles R. Ebersole, Alexander C. DeHaven y David T. Mellor, PNAS (2018)",
+      "url": "https://doi.org/10.1073/pnas.1708274114",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En inglés. Por qué conviene dejar escrito qué se va a mirar antes de ver los resultados. Habla de investigación científica: sirve para entender la costumbre, no para darle a una prueba casera el valor de un estudio.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "tau-bench",
+      "titulo": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "autor": "Shunyu Yao, Noah Shinn, Pedram Razavi y Karthik Narasimhan (2024)",
+      "url": "https://arxiv.org/abs/2406.12045",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio que les dio la misma tarea varias veces a varios agentes y midió con qué frecuencia salía bien siempre. Es de 2024 y con clientes simulados: tomá la idea de repetir, no la cifra.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "evalgen-criterios",
+      "titulo": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+      "autor": "Shreya Shankar, J.D. Zamfirescu-Pereira, Björn Hartmann, Aditya G. Parameswaran e Ian Arawjo (2024)",
+      "url": "https://arxiv.org/abs/2404.12272",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En inglés. Un estudio con nueve profesionales que programan y que calificaron respuestas de un modelo. Muestra que sus criterios cambiaban a medida que miraban. Son pocas personas y usaban una herramienta propia del estudio.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

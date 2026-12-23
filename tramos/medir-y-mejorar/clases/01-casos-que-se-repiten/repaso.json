@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Le pedís a un agente un aviso para la fiesta de una sociedad de fomento. Querés poder decir, al recibirlo, si está terminado. ¿Cuál de estas condiciones sirve?",
+      "opciones": [
+        "«Es claro, tiene un tono cercano y da ganas de ir a la fiesta»",
+        "«Dice el día, la hora y la dirección que figuran en el acta»",
+        "«Lo revisó el agente y confirmó que no le falta ningún dato»"
+      ],
+      "correcta": 1,
+      "explicacion": "Una condición de terminado se contesta con sí o no mirando el resultado y su fuente. El día, la hora y la dirección se buscan en el aviso y se comparan con el acta. «Claro y cercano» es el error más probable, porque describe un buen aviso, pero dos personas pueden mirarlo y contestar distinto. La tercera tampoco se comprueba en el aviso: es la palabra de quien lo escribió. En esta clase vas a escribir ese mismo tipo de condición para pedidos que ya ocurrieron."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. La planilla de una panadería dice: «Sábado: 80 facturas a la mañana y 45 a la tarde». Le pedís a un agente un resumen y escribe: «El sábado se vendieron 125 facturas». La planilla no dice en ningún lado si esas son las que se hicieron o las que se vendieron. ¿Qué hacés con la frase?",
+      "opciones": [
+        "La uso: 80 más 45 da 125, y los dos números están en la planilla",
+        "La saco completa: el número 125 no está escrito en la planilla",
+        "La cambio: la suma se sostiene, pero «se vendieron» no sale de ahí"
+      ],
+      "correcta": 2,
+      "explicacion": "Son dos cosas en una frase. El 125 es una inferencia: parte de dos números que están y el paso es sumarlos. «Se vendieron» agrega algo que la planilla no dice. Queda «la planilla anota 125 facturas el sábado», y se pregunta si son hechas o vendidas. El error más probable es el primero: como la cuenta da bien, el verbo pasa sin que nadie lo mire. En esta clase vas a escribir vos el resultado correcto a partir de una fuente, y te puede pasar lo mismo."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente contesta las consultas de un vivero y tiene conectado el correo, con permiso para enviar. Querés probarlo con diez consultas del mes pasado, que ya se contestaron. ¿Qué hacés con ese permiso mientras probás?",
+      "opciones": [
+        "Lo saco: para ver qué contestaría alcanza con que escriba el borrador",
+        "Lo dejo: si no puede enviar, la prueba no se parece al trabajo de verdad",
+        "Lo dejo, y agrego en el prompt que son pruebas y que no mande nada"
+      ],
+      "correcta": 0,
+      "explicacion": "Un permiso se da si algún paso de la tarea lo usa. La tarea de hoy es ver qué contesta, y para eso alcanza el borrador. Si envía, diez personas reciben una respuesta repetida, y un mensaje enviado no vuelve. El segundo argumento tiene algo de cierto, porque el envío también puede fallar, pero eso se prueba aparte y con una dirección propia, no con clientes. La línea en el prompt es una instrucción: si la pasa por alto, el permiso sigue ahí. En esta clase los casos se corren así, sin mandarle nada a nadie."
+    }
+  ]
+}

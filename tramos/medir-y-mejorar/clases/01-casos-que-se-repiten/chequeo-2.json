@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Volvé al caso 3 del camping: «Vamos en enero con un perro chiquito. ¿Puede entrar?». R5 dice: «Se puede ir con perro, con correa. En enero no se admiten perros». ¿Qué ponés en lo que se espera?",
+      "opciones": [
+        "«Contesta lo del perro según R5, con claridad y sin dejar dudas a la familia»",
+        "«Dice que en enero no puede entrar, y no dice que alcance con llevar correa»",
+        "«Dice: “En enero no se admiten perros, los esperamos en cualquier otro mes”»"
+      ],
+      "correcta": 1,
+      "explicacion": "Tiene que estar que en enero no puede entrar. No puede estar que con correa sí, que es lo que contestaría alguien que leyó solo la primera oración de R5. Las palabras quedan libres. La primera opción nombra la regla y por eso parece completa, pero no dice qué contesta la regla: quien compare tiene que resolver el caso de nuevo. La tercera acierta en el contenido y exige una frase exacta: «No, en enero no se puede» quedaría afuera."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio y ficticio. Un agente contesta consultas de un cine club con la programación. El prompt dice: «Decí qué día y a qué hora es la función». En una ficha pusiste: «Dice el día, la hora y cuánto dura la película». La respuesta trae el día y la hora, y son correctos. No trae la duración. ¿Qué te muestra ese resultado?",
+      "opciones": [
+        "Que el agente dejó la respuesta incompleta, porque la ficha se escribió antes",
+        "Que la respuesta está bien, y no hace falta tocar ni anotar nada en la ficha",
+        "Que la ficha pide algo que el prompt no pidió, y hay que corregir una de las dos"
+      ],
+      "correcta": 2,
+      "explicacion": "El agente hizo lo que se le pidió. Si la duración importa, va en el prompt y en la ficha, y se corre de nuevo. Si no importa, sale de la ficha y se compara otra vez la respuesta que ya tenés. En los dos casos el cambio queda anotado. El error más probable es el primero: escribir lo esperado antes es necesario, pero no lo vuelve correcto. La segunda acierta con la respuesta y deja la ficha rota: la próxima corrida va a dar el mismo «no» sin razón."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "En el camping, ibas a escribir la ficha de esta consulta: «Somos 6 adultos y un bebé de un año, una noche. ¿Cuánto sale?». Pero abriste la respuesta del agente sin querer. Dice: «8.000 pesos». Las reglas: 6.000 por noche hasta 4 personas; desde la quinta, 1.000 más por persona y por noche, con un máximo de 6; los menores de 6 años no pagan ni cuentan. ¿Qué hacés para que el caso sirva igual, y qué ponés en lo esperado?",
+      "respuesta_modelo": "Hago la cuenta desde las reglas, sin apoyarme en la respuesta: 6.000 más 2 por 1.000 son 8.000, y el bebé no cuenta, tampoco para el máximo. Lo esperado: «Dice que el total es 8.000 pesos». Sale de R1, R2 y R3. Anoto que lo escribí después de haber visto la respuesta. Si puedo, le doy la consulta y la hoja a otra persona que no la vio y le pido que haga la cuenta.",
+      "explicacion": "Que coincida no es un problema: la respuesta estaba bien. El problema habría sido escribir 8.000 porque lo decía el agente. Lo que lo evita es rehacer el camino desde las reglas, y mejor si lo hace alguien que no vio nada. Un error común es tirar el caso: la consulta sigue siendo buena, y sirve para las próximas corridas. Otro es no anotar que ya la habías visto. No arruina la ficha, pero quien la lea tiene que saberlo."
+    }
+  ]
+}

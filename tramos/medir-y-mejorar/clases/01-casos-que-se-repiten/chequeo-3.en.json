@@ -1,0 +1,28 @@
+{
+  "original": "1ad9bee2f2c1",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. You tested an agent that answers a museum’s queries with five cases, and all five came out as expected. The person who runs the museum asks whether you can stop reading the drafts before sending them. What do you reply?",
+      "opciones": [
+        "That we can: the five cases were written beforehand and came out right, which is what had to be checked",
+        "That we cannot for now: those five came out right that day, and that does not say how the next query will come out",
+        "That five is not many, but if twenty come out right it is proven that it will not make mistakes any more"
+      ],
+      "explicacion": "What can be claimed is what happened: five cases, one day, as expected. The most likely mistake is the first one, because the work is well done; but work that is well done does not stretch what it shows. The third improves the test and promises the same thing: with twenty cases you may see more mistakes, and no number proves that there will not be another. Stopping reading is a separate decision, which also depends on what happens if an answer goes wrong."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A case kept by a pharmacy asks for the opening hours on the public holiday. You ran it in the morning and it answered with the hours of an ordinary day. You ran it in the afternoon, without changing anything, and it answered well. What do you note?",
+      "opciones": [
+        "Both runs: one as expected and one not, with the same case and the same prompt",
+        "The afternoon one: it is the most recent, and it shows the morning one was a passing mistake",
+        "Neither: if the same case gives different results, it is badly made and has to be removed"
+      ],
+      "explicacion": "With the same input it came out right once and wrong once. That is what there is, and it is information: the holiday hours can come out wrong. Keeping the last one is the most likely mistake, because it is a relief and seems the most up to date, but “passing” is an explanation nobody checked. Removing the case throws away precisely the one that found a problem. That the answers vary does not show that the case is bad: it shows that it has to be run more than once."
+    },
+    "c3-3": {
+      "enunciado": "At the campsite, a colleague made this case. What goes in: “We are arriving on Friday at 11 in the morning. Can we come in?”. What is expected: “It says yes, because arrivals are from 10:00”. The agent answered: “Not yet: arrivals are from 12:00”. The sheet says, in R4: “Arrivals are from 12:00 and departures are before 10:00”. What failed, what do you do and what do you note?",
+      "respuesta_modelo": "What is expected failed. R4 says arrivals are from 12:00; 10:00 is the departure time, and my colleague mixed them up. I correct the card: “It says not at 11:00, arrivals are from 12:00”. I leave visible what it said before, the date and the reason: R4. With the corrected version, the answer I already have comes out as expected; I note both results. If I can, I run the case again.",
+      "explicacion": "Of the three places, here the second one failed. It is corrected because the sheet says so, not because the answer sounds confident: if you had not opened R4, you would be guessing which one to believe. The most common mistake is marking “no” and going on to the next one, trusting the card because it was written beforehand. The other is correcting it silently: whoever reads the notebook later will not know that it changed or why."
+    }
+  }
+}
